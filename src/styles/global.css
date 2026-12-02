@@ -131,6 +131,7 @@ a:hover {
   height: 28px;
   flex: 0 0 28px;
   background: var(--accent);
+  clip-path: polygon(50% 2.45%, 61.8% 38.78%, 100% 38.78%, 69.1% 61.23%, 80.9% 97.55%, 50% 75.1%, 19.1% 97.55%, 30.9% 61.23%, 0% 38.78%, 38.2% 38.78%);
   display: inline-block;
 }
 
