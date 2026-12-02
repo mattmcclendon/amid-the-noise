@@ -56,12 +56,12 @@ const fieldStudies = [
 
     <section aria-labelledby="recommended-reading">
       <h2 id="recommended-reading">Recommended Reading</h2>
-      {caseStudies.map((study) => <ContentRow {...study} openInNewTab />)}
+      {caseStudies.map((study) => <ContentRow {...study} openInNewTab stretchAccentBar />)}
     </section>
 
     <section aria-labelledby="selected-field-studies">
       <h2 id="selected-field-studies">Selected Field Studies</h2>
-      {fieldStudies.map((study) => <ContentRow {...study} />)}
+      {fieldStudies.map((study) => <ContentRow {...study} stretchAccentBar />)}
     </section>
   </SectionPage>
 </Layout>
