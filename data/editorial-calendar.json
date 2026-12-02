@@ -4307,6 +4307,40 @@
     "status": "Scheduled"
   },
   {
+    "pubDate": "2026-12-01",
+    "title": "xiao long bao (小笼包)",
+    "subtitle": "The dumplings were never the story.",
+    "slug": "xiao-long-bao",
+    "description": "A lunch that almost didn't happen reveals how uncertainty, memory, and cognitive load shape the decisions we think we're making.",
+    "tags": [
+      "Attention",
+      "Recovery",
+      "Decision Making"
+    ],
+    "tier": "tier-1",
+    "heroImage": "/images/writing/xiao-long-bao.png",
+    "heroAlt": "A bamboo steamer resting on a table beside an open doorway.",
+    "url": "https://amidthenoise.com/writing/xiao-long-bao",
+    "status": "Published"
+  },
+  {
+    "pubDate": "2026-12-01",
+    "title": "Anecdotes to Systems",
+    "subtitle": "The methodology hiding inside the archive.",
+    "slug": "anecdotes-to-systems",
+    "description": "How anecdotes became the method behind Amid the Noise.",
+    "tags": [
+      "Systems Thinking",
+      "Writing",
+      "Research"
+    ],
+    "tier": "tier-1",
+    "heroImage": "/images/writing/anecdotes-to-systems.png",
+    "heroAlt": "A reflection on the relationship between anecdotes and systems.",
+    "url": "https://amidthenoise.com/writing/anecdotes-to-systems",
+    "status": "Published"
+  },
+  {
     "pubDate": "2026-12-03",
     "title": "The Emotional Architecture of Waiting",
     "subtitle": "Pumpkin spice is not really about flavor.",
@@ -5394,23 +5428,6 @@
     "status": "Scheduled"
   },
   {
-    "pubDate": "2027-05-30",
-    "title": "xiao long bao (小笼包)",
-    "subtitle": "The dumplings were never the story.",
-    "slug": "xiao-long-bao",
-    "description": "A lunch that almost didn't happen reveals how uncertainty, memory, and cognitive load shape the decisions we think we're making.",
-    "tags": [
-      "Attention",
-      "Recovery",
-      "Decision Making"
-    ],
-    "tier": "tier-1",
-    "heroImage": "/images/writing/xiao-long-bao.png",
-    "heroAlt": "A bamboo steamer resting on a table beside an open doorway.",
-    "url": "https://amidthenoise.com/writing/xiao-long-bao",
-    "status": "Scheduled"
-  },
-  {
     "pubDate": "2027-06-03",
     "title": "The Cases We Don't Design For",
     "subtitle": "What happens when a person no longer fits the model",
@@ -5630,23 +5647,6 @@
     "heroImage": "/images/writing/the-first-year.png",
     "heroAlt": "A reflection on the first year of Amid the Noise.",
     "url": "https://amidthenoise.com/writing/the-first-year",
-    "status": "Scheduled"
-  },
-  {
-    "pubDate": "2027-07-20",
-    "title": "Anecdotes to Systems",
-    "subtitle": "The methodology hiding inside the archive.",
-    "slug": "anecdotes-to-systems",
-    "description": "How anecdotes became the method behind Amid the Noise.",
-    "tags": [
-      "Systems Thinking",
-      "Writing",
-      "Research"
-    ],
-    "tier": "tier-1",
-    "heroImage": "/images/writing/anecdotes-to-systems.png",
-    "heroAlt": "A reflection on the relationship between anecdotes and systems.",
-    "url": "https://amidthenoise.com/writing/anecdotes-to-systems",
     "status": "Scheduled"
   },
   {

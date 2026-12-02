@@ -3,7 +3,7 @@ layout: "../../layouts/PublicationLayout.astro"
 title: "xiao long bao (小笼包)"
 subtitle: "The dumplings were never the story."
 description: "A lunch that almost didn't happen reveals how uncertainty, memory, and cognitive load shape the decisions we think we're making."
-pubDate: "2027-05-30"
+pubDate: "2026-12-01"
 heroImage: "/images/writing/xiao-long-bao.png"
 heroAlt: "A bamboo steamer resting on a table beside an open doorway."
 tags: ["Attention", "Recovery", "Decision Making"]
