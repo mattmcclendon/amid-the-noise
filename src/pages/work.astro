@@ -9,7 +9,7 @@ const caseStudies = [
   {
     title: 'Moving the Edge at Dremio',
     href: 'https://mattm.cc/case-studies/dremio-enterprise-systems/',
-    description: 'Designing onboarding gave the team a way into the data platform and a basis for tackling SQL workflows, version history, and merge conflicts.',
+    description: 'Designing onboarding helped the design team learn the data platform before taking on SQL workflows, version history, and merge conflicts.',
   },
   {
     title: 'Precomposing Velocity at CA Technologies',
@@ -49,13 +49,12 @@ const fieldStudies = [
     </Fragment>
 
     <p class="portfolio-link">
-      For case studies, design philosophy, and professional background, visit
-      <strong><a href="https://mattm.cc/" target="_blank" rel="noopener noreferrer" aria-label="mattm.cc (opens in a new tab)">mattm.cc <span aria-hidden="true">↗</span></a></strong>
-      <span aria-hidden="true">(opens in a new tab)</span>.
+      For case studies and professional background, visit
+      <strong><a href="https://mattm.cc/" target="_blank" rel="noopener noreferrer" aria-label="mattm.cc (opens in a new tab)">mattm.cc <span aria-hidden="true">↗</span></a></strong>.
     </p>
 
-    <section aria-labelledby="recommended-reading">
-      <h2 id="recommended-reading">Recommended Reading</h2>
+    <section aria-labelledby="case-studies">
+      <h2 id="case-studies">Case Studies on mattm.cc</h2>
       {caseStudies.map((study) => <ContentRow {...study} openInNewTab stretchAccentBar />)}
     </section>
 
