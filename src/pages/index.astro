@@ -100,6 +100,26 @@ const formatDate = (date) => new Intl.DateTimeFormat('en-US', {
     <img class="signature" src="/images/signature-matthew-mcclendon.svg" alt="Matthew McClendon signature" />
     <p class="signature-motto">Anecdotes are where I start. Systems are where we end up.</p>
   </section>
+  <section class="section writing-section">
+    <h2>Selected Writing</h2>
+
+    {selectedPosts.map((post) => (
+      <PublicationRow
+        href={post.url}
+        title={post.frontmatter.title}
+        date={formatDate(post.frontmatter.pubDate)}
+        datetime={new Date(post.frontmatter.pubDate).toISOString()}
+        description={post.frontmatter.description}
+        tags={normalizeTags(post.frontmatter.tags)}
+        tagsAsLinks={true}
+        accent="var(--accent-posts)"
+      />
+    ))}
+    <div class="writing-more">
+      <SectionMoreLink href="/writing" label="See all writing" />
+    </div>
+  </section>
+
   <div class="home-archive-plate">
     <ArchiveImageModule
       src="/images/pages/atn-home-001.png"
@@ -142,26 +162,6 @@ const formatDate = (date) => new Intl.DateTimeFormat('en-US', {
     <div class="papers-more">
       <p>{papersNote.description}</p>
       <SectionMoreLink href={papersNote.href} label="See all papers" />
-    </div>
-  </section>
-
-  <section class="section writing-section">
-    <h2>Selected Writing</h2>
-
-    {selectedPosts.map((post) => (
-      <PublicationRow
-        href={post.url}
-        title={post.frontmatter.title}
-        date={formatDate(post.frontmatter.pubDate)}
-        datetime={new Date(post.frontmatter.pubDate).toISOString()}
-        description={post.frontmatter.description}
-        tags={normalizeTags(post.frontmatter.tags)}
-        tagsAsLinks={true}
-        accent="var(--accent-posts)"
-      />
-    ))}
-    <div class="writing-more">
-      <SectionMoreLink href="/writing" label="See all writing" />
     </div>
   </section>
 
