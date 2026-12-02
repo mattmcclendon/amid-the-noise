@@ -1,0 +1,84 @@
+---
+import Layout from '../layouts/Layout.astro';
+import SectionPage from '../components/SectionPage.astro';
+import ContentRow from '../components/ContentRow.astro';
+
+const description = 'Matthew McClendon’s design practice, with selected case studies and writing on complex systems.';
+
+const caseStudies = [
+  {
+    title: 'Moving the Edge at Dremio',
+    href: 'https://mattm.cc/case-studies/dremio-enterprise-systems/',
+    description: 'Designing onboarding gave the team a way into the data platform and a basis for tackling SQL workflows, version history, and merge conflicts.',
+  },
+  {
+    title: 'Precomposing Velocity at CA Technologies',
+    href: 'https://mattm.cc/case-studies/ca-technologies/',
+    description: 'The CA Accelerator brought funding, hiring, research, and product development into reach early enough to test whether a new venture should move forward.',
+  },
+  {
+    title: 'Designing Human-in-the-Loop Control for AI Automation',
+    href: 'https://mattm.cc/case-studies/automation-anywhere/',
+    description: 'How operators gained enough context to review uncertain results and intervene when automated decisions carried operational risk.',
+  },
+];
+
+const fieldStudies = [
+  {
+    title: 'Designing the Collaborative Surface',
+    href: '/writing/papers/designing-the-collaborative-surface',
+    description: 'The full design philosophy, on how people with different expertise can shape a decision while the work is still open to change.',
+  },
+  {
+    title: 'Transformation Without Amnesia',
+    href: '/writing/designing-under-constraint-autodesk',
+    description: 'What modernizing Autodesk’s licensing systems taught me about finding and preserving the obligations embedded in older software.',
+  },
+  {
+    title: 'Trust Is a System Property',
+    href: '/writing/trust-is-a-system-property',
+    description: 'A field note from Santa Clara County on how election procedures make room for exceptions while preserving the integrity of the count.',
+  },
+];
+---
+
+<Layout title="Work" description={description}>
+  <SectionPage section="career" title="Work">
+    <Fragment slot="intro">
+      I design complex software and lead the teams that build it. Most of my career has been spent in information architecture, enterprise product design, and organizational leadership, working in the messy gap between how systems actually function and how people try to understand them.
+    </Fragment>
+
+    <p class="portfolio-link">
+      For case studies, design philosophy, and professional background, visit
+      <strong><a href="https://mattm.cc/" target="_blank" rel="noopener noreferrer" aria-label="mattm.cc (opens in a new tab)">mattm.cc <span aria-hidden="true">↗</span></a></strong>
+      <span aria-hidden="true">(opens in a new tab)</span>.
+    </p>
+
+    <section aria-labelledby="recommended-reading">
+      <h2 id="recommended-reading">Recommended Reading</h2>
+      {caseStudies.map((study) => <ContentRow {...study} openInNewTab />)}
+    </section>
+
+    <section aria-labelledby="selected-field-studies">
+      <h2 id="selected-field-studies">Selected Field Studies</h2>
+      {fieldStudies.map((study) => <ContentRow {...study} />)}
+    </section>
+  </SectionPage>
+</Layout>
+
+<style>
+  .portfolio-link {
+    max-width: 42rem;
+    margin: 0;
+  }
+
+  h2 {
+    margin: 0 0 1rem;
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    line-height: 1.2;
+    text-transform: uppercase;
+    color: var(--secondary);
+  }
+</style>

@@ -9,6 +9,7 @@ interface Props {
   tags?: string[];
   accent?: string;
   showAccentBar?: boolean;
+  openInNewTab?: boolean;
 }
 
 const {
@@ -21,19 +22,27 @@ const {
   tags = [],
   accent = 'var(--section-accent)',
   showAccentBar = true,
+  openInNewTab = false,
 } = Astro.props;
 ---
 
 <article class="content-row">
-  <a href={href} class:list={{ 'has-accent': showAccentBar }} style={`--row-accent:${accent}`}>
+  <a
+    href={href}
+    target={openInNewTab ? '_blank' : undefined}
+    rel={openInNewTab ? 'noopener noreferrer' : undefined}
+    class:list={{ 'has-accent': showAccentBar }}
+    style={`--row-accent:${accent}`}
+  >
     <div>
-      <h3>{title}</h3>
+      <h3>{title}{openInNewTab && <> <span aria-hidden="true">↗</span></>}</h3>
       {meta && datetime ? (
         <time datetime={datetime}>{meta}</time>
       ) : meta ? (
         <div class="content-meta" aria-label={metaLabel}>{meta}</div>
       ) : null}
       {description && <p>{description}</p>}
+      {openInNewTab && <div class="content-meta">Opens in a new tab</div>}
 
       {tags.length > 0 && (
         <ul class="content-tags" aria-label="Tags">
