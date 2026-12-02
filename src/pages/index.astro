@@ -1,7 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import SectionMoreLink from '../components/SectionMoreLink.astro';
-import ArchiveImageModule from '../components/ArchiveImageModule.astro';
 import ContentRow from '../components/ContentRow.astro';
 import PublicationRow from '../components/PublicationRow.astro';
 
@@ -120,12 +119,6 @@ const formatDate = (date) => new Intl.DateTimeFormat('en-US', {
     </div>
   </section>
 
-  <div class="home-archive-plate">
-    <ArchiveImageModule
-      src="/images/pages/atn-home-001.png"
-      alt="Archival illustration introducing Amid the Noise."
-    />
-  </div>
   <section class="section learning-section">
     <h2>Selected Field Studies</h2>
 
@@ -260,16 +253,6 @@ const formatDate = (date) => new Intl.DateTimeFormat('en-US', {
     text-transform: uppercase;
     color: var(--secondary);
     margin: 36px 0 36px;
-  }
-
-  .home-archive-plate {
-    margin: 0 0 -1rem 0;
-    padding-top: 30px;
-    padding-bottom: -30px;
-  }
-
-  .home-archive-plate :global(.archive-image) {
-    margin: 0 0 40px;
   }
 
   .learning-section {
