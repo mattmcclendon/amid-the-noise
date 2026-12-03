@@ -8,6 +8,8 @@ const shouldIncludeInSitemap = (page) => {
   if (pathname === '/books' || pathname === '/papers' || pathname === '/podcast') return false;
   if (pathname === '/career' || pathname.startsWith('/career/')) return false;
   if (pathname === '/research') return false;
+  // Keep the directly accessible Audible draft out of discovery during review.
+  if (pathname === '/writing/field-studies/audible') return false;
   if (pathname.startsWith('/research/field-studies')) return false;
   if (pathname.startsWith('/research/papers')) return false;
 
