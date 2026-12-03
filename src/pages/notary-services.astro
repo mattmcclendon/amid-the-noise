@@ -10,8 +10,8 @@ const appointmentEmail = 'mailto:info@amidthenoise.com?subject=Mobile%20notary%2
 <Layout title={title} description={description}>
   <SectionPage title={title} intro="I’m Matthew McClendon. I offer mobile notary appointments across the East Bay and South Bay, including Hayward, Fremont, San Jose, and Sunnyvale.">
     <div>
-      <p><a href={appointmentEmail}>Request an appointment</a></p>
-      <p>Include your city, preferred date and time, and the number of signers. Please keep documents and ID photos out of the initial email.</p>
+      <p><a href={appointmentEmail}>Request an appointment</a> or <a href="tel:+15104937628" aria-label="Call +1 (510) 493-7628">call</a>/<a href="sms:+15104937628" aria-label="Text +1 (510) 493-7628">text</a> <span class="phone-number">+1 (510) 493-7628</span></p>
+      <p>Include your city, preferred date and time, and the number of signers. Please keep documents and ID photos out of your initial message.</p>
     </div>
 
     <section aria-labelledby="service-area">
@@ -35,9 +35,15 @@ const appointmentEmail = 'mailto:info@amidthenoise.com?subject=Mobile%20notary%2
 
     <section>
       <h2>Common notarizations</h2>
-      <p><strong>Acknowledgment.</strong> You appear in person and confirm that you signed the document.</p>
-      <p><strong>Jurat.</strong> You sign the document in front of me and swear or affirm that its statements are true.</p>
-      <p>If you’re unsure which notarization you need, ask the person or organization receiving the document.</p>
+      <h3>Acknowledgment</h3>
+      <p>You appear in person, I verify your identity, and you confirm that you signed the document. You can sign it beforehand or at the appointment.</p>
+      <p class="examples"><em>Common examples include grant deeds, deeds of trust, and powers of attorney.</em></p>
+
+      <h3>Jurat</h3>
+      <p>You appear in person, I verify your identity, and you swear or affirm that what you’ve written is true. You sign the document in my presence.</p>
+      <p class="examples"><em>Common examples include affidavits of identity, affidavits of loss, and sworn financial statements.</em></p>
+
+      <p>If you’re unsure which notarization you need, ask the person or organization receiving the document. You can also <a href="https://www.sos.ca.gov/notary/forms">view California’s acknowledgment and jurat forms</a>.</p>
     </section>
 
     <section>
@@ -62,6 +68,10 @@ const appointmentEmail = 'mailto:info@amidthenoise.com?subject=Mobile%20notary%2
 </Layout>
 
 <style>
+  .phone-number { white-space: nowrap; }
+
+  .examples { color: var(--secondary); }
+
   h2 {
     margin: 0 0 1rem;
   }
