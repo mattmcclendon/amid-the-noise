@@ -14,6 +14,27 @@ const appointmentEmail = 'mailto:info@amidthenoise.com?subject=Mobile%20notary%2
       <p>Include your city, preferred date and time, and the number of signers. Please keep documents and ID photos out of the initial email.</p>
     </div>
 
+    <figure class="service-map">
+      <svg viewBox="0 0 410 285" role="img" aria-labelledby="service-map-title service-map-desc">
+        <title id="service-map-title">Mobile notary service area</title>
+        <desc id="service-map-desc">A schematic map of the southern San Francisco Bay with Hayward, Fremont, San Jose, and Sunnyvale marked.</desc>
+        <rect class="map-land" width="410" height="285" />
+        <path class="map-water" d="M0 0 H57 L67 29 L69 53 L88 69 L108 87 L136 105 L161 116 L184 133 L199 144 L217 154 L230 172 L219 189 L205 183 L198 172 L173 168 L152 164 L137 151 L104 133 L77 110 L50 99 L30 82 L17 62 L0 54 Z" />
+        <text class="map-bay" x="44" y="65" transform="rotate(30 44 65)">San Francisco Bay</text>
+        <g class="map-cities">
+          <circle cx="88" cy="51" r="5" />
+          <text x="100" y="55">Hayward</text>
+          <circle cx="162" cy="107" r="5" />
+          <text x="174" y="111">Fremont</text>
+          <circle cx="207" cy="219" r="5" />
+          <text x="195" y="224" text-anchor="end">Sunnyvale</text>
+          <circle cx="346" cy="247" r="5" />
+          <text x="334" y="252" text-anchor="end">San Jose</text>
+        </g>
+      </svg>
+      <figcaption>East Bay and South Bay service area</figcaption>
+    </figure>
+
     <section>
       <h2>Common notarizations</h2>
       <p><strong>Acknowledgment.</strong> You appear in person and confirm that you signed the document.</p>
@@ -54,5 +75,46 @@ const appointmentEmail = 'mailto:info@amidthenoise.com?subject=Mobile%20notary%2
 
   li + li {
     margin-top: 0.5rem;
+  }
+
+  .service-map {
+    width: min(100%, 26rem);
+    margin: 0;
+  }
+
+  .service-map svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--line);
+  }
+
+  .service-map figcaption {
+    margin-top: 0.4rem;
+    font-size: var(--type-caption);
+    color: var(--secondary);
+  }
+
+  .map-land {
+    fill: var(--bg);
+  }
+
+  .map-water {
+    fill: color-mix(in srgb, var(--bg) 81%, var(--accent));
+  }
+
+  .map-bay {
+    fill: var(--secondary);
+    font-size: 14px;
+  }
+
+  .map-cities circle {
+    fill: var(--accent);
+  }
+
+  .map-cities text {
+    fill: var(--title);
+    font-size: 16px;
+    font-weight: 600;
   }
 </style>
