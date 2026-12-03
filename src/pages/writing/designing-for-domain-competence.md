@@ -16,9 +16,20 @@ I started by putting several agreements side by side. I marked what I could answ
 
 Those questions got better once I had a case in front of the team. I shared my contract analysis alongside mid-fidelity workflows so people could see what I thought a term meant and how I’d translated it into the design. When I work through a case with an operator, I like to ask, “What would you open next?” The answer might be another record, the original agreement, or a message from a colleague. That next move tells me what the person trusts and where they need help. It can send me back to the contract with a question I couldn’t have asked on the first reading.
 
+## Which date starts the clock?
+
 On April 3, a buyer reports a defect in a shipment. The system says the review window closed yesterday. The buyer forwards an email showing they still have a day left. The box arrived on March 3. The buyer accepted it on March 5. The contract gives the buyer 30 days from acceptance; the software started counting from delivery.
 
-That example is fictional, though its shape comes straight from enterprise contract work. Fixing the date on that shipment is the easy part. On the next one, delivery is confirmed and the buyer has accepted eight of ten items. An operator can show evidence of both events. Whether partial acceptance starts the clock depends on what the agreement says the buyer can review and when.
+That example is fictional, though its shape comes straight from enterprise contract work.
+
+| Date used | Review window closes |
+|---|---|
+| March 3 · Delivery | April 2 |
+| March 5 · Acceptance | April 4 |
+
+## When acceptance is partial
+
+Fixing the date on that shipment is the easy part. On the next one, delivery is confirmed and the buyer has accepted eight of ten items. An operator can show evidence of both events. Whether partial acceptance starts the clock depends on what the agreement says the buyer can review and when.
 
 A plain *Acceptance date* box forces whoever types into it to settle that question silently. Worse, once the system computes a deadline, a tentative guess looks just as final and exact as a settled rule.
 
