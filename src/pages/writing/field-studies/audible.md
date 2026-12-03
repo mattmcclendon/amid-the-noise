@@ -16,7 +16,7 @@ One of the questions I took into Services Contracts discovery at Audible was wha
 An agreement might cover more than one service or title. A provider could be involved in several pieces of work, and some of the information people needed for follow-up was recorded as free text or held elsewhere. A note can be perfectly adequate when you already know which contract to open. It’s much harder to use that same note to sort out which commitments need attention this week. The information may be there, but someone still has to go looking for it.
 
 <figure class="field-study-figure">
-  <img src="/images/writing/field-study-audible/contract-lookup-and-weekly-triage.png" width="960" height="430" alt="One agreement can be read in context. Weekly triage requires checking free-text notes and a separate tracker across multiple agreements." loading="lazy" decoding="async" />
+  <img src="/images/writing/field-study-audible/contract-lookup-and-weekly-triage.png?v=2" width="960" height="430" alt="One agreement can be read in context. Weekly triage requires checking free-text notes and a separate tracker across multiple agreements." loading="lazy" decoding="async" />
   <figcaption>When the question spans agreements, the reviewer has to find and compare the notes across records.</figcaption>
 </figure>
 
@@ -31,7 +31,7 @@ The distinction I’d borrow from construction is between what the parties agree
 We later narrowed part of the discovery to advances. That put a finer point on the distinction. I could see why it would be useful to know an advance was specified in an agreement, whether a payment had been made, and what someone would need to see to reconcile it later. A single field could make the advance easy to enter while leaving those later questions open.
 
 <figure class="field-study-figure">
-  <img src="/images/writing/field-study-audible/agreed-terms-and-post-signature-work.png" width="960" height="430" alt="Agreed terms sit above separate tracks for work evidence and payments. An illustrative advance is paid before work is reported and verified." loading="lazy" decoding="async" />
+  <img src="/images/writing/field-study-audible/agreed-terms-and-post-signature-work.png?v=2" width="960" height="430" alt="Agreed terms sit above separate tracks for work evidence and payments. An illustrative advance is paid before work is reported and verified." loading="lazy" decoding="async" />
   <figcaption>The agreed terms give people a starting point. Evidence and payments can arrive on different schedules.</figcaption>
 </figure>
 
@@ -48,7 +48,7 @@ I’d pick one service and trace it past signature with the people who touch it.
 From there, I’d prototype one workflow across the systems that would handle it. A new agreement could establish the service, the titles it covers, the provider, and any terms known at signing. Later, a delivery could be confirmed in the system that handles that work. The contract view could show which commitments are still open, link to the evidence, and tell the reviewer who has the next decision. If payment is relevant, its status could come from Finance and appear alongside the work it relates to.
 
 <figure class="field-study-figure">
-  <img src="/images/writing/field-study-audible/cross-system-contract-handoff.png" width="960" height="430" alt="A contract record supplies service, title, provider, and terms. Work systems hold delivery, approval, and payment status. The reviewer sees open commitments, an evidence link, and the next decision owner." loading="lazy" decoding="async" />
+  <img src="/images/writing/field-study-audible/cross-system-contract-handoff.png?v=2" width="960" height="430" alt="A contract record supplies service, title, provider, and terms. Work systems hold delivery, approval, and payment status. The reviewer sees open commitments, an evidence link, and the next decision owner." loading="lazy" decoding="async" />
   <figcaption>A proposed reviewer view brings together what someone needs to act, with links back to the systems that hold the evidence.</figcaption>
 </figure>
 
