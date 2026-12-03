@@ -1,0 +1,60 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const title = 'Mobile Notary Services in the East Bay and South Bay';
+const description = 'Request a mobile notary appointment with Matthew McClendon in Hayward, Fremont, San Jose, or Sunnyvale.';
+const appointmentEmail = 'mailto:info@amidthenoise.com?subject=Mobile%20notary%20appointment';
+---
+
+<Layout title={title} description={description}>
+  <section class="section">
+    <h1>{title}</h1>
+    <p>I’m Matthew McClendon. I offer mobile notary appointments in Hayward, Fremont, San Jose, and Sunnyvale.</p>
+    <p><a href={appointmentEmail}>Request an appointment</a></p>
+    <p>Include your city, preferred date and time, and the number of signers. Please keep documents and ID photos out of the initial email.</p>
+  </section>
+
+  <section class="section">
+    <div class="section-heading">
+      <h2>Common notarizations</h2>
+    </div>
+    <dl>
+      <dt><strong>Acknowledgment</strong></dt>
+      <dd>You appear in person and confirm that you signed the document.</dd>
+      <dt><strong>Jurat</strong></dt>
+      <dd>You sign the document in front of me and swear or affirm that its statements are true.</dd>
+    </dl>
+    <p>If you’re unsure which notarization you need, ask the person or organization receiving the document.</p>
+  </section>
+
+  <section class="section">
+    <div class="section-heading">
+      <h2>Fees and travel</h2>
+    </div>
+    <p>I’ll confirm the notarization and travel charges before you book. California sets a maximum of $15 per signature for an acknowledgment and $15 for administering an oath or affirmation to one person and completing the jurat. <a href="https://www.sos.ca.gov/notary/handbook">California Notary Public Handbook</a></p>
+  </section>
+
+  <section class="section">
+    <div class="section-heading">
+      <h2>What to bring</h2>
+    </div>
+    <ul>
+      <li>Bring the complete document, including any pages that don’t need a signature.</li>
+      <li>Everyone whose signature needs notarization should be present and bring acceptable identification. If you’re unsure about your ID, ask before the appointment.</li>
+      <li>For a jurat, wait to sign until we meet.</li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <div class="section-heading">
+      <h2>Apostille referrals</h2>
+    </div>
+    <p>If you need an apostille for a document you’ll use abroad, I can refer you to an apostille service. You can also <a href="https://www.sos.ca.gov/notary/request-apostille">request a California apostille directly from the Secretary of State</a>.</p>
+  </section>
+</Layout>
+
+<style>
+  dt + dd {
+    margin: 0 0 0.85rem;
+  }
+</style>
