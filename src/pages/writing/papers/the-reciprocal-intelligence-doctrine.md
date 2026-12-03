@@ -3,6 +3,8 @@ layout: "../../../layouts/PublicationLayout.astro"
 title: "The Reciprocal Intelligence Doctrine"
 subtitle: "Cognitive Delegation, Human Judgment, and Institutional Responsibility"
 description: "A working paper on cognitive delegation, revisable interpretation, and the human and institutional responsibilities that remain when AI contributes to judgment."
+heroImage: "/images/papers/reciprocal-intelligence-doctrine/reciprocal-intelligence-doctrine-hero-v2.png"
+heroAlt: "The Reciprocal Intelligence Doctrine: Cognitive Delegation, Human Judgment, and Institutional Responsibility. Translucent analytical sheets converge over a solid drafting surface."
 draft: true
 ---
 
@@ -137,6 +139,11 @@ draft: true
 </div>
 
 <style>
+  .publication:has(.reciprocal-paper) .publication-hero img {
+    aspect-ratio: 16 / 9;
+    max-height: none;
+    object-fit: contain;
+  }
   .publication-body .reciprocal-paper .rid-proof-meta {
     padding-bottom: 1.4rem;
     margin-bottom: 1.8rem;
