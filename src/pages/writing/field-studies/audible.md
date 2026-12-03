@@ -8,7 +8,6 @@ heroImage: "/images/writing/field-study-audible.png"
 heroAlt: "Audible Field Study cover with a small Punchcut logo and amber geometric forms on an ivory background."
 tags: ["Field Study", "Systems Thinking", "Workflows"]
 tier: "tier-1"
-draft: true
 ---
 
 One of the questions I took into Services Contracts discovery at Audible was what Legal still had to track outside the contract system. I was studying what it would take to support agreements for work such as narration, production, or translation. It made sense to start by asking what information the system needed to capture. Asking where people went to find out what had happened since signing turned out to be just as important.

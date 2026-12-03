@@ -123,6 +123,7 @@ const fieldStudies = Object.entries(fieldStudyModules)
   .filter((study) => !study.draft)
   .sort((a, b) => {
     const order = [
+      'audible',
       'dremio',
       'automation-anywhere',
       'wells-fargo',
