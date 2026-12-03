@@ -121,17 +121,19 @@ a:hover {
 .site-wordmark {
   display: inline-flex;
   align-items: center;
-  gap: 18px;
+  gap: 11.7px;
   color: var(--title);
   text-decoration: none;
 }
 
 .site-mark {
-  width: 28px;
-  height: 28px;
-  flex: 0 0 28px;
+  width: 35px;
+  height: 35px;
+  flex: 0 0 35px;
   background: var(--accent);
   clip-path: polygon(50% 2.45%, 61.8% 38.78%, 100% 38.78%, 69.1% 61.23%, 80.9% 97.55%, 50% 75.1%, 19.1% 97.55%, 30.9% 61.23%, 0% 38.78%, 38.2% 38.78%);
+  /* Lift the star to align its visual center with the wordmark capitals. */
+  transform: translateY(-6%);
   display: inline-block;
 }
 
@@ -989,13 +991,13 @@ font-size: 0.72em;
   }
 
   .site-wordmark {
-    gap: 12px;
+    gap: 7.8px;
   }
 
   .site-mark {
-    width: 22px;
-    height: 22px;
-    flex-basis: 22px;
+    width: 27.5px;
+    height: 27.5px;
+    flex-basis: 27.5px;
   }
 
   .site-name {
