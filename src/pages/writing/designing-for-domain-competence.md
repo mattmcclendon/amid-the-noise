@@ -4,8 +4,8 @@ title: "Designing for Domain Competence"
 subtitle: "What a deadline needs to know."
 description: "A disputed deadline shows why designers need to understand the evidence and judgment behind a contract rule."
 pubDate: "2026-12-18"
-heroImage: "/images/writing/designing-for-domain-competence.png"
-heroAlt: "Three overlapping translucent sheets with faint lines beside the essay title and subtitle."
+heroImage: "/images/writing/designing-for-domain-competence.png?v=2"
+heroAlt: "Overlapping amber and graphite planes on a warm paper background, beside the essay title and subtitle."
 tags: ["Systems Thinking", "Decision Making", "Workflows"]
 tier: "tier-1"
 ---
