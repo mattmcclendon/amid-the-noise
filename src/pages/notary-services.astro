@@ -14,26 +14,44 @@ const appointmentEmail = 'mailto:info@amidthenoise.com?subject=Mobile%20notary%2
       <p>Include your city, preferred date and time, and the number of signers. Please keep documents and ID photos out of the initial email.</p>
     </div>
 
-    <figure class="service-map">
-      <svg viewBox="0 0 410 285" role="img" aria-labelledby="service-map-title service-map-desc">
-        <title id="service-map-title">Mobile notary service area</title>
-        <desc id="service-map-desc">A schematic map of the southern San Francisco Bay with Hayward, Fremont, San Jose, and Sunnyvale marked.</desc>
-        <rect class="map-land" width="410" height="285" />
-        <path class="map-water" d="M0 0 H111 L107 24 L116 44 L116 66 L127 89 L139 108 L143 129 L158 146 L178 159 L189 174 L180 184 L162 182 L148 171 L131 162 L113 152 L98 137 L82 128 L63 118 L42 103 L22 91 L0 76 Z" />
-        <text class="map-bay" x="32" y="62" transform="rotate(30 32 62)">San Francisco Bay</text>
-        <g class="map-cities">
-          <circle cx="133" cy="51" r="5" />
-          <text x="145" y="55">Hayward</text>
-          <circle cx="211" cy="111" r="5" />
-          <text x="223" y="115">Fremont</text>
-          <circle cx="170" cy="213" r="5" />
-          <text x="158" y="218" text-anchor="end">Sunnyvale</text>
-          <circle cx="298" cy="247" r="5" />
-          <text x="310" y="252">San Jose</text>
-        </g>
-      </svg>
-      <figcaption>East Bay and South Bay service area</figcaption>
-    </figure>
+    <section aria-labelledby="service-area">
+      <h2 id="service-area">Cities served</h2>
+      <div class="service-area">
+        <div>
+          <ul>
+            <li>Hayward</li>
+            <li>Union City</li>
+            <li>Fremont</li>
+            <li>Newark</li>
+            <li>Milpitas</li>
+            <li>San Jose</li>
+            <li>Santa Clara</li>
+            <li>Sunnyvale</li>
+          </ul>
+        </div>
+        <figure class="service-map">
+          <svg viewBox="0 0 410 285" role="img" aria-labelledby="service-map-title service-map-desc">
+            <title id="service-map-title">Mobile notary service area</title>
+            <desc id="service-map-desc">A schematic map of the southern San Francisco Bay with Hayward, Fremont, San Jose, and Sunnyvale marked.</desc>
+            <rect class="map-land" width="410" height="285" />
+            <path class="map-water" d="M0 0 H111 L107 24 L116 44 L116 66 L127 89 L139 108 L143 129 L158 146 L178 159 L189 174 L180 184 L162 182 L148 171 L131 162 L113 152 L98 137 L82 128 L63 118 L42 103 L22 91 L0 76 Z" />
+            <text class="map-bay" x="32" y="62" transform="rotate(30 32 62)">San Francisco Bay</text>
+            <g class="map-cities">
+              <circle cx="133" cy="51" r="5" />
+              <text x="145" y="55">Hayward</text>
+              <circle cx="211" cy="111" r="5" />
+              <text x="223" y="115">Fremont</text>
+              <circle cx="170" cy="213" r="5" />
+              <text x="158" y="218" text-anchor="end">Sunnyvale</text>
+              <circle cx="298" cy="247" r="5" />
+              <text x="310" y="252">San Jose</text>
+            </g>
+          </svg>
+          <figcaption>Selected cities in the service area</figcaption>
+        </figure>
+      </div>
+      <p>Nearby and don’t see your city? <a href={appointmentEmail}>Ask about an appointment in your area.</a></p>
+    </section>
 
     <section>
       <h2>Common notarizations</h2>
@@ -75,6 +93,20 @@ const appointmentEmail = 'mailto:info@amidthenoise.com?subject=Mobile%20notary%2
 
   li + li {
     margin-top: 0.5rem;
+  }
+
+  .service-area {
+    display: grid;
+    grid-template-columns: minmax(0, 10rem) minmax(0, 1fr);
+    align-items: start;
+    gap: 1.25rem;
+    margin-bottom: 1rem;
+  }
+
+  @media (max-width: 480px) {
+    .service-area {
+      grid-template-columns: 1fr;
+    }
   }
 
   .service-map {
