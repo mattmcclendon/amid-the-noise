@@ -6,7 +6,7 @@ Reviewed December 3, 2026, Pacific time.
 
 This is a targeted editorial review of current titles, subtitles, descriptions, selected arguments, and Lexicon entries. It is not a full comparison of every PDF and web edition, an assessment of empirical validity, or a novelty search.
 
-The approved title, hero, and URL of **The Reciprocal Intelligence Doctrine** remain in place. Matthew requested a concrete preview of related-work notes and distinct Lexicon definitions before those public changes are applied. The proposed copy below has not been added to the public pages.
+The approved title, hero, and URL of **The Reciprocal Intelligence Doctrine** remain in place. The related-work note on the Doctrine is published. The proposed note on **The Reciprocity Principle of Emerging Intelligence** and the proposed Lexicon definitions remain pending.
 
 ## Priority 1: reciprocity
 
@@ -18,7 +18,7 @@ The current Lexicon defines Reciprocal Intelligence broadly as a feedback relati
 
 **Proposed response:** Keep both titles and URLs, add short reciprocal links beneath the publication details, define Reciprocity Principle as the behavioral proposition, and clarify the Doctrine's use of Reciprocal Intelligence. Do not imply that one paper supersedes or validates the other.
 
-### Proposed note for the Doctrine
+### Published note for the Doctrine
 
 **Related work.** My earlier [The Reciprocity Principle of Emerging Intelligence](/writing/the-reciprocity-principle-of-emerging-intelligence) examines whether habits rehearsed with AI carry into human relationships. This paper addresses how institutions can delegate cognitive work while retaining accountability. Here, reciprocity concerns the revision of inquiry in light of evidence; it does not replace the earlier behavioral argument.
 

@@ -13,6 +13,9 @@ draft: false
   <div class="rid-paper-meta">
     <p>Matthew McClendon</p>
   </div>
+  <aside class="rid-related-work" id="rid-related-work" aria-label="Related work">
+    <p><strong>Related work.</strong> My earlier <a href="/writing/the-reciprocity-principle-of-emerging-intelligence"><em>The Reciprocity Principle of Emerging Intelligence</em></a> examines whether habits rehearsed with AI carry into human relationships. This paper addresses how institutions can delegate cognitive work while retaining accountability. Here, reciprocity concerns the revision of inquiry in light of evidence; it does not replace the earlier behavioral argument.</p>
+  </aside>
   <section class="rid-section" id="rid-abstract" aria-labelledby="rid-abstract-heading">
     <h2 id="rid-abstract-heading">Abstract</h2>
     <p id="rid-paragraph-1">Artificial intelligence allows institutions to delegate work that shapes how people understand evidence, frame problems, and reach decisions. Permission to perform that work leaves important questions unresolved: how its quality will be assessed, who may challenge its conclusions, and who remains answerable for its consequences. This paper proposes the Reciprocal Intelligence Doctrine as an account of cognitive delegation governed by differentiated authority, revisable interpretation, and continuing human and institutional responsibility. The lawyer–paralegal relationship provides a limited analogy for organizing intellectual work under professional supervision. The proposed doctrine extends attention to the people affected by the resulting decisions and to the conditions practitioners need to exercise judgment. Its organizing proposition is to delegate cognition without delegating accountability. Its positive purpose is to expand the capacity for careful inquiry while preserving meaningful opportunities for explanation, challenge, and correction. The paper develops a conceptual argument and a hypothetical application; it does not report empirical validation of the framework.</p>
@@ -154,6 +157,15 @@ draft: false
     font-size: var(--type-meta);
     line-height: 1.5;
     color: var(--secondary);
+  }
+  .publication-body .reciprocal-paper .rid-related-work {
+    margin: 0 0 1.8rem;
+    scroll-margin-top: 1.5rem;
+  }
+  .publication-body .reciprocal-paper .rid-related-work p {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.65;
   }
   .publication-body .reciprocal-paper h2 {
     letter-spacing: 0;
