@@ -23,7 +23,8 @@ function loadPosts() {
       const raw = fs.readFileSync(file, "utf-8");
       const { data } = matter(raw);
       const slug = path.basename(file, ".md");
-      const url = `https://www.amidthenoise.com/writing/${slug}/`;
+      const route = path.relative(POSTS_PATH, file).split(path.sep).join("/").replace(/\.md$/, "");
+      const url = `https://www.amidthenoise.com/writing/${route}/`;
 
       return {
         pubDate: data.pubDate || "",

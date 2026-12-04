@@ -12,6 +12,7 @@ function loadPosts() {
   return files.map((file) => {
     const raw = fs.readFileSync(file, "utf-8");
     const { data } = matter(raw);
+    const route = path.relative(POSTS_PATH, file).split(path.sep).join("/").replace(/\.md$/, "");
 
     return {
       pubDate: data.pubDate || "",
@@ -23,7 +24,7 @@ function loadPosts() {
       tier: data.tier || "",
       heroImage: data.heroImage || "",
       heroAlt: data.heroAlt || "",
-      url: `https://amidthenoise.com/writing/${path.basename(file, ".md")}`,
+      url: `https://amidthenoise.com/writing/${route}`,
       status:
         new Date(data.pubDate) < new Date()
           ? "Published"

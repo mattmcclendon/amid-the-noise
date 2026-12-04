@@ -97,7 +97,8 @@ function addDays(dateString, days) {
 }
 
 function buildEvent(post) {
-  const url = `https://www.amidthenoise.com/writing/${post.slug}/`;
+  const route = path.relative(POSTS_PATH, post.file).split(path.sep).join("/").replace(/\.md$/, "");
+  const url = `https://www.amidthenoise.com/writing/${route}/`;
 
   return {
     summary: `Publish: ${post.title}`,
@@ -188,7 +189,17 @@ async function syncAllPosts(auth, posts) {
 }
 
 async function main() {
-  const posts = await loadPosts();
+  // Optional file arguments limit a publication update to the selected posts.
+  const requestedFiles = new Set(process.argv.slice(2).map((file) => path.normalize(file)));
+  const allPosts = await loadPosts();
+  const posts = requestedFiles.size
+    ? allPosts.filter((post) => requestedFiles.has(path.normalize(post.file)))
+    : allPosts;
+
+  if (requestedFiles.size && posts.length !== requestedFiles.size) {
+    throw new Error("Every requested file must match a Markdown post under src/pages/writing.");
+  }
+
   const auth = await authorize();
 
   await syncAllPosts(auth, posts);
