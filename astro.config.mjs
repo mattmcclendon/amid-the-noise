@@ -12,9 +12,6 @@ const shouldIncludeInSitemap = (page) => {
   if (pathname.startsWith('/research/field-studies')) return false;
   if (pathname.startsWith('/research/papers')) return false;
 
-  // Keep the Reciprocal Intelligence working proof directly accessible during review.
-  if (pathname === '/writing/papers/the-reciprocal-intelligence-doctrine') return false;
-
   return true;
 };
 

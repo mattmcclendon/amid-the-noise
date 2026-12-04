@@ -2,16 +2,16 @@
 layout: "../../../layouts/PublicationLayout.astro"
 title: "The Reciprocal Intelligence Doctrine"
 subtitle: "Cognitive Delegation, Human Judgment, and Institutional Responsibility"
-description: "A working paper on cognitive delegation, revisable interpretation, and the human and institutional responsibilities that remain when AI contributes to judgment."
+description: "A paper on cognitive delegation, revisable interpretation, and the human and institutional responsibilities that remain when AI contributes to judgment."
 heroImage: "/images/papers/reciprocal-intelligence-doctrine/reciprocal-intelligence-doctrine-hero-v2.png"
 heroAlt: "The Reciprocal Intelligence Doctrine: Cognitive Delegation, Human Judgment, and Institutional Responsibility. Translucent analytical sheets converge over a solid drafting surface."
-draft: true
+pubDate: "2026-12-03"
+draft: false
 ---
 
 <div class="reciprocal-paper">
-  <div class="rid-proof-meta">
+  <div class="rid-paper-meta">
     <p>Matthew McClendon</p>
-    <p><strong>Working draft 0.4</strong> · <time datetime="2026-12-03">December 3, 2026</time></p>
   </div>
   <section class="rid-section" id="rid-abstract" aria-labelledby="rid-abstract-heading">
     <h2 id="rid-abstract-heading">Abstract</h2>
@@ -144,12 +144,12 @@ draft: true
     max-height: none;
     object-fit: contain;
   }
-  .publication-body .reciprocal-paper .rid-proof-meta {
+  .publication-body .reciprocal-paper .rid-paper-meta {
     padding-bottom: 1.4rem;
     margin-bottom: 1.8rem;
     border-bottom: 1px solid var(--line);
   }
-  .publication-body .reciprocal-paper .rid-proof-meta p {
+  .publication-body .reciprocal-paper .rid-paper-meta p {
     margin: 0 0 0.3rem;
     font-size: var(--type-meta);
     line-height: 1.5;
