@@ -444,6 +444,16 @@ Rules:
 - `series` and `edition` are optional public metadata, not proof that Studio Mode was used.
 - Drafts include `draft: true`. Omit `pubDate`, `heroImage`, and `heroAlt` until scheduling and art are decided unless a preview specifically needs them.
 
+## Titles and terminology
+
+Before settling a title or naming a framework, compare it with published and planned titles, subtitles, descriptions, and Lexicon entries. Identify the nearest related work and state the new piece's distinct contribution in one sentence.
+
+Shared themes are welcome. Similar names should not imply interchangeable arguments or a sequence of revisions that the work does not establish. Preserve an established term's meaning, or explicitly identify an extension, revision, or different use. When related pieces address different mechanisms or levels of responsibility, make that relationship clear in their subtitles, descriptions, or a short related-work note.
+
+Check canonical titles across web editions, PDFs, listings, and references. Flag an unexplained variation for review rather than assuming two editions are the same. Keep existing public URLs stable during title polishing unless a deliberate migration is part of the task.
+
+Record meaningful collisions in `docs/TITLE-TERMINOLOGY-AUDIT.md`. Do not silently rename published work or rebuild approved artwork merely because a keyword recurs. Review the actual claim, mechanism, scope, and evidence before deciding whether a name needs to change.
+
 ## Publication boundary
 
 Drafting, editing, and local preview do not authorize publication.
@@ -451,7 +461,7 @@ Drafting, editing, and local preview do not authorize publication.
 Before publishing or scheduling:
 
 1. Complete the McClendon strict pass.
-2. Verify title, subtitle, description, tags, date, image, and alt text.
+2. Complete the title and terminology review, then verify title, subtitle, description, tags, date, image, and alt text.
 3. Run `npm run build`.
 4. Run `npm run sync:sheet`.
 5. Run `npm run sync:calendar`.

@@ -1,0 +1,85 @@
+# Title and terminology audit
+
+Reviewed December 3, 2026, Pacific time.
+
+## Scope and current decision
+
+This is a targeted editorial review of current titles, subtitles, descriptions, selected arguments, and Lexicon entries. It is not a full comparison of every PDF and web edition, an assessment of empirical validity, or a novelty search.
+
+The approved title, hero, and URL of **The Reciprocal Intelligence Doctrine** remain in place. Matthew requested a concrete preview of related-work notes and distinct Lexicon definitions before those public changes are applied. The proposed copy below has not been added to the public pages.
+
+## Priority 1: reciprocity
+
+**Works:** The Reciprocal Intelligence Doctrine; The Reciprocity Principle of Emerging Intelligence; the Lexicon entry Reciprocal Intelligence.
+
+The earlier Principle argues that habits practiced toward AI can carry into human relationships. The Doctrine concerns revisable inquiry, cognitive delegation, and human and institutional accountability. The earlier paper already addresses civic institutions, government services, and national security, so describing the Doctrine merely as a narrowing to institutions would misstate the distinction.
+
+The current Lexicon defines Reciprocal Intelligence broadly as a feedback relationship between intelligent systems and human behavior. That definition does not distinguish the two mechanisms clearly. This is a naming and relationship problem, not a finding that the papers duplicate each other.
+
+**Proposed response:** Keep both titles and URLs, add short reciprocal links beneath the publication details, define Reciprocity Principle as the behavioral proposition, and clarify the Doctrine's use of Reciprocal Intelligence. Do not imply that one paper supersedes or validates the other.
+
+### Proposed note for the Doctrine
+
+**Related work.** My earlier [The Reciprocity Principle of Emerging Intelligence](/writing/the-reciprocity-principle-of-emerging-intelligence) examines whether habits rehearsed with AI carry into human relationships. This paper addresses how institutions can delegate cognitive work while retaining accountability. Here, reciprocity concerns the revision of inquiry in light of evidence; it does not replace the earlier behavioral argument.
+
+### Proposed note for the Principle
+
+**Related work.** [The Reciprocal Intelligence Doctrine](/writing/papers/the-reciprocal-intelligence-doctrine) examines a separate question: how institutions should delegate cognitive work while retaining accountability. That paper uses reciprocity to describe how evidence and context can revise an inquiry. The present paper concerns the potential transfer of behavioral habits from AI interaction into human relationships.
+
+### Proposed Lexicon definitions
+
+**Reciprocity Principle:** The proposition that habits practiced in interactions with AI can influence how people interact with one another. It concerns behavioral carryover; the extent and conditions of that carryover require empirical evaluation.
+
+**Reciprocal Intelligence:** An exchange in which human context and evidence surfaced through AI can revise an inquiry. In the Reciprocal Intelligence Doctrine, that exchange operates within defined scope, differentiated authority, and continuing human and institutional accountability.
+
+**Source files:**
+
+- `src/pages/writing/the-reciprocity-principle-of-emerging-intelligence.md`
+- `src/pages/writing/papers/the-reciprocal-intelligence-doctrine.md`
+- `src/data/lexiconData.ts`
+
+## Priority 2: governed intelligence and edition titles
+
+The Papers index lists **Toward a Human-Governed Intelligence Infrastructure** as a PDF. The web edition is titled **Toward a Human-Centered Intelligence Infrastructure**, while its body also uses the governed-infrastructure formulation. The relationship between these editions needs verification before choosing a canonical title.
+
+**System Architecture for Governed Intelligence** concerns technical control points and enforcement. **HARMONIC: Designing Trust Under Uncertainty** concerns decision support through signal, confidence, context, and escalation. Their descriptions should identify those objects instead of presenting every work as a general introduction to trust and governance.
+
+**Status:** Open. Compare the PDF and web text before deciding whether the title variation reflects a revision, adaptation, or inconsistency. No titles or routes changed.
+
+**Source files:** `src/pages/writing/papers/index.astro`; `src/pages/writing/toward-a-human-centered-intelligence-infrastructure.md`; `src/pages/writing/system-architecture-for-governed-intelligence.md`; `src/pages/career/case-studies/content/harmonic-framework.md`.
+
+## Priority 3: operational empathy
+
+**Operational Empathy** examines how systems accommodate people's real circumstances through defaults, friction, and recovery. **Operational Empathy as Intelligence Capability** applies contextual interpretation to intelligence analysis. These uses are compatible, but the second should identify its relationship to the broader concept if Matthew intends it as an extension.
+
+**Status:** Open editorial question. Clarify application versus redefinition; do not automatically rename either work.
+
+**Source files:** `src/pages/writing/operational-empathy.md`; `src/pages/writing/operational-empathy-as-intelligence-capability.md`; `src/data/lexiconData.ts`.
+
+## Watch: surfaces and agency
+
+**Designing the Collaborative Surface** addresses opportunities for distinct human capabilities to influence shared work. **Second Cognitive Surface** describes AI as an external cognitive aid. **From Natural Interaction to Legible Agency** concerns the visibility of an agent's interpretation, authority, action, interruption, and recovery.
+
+This is useful thematic recurrence when each term retains a concrete referent. The Collaborative Surface subtitle already clarifies its focus on team composition. A repeated word alone is not a reason to retitle a work.
+
+**Source files:** `src/pages/writing/papers/designing-the-collaborative-surface.md`; `src/pages/writing/from-natural-interaction-to-legible-agency.md`; `src/data/lexiconData.ts`.
+
+## Watch: repeated cases behind different titles
+
+**Trust Is a System Property** and **The Poll Site Is a Decision System** both draw on Santa Clara County voting operations. Their relationship deserves review because the case and mechanism may overlap even though their titles differ. **Trust Is Not a Feature** and **Designing Trust Inside Modern Data Infrastructure** share the broader theme that trust follows system behavior, but should not be treated as duplicates on that basis.
+
+**Status:** Further comparison needed. Ask whether each piece adds a distinct claim, applies the idea to a different setting, or deliberately revisits earlier work. Make intentional revisiting visible.
+
+**Source files:** The correspondingly named Markdown files under `src/pages/writing/`.
+
+## Ongoing editorial test
+
+Before adopting a new title or named concept, answer:
+
+1. Which existing work is the nearest neighbor?
+2. What differs in the claim, mechanism, scope, or evidence?
+3. Does the title or subtitle help the reader see that difference?
+4. Does the Lexicon use the term consistently?
+5. Do the website, PDF, listing, and references use the same canonical title, or explain why they differ?
+
+Resolve conceptual ambiguity before spending effort on title art. Preserve useful thematic continuity and stable links.
