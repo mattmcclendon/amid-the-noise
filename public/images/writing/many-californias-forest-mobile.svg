@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="1288" viewBox="0 0 480 1288" role="img" aria-labelledby="forest-mobile-title forest-mobile-desc">
+  <title id="forest-mobile-title">The capacity behind forest care</title>
+  <desc id="forest-mobile-desc">Sustained funding, predictable work, skilled crews, Tribal leadership, and equipment support cultural or prescribed fire, thinning, and watershed repair. Solid arrows connect this shared capacity to each type of work. A separate dashed branch from thinning shows material handling when material leaves the site. Not every forest treatment requires wood processing.</desc>
+  <defs>
+    <marker id="forest-mobile-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#176B8C" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="forest-mobile-conditional-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#56666B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="480" height="1288" fill="#F8FAFA"/>
+  <g fill="#18292D">
+    <text x="24" y="52" font-family="Georgia, 'Noto Serif', serif" font-size="28"><tspan x="24">The capacity behind</tspan><tspan x="24" dy="36">forest care</tspan></text>
+    <text x="24" y="130" font-family="Arial, 'Noto Sans', sans-serif" font-size="22"><tspan x="24">A plan needs people, funding,</tspan><tspan x="24" dy="29">and working institutions.</tspan></text>
+  </g>
+
+  <rect x="24" y="194" width="432" height="326" rx="10" fill="#EAF2F5" stroke="#C7D7DD" stroke-width="1.5"/>
+  <g font-family="Arial, 'Noto Sans', sans-serif" fill="#18292D">
+    <text x="46" y="237" font-size="24" font-weight="700">Durable local capacity</text>
+    <path d="M46 258H434" stroke="#C7D7DD" stroke-width="1.5"/>
+    <g font-size="22">
+      <text x="46" y="300">Sustained funding</text>
+      <text x="46" y="344">Predictable work</text>
+      <text x="46" y="388">Skilled crews</text>
+      <text x="46" y="432">Tribal leadership</text>
+      <text x="46" y="476">Equipment</text>
+    </g>
+  </g>
+
+  <g fill="none" stroke="#176B8C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M240 520V550H40V910"/>
+    <path d="M40 630H72" marker-end="url(#forest-mobile-arrow)"/>
+    <path d="M40 770H72" marker-end="url(#forest-mobile-arrow)"/>
+    <path d="M40 910H72" marker-end="url(#forest-mobile-arrow)"/>
+  </g>
+  <g fill="#FFFFFF" stroke="#176B8C" stroke-width="1.75">
+    <rect x="72" y="580" width="340" height="100" rx="9"/>
+    <rect x="72" y="720" width="340" height="100" rx="9"/>
+    <rect x="72" y="860" width="340" height="100" rx="9"/>
+  </g>
+  <g font-family="Arial, 'Noto Sans', sans-serif" fill="#18292D" font-size="24" text-anchor="middle">
+    <text x="242" y="621"><tspan x="242">Cultural or</tspan><tspan x="242" dy="32">prescribed fire</tspan></text>
+    <text x="242" y="779">Thinning</text>
+    <text x="242" y="919">Watershed repair</text>
+  </g>
+
+  <path d="M412 770H444V1064H242V1090" fill="none" stroke="#56666B" stroke-width="2.5" stroke-dasharray="7 7" stroke-linejoin="round" marker-end="url(#forest-mobile-conditional-arrow)"/>
+  <text x="72" y="1018" font-family="Arial, 'Noto Sans', sans-serif" font-size="20" fill="#18292D">When material leaves the site</text>
+  <rect x="72" y="1090" width="340" height="154" rx="9" fill="#FFFFFF" stroke="#ABB9BD" stroke-width="1.5"/>
+  <g font-family="Arial, 'Noto Sans', sans-serif" fill="#18292D" text-anchor="middle">
+    <text x="242" y="1132" font-size="24" font-weight="700">Material handling</text>
+    <text x="242" y="1174" font-size="22">Hauling and processing</text>
+    <text x="242" y="1210" font-size="22">A suitable destination</text>
+  </g>
+</svg>

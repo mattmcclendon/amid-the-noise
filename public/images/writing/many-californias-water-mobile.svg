@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="1040" viewBox="0 0 480 1040" role="img" aria-labelledby="water-mobile-title water-mobile-desc">
+  <title id="water-mobile-title">How a shortfall can reinforce itself</title>
+  <desc id="water-mobile-desc">Drought or other supply limits can cause a surface-water shortfall. The shortfall can increase groundwater pumping beyond recharge. In susceptible sediments, pumping can cause compaction and land subsidence. Subsidence can reduce canal carrying capacity and deepen delivery constraints. A return arrow shows that those constraints can increase pressure to pump groundwater. The effects depend on local geology, pumping and delivery infrastructure.</desc>
+  <defs>
+    <marker id="water-mobile-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 8 4 L 0 8 Z" fill="#176B8C"/>
+    </marker>
+    <style>
+      .title { font-family: Georgia, 'Noto Serif', serif; font-size: 28px; font-weight: 400; fill: #18292D; }
+      .label { font-family: Arial, 'Noto Sans', sans-serif; font-size: 22px; font-weight: 500; fill: #18292D; }
+      .note { font-family: Arial, 'Noto Sans', sans-serif; font-size: 20px; fill: #56666B; }
+      .return-label { font-family: Arial, 'Noto Sans', sans-serif; font-size: 20px; fill: #176B8C; }
+      .node { fill: #EAF2F5; stroke: #176B8C; stroke-width: 1.5; }
+      .arrow { fill: none; stroke: #176B8C; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; marker-end: url(#water-mobile-arrow); }
+    </style>
+  </defs>
+  <rect width="480" height="1040" fill="#F8FAFA"/>
+  <text class="title" x="28" y="48">
+    <tspan x="28">How a shortfall can</tspan>
+    <tspan x="28" dy="36">reinforce itself</tspan>
+  </text>
+
+  <g aria-label="Initial pressure: surface-water shortfalls from drought or other supply limits">
+    <rect x="28" y="128" width="284" height="116" rx="12" fill="#F8FAFA" stroke="#56666B" stroke-width="1.25"/>
+    <text class="label" x="170" y="162" text-anchor="middle">
+      <tspan x="170">Surface-water</tspan>
+      <tspan x="170" dy="28">shortfalls</tspan>
+    </text>
+    <text class="note" x="170" y="222" text-anchor="middle">Drought or other limits</text>
+  </g>
+  <path class="arrow" d="M 170 254 V 286"/>
+
+  <g aria-label="Groundwater pumping can exceed recharge">
+    <rect class="node" x="28" y="296" width="284" height="116" rx="12"/>
+    <text class="label" x="170" y="346" text-anchor="middle">
+      <tspan x="170">Groundwater pumping</tspan>
+      <tspan x="170" dy="31">can exceed recharge</tspan>
+    </text>
+  </g>
+  <path class="arrow" d="M 170 422 V 454"/>
+
+  <g aria-label="Sediments can compact and land can subside">
+    <rect class="node" x="28" y="464" width="284" height="116" rx="12"/>
+    <text class="label" x="170" y="500" text-anchor="middle">
+      <tspan x="170">Sediments can</tspan>
+      <tspan x="170" dy="29">compact; land</tspan>
+      <tspan x="170" dy="29">can subside</tspan>
+    </text>
+  </g>
+  <path class="arrow" d="M 170 590 V 622"/>
+
+  <g aria-label="Canal carrying capacity can decline">
+    <rect class="node" x="28" y="632" width="284" height="116" rx="12"/>
+    <text class="label" x="170" y="682" text-anchor="middle">
+      <tspan x="170">Canal carrying</tspan>
+      <tspan x="170" dy="31">capacity can decline</tspan>
+    </text>
+  </g>
+  <path class="arrow" d="M 170 758 V 790"/>
+
+  <g aria-label="Delivery constraints can deepen">
+    <rect class="node" x="28" y="800" width="284" height="116" rx="12"/>
+    <text class="label" x="170" y="850" text-anchor="middle">
+      <tspan x="170">Delivery constraints</tspan>
+      <tspan x="170" dy="31">can deepen</tspan>
+    </text>
+  </g>
+  <path class="arrow" d="M 322 858 H 432 Q 450 858 450 840 V 372 Q 450 354 432 354 H 322"/>
+  <text class="return-label" x="382" y="580" text-anchor="middle">
+    <tspan x="382">Can increase</tspan>
+    <tspan x="382" dy="27">pumping</tspan>
+    <tspan x="382" dy="27">pressure</tspan>
+  </text>
+
+  <text class="note" x="28" y="970">
+    <tspan x="28">Effects depend on local geology,</tspan>
+    <tspan x="28" dy="28">pumping and delivery infrastructure.</tspan>
+  </text>
+</svg>

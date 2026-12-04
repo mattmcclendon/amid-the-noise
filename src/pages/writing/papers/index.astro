@@ -16,6 +16,7 @@ const webPapers = Object.entries(webPaperModules)
         title?: string;
         description?: string;
         pubDate?: Date | string;
+        revisionDate?: Date | string;
         date?: Date | string;
         draft?: boolean;
       };
@@ -32,7 +33,7 @@ const webPapers = Object.entries(webPaperModules)
         ? `Web Paper • ${new Intl.DateTimeFormat('en-US', {
             month: 'long',
             year: 'numeric',
-          }).format(new Date(frontmatter.pubDate ?? frontmatter.date ?? ''))}`
+          }).format(new Date(frontmatter.pubDate ?? frontmatter.date ?? ''))}${frontmatter.revisionDate ? ' • Revised' : ''}`
         : 'Web Paper',
       description: frontmatter.description ?? '',
       draft: frontmatter.draft ?? false,

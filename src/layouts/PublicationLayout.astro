@@ -78,7 +78,9 @@ const currentIndex = allArticles.findIndex(
 
 const nextArticle = currentIndex >= 0 && currentIndex < allArticles.length - 1 ? allArticles[currentIndex + 1] : null;
 
-const publishedTime = frontmatter.pubDate ? new Date(frontmatter.pubDate).toISOString() : null;
+const originalPubDate = frontmatter.originalPubDate || frontmatter.pubDate;
+const publishedTime = originalPubDate ? new Date(originalPubDate).toISOString() : null;
+const modifiedTime = frontmatter.revisionDate ? new Date(frontmatter.revisionDate).toISOString() : null;
 ---
 
 <Layout
@@ -101,6 +103,9 @@ const publishedTime = frontmatter.pubDate ? new Date(frontmatter.pubDate).toISOS
     )}
     {publishedTime && (
       <meta property="article:published_time" content={publishedTime} />
+    )}
+    {modifiedTime && (
+      <meta property="article:modified_time" content={modifiedTime} />
     )}
   </Fragment>
 
@@ -132,7 +137,18 @@ const publishedTime = frontmatter.pubDate ? new Date(frontmatter.pubDate).toISOS
             month: 'long',
             day: 'numeric',
             timeZone: 'UTC',
-          })} · {readingTime} min read
+          })}{frontmatter.revisionDate && ' · Revised'} · {readingTime} min read
+        </p>
+      )}
+
+      {frontmatter.originalPubDate && (
+        <p class="publication-original-date">
+          Originally published {new Date(frontmatter.originalPubDate).toLocaleDateString('en-US', {
+            year: 'numeric',
+            month: 'long',
+            day: 'numeric',
+            timeZone: 'UTC',
+          })}.
         </p>
       )}
 
@@ -277,6 +293,13 @@ const publishedTime = frontmatter.pubDate ? new Date(frontmatter.pubDate).toISOS
     font-weight: 400;
   }
 
+  .publication-header .publication-original-date {
+    margin: 6px 0 0;
+    font-size: .82rem;
+    line-height: 1.45;
+    color: var(--secondary);
+  }
+
   .publication-tags {
     margin-top: 12px;
     display: flex;
@@ -376,18 +399,25 @@ const publishedTime = frontmatter.pubDate ? new Date(frontmatter.pubDate).toISOS
     text-decoration: underline;
   }
 
-  .publication-body .field-study-figure {
+  .publication-body .field-study-figure,
+  .publication-body .publication-figure {
     margin: 28px 0;
   }
 
-  .publication-body .field-study-figure img {
+  .publication-body .publication-figure picture {
+    display: block;
+  }
+
+  .publication-body .field-study-figure img,
+  .publication-body .publication-figure img {
     display: block;
     width: 100%;
     height: auto;
     border: 1px solid var(--line);
   }
 
-  .publication-body .field-study-figure figcaption {
+  .publication-body .field-study-figure figcaption,
+  .publication-body .publication-figure figcaption {
     margin-top: 8px;
     color: var(--secondary);
     font-size: 0.875rem;
