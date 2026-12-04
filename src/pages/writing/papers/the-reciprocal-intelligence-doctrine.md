@@ -10,9 +10,6 @@ draft: false
 ---
 
 <div class="reciprocal-paper">
-  <div class="rid-paper-meta">
-    <p>Matthew McClendon</p>
-  </div>
   <aside class="rid-related-work" id="rid-related-work" aria-label="Related work">
     <p><strong>Related work.</strong> My earlier <a href="/writing/the-reciprocity-principle-of-emerging-intelligence"><em>The Reciprocity Principle of Emerging Intelligence</em></a> examines whether habits rehearsed with AI carry into human relationships. This paper addresses how institutions can delegate cognitive work while retaining accountability. Here, reciprocity concerns the revision of inquiry in light of evidence; it does not replace the earlier behavioral argument.</p>
   </aside>
@@ -146,17 +143,6 @@ draft: false
     aspect-ratio: 16 / 9;
     max-height: none;
     object-fit: contain;
-  }
-  .publication-body .reciprocal-paper .rid-paper-meta {
-    padding-bottom: 1.4rem;
-    margin-bottom: 1.8rem;
-    border-bottom: 1px solid var(--line);
-  }
-  .publication-body .reciprocal-paper .rid-paper-meta p {
-    margin: 0 0 0.3rem;
-    font-size: var(--type-meta);
-    line-height: 1.5;
-    color: var(--secondary);
   }
   .publication-body .reciprocal-paper .rid-related-work {
     margin: 0 0 1.8rem;
