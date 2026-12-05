@@ -108,6 +108,7 @@ const formatDate = (date) => new Intl.DateTimeFormat('en-US', {
     <FeaturedPublication
       href={featuredPublication.url}
       title={featuredPublication.frontmatter.title}
+      subtitle={featuredPublication.frontmatter.subtitle}
       description={featuredDescription}
       heroImage={featuredPublication.frontmatter.heroImage}
       heroAlt={featuredPublication.frontmatter.heroAlt}
