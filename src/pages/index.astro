@@ -3,6 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import SectionMoreLink from '../components/SectionMoreLink.astro';
 import ContentRow from '../components/ContentRow.astro';
 import PublicationRow from '../components/PublicationRow.astro';
+import FeaturedPublication from '../components/FeaturedPublication.astro';
 
 const selectedSlugs = [
   'anecdotes-to-systems',
@@ -37,13 +38,14 @@ const selectedLearning = [
 ];
 
 const selectedPaperSlugs = [
-  'the-reciprocal-intelligence-doctrine',
+  'one-state-many-californias',
   'designing-the-collaborative-surface',
 ];
 
 const paperModules = import.meta.glob('./writing/papers/*.md', { eager: true });
+const featuredPublication = paperModules['./writing/papers/the-reciprocal-intelligence-doctrine.md'];
 
-const featuredPapers = selectedPaperSlugs
+const selectedPapers = selectedPaperSlugs
   .map((slug) => paperModules[`./writing/papers/${slug}.md`])
   .filter(Boolean)
   .filter((paper) => {
@@ -99,6 +101,23 @@ const formatDate = (date) => new Intl.DateTimeFormat('en-US', {
     <img class="signature" src="/images/signature-matthew-mcclendon.svg" alt="Matthew McClendon signature" />
     <p class="signature-motto">Anecdotes are where I start. Systems are where we end up.</p>
   </section>
+
+  <section class="section featured-section" aria-labelledby="featured-heading">
+    <h2 id="featured-heading">Featured</h2>
+    <FeaturedPublication
+      href={featuredPublication.url}
+      title={featuredPublication.frontmatter.title}
+      description={featuredPublication.frontmatter.description}
+      heroImage={featuredPublication.frontmatter.heroImage}
+      heroAlt={featuredPublication.frontmatter.heroAlt}
+      heroWidth={1717}
+      heroHeight={916}
+      format="Web Paper"
+      date={formatDate(featuredPublication.frontmatter.pubDate)}
+      datetime={new Date(featuredPublication.frontmatter.pubDate).toISOString()}
+    />
+  </section>
+
   <section class="section writing-section">
     <h2>Selected Writing</h2>
 
@@ -141,7 +160,7 @@ const formatDate = (date) => new Intl.DateTimeFormat('en-US', {
   <section class="section papers-section">
     <h2>Selected Papers</h2>
 
-    {featuredPapers.map((paper) => (
+    {selectedPapers.map((paper) => (
       <ContentRow
         href={paper.href}
         title={paper.title}
@@ -258,8 +277,13 @@ const formatDate = (date) => new Intl.DateTimeFormat('en-US', {
     margin-bottom: 19.2px;
   }
 
-  .writing-section {
+  .featured-section {
     border-top: 0;
+    padding-top: 0;
+  }
+
+  .featured-section > h2 {
+    margin-top: 0;
   }
 
   .learning-section {
