@@ -6,8 +6,10 @@ description: "California's defining achievements were built in response to succe
 pubDate: "2026-12-04"
 revisionDate: "2026-12-04"
 originalPubDate: "2026-07-25"
-heroImage: "/images/writing/one-state-many-californias-hero-v7.png"
-heroAlt: "An illustrated California valley where a high-speed train crosses a river and aqueduct beneath forested Sierra Nevada slopes."
+heroImage: "/images/writing/one-state-many-californias-hero-v8.png"
+heroWidth: 1672
+heroHeight: 941
+heroAlt: "The title and subtitle beside a pale terrain model with a blue water channel, forest contours, and a high-speed train crossing a straight viaduct."
 tags: ["California", "Governance", "Infrastructure", "Systems Thinking"]
 tier: "tier-1"
 ---
