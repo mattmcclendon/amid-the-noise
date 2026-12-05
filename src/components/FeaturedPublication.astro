@@ -1,6 +1,7 @@
 ---
 interface Props {
   title: string;
+  subtitle?: string;
   href: string;
   description: string;
   heroImage: string;
@@ -14,6 +15,7 @@ interface Props {
 
 const {
   title,
+  subtitle,
   href,
   description,
   heroImage,
@@ -27,7 +29,7 @@ const {
 ---
 
 <article class="featured-publication">
-  <a class="featured-link" href={href} aria-labelledby="featured-publication-title">
+  <a class="featured-link" href={href} aria-labelledby="featured-publication-title" aria-describedby={subtitle ? "featured-publication-subtitle" : undefined}>
     <img
       src={heroImage}
       alt={heroAlt}
@@ -38,6 +40,7 @@ const {
     />
     <div class="featured-copy">
       <h3 id="featured-publication-title" class="featured-visually-hidden">{title}</h3>
+      {subtitle && <span id="featured-publication-subtitle" class="featured-visually-hidden">{subtitle}</span>}
       <p class="featured-meta">
         {format}
         {date && <><span aria-hidden="true"> · </span><time datetime={datetime}>{date}</time></>}
