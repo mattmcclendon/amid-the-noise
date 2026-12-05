@@ -11,15 +11,15 @@
   </defs>
   <rect width="480" height="1288" fill="#F8FAFA"/>
   <g fill="#18292D">
-    <text x="24" y="52" font-family="Georgia, 'Noto Serif', serif" font-size="26"><tspan x="24">The capacity behind</tspan><tspan x="24" dy="36">forest care</tspan></text>
-    <text x="24" y="130" font-family="Arial, 'Noto Sans', sans-serif" font-size="20.5"><tspan x="24">A plan needs people, funding,</tspan><tspan x="24" dy="29">and working institutions.</tspan></text>
+    <text x="24" y="52" font-family="Georgia, 'Noto Serif', serif" font-size="24"><tspan x="24">The capacity behind</tspan><tspan x="24" dy="36">forest care</tspan></text>
+    <text x="24" y="130" font-family="Arial, 'Noto Sans', sans-serif" font-size="20"><tspan x="24">A plan needs people, funding,</tspan><tspan x="24" dy="29">and working institutions.</tspan></text>
   </g>
 
   <rect x="24" y="194" width="432" height="326" rx="10" fill="#EAF2F5" stroke="#C7D7DD" stroke-width="1.5"/>
   <g font-family="Arial, 'Noto Sans', sans-serif" fill="#18292D">
-    <text x="46" y="237" font-size="22.5" font-weight="700">Durable local capacity</text>
+    <text x="46" y="237" font-size="21" font-weight="700">Durable local capacity</text>
     <path d="M46 258H434" stroke="#C7D7DD" stroke-width="1.5"/>
-    <g font-size="20.5">
+    <g font-size="20">
       <text x="46" y="300">Sustained funding</text>
       <text x="46" y="344">Predictable work</text>
       <text x="46" y="388">Skilled crews</text>
@@ -39,7 +39,7 @@
     <rect x="72" y="720" width="340" height="100" rx="9"/>
     <rect x="72" y="860" width="340" height="100" rx="9"/>
   </g>
-  <g font-family="Arial, 'Noto Sans', sans-serif" fill="#18292D" font-size="22.5" text-anchor="middle">
+  <g font-family="Arial, 'Noto Sans', sans-serif" fill="#18292D" font-size="21" text-anchor="middle">
     <text x="242" y="621"><tspan x="242">Cultural or</tspan><tspan x="242" dy="32">prescribed fire</tspan></text>
     <text x="242" y="779">Thinning</text>
     <text x="242" y="919">Watershed repair</text>
@@ -49,8 +49,8 @@
   <text x="72" y="1018" font-family="Arial, 'Noto Sans', sans-serif" font-size="20" fill="#18292D">When material leaves the site</text>
   <rect x="72" y="1090" width="340" height="154" rx="9" fill="#FFFFFF" stroke="#ABB9BD" stroke-width="1.5"/>
   <g font-family="Arial, 'Noto Sans', sans-serif" fill="#18292D" text-anchor="middle">
-    <text x="242" y="1132" font-size="22.5" font-weight="700">Material handling</text>
-    <text x="242" y="1174" font-size="20.5">Hauling and processing</text>
-    <text x="242" y="1210" font-size="20.5">A suitable destination</text>
+    <text x="242" y="1132" font-size="21" font-weight="700">Material handling</text>
+    <text x="242" y="1174" font-size="20">Hauling and processing</text>
+    <text x="242" y="1210" font-size="20">A suitable destination</text>
   </g>
 </svg>

@@ -3,41 +3,41 @@
 <desc id="rail-desc">Authorization through Proposition 1A in 2008 begins delivery work leading toward passenger service. Six parallel lanes show land and right-of-way, utility relocation, third-party agreements, contract management, funding and approvals, and station and transit connections. They overlap; the diagram does not show a schedule, duration, completion status, or fixed order. A public account should explain what changed, why, who answers, and what happens next.</desc>
 <defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#176B8C" stroke-width="1.25"/></marker></defs>
 <rect width="480" height="1132" fill="#F8FAFA"/>
-<text x="28" y="53" font-family="Georgia, 'Noto Serif', serif" font-size="28" font-weight="400" fill="#18292D" text-anchor="start">Between approval</text>
-<text x="28" y="91" font-family="Georgia, 'Noto Serif', serif" font-size="28" font-weight="400" fill="#18292D" text-anchor="start">and service</text>
+<text x="28" y="53" font-family="Georgia, 'Noto Serif', serif" font-size="26" font-weight="400" fill="#18292D" text-anchor="start">Between approval</text>
+<text x="28" y="91" font-family="Georgia, 'Noto Serif', serif" font-size="26" font-weight="400" fill="#18292D" text-anchor="start">and service</text>
 <text x="28" y="131" font-family="Arial, 'Noto Sans', sans-serif" font-size="20" font-weight="400" fill="#56666B" text-anchor="start">A continuing public obligation</text>
-<text x="240" y="194" font-family="Arial, 'Noto Sans', sans-serif" font-size="22.5" font-weight="700" fill="#18292D" text-anchor="middle">2008 · Proposition 1A</text>
-<text x="240" y="226" font-family="Arial, 'Noto Sans', sans-serif" font-size="20.5" font-weight="400" fill="#18292D" text-anchor="middle">Authorization</text>
+<text x="240" y="194" font-family="Arial, 'Noto Sans', sans-serif" font-size="21" font-weight="700" fill="#18292D" text-anchor="middle">2008 · Proposition 1A</text>
+<text x="240" y="226" font-family="Arial, 'Noto Sans', sans-serif" font-size="20" font-weight="400" fill="#18292D" text-anchor="middle">Authorization</text>
 <line x1="240" y1="243" x2="240" y2="281" stroke="#176B8C" stroke-width="2.5" marker-end="url(#arrow)"/>
 <rect x="28" y="291" width="424" height="455" fill="#EAF2F5"/>
-<text x="240" y="329" font-family="Arial, 'Noto Sans', sans-serif" font-size="21.5" font-weight="700" fill="#18292D" text-anchor="middle">Concurrent delivery work</text>
+<text x="240" y="329" font-family="Arial, 'Noto Sans', sans-serif" font-size="20.5" font-weight="700" fill="#18292D" text-anchor="middle">Concurrent delivery work</text>
 <text x="240" y="361" font-family="Arial, 'Noto Sans', sans-serif" font-size="20" font-weight="400" fill="#56666B" text-anchor="middle">Work overlaps; timing varies.</text>
 <path d="M240 291 V279 H46 V696" fill="none" stroke="#176B8C" stroke-width="2"/>
 <line x1="434" y1="396" x2="434" y2="696" stroke="#176B8C" stroke-width="2"/>
 <path d="M434 696 V765 H240 V798" fill="none" stroke="#176B8C" stroke-width="2" marker-end="url(#arrow)"/>
 <line x1="46" y1="396" x2="434" y2="396" stroke="#176B8C" stroke-width="1.75" marker-end="url(#arrow)"/>
 <rect x="66" y="376" width="348" height="40" fill="#EAF2F5"/>
-<text x="240" y="404" font-family="Arial, 'Noto Sans', sans-serif" font-size="20.5" font-weight="400" fill="#18292D" text-anchor="middle">Land and right-of-way</text>
+<text x="240" y="404" font-family="Arial, 'Noto Sans', sans-serif" font-size="20" font-weight="400" fill="#18292D" text-anchor="middle">Land and right-of-way</text>
 <line x1="46" y1="456" x2="434" y2="456" stroke="#176B8C" stroke-width="1.75" marker-end="url(#arrow)"/>
 <rect x="66" y="436" width="348" height="40" fill="#EAF2F5"/>
-<text x="240" y="464" font-family="Arial, 'Noto Sans', sans-serif" font-size="20.5" font-weight="400" fill="#18292D" text-anchor="middle">Utility relocation</text>
+<text x="240" y="464" font-family="Arial, 'Noto Sans', sans-serif" font-size="20" font-weight="400" fill="#18292D" text-anchor="middle">Utility relocation</text>
 <line x1="46" y1="516" x2="434" y2="516" stroke="#176B8C" stroke-width="1.75" marker-end="url(#arrow)"/>
 <rect x="66" y="496" width="348" height="40" fill="#EAF2F5"/>
-<text x="240" y="524" font-family="Arial, 'Noto Sans', sans-serif" font-size="20.5" font-weight="400" fill="#18292D" text-anchor="middle">Third-party agreements</text>
+<text x="240" y="524" font-family="Arial, 'Noto Sans', sans-serif" font-size="20" font-weight="400" fill="#18292D" text-anchor="middle">Third-party agreements</text>
 <line x1="46" y1="576" x2="434" y2="576" stroke="#176B8C" stroke-width="1.75" marker-end="url(#arrow)"/>
 <rect x="66" y="556" width="348" height="40" fill="#EAF2F5"/>
-<text x="240" y="584" font-family="Arial, 'Noto Sans', sans-serif" font-size="20.5" font-weight="400" fill="#18292D" text-anchor="middle">Contract management</text>
+<text x="240" y="584" font-family="Arial, 'Noto Sans', sans-serif" font-size="20" font-weight="400" fill="#18292D" text-anchor="middle">Contract management</text>
 <line x1="46" y1="636" x2="434" y2="636" stroke="#176B8C" stroke-width="1.75" marker-end="url(#arrow)"/>
 <rect x="66" y="616" width="348" height="40" fill="#EAF2F5"/>
-<text x="240" y="644" font-family="Arial, 'Noto Sans', sans-serif" font-size="20.5" font-weight="400" fill="#18292D" text-anchor="middle">Funding and approvals</text>
+<text x="240" y="644" font-family="Arial, 'Noto Sans', sans-serif" font-size="20" font-weight="400" fill="#18292D" text-anchor="middle">Funding and approvals</text>
 <line x1="46" y1="696" x2="434" y2="696" stroke="#176B8C" stroke-width="1.75" marker-end="url(#arrow)"/>
 <rect x="66" y="676" width="348" height="40" fill="#EAF2F5"/>
-<text x="240" y="704" font-family="Arial, 'Noto Sans', sans-serif" font-size="20.5" font-weight="400" fill="#18292D" text-anchor="middle">Station / transit connections</text>
-<text x="240" y="832" font-family="Arial, 'Noto Sans', sans-serif" font-size="25" font-weight="700" fill="#18292D" text-anchor="middle">Passenger service</text>
+<text x="240" y="704" font-family="Arial, 'Noto Sans', sans-serif" font-size="20" font-weight="400" fill="#18292D" text-anchor="middle">Station / transit connections</text>
+<text x="240" y="832" font-family="Arial, 'Noto Sans', sans-serif" font-size="23" font-weight="700" fill="#18292D" text-anchor="middle">Passenger service</text>
 <line x1="28" y1="866" x2="452" y2="866" stroke="#18292D" stroke-width="1.25"/>
-<text x="28" y="909" font-family="Arial, 'Noto Sans', sans-serif" font-size="22.5" font-weight="700" fill="#18292D" text-anchor="start">A clear public account</text>
-<text x="28" y="955" font-family="Arial, 'Noto Sans', sans-serif" font-size="21.5" font-weight="400" fill="#176B8C" text-anchor="start">What changed?</text>
-<text x="28" y="998" font-family="Arial, 'Noto Sans', sans-serif" font-size="21.5" font-weight="400" fill="#176B8C" text-anchor="start">Why?</text>
-<text x="28" y="1041" font-family="Arial, 'Noto Sans', sans-serif" font-size="21.5" font-weight="400" fill="#176B8C" text-anchor="start">Who answers?</text>
-<text x="28" y="1084" font-family="Arial, 'Noto Sans', sans-serif" font-size="21.5" font-weight="400" fill="#176B8C" text-anchor="start">What happens next?</text>
+<text x="28" y="909" font-family="Arial, 'Noto Sans', sans-serif" font-size="21" font-weight="700" fill="#18292D" text-anchor="start">A clear public account</text>
+<text x="28" y="955" font-family="Arial, 'Noto Sans', sans-serif" font-size="20.5" font-weight="400" fill="#176B8C" text-anchor="start">What changed?</text>
+<text x="28" y="998" font-family="Arial, 'Noto Sans', sans-serif" font-size="20.5" font-weight="400" fill="#176B8C" text-anchor="start">Why?</text>
+<text x="28" y="1041" font-family="Arial, 'Noto Sans', sans-serif" font-size="20.5" font-weight="400" fill="#176B8C" text-anchor="start">Who answers?</text>
+<text x="28" y="1084" font-family="Arial, 'Noto Sans', sans-serif" font-size="20.5" font-weight="400" fill="#176B8C" text-anchor="start">What happens next?</text>
 </svg>

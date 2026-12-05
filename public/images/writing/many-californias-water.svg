@@ -6,10 +6,10 @@
       <path d="M 0 0 L 8 4 L 0 8 Z" fill="#176B8C"/>
     </marker>
     <style>
-      .title { font-family: Georgia, 'Noto Serif', serif; font-size: 36px; font-weight: 400; fill: #18292D; }
-      .label { font-family: Arial, 'Noto Sans', sans-serif; font-size: 27px; font-weight: 500; fill: #18292D; }
-      .note { font-family: Arial, 'Noto Sans', sans-serif; font-size: 25px; fill: #56666B; }
-      .return-label { font-family: Arial, 'Noto Sans', sans-serif; font-size: 25px; fill: #176B8C; }
+      .title { font-family: Georgia, 'Noto Serif', serif; font-size: 33px; font-weight: 400; fill: #18292D; }
+      .label { font-family: Arial, 'Noto Sans', sans-serif; font-size: 24.5px; font-weight: 500; fill: #18292D; }
+      .note { font-family: Arial, 'Noto Sans', sans-serif; font-size: 23px; fill: #56666B; }
+      .return-label { font-family: Arial, 'Noto Sans', sans-serif; font-size: 23px; fill: #176B8C; }
       .node { fill: #EAF2F5; stroke: #176B8C; stroke-width: 2; }
       .arrow { fill: none; stroke: #176B8C; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; marker-end: url(#water-arrow); }
     </style>

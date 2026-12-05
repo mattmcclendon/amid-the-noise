@@ -6,8 +6,8 @@
       <path d="M 0 0 L 8 4 L 0 8 Z" fill="#176B8C"/>
     </marker>
     <style>
-      .title { font-family: Georgia, 'Noto Serif', serif; font-size: 26px; font-weight: 400; fill: #18292D; }
-      .label { font-family: Arial, 'Noto Sans', sans-serif; font-size: 20.5px; font-weight: 500; fill: #18292D; }
+      .title { font-family: Georgia, 'Noto Serif', serif; font-size: 24px; font-weight: 400; fill: #18292D; }
+      .label { font-family: Arial, 'Noto Sans', sans-serif; font-size: 20px; font-weight: 500; fill: #18292D; }
       .note { font-family: Arial, 'Noto Sans', sans-serif; font-size: 20px; fill: #56666B; }
       .return-label { font-family: Arial, 'Noto Sans', sans-serif; font-size: 20px; fill: #176B8C; }
       .node { fill: #EAF2F5; stroke: #176B8C; stroke-width: 1.5; }
@@ -41,10 +41,9 @@
 
   <g aria-label="Sediments can compact and land can subside">
     <rect class="node" x="28" y="464" width="284" height="116" rx="12"/>
-    <text class="label" x="170" y="500" text-anchor="middle">
-      <tspan x="170">Sediments can</tspan>
-      <tspan x="170" dy="29">compact; land</tspan>
-      <tspan x="170" dy="29">can subside</tspan>
+    <text class="label" x="170" y="514" text-anchor="middle">
+      <tspan x="170">Sediments can compact;</tspan>
+      <tspan x="170" dy="31">land can subside</tspan>
     </text>
   </g>
   <path class="arrow" d="M 170 590 V 622"/>
