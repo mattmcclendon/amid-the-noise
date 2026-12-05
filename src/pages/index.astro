@@ -44,7 +44,7 @@ const selectedPaperSlugs = [
 
 const paperModules = import.meta.glob('./writing/papers/*.md', { eager: true });
 const featuredPublication = paperModules['./writing/papers/the-reciprocal-intelligence-doctrine.md'];
-const featuredDescription = 'When AI takes on part of our thinking, it can shape a decision before anyone formally approves it. I argue for a simple principle: delegate cognition without delegating accountability. We should be able to examine the evidence, challenge an interpretation, and know who is responsible when the decision affects someone’s life.';
+const featuredDescription = 'When AI assists with thinking, it can quietly steer a decision before formal approval. I argue for delegating cognition without delegating accountability, while keeping evidence inspectable, interpretations open to challenge, and responsibility clear.';
 
 const selectedPapers = selectedPaperSlugs
   .map((slug) => paperModules[`./writing/papers/${slug}.md`])
