@@ -8,234 +8,62 @@ heroImage: "/images/writing/designing-invisible-systems.png"
 heroAlt: "Abstract network structures and system diagrams fading into layered interface fragments against a soft neutral background."
 tags: ["Systems Design", "Infrastructure", "AI Systems"]
 tier: "tier-1"
+revised: true
 ---
 
-Most people experience technology through apps.
-
-I spent most of my career designing the systems behind them.
-
-Networks. Identity systems. Semiconductor tooling. Cloud infrastructure. Ambient memory systems. Enterprise telemetry. Operational dashboards.
-
-Systems so large and interconnected that no single person could fully hold them in their head all at once.
-
-The public rarely sees these environments directly. They appear only as side effects:
-a recommendation arrives instantly,
-a subscription activates correctly,
-a network outage resolves itself,
-a simulation finishes successfully,
-a relationship resurfaces at the exact moment memory would have otherwise failed.
-
-The interfaces behind those moments are rarely witnessed. They are often dense, technical, and operationally unforgiving. Yet they quietly shape how modern life functions.
-
-Over time, I realized I was never really designing screens.
-
-I was designing translation layers between humans and invisible systems.
-
----
-
-## The Systems Beneath the Surface
-
-Every era of computing creates new forms of invisibility.
-
-In the early web, it was information overload. Later it became identity, networks, distributed infrastructure, cloud orchestration, and machine-scale operational complexity. Today it is increasingly probabilistic systems driven by AI, telemetry, and automation.
-
-The problem remains remarkably consistent:
-
-How do humans make decisions inside systems too large, fast, or abstract to fully perceive?
-
-That question quietly connected nearly every environment I worked in, even when the industries appeared completely unrelated.
-
-<figure class="artifact-figure artifact-figure--wide">
-  <img src="/images/writing/aol-quickview-modular-dashboard.png" alt="Early AOL QuickView dashboard showing modular widgets for weather, trends, maps, and personalized information surfaces." />
-  <figcaption>Long before modern AI assistants, early dashboard systems experimented with ambient information architecture and passive cognitive support.</figcaption>
-</figure>
-
----
-
-## Designing Human Memory
-
-In the early 2010s, I worked on Evernote Hello.
-
-At first glance, it looked like a contact application. In reality, it was something stranger and far more ambitious: an attempt to build contextual relationship memory into everyday life.
-
-The application treated encounters as meaningful events rather than static records. Who did you meet? Where? Under what circumstances? What was discussed? Who else was present? What business card was exchanged? What photos were taken nearby?
-
-Long before AI assistants normalized ideas like contextual memory and ambient recall, these systems were already exploring the edges of machine-assisted human continuity.
-
-<figure class="artifact-figure artifact-figure--portrait">
-  <img src="/images/writing/evernote-hello-encounter-memory.png" alt="Evernote Hello mobile encounter screen showing a person, location, notes, audio, and photos." />
-  <figcaption>Evernote Hello treated human encounters as contextual memory: person, place, time, notes, and media held together in one interface.</figcaption>
-</figure>
-
-Looking back now, the design challenge was not merely organizational. It was cognitive.
-
-Human beings are terrible at maintaining relational continuity at scale.
-
-Modern life increasingly depended on remembering hundreds of fragmented interactions across conferences, airports, offices, dinners, introductions, and passing conversations. The cognitive load quietly exceeded what human memory evolved to manage comfortably.
-
-We forget names. Context collapses. Time compresses. Relationships drift into fragments.
-
-The interface became an external memory scaffold.
-
-Not artificial intelligence in the modern sense. Something quieter:
-a system designed to preserve human orientation across increasingly fragmented social environments.
-
----
-
-## Making Networks Legible
-
-Around the same period, I worked on Cisco OnPlus.
-
-The problem space could not have looked more different. Instead of human relationships, the system visualized small-business network infrastructure:
-routers,
-switches,
-wireless access points,
-printers,
-servers,
-internet health,
-service degradation,
-topology relationships,
-failure states.
-
-Yet underneath, the challenge was surprisingly similar.
-
-Modern networks are invisible until they fail.
-
-<figure class="artifact-figure artifact-figure--wide">
-  <img src="/images/writing/cisco-onplus-network-topology.png" alt="Cisco OnPlus network topology visualization showing clients, health status, and connected systems." />
-  <figcaption>Network infrastructure translated into spatial reasoning: clients, dependencies, health, and operational state made visible.</figcaption>
-</figure>
-
-The interface was not simply reporting machine state. It was translating infrastructure into navigable operational understanding. Which systems were connected? Which dependencies mattered? What was degraded? What required intervention? What could safely be ignored?
-
-The topology views mattered because they transformed abstraction into spatial reasoning.
-
-Machines already understood the network.
-
-Humans needed help understanding the consequences.
-
-One recommendation screen in particular still stays with me:
-It was one of the first times I saw infrastructure software behave less like a monitoring tool and more like a system attempting to anticipate human consequences before failure arrived.
-a DSL line approaching saturation capacity, surfaced alongside upgrade recommendations and operational guidance.
+One screen from Cisco OnPlus still stays with me. It showed a DSL line approaching capacity and put the connection metrics alongside an upgrade recommendation. A small business could still have a working connection when the warning appeared. That gave the person responsible for the network a chance to look at the readings and decide whether the business was getting close to outgrowing the line.
 
 <figure class="artifact-figure artifact-figure--wide">
   <img src="/images/writing/cisco-onplus-dsl-recommendation.png" alt="Cisco OnPlus DSL recommendation modal showing connection capacity, performance metrics, and upgrade guidance." />
-  <figcaption>Telemetry becoming judgment: degraded service surfaced with context, recommendation, and next action.</figcaption>
+  <figcaption>Cisco OnPlus DSL recommendation. The warning shows connection metrics and upgrade guidance.</figcaption>
 </figure>
 
-Today, the language surrounding AI systems often focuses on explainability, observability, orchestration, and human oversight.
+The topology view helped with a different part of the job. A small-business network might include routers, switches, printers, and access points that an administrator rarely saw together. OnPlus showed where those devices sat in relation to one another and which were reporting problems. If a device was having trouble, the administrator could see what else depended on it before deciding where to look.
 
-In many ways, those concerns already existed inside infrastructure tooling long before large language models entered public consciousness.
+<figure class="artifact-figure artifact-figure--wide">
+  <img src="/images/writing/cisco-onplus-network-topology.png" alt="Cisco OnPlus network topology visualization showing clients, health status, and connected systems." />
+  <figcaption>Cisco OnPlus topology view showing network devices, connections, and health status.</figcaption>
+</figure>
 
-The systems were simply smaller, more deterministic, and easier to reason about.
+What makes that DSL screen worth returning to is how it framed the decision. Once the software suggests an upgrade, the person reading it needs enough of the underlying evidence to decide whether the suggestion fits. A connection nearing capacity is a reason to look. Whether it calls for an upgrade depends on what the business needs from that line.
 
----
+## What the screen holds together
 
-## When Software Became Service
+An older screenshot of AOL QuickView shows weather, maps, and personalized information in separate modules on one page. Each item could have lived somewhere on its own. Putting them together let someone glance across them without having to remember where to look for each one.
 
-At Autodesk, another transition was underway.
+<figure class="artifact-figure artifact-figure--wide">
+  <img src="/images/writing/aol-quickview-modular-dashboard.png" alt="Early AOL QuickView dashboard showing modular widgets for weather, trends, maps, and personalized information surfaces." />
+  <figcaption>AOL QuickView dashboard with modules for weather, maps, and personalized information.</figcaption>
+</figure>
 
-Software was no longer becoming something people purchased occasionally. It was becoming an ongoing service relationship built around identity, entitlement, storage, synchronization, and persistent cloud access.
+At Evernote Hello, we were trying to keep a different kind of information together. A contact record could tell you someone’s name and where they worked. If you’d met them briefly at a conference, the detail that brought them back to mind might be where you were standing or who introduced you. Hello treated the encounter as something worth keeping in its own right. A name could sit alongside the place, the time, a note, or a photo from the meeting.
 
-The challenge was not merely interface modernization. It was psychological continuity.
+<figure class="artifact-figure artifact-figure--portrait">
+  <img src="/images/writing/evernote-hello-encounter-memory.png" alt="Evernote Hello mobile encounter screen showing a person, location, notes, audio, and photos." />
+  <figcaption>Evernote Hello encounter view with a person, location, notes, and media.</figcaption>
+</figure>
 
-People who had spent decades thinking in terms of owned desktop applications suddenly needed to understand accounts, subscriptions, permissions, services, and distributed ecosystems.
+A detail that seems incidental when you record it can be the thing that helps you remember why you wanted to follow up. We could give those details a place to stay together. The person coming back to them would know which one mattered.
+
+## What the user needs to see
+
+At Autodesk, the move from boxed software to cloud services changed what people needed to know to get back to their work. When the application lived on a computer, it was natural to think first about that machine and the files on it. As accounts, subscriptions, storage, and shared permissions became part of the service, access could depend on arrangements a person rarely had occasion to inspect. The account dashboard brought some of those arrangements into view. Its value became clearest when someone needed to find out why they could no longer get to a tool or a file they’d used before.
 
 <figure class="artifact-figure artifact-figure--wide">
   <img src="/images/writing/autodesk-cloud-services-dashboard.png" alt="Autodesk cloud services dashboard showing products, services, storage, subscriptions, and access controls." />
-  <figcaption>Desktop software becoming a service ecosystem, with identity, entitlement, storage, and access folded into one account surface.</figcaption>
+  <figcaption>Autodesk cloud dashboard showing products, storage, subscriptions, and access controls.</figcaption>
 </figure>
 
-Moments like this are historically easy to underestimate while they are happening.
-
-In retrospect, they represent profound shifts in the relationship between humans and technology. Software stopped behaving like a product people owned and started behaving like an environment they continuously inhabited.
-
-The role of interface design expanded with it.
-
-Losing access no longer felt like misplacing software. It felt like being locked out of part of modern working life.
-
----
-
-## Designing at the Edge of Human Comprehension
-
-The most demanding environments I worked in were probably semiconductor systems.
-
-Cadence users operated inside worlds defined by simulation, electrical behavior, signal integrity, timing relationships, abstraction layers, and manufacturing precision measured at astonishingly small scales.
-
-These were not interfaces designed for casual discovery.
-
-They were environments built for experts navigating immense technical complexity under significant cognitive load.
+At Cadence, there were good reasons for a screen to be dense. Someone working in Virtuoso might need to move between a schematic and a simulation plot to understand where an unexpected result came from. A summary could help them find where to look. The underlying detail was what let them decide whether the result made sense.
 
 <figure class="artifact-figure artifact-figure--wide artifact-figure--dark">
   <img src="/images/writing/cadence-virtuoso-schematic-editor.png" alt="Cadence Virtuoso schematic editor showing a dense semiconductor schematic and simulation plots." />
-  <figcaption>Expert-system interface design at the edge of human comprehension, where abstraction preserves access to extreme technical complexity.</figcaption>
+  <figcaption>Cadence Virtuoso schematic editor with a circuit schematic and simulation plots.</figcaption>
 </figure>
 
-The lesson I carried away from those systems never left me:
+I used to think of these as moves between industries. Looking at the screenshots together, I can see a question I kept coming back to. How much of the system does a person need to see to make the decision in front of them? At Evernote, preserving a small detail might help someone remember an entire encounter. At Cadence, the detail might be the evidence an engineer needs to question a result. How much belongs on the screen depends on what that person is there to do.
 
-simplification is not reduction.
-
-Poor simplification hides reality.
-Good simplification preserves reality while making navigation possible.
-
-That distinction matters deeply today as AI systems increasingly mediate decision-making across medicine, finance, infrastructure, logistics, governance, and security.
-
-The challenge is not removing complexity.
-
-The challenge is helping humans remain oriented within it.
-
----
-
-## Before AI Had a Face
-
-Looking back across these systems now, a pattern becomes difficult to ignore.
-
-The industries changed:
-social systems,
-network infrastructure,
-enterprise software,
-cloud services,
-semiconductor tooling,
-automation ecosystems.
-
-The underlying cognitive problem did not.
-
-Every system struggled with some version of the same question:
-
-How do humans maintain judgment inside environments too complex to fully inspect?
-
-That question sits at the center of modern AI discourse now, but it did not begin there.
-
-For decades, interface designers have quietly been building cognitive bridges between human reasoning and increasingly invisible machine systems.
-
-Most of those systems never became culturally visible. They existed beneath the surface of ordinary life, quietly coordinating infrastructure, memory, communication, permissions, logistics, and operational awareness.
-
-The screenshots from those years are not especially glamorous by modern standards. Some are dense. Some are awkward. Some belong to entirely different eras of computing.
-
-That is precisely why they matter.
-
-They document the gradual evolution of machine-mediated human judgment long before the current AI moment gave the industry language broad enough to describe it.
-
----
-
-## The Through-Line
-
-For most of my career, I thought I was changing industries.
-
-Now I think I was studying the same problem repeatedly from different angles.
-
-How do humans navigate systems they cannot fully see?
-
-How do we preserve agency inside environments increasingly shaped by invisible computation?
-
-How do we build interfaces that clarify rather than obscure?
-
-The technologies changed constantly.
-
-The responsibility did not.
-
-The work was always the same:
-helping human beings remain oriented inside systems too complex to fully see.
+I think about the DSL warning now when I look at an AI interface that recommends a next step. The recommendation may be enough to get my attention. If I’m going to act on it, I want to be able to get back to what prompted it. The part of that OnPlus screen I’d keep is the reading beside the recommendation. It gave the person who knew the business somewhere to begin.
 
 <style>
 .artifact-figure {
