@@ -18,13 +18,6 @@ When a voter approaches the check-in table, a poll worker looks up their name. I
 
 In Santa Clara County, that design choice is intentional. A voter doesn't need to resolve every discrepancy on the spot to participate. When eligibility can't be confirmed at check-in, the system allows the voter to cast a provisional ballot and sends the question to post-election review. Election staff must verify eligibility before the ballot can be included in the tally. If the voter is found ineligible, the ballot is not counted. The important distinction is that access to voting doesn't have to wait for the administrative process to finish.
 
-<figure class="publication-figure">
-  <a href="/images/writing/voter-eligibility-flowchart-transparent.png">
-    <img src="/images/writing/voter-eligibility-flowchart-transparent.png" alt="Voter check-in branches by eligibility. If confirmed, a standard ballot is cast and tabulated. If unresolved, a provisional ballot goes to post-election review and is counted only if the voter is eligible. Conceptual workflow, not an official county procedure diagram." width="1536" height="1024" loading="lazy" decoding="async">
-  </a>
-  <figcaption><strong>Figure 1:</strong> How voter check-in routes confirmed eligibility to a standard ballot and unresolved eligibility to a provisional ballot for later review.</figcaption>
-</figure>
-
 The rest of the room operates on similar trade-offs.
 
 A voter can walk into any vote center in the county, so geography no longer determines which location they must use. Poll workers don't turn people away simply because they've arrived outside their home precinct. The software retrieves the appropriate ballot style from countywide voter data. The burden of navigating precinct boundaries shifts from the voter to the system.
