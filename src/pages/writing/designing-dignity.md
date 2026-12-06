@@ -2,235 +2,41 @@
 layout: "../../layouts/PublicationLayout.astro"
 title: "Rebuilding California’s Homelessness Systems from First Principles"
 subtitle: "Dignity as system behavior"
-description: "Homelessness persists not because people fail systems, but because systems fail people in consistent, measurable ways. This paper reframes public infrastructure around agency, continuity, and trust."
+description: "A proposed California pilot would test whether clearer intake, safer handoffs, and visible case status help people stay connected to homelessness services."
 pubDate: "2026-04-14"
 heroImage: "/images/writing/designing-dignity.png"
 heroAlt: "Architectural system diagram showing fragmented pathways converging into a unified, coherent flow"
 tags: ["Civic Systems", "Systems Thinking", "Governance"]
 tier: "tier-1"
+revised: true
 ---
 
-## Executive Summary
+A person can leave an intake appointment knowing exactly what’s missing and still have no way to get it. An identification card might have been stolen. The next step on the form is to upload a copy. If the person asks what they can do in the meantime, the answer depends on whether anyone has worked out a path for a case like theirs.
 
-California does not lack funding, programs, or intent.  
-It lacks systems that people can survive long enough to use.
+In [UCSF’s statewide study of adults experiencing homelessness](https://homelessness.ucsf.edu/sites/default/files/2026-04/CASPEH_Report_62023_v4.pdf#page=87), 52 percent of participants identified missing documents, such as an ID or birth certificate, as a barrier to finding housing. California needs housing people can afford. There’s also work to do on what happens when someone tries to reach the help that already exists. A missing document is a useful place to look because it tells you exactly where the process has stopped and gives you a chance to ask who can move it forward.
 
-The state’s homelessness response has become an optimization problem detached from the people it claims to serve. Billions move through fragmented systems that measure throughput, compliance, and eligibility, while individuals encounter confusion, repetition, and the steady erosion of trust.
+## What happens when someone can’t finish intake?
 
-> Most systems that interact with unhoused individuals are not experienced as support structures.  
-> They are experienced as hostile, non-consensual environments.
+Intake can look like a series of reasonable requests from the agency’s side of the counter. Confirm an address. Call back during business hours. Bring a document to the next appointment. Seen together, those steps can assume a working phone, a place to keep paperwork, and enough control over the day to come back when asked. Each agency may have a reason for its own step. The applicant is the one who has to make all the steps fit.
 
-Intake processes compel disclosure, repetition, and compliance under cognitive strain, with little agency over pacing, narrative, or mode of engagement. In practice, the system functions less as a service and more as an exposure to administrative power, often echoing the conditions it claims to resolve.
+Some checks protect people’s privacy, help staff determine eligibility, or account for how public money is spent. I’d start by asking which checks have to happen now, which can happen later, and what someone can still do while a question is unresolved. If an ID is required before a particular decision, a worker could still explain what other evidence the program accepts, help request a replacement, or make clear which parts of the application can proceed. Leaving that choice to an applicant who has never seen the rules creates work they’re poorly placed to do.
 
-This paper reframes homelessness as a systems design failure. Using human-centered design, trauma-informed practice, and service-journey simulation grounded in municipal workflows, it shows how public infrastructure can restore agency, reduce friction, and improve outcomes without increasing staff burden.
+There’s a similar question after someone submits a form. A worker may know that it’s waiting for review. The person who sent it may have heard nothing and be trying to decide whether to call, submit it again, or wait. I’d want an acknowledgment that says what arrived, what happens next, and when to expect word, even if the next message is simply that the case is still pending. The applicant should be able to choose a safe way to receive it and resume the process if that channel stops working.
 
-The system is behaving rationally according to the wrong objective function.
+## What should carry across a handoff?
 
-When systems respect cognitive reality and human signal, people re-engage.  
-Dignity becomes operational.
+Consider a parent who has left an abusive household and needs help from a second provider. Repeating the details can be painful. Sharing those details automatically can also create a safety problem. The receiving worker may need to know what help has already been requested and how to contact the parent safely. The account of why she left may be unnecessary. That distinction belongs in the workflow, where she can see what would be shared and with whom.
 
----
-## The Core Failure
+The same design has to work when someone needs a different kind of support. A person who has moved between shelters, hospitals, and jails may need the next provider to acknowledge a referral and name who’s responsible for following up. A young adult leaving foster care may need to finish a step later or ask for help without losing what they entered. A displaced LGBTQ+ young person who has been misgendered at intake may need a way to correct how staff address them and reach a peer navigator. I’d use those scenarios to test what the process lets people do when the first route through it fails.
 
-Homelessness services are designed as though users are stable, resourced, and cognitively unburdened. Many are not. Trauma, sleep deprivation, executive dysfunction, and institutional distrust shape how these systems are experienced.
+## A nine-month pilot
 
-Current systems reproduce harm through predictable patterns:
+I’d start with one intake and referral pathway in a California city willing to do the work with its local partners. Oakland, Sacramento, and Santa Rosa are examples of places to explore. The first decision would be which agencies can jointly take responsibility for a handoff, including what happens when a referral reaches the receiving agency and nobody has picked it up yet.
 
-- Fragmented intake across agencies with no continuity of narrative  
-- Repetitive retelling of traumatic histories to unfamiliar staff  
-- Language that frames people as risks, exceptions, or compliance problems  
-- Long periods of silence following critical actions  
-- Physical and digital environments that exclude neurodivergent users  
+In the first two months, the team would observe the existing workflow, review available intake and 211 data where appropriate, and establish a baseline. People with lived experience would be paid to shape the work alongside frontline staff. The next three months would go toward prototyping a resumable intake, clearer status updates, and a way to reach a person when the standard path stalls. The remaining four months would cover a limited rollout and an independent evaluation. Before rollout, participating agencies would decide what information can be shared, who can see it, and how long it can be kept. People should be able to understand those terms without having to agree to participate in the research to get help.
 
-The result is disengagement. Programs appear underutilized. Withdrawal is misread as apathy or non-compliance when it is often a rational response to incoherent design.
+I’d track whether people know what to do next, how often they have to provide the same information, and how many referrals are acknowledged by the receiving agency. I’d also count the time staff spend chasing documents or resolving handoffs. A shorter form could still leave a worker with more work later. The evaluation should catch that. Housing placements matter, but in a short pilot they also depend on housing availability and other conditions outside the intake process. The [California State Auditor’s review of homelessness programs](https://www.auditor.ca.gov/reports/2023-102-1/) found insufficient outcome data to fully assess three of the five state-funded programs it reviewed. I’d settle what this pilot can credibly measure before it starts.
 
-Constraints exist for reasons such as funding accountability and fraud prevention. The failure is not their presence. It is their dominance. Human signal is treated as noise rather than input.
+The preliminary planning range is **$850,000 to $1.2 million** for nine months. It would cover project leadership, participant compensation, service and interface design, accessibility work, secure data setup, and independent evaluation. The estimate would need to be tested against the scope and infrastructure of the participating agencies. The public report should show what changed, what it cost, and what failed or shifted work elsewhere.
 
----
-## Reframing the Objective
-
-The objective is not to streamline services.  
-The objective is to design for human reality.
-
-This framework treats homelessness as a journey through interacting systems. Each touchpoint either reinforces or erodes agency. Success is defined by clarity, continuity, and user-held choice, not enrollment or throughput.
-
----
-## Methodological Approach
-
-The framework integrates:
-
-- Contextual inquiry with individuals who have lived experience  
-- End-to-end journey mapping across housing, benefits, healthcare, and documentation flows  
-- Heuristic evaluation of physical and digital environments  
-- Persona-based simulation using municipal process maps  
-
-Simulation inputs included HUD datasets, municipal 211 call logs, CalFresh onboarding friction metrics, and peer-reviewed research on trauma, cognitive load, and executive function. Redesigned pathways were tested against baseline systems to observe directional differences in outcomes.
-
----
-## Where the System Breaks Down
-
-**Cognitive Overload**  
-Forms, appointments, and documentation assume uninterrupted attention and intact executive function. Trauma breaks that assumption. Abandonment follows early and often.
-
-**Language as Power**  
-Terms such as “non-compliance” and “eligibility review” encode hierarchy. They position the individual as suspect and the system as arbiter. Trust degrades before help begins.
-
-**Interface Mismatch**  
-Fluorescent lighting, crowded offices, dense paperwork, and inaccessible digital tools exclude those with PTSD, ADHD, or sensory processing challenges.
-
-**Silence After Action**  
-Applications disappear into administrative voids. No confirmation. No timeline. No signal that effort mattered. Silence converts effort into disengagement.
-
----
-## Simulated Impact of Human-Centered Redesign
-
-Modeled outcomes, based on calibrated municipal datasets, indicate consistent directional improvements when systems are redesigned around clarity, continuity, and user choice:
-
-- Increased service engagement  
-- Reduced housing placement timelines  
-- Improved trust indicators  
-- Faster eligibility confirmation  
-- Lower dropout among high-barrier users  
-
-The magnitude varies by context. The pattern does not.
-
-These improvements do not require additional staffing. Automated confirmations, clear task hierarchies, and user-selected communication channels reduce missed appointments and follow-up churn.
-
-The most important finding is qualitative. People re-engage when the system treats them as participants rather than problems.
-
----
-## Operational Model
-
-The redesign does not introduce complexity. It removes incoherence.
-
-Intake becomes a persistent process rather than a single event.  
-Each individual maintains a continuous interaction with the system rather than restarting at every touchpoint.
-
-Users receive a clear state view: what has been completed, what remains, and what is blocked.
-
-Narrative continuity replaces fragmented forms. Agencies interact with a shared, user-held record rather than independent documentation silos.
-
-Silence is removed. Every action produces acknowledgment, status visibility, and next steps.
-
-These changes shift the system from episodic processing to continuous engagement.
-
----
-## The Proposal
-
-A nine-month municipally sponsored pilot in a city prepared for civic innovation, such as Oakland, Sacramento, or Santa Rosa.
-
-The pilot includes:
-
-- Cross-department coordination among housing, human services, and digital teams  
-- Co-creation design sprints with frontline staff and individuals with lived experience  
-- A live beta integrating simplified intake, trauma-informed language, and real-time status visibility  
-- Continuous feedback loops and iterative refinement  
-- A public Civic Impact Report documenting outcomes and transferability  
-
-Governance would include defined data-sharing agreements, privacy controls, and clear success thresholds for continuation or scale.
-
----
-## Timeline
-
-**Months 1–2**  
-Stakeholder alignment, user research, system mapping  
-
-**Months 3–5**  
-Design sprints and prototype development  
-
-**Months 6–7**  
-Pilot launch with live iteration  
-
-**Months 8–9**  
-Evaluation, impact reporting, scale planning  
-
----
-## Budget Range
-
-$850,000 to $1.2 million
-
-This includes multidisciplinary staffing, participant compensation, secure mobile-first infrastructure, accessibility improvements, trauma-informed training, independent evaluation, and public reporting.
-
-The cost reflects alignment, not excess.
-
----
-## Conclusion
-
-Homelessness persists not because people fail systems, but because systems fail people in consistent, measurable ways.
-
-The current system is not overwhelmed. It is misaligned.
-
-Design determines how power moves. When public infrastructure acknowledges cognitive reality, respects lived experience, and communicates with continuity, dignity becomes operational.
-
-This is not charity.  
-It is competence.
-
----
-## Appendices: Persona Profiles
-
-**The Paperless Veteran**  
-Marcus, 44, a Gulf War veteran living in his vehicle in Alameda County, lost all identification after a theft. PTSD disrupts memory recall. He qualifies for services but cannot access them.
-
-The system fails the moment it requires proof he cannot reconstruct.
-
-Recommendation: biometric identity confirmation and integrated document recovery through mobile-accessible accounts.
-
----
-
-**The Anxious Mother**  
-Lorena, 29, fled domestic violence with two children and now lives in transitional housing. Prior experiences create deep anxiety around formal systems.
-
-The system fails when safety requires repeated exposure.
-
-Recommendation: trauma-informed intake that reduces repetition and supports parent-controlled interaction.
-
----
-
-**The Chronically Shuffled**  
-Darren, 51, has cycled through shelters, jails, and hospitals for 17 years. He understands the system and does not trust it.
-
-The system fails when continuity resets at every handoff.
-
-Recommendation: persistent, user-owned profiles accessible across agencies.
-
----
-
-**The Neurodivergent Young Adult**  
-Shay, 22, aged out of foster care and struggles with executive function and sensory processing.
-
-The system fails when structure assumes consistency that does not exist.
-
-Recommendation: mobile-first, low-stimulus interfaces with progressive disclosure.
-
----
-
-**The LGBTQ+ Youth**  
-Alex, 19, was displaced after coming out. Repeated misgendering during intake has created deep distrust.
-
-The system fails when identity is treated as error.
-
-Recommendation: peer navigators and affirming interaction design across all touchpoints.
-
----
-## Ethical Guidelines for UX with Vulnerable Populations
-
-- Informed consent using clear, culturally competent language  
-- Minimization of harm and avoidance of unnecessary trauma disclosure  
-- Equitable compensation for lived-experience participants  
-- Privacy-first systems with user control over data  
-- Participatory design with individuals as co-creators  
-- Cultural competency across all teams  
-- Accountability through visible feedback loops  
-
----
-## References and Citations
-
-U.S. Department of Veterans Affairs (2023)  
-National Network to End Domestic Violence (2022)  
-Los Angeles DHS (2021)  
-RAND Corporation (2020)  
-National Health Care for the Homeless Council (2022)  
-Casey Family Programs (2019)  
-UCSF Child & Adolescent Transitions Lab (2020)  
-True Colors United (2022)  
-The Trevor Project (2021)
+I’d end the evaluation by following a case like the one with the missing ID. When the person comes back, can the worker see what’s already been done? Can they tell the person what can proceed today and who’s helping with the document? If the person has to tell the whole story again before anyone can answer, that’s where I’d keep working.
