@@ -139,7 +139,7 @@ const modifiedTime = frontmatter.revisionDate ? new Date(frontmatter.revisionDat
             month: 'long',
             day: 'numeric',
             timeZone: 'UTC',
-          })}{frontmatter.revisionDate && ' · Revised'} · {readingTime} min read
+          })}{frontmatter.revised ? ' (revised)' : frontmatter.revisionDate && ' · Revised'} · {readingTime} min read
         </p>
       )}
 

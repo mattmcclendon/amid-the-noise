@@ -8,192 +8,34 @@ heroImage: "/images/writing/when-ai-is-wrong.png"
 heroAlt: "Minimal abstract landscape showing a human figure observing signal converging into a central decision boundary, symbolizing AI systems under uncertainty"
 tags: ["Signal", "Systems Thinking", "AI Governance"]
 tier: "tier-1"
+revised: true
 ---
 
-AI systems rarely fail in obvious ways.
+Imagine a clinician reviewing an elevated-risk alert from a monitoring system. When the tool was new, she opened the chart and checked the readings that might confirm or complicate what it was telling her. After months of alerts that usually held up, she still reviews them, but she looks for a second reading less often. On a busy shift, it takes a fairly obvious discrepancy to make her go back through the chart.
 
-In practice, they drift.
+The written procedure is the same as it was when the tool arrived. If you read it, you’d still come away with the impression that the clinician makes the call. You’d have to watch a shift to see how much of that call the alert now makes for her.
 
-Not necessarily technically. Institutionally.
-
-Over time, they become just certain enough that people stop questioning them. A recommendation becomes a default. A confidence score starts carrying the emotional weight of verification. Operators stop interrogating outputs because the system is usually right, and “usually” quietly hardens into trust.
-
-That is where the risk begins.
-
-Not when the model breaks.
-
-Earlier. When authority starts accumulating faster than accountability.
-
----
 ## Threshold Drift
 
-Most organizations think AI risk begins with autonomy.
+The easiest version of this problem to see is a workflow where nobody has decided when a person should step in or who can stop the process. Ask two people when they would escalate the same case and you may get two different answers. But a team can agree on a rule, write it down, and still find that people invoke it less often over time. That’s what I mean by *threshold drift*. The amount of evidence it takes to make someone interrupt the workflow changes in practice, even when the procedure stays the same.
 
-In practice, the more common failure mode is threshold drift: the gradual movement of operational authority across an undefined boundary.
+Some of that change may be reasonable. If a tool has earned trust, checking every output as though it were the first can waste time and pull attention away from cases that need it. And an experienced operator may have good reasons to look past an alert. What I’d want to know is whether the team could tell the difference between a check it had deliberately decided to use less often and one that had gradually become harder to fit into the day.
 
-Nobody explicitly hands control over to the system. The transfer happens incrementally.
+That difference can be difficult to see in the record. If the workflow records that a clinician reviewed the alert, the entry may look the same whether she reconciled conflicting readings or acknowledged a result that seemed plausible. Both can register as human review. They tell you different things about how much judgment the workflow is asking her to exercise.
 
-A fraud investigator clears transactions because the model rarely misses.
-
-A clinician receives an elevated-risk alert from a monitoring system. The model has historically performed well enough that the alert carries emotional authority before any chart review begins. Over time, secondary telemetry gets checked less often. Contradictory indicators receive less scrutiny unless they are severe enough to force attention.
-
-Nothing about the workflow officially changed.
-
-The threshold for skepticism did.
-
-An operations center begins treating confidence indicators as decisions instead of signals requiring interpretation.
-
-Nothing fails visibly.
-
-The system simply becomes harder to question.
-
-That distinction matters.
-
-Because once human intervention becomes psychologically optional, oversight still exists organizationally while disappearing operationally.
-
----
-## The Real Failure Mode
-
-Most conversations about AI safety focus on catastrophic outputs.
-
-The quieter problem is governance erosion.
-
-Not whether the system can produce a wrong answer.
-
-Whether the surrounding environment still knows when a human being is supposed to interrupt it.
-
-That sounds abstract until you watch it happen in practice.
-
-In high-pressure environments, people do not continuously reevaluate every signal. They develop cognitive shortcuts. They learn which alerts matter, which workflows appear stable, and which systems are trusted enough to move quickly.
-
-This is normal. It is how operational environments survive scale.
-
-The danger emerges when the system inherits authority without inheriting responsibility.
-
-At that point, ambiguity has nowhere to go.
-
----
-## Signal Is Not the Problem
-
-Most modern systems already produce enormous amounts of signal.
-
-Confidence scores.
-Behavioral anomalies.
-Pattern deviations.
-Escalation markers.
-Risk classifications.
-
-The issue is rarely detection.
-
-The issue is legibility.
-
-A system can expose uncertainty numerically while still concealing it operationally.
-
-That is where many interfaces quietly fail. They present information without reducing cognitive burden. The operator still has to reconstruct context manually while under time pressure.
-
-If confidence requires interpretation, then confidence has already failed as an operational signal.
-
-Good systems do something harder.
-
-They make uncertainty governable.
-
----
-## Where Systems Actually Break
-
-The failure point is usually not the model itself.
-
-It is the absence of a clearly defined intervention threshold.
-
-When exactly should a human step in?
-
-Who owns the override?
-
-What level of uncertainty requires escalation instead of continuation?
-
-Most organizations answer these questions socially instead of structurally. Teams rely upon instinct, institutional memory, tribal knowledge, or accumulated habit.
-
-That works until pressure increases.
-
-Then hesitation appears.
-
-Different operators intervene differently. Escalations become inconsistent. People begin deferring to the system not because they fully trust it, but because the cost of challenging it becomes cognitively expensive.
-
-That is threshold drift in practice.
-
-Not disobedient machines.
-
-Distributed uncertainty surrounding human responsibility.
-
----
 ## Designing for Governability
 
-A surprising number of “human-in-the-loop” systems are designed around the assumption that the human has unlimited interpretive capacity.
+A confidence score can be useful. It can also leave the hardest question with the person who has the least time to answer it. If the score and the latest reading point in different directions, the operator needs enough context to see the discrepancy and decide what to do with it. When that means opening several screens and piecing together what happened, the cost of questioning the alert starts to matter as much as the alert itself.
 
-Real environments do not work that way.
+At the point where a case may need intervention, I’d want the workflow to make four things clear.
 
-Hospitals operate under interruption.
-Airports operate under compression.
-Security operations centers operate under alert fatigue.
-Financial systems operate under velocity.
+- What changed, including any reading that conflicts with the alert.
+- Why that change matters for the decision at hand.
+- Which threshold was crossed and what still needs to be resolved.
+- What should happen next and who has the authority to pause, override, or escalate the case.
 
-The question is not whether a human remains somewhere in the process.
+If the clinician sees a reading that gives her reason to pause, what happens next depends on who can make that call. She may be able to stop the workflow herself. If she has to reach someone else, it matters how long that takes and where the case goes while she waits. On a busy shift, she’ll learn from what happens the first few times she tries. That experience will shape what she does with the next discrepancy.
 
-The question is whether the system still preserves meaningful human judgment under pressure.
+A few months after rollout, I’d sit with her and go through some of the alerts she cleared. I’d ask which ones made her think about opening the chart, and what she was able to see before she moved on. She might tell me there was a check she could make right from the alert, or that by the time she got the second reading, she’d already had to deal with the next case. Those are different explanations for the same entry in the log.
 
-Those are very different things.
-
-Good operational systems reduce ambiguity at the exact moment ambiguity becomes dangerous.
-
-Not by flooding operators with more telemetry.
-
-By clarifying:
-- what changed,
-- why it matters,
-- what threshold was crossed,
-- and what action now belongs to a human being.
-
-That last part matters most.
-
-Because systems scale most dangerously when responsibility becomes emotionally diffused.
-
----
-## Making the Pattern Reusable
-
-Most organizations treat these failures as isolated implementation problems.
-
-They are not.
-
-The underlying pattern repeats constantly across domains:
-- confidence accumulation,
-- threshold ambiguity,
-- authority migration,
-- delayed intervention.
-
-Once you recognize the structure, the work changes.
-
-You stop designing isolated safeguards and start designing systems that define how signal moves, when humans re-enter the loop, and how accountability remains visible even as automation increases.
-
-That is where reusable governance patterns begin emerging.
-
-Not as abstract ethics frameworks.
-
-As operational infrastructure.
-
----
-## The Point
-
-AI risk is rarely just a model problem.
-
-It is a coordination problem between systems, operators, thresholds, and institutional behavior under pressure.
-
-Most dangerous systems do not fail because machines suddenly become uncontrollable.
-
-They fail because organizations slowly lose the ability to see where human judgment was supposed to remain.
-
-That is threshold drift.
-
-The next generation of AI governance will be defined by whether institutions learn to recognize it before responsibility disappears into process.
-
----
-
-This essay is part of a broader series examining how operational systems absorb authority, distribute trust, and reshape human decision-making under pressure.
+That’s the conversation I’d want to have while the tool is still performing well. By the time a wrong answer forces a review, the team may have spent months settling into habits that nobody ever decided on.
