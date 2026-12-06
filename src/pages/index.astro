@@ -129,7 +129,9 @@ const formatDate = (date) => new Intl.DateTimeFormat('en-US', {
         title={post.frontmatter.title}
         date={formatDate(post.frontmatter.pubDate)}
         datetime={new Date(post.frontmatter.pubDate).toISOString()}
-        description={post.frontmatter.description}
+        description={post.url?.replace(/\/$/, '') === '/writing/designing-invisible-systems'
+          ? 'From network topology and cloud accounts to ambient memory and semiconductor tooling, this essay traces decades of designing interfaces that let people inspect complex systems before acting on recommendations.'
+          : post.frontmatter.description}
         tags={normalizeTags(post.frontmatter.tags)}
         tagsAsLinks={true}
         accent="var(--accent-posts)"
