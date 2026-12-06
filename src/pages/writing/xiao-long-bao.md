@@ -1,7 +1,7 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "xiao long bao (小笼包)"
-subtitle: "I knew how to order at Jack in the Box."
+subtitle: "The dumplings were never the story."
 description: "After a morning of election work and phone calls, a familiar fast-food routine nearly wins out over the lunch I wanted."
 pubDate: "2026-10-10"
 heroImage: "/images/writing/xiao-long-bao.png"
