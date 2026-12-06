@@ -8,123 +8,19 @@ heroImage: "/images/writing/human-compatible-is-not-sufficient.png"
 heroAlt: "Operator observing AI system dashboards with warning signals and fluctuating data visualizations in a dark environment"
 tags: ["Signal", "Systems Thinking", "Governance"]
 tier: "tier-1"
+revised: true
 ---
 
-Human Compatible remains one of the clearest articulations of the alignment problem in modern AI.
+In Stuart Russell’s off-switch example, a machine has to decide whether to let a person turn it off. If the machine is certain it knows what it should accomplish, being switched off gets in the way. Give it reason to doubt whether it has understood what the person wants, and the decision to stop it can tell it something about the task. That uncertainty gives the machine a reason to defer. [Russell’s account of the off-switch example](https://link.springer.com/chapter/10.1007/978-3-030-86144-5_3)
 
-Stuart Russell reframes intelligence not as raw optimization, but as something that must remain tethered to human values, even as systems grow more capable than the people who built them.
+That’s the part of *Human Compatible* I keep coming back to. Russell treats the machine’s understanding of what people want as something it should be prepared to revise. I’m interested in what has to happen on the other side of that exchange. Before a person can correct a system, they have to see why they might want to, and they need a way to do it while the decision is still open.
 
-That reframing matters.
+Imagine an accounts payable reviewer looking at a recommendation to release a payment. The system matched the invoice to a purchase order. The reviewer sees that the amounts agree, but the record that would show whether the rest of the order arrived is on another screen. It’s the end of the day, and a payment that misses the cutoff will sit until the next run. She approves it.
 
-It corrects a foundational mistake. Intelligence without aligned objectives is not just ineffective, it is dangerous.
+What should the system learn from that approval? She may have checked the receiving record and found everything in order. She may ordinarily want to see that record but know the supplier needs to be paid today. She may have assumed someone else already checked. If the workflow records only the approval, all three explanations leave the same trace.
 
-The framing is necessary.
+Russell discusses both changing preferences and the difficulty of inferring what people want from what they do. At the point of use, there’s a further complication. The system can help produce the behavior it observes. If approving takes one click and holding a payment means leaving the queue to find someone with authority, the record will reflect the difference in effort. A system that learns from that record may take repeated approvals as evidence that reviewers are comfortable with less scrutiny. [Russell’s discussion of changing preferences](https://www.turing.ac.uk/blog/three-plus-questions-turing-lecturer-stuart-russell)
 
-It is not sufficient.
+There are good reasons to keep routine payments moving. Asking for a written justification on every invoice would give reviewers another step to get through, and eventually the justifications might tell you as little as the approvals do. I’d start with the cases where the evidence is incomplete. Can the reviewer see what the system matched and what it was unable to verify? Can she hold this payment without holding up the rest of the batch? If someone authorizes an exception, can the record preserve the reason so it doesn’t become the precedent for the next case?
 
----
-
-Russell’s core contribution is precise.
-
-He rejects the idea that fixed objectives can produce stable outcomes in open environments. He argues that systems must operate under uncertainty about human preferences, and that this uncertainty is not a flaw but a requirement.
-
-This shifts the problem from:
-
-building systems that maximize
-
-to:
-
-building systems that remain corrigible.
-
-The distinction is foundational. It defines the problem space correctly.
-
----
-
-Where the book begins to thin is not in its philosophy, but in its distance from real systems.
-
-Alignment, as presented, focuses on what systems should want.
-
-In practice, failure rarely occurs at the level of intent.
-
-It occurs in the space between intent and execution.
-
-Systems behave differently under pressure. Signals degrade. Context collapses. Edge cases stop being edge cases and become the environment.
-
-Alignment does not guarantee correct behavior under those conditions.
-
-It cannot.
-
----
-
-A second assumption in the alignment framing deserves scrutiny.
-
-The human is treated as a reference point to be learned.
-
-In reality, the human is not stable enough to serve that role cleanly.
-
-Preferences shift. Context reshapes judgment. What is acceptable in one moment becomes unacceptable in another. Individuals contradict themselves. Groups contradict each other.
-
-In real systems, the human is not a fixed target.
-
-The human is part of the instability the system must navigate.
-
----
-
-The largest omission is not philosophical.
-
-It is architectural.
-
-The book focuses on the intelligence layer. It spends far less time on the interface layer, where humans and systems actually meet.
-
-That is where most failures occur.
-
-Not in the model.
-
-In interpretation. In escalation. In how outputs are presented, questioned, overridden, or accepted without scrutiny.
-
-A well-aligned model can still produce operationally wrong outcomes if the surrounding system fails to interpret and govern those outputs correctly.
-
-This is not a theoretical edge case.
-
-It is the default condition of real-world deployment.
-
----
-
-Alignment is not a property of a model.
-
-It is a property of a system.
-
-That system includes:
-
-- Interfaces that expose uncertainty instead of hiding it  
-- Workflows that allow intervention without friction  
-- Feedback loops that influence future behavior  
-- Humans positioned to exercise judgment, not just approve outputs  
-
-Without these, alignment remains conceptual.
-
-With them, it becomes operational.
-
----
-
-The next phase of AI safety will not be defined by better objective functions alone.
-
-It will be defined by how well we design environments where those objectives can be interpreted, challenged, and corrected in real time.
-
-This is slower work. Less elegant. More exposed to failure.
-
-It is also where the real risk lives.
-
----
-
-Human Compatible asks the right question.
-
-It clarifies what it means for intelligence to serve human ends.
-
-It does not fully resolve how that intention survives contact with real systems, real constraints, and real human behavior.
-
-That is not a flaw in the book.
-
-It is a boundary.
-
-That is where the work ahead begins.
+What I take from Russell’s off switch is that a person’s intervention can change the machine’s understanding of what it should do. In an invoice queue, that might mean holding a single payment. I’d want to watch someone try it just before cutoff. If she has to let the payment through to keep the rest of the batch moving, the system has learned something about the queue. It still has very little to go on about what she thought should happen to that invoice.
