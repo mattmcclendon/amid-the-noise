@@ -331,16 +331,6 @@ const modifiedTime = frontmatter.revisionDate ? new Date(frontmatter.revisionDat
     margin: 0 0 1.5em;
   }
 
-  .publication-body .publication-diagram {
-    margin: 2rem 0;
-  }
-
-  .publication-body .publication-diagram img {
-    display: block;
-    width: 100%;
-    height: auto;
-  }
-
   .publication-body hr {
     margin: 2em 0;
     border: none;
@@ -423,6 +413,7 @@ const modifiedTime = frontmatter.revisionDate ? new Date(frontmatter.revisionDat
   .publication-body .field-study-figure img,
   .publication-body .publication-figure img {
     display: block;
+    box-sizing: border-box;
     width: 100%;
     height: auto;
     border: 1px solid var(--line);
