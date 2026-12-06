@@ -3899,6 +3899,23 @@
     "status": "Scheduled"
   },
   {
+    "pubDate": "2026-10-10",
+    "title": "xiao long bao (小笼包)",
+    "subtitle": "I knew how to order at Jack in the Box.",
+    "slug": "xiao-long-bao",
+    "description": "After a morning of election work and phone calls, a familiar fast-food routine nearly wins out over the lunch I wanted.",
+    "tags": [
+      "Attention",
+      "Recovery",
+      "Decision Making"
+    ],
+    "tier": "tier-1",
+    "heroImage": "/images/writing/xiao-long-bao.png",
+    "heroAlt": "A bamboo steamer resting on a table beside an open doorway.",
+    "url": "https://amidthenoise.com/writing/xiao-long-bao",
+    "status": "Published"
+  },
+  {
     "pubDate": "2026-10-11",
     "title": "Red or Green",
     "subtitle": "Some places are too culturally alive to become interchangeable.",
@@ -4305,23 +4322,6 @@
     "heroAlt": "Bright movie advertisements glowing above a subdued Manhattan street during winter 2001.",
     "url": "https://amidthenoise.com/writing/we-scare-because-we-care",
     "status": "Scheduled"
-  },
-  {
-    "pubDate": "2026-12-01",
-    "title": "xiao long bao (小笼包)",
-    "subtitle": "The dumplings were never the story.",
-    "slug": "xiao-long-bao",
-    "description": "A lunch that almost didn't happen reveals how uncertainty, memory, and cognitive load shape the decisions we think we're making.",
-    "tags": [
-      "Attention",
-      "Recovery",
-      "Decision Making"
-    ],
-    "tier": "tier-1",
-    "heroImage": "/images/writing/xiao-long-bao.png",
-    "heroAlt": "A bamboo steamer resting on a table beside an open doorway.",
-    "url": "https://amidthenoise.com/writing/xiao-long-bao",
-    "status": "Published"
   },
   {
     "pubDate": "2026-12-01",

@@ -1,81 +1,23 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "xiao long bao (小笼包)"
-subtitle: "The dumplings were never the story."
-description: "A lunch that almost didn't happen reveals how uncertainty, memory, and cognitive load shape the decisions we think we're making."
-pubDate: "2026-12-01"
+subtitle: "I knew how to order at Jack in the Box."
+description: "After a morning of election work and phone calls, a familiar fast-food routine nearly wins out over the lunch I wanted."
+pubDate: "2026-10-10"
 heroImage: "/images/writing/xiao-long-bao.png"
 heroAlt: "A bamboo steamer resting on a table beside an open doorway."
 tags: ["Attention", "Recovery", "Decision Making"]
 tier: "tier-1"
 ---
 
-I walked into a Chinese restaurant the other day and immediately got overwhelmed.
+I walked into a Chinese restaurant the other day and couldn’t tell whether I was supposed to seat myself, wait for someone to bring me a menu, or order at the counter. None of those questions mattered much, yet in that moment figuring out the script felt strangely expensive.
 
-Not by the menu or the food.
+So I walked back out.
 
-By the process.
+Standing on the sidewalk, I seriously considered going to Jack in the Box. I know exactly how it works. I walk in, order at the counter, and wait for my food. I still wanted to sit down somewhere and order lunch.
 
-I didn’t know whether I was supposed to seat myself. I didn’t know if someone would bring a menu. I didn’t know whether I ordered at the counter or at the table. None of these questions mattered very much, but in that moment they felt strangely expensive.
+That morning had already been full of election work and phone calls. I was still thinking about school, work, and where things were headed next. By lunchtime, I was tired enough that figuring out what to do in one more room felt like something I could skip.
 
-So I left.
+I almost didn’t eat at all. I headed toward Campus Burger, turned back to go to work, then changed my mind and walked down Paseo de San Antonio to try one more place.
 
-Outside, I seriously considered going to Jack in the Box instead. I know exactly how Jack in the Box works: walk in, order, wait, eat, leave.
-
-No ambiguity. No decisions. No surprises.
-
-The problem was that I didn’t actually want Jack in the Box.
-
-I wanted something more than Jack in the Box.
-
-I wanted to sit down somewhere, order lunch, and feel normal.
-
-That morning had already been full. Election work. Phone calls. Questions about school. Questions about work. Questions about where my life is headed next.
-
-By lunchtime, even small uncertainty felt heavier than it should have.
-
-I was tired. Not the kind that sleep fixes, but the kind that comes from carrying too many open loops at once.
-
-Small decisions become larger than they should be. Minor uncertainty starts to feel like risk.
-
-A person standing in a doorway wondering how to order lunch looks irrational from the outside.
-
-From the inside, it can be the final straw.
-
-The problem was that I still wanted dumplings.
-
-I almost skipped lunch entirely.
-
-I walked toward Campus Burger.
-
-Then I started back toward work.
-
-Somewhere along the way, I changed my mind.
-
-I walked down Paseo de San Antonio and tried one more place.
-
-I ordered xiao long bao.
-
-Nothing dramatic happened. Nobody cared that I hesitated in another restaurant. Nobody noticed the debate I had been having with myself. The world continued exactly as before.
-
-I got the thing I had been looking for all along.
-
-A table.
-
-A menu.
-
-A normal lunch.
-
-Nothing about it was remarkable.
-
-That was the point.
-
-We do this all the time.
-
-We tell ourselves we’re upset about an email, a meeting, a conversation, or a restaurant.
-
-Often those things are simply where the bill comes due.
-
-The real story started hours, weeks, or months earlier.
-
-The dumplings were never the story.
+I sat down and ordered xiao long bao. Ten minutes earlier I’d been standing on the sidewalk thinking about going back to work. Now I had a table, a menu, and an unremarkable lunch.
