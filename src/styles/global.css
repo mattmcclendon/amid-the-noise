@@ -111,7 +111,7 @@ a:hover {
   justify-content: space-between;
   align-items: baseline;
   gap: 24px;
-  padding: 20px 0;
+  padding: 20px 0 10px;
 }
 
 .site-brand a {
