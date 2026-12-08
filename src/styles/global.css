@@ -131,8 +131,7 @@ a:hover {
   width: 28px;
   height: 28px;
   flex: 0 0 28px;
-  background: var(--accent);
-  mask: url("/favicon.svg") center / contain no-repeat;
+  background: url("/favicon.svg") center / contain no-repeat;
   display: inline-block;
 }
 
