@@ -119,25 +119,14 @@ a:hover {
 }
 
 .site-wordmark {
-  display: inline-flex;
-  align-items: center;
-  gap: 14px;
-  transform: translateY(7px);
+  display: flex;
   color: var(--title);
   text-decoration: none;
 }
 
-.site-mark {
-  width: 28px;
-  height: 28px;
-  flex: 0 0 28px;
-  background: url("/favicon.svg") center / contain no-repeat;
-  display: inline-block;
-}
-
 .site-name {
   font-family: var(--font-serif);
-  font-size: 2.2rem;
+  font-size: 3rem;
   line-height: 1;
   font-weight: 500;
   font-optical-sizing: auto;
@@ -988,18 +977,8 @@ font-size: 0.72em;
     gap: 14px;
   }
 
-  .site-wordmark {
-    gap: 14px;
-  }
-
-  .site-mark {
-    width: 22px;
-    height: 22px;
-    flex-basis: 22px;
-  }
-
   .site-name {
-    font-size: 1.2rem;
+    font-size: 2rem;
   }
 
   .site-nav {
