@@ -1,7 +1,6 @@
 ---
 interface Props {
   title: string;
-  subtitle?: string;
   href: string;
   description: string;
   heroImage: string;
@@ -15,7 +14,6 @@ interface Props {
 
 const {
   title,
-  subtitle,
   href,
   description,
   heroImage,
@@ -29,7 +27,7 @@ const {
 ---
 
 <article class="featured-publication">
-  <a class="featured-link" href={href} aria-labelledby="featured-publication-title" aria-describedby={subtitle ? "featured-publication-subtitle" : undefined}>
+  <a class="featured-link" href={href} aria-labelledby="featured-publication-title">
     <img
       src={heroImage}
       alt={heroAlt}
@@ -39,8 +37,7 @@ const {
       decoding="async"
     />
     <div class="featured-copy">
-      <h3 id="featured-publication-title" class="featured-visually-hidden">{title}</h3>
-      {subtitle && <span id="featured-publication-subtitle" class="featured-visually-hidden">{subtitle}</span>}
+      <h3 id="featured-publication-title">{title}</h3>
       <p class="featured-meta">
         {format}
         {date && <><span aria-hidden="true"> · </span><time datetime={datetime}>{date}</time></>}
@@ -70,22 +67,17 @@ const {
     padding-top: 20px;
   }
 
-  .featured-visually-hidden {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    padding: 0;
-    margin: -1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
-    border: 0;
+  .featured-copy h3 {
+    margin: 0 0 .35rem;
+    font-size: clamp(1.24rem, 1.8vw, 1.42rem);
+    line-height: 1.18;
+    letter-spacing: -.014em;
+    font-weight: 700;
   }
 
   .featured-copy .featured-meta {
     margin: 0 0 10px;
-    font-family: var(--font-ui);
-    font-size: var(--type-meta);
+    font-size: .88rem;
     line-height: 1.5;
     color: var(--secondary);
   }
@@ -110,6 +102,8 @@ const {
     text-decoration: none;
   }
 
+  .featured-link:hover h3,
+  .featured-link:focus-visible h3,
   .featured-link:hover .featured-read,
   .featured-link:focus-visible .featured-read {
     text-decoration: underline;

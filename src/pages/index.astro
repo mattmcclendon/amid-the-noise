@@ -108,12 +108,11 @@ const formatDate = (date) => new Intl.DateTimeFormat('en-US', {
     <FeaturedPublication
       href={featuredPublication.url}
       title={featuredPublication.frontmatter.title}
-      subtitle={featuredPublication.frontmatter.subtitle}
       description={featuredDescription}
-      heroImage={featuredPublication.frontmatter.heroImage}
-      heroAlt={featuredPublication.frontmatter.heroAlt}
-      heroWidth={1717}
-      heroHeight={916}
+      heroImage="/images/papers/reciprocal-intelligence-doctrine/reciprocal-intelligence-doctrine-home-hero.png"
+      heroAlt="Translucent analytical sheets converge over a solid drafting surface."
+      heroWidth={2172}
+      heroHeight={724}
       format="Web Paper"
       date={formatDate(featuredPublication.frontmatter.pubDate)}
       datetime={new Date(featuredPublication.frontmatter.pubDate).toISOString()}
