@@ -12,69 +12,26 @@ tier: "tier-2"
 
 I’m so colorblind I can’t buy bananas with confidence.
 
-I can buy them.
-I just can’t tell you if they’re ready.
+I can buy them. I just can’t tell you if they’re ready, and that distinction matters more than people think.
 
-That distinction matters more than people think.
+Most people treat colorblindness like a trivia question—a minor quirk where someone mixes up green and brown once in a while and everyone laughs for three seconds and moves on.
 
-Most people experience colorblindness as a trivia question. A harmless little condition where somebody mixes up green and brown once in awhile and everybody laughs for three seconds before moving on.
+Living with it feels different. It’s more like standing slightly outside visual consensus.
 
-Living with it feels different.
+Recipes call for “golden brown” with astonishing confidence. Chicken stops being pink at some point. Bananas turn yellow. Avocados reveal themselves to people who seem to have been briefed in advance. Meanwhile, I’m in Safeway holding fruit under three different lights like I’m authenticating stolen diamonds.
 
-It feels like existing slightly outside of visual consensus.
+LEDs are worse. Tiny status lights shift from red to orange to green as if every person reads those shifts the same way. Without context, I often can’t tell what color they are at all.
 
-Recipes say things like “golden brown” with astonishing confidence.
-
-Chicken is apparently no longer pink at some point.
-Bananas become yellow.
-Avocados reveal themselves to people who have apparently been granted access to secret information.
-
-Meanwhile I’m standing in Safeway holding produce under three different lights like I’m authenticating stolen diamonds.
-
-LEDs are worse.
-
-Tiny little status indicators shifting from red to orange to green as though every human being interprets those as distinct and obvious.
-
-Without context, I often can’t tell what color they are at all.
-
-People will say:
-“You’ll know when it changes.”
+People say, “You’ll know when it changes.”
 
 No, actually, I won’t.
 
-That sentence fascinates me a little because it reveals how many assumptions are embedded into ordinary life.
+That line sticks with me because of how many quiet assumptions sit inside ordinary objects. Most people never have to notice how much daily life runs on color cues: dashboard lights, battery bars, charging states, pill bottles, traffic signals, food safety.
 
-Most people never have to think about how much of the modern world runs on color interpretation.
+Meat is where that gets genuinely risky. I can’t cook it reliably without a thermometer or another set of eyes, and it starts before the cooking even begins. Sometimes I can’t even tell if meat has gone bad first. Between colorblindness and the weird way COVID left my sense of smell, I’m running somewhat blind on things that aren’t supposed to be guesswork.
 
-Dashboard lights.
-Battery indicators.
-Charging states.
-Medication labels.
-Traffic systems.
-Food safety.
+So meat stopped being instinct and became instrumentation. I keep thermometers the way mechanics keep torque wrenches. I cook by timing, sound, and texture—I hear onions change as water cooks out of them, and feel soup thicken by how the spoon drags through it.
 
-After COVID damaged part of my sense of smell, cooking became even stranger.
+None of this feels sad to me. Mostly it shows how fragile “obvious” really is.
 
-Meat stopped being instinct and became instrumentation.
-
-I own thermometers now the way mechanics own torque wrenches.
-
-I cook by timing.
-By sound.
-By texture.
-
-I know onions are ready because the sound changes when the water leaves them. I know soup is thickening by how the spoon moves through it.
-
-The strange thing is I don’t experience any of this as sad.
-
-Mostly it has made me aware of how fragile “obvious” really is.
-
-People move through the world assuming perception is universal.
-
-It isn’t.
-
-Sometimes I think that realization shaped more of my career than I understood at the time.
-
-If you spend enough years living just outside consensus, you stop assuming systems are naturally legible.
-
-You start asking whether they were ever designed to be.
+Spend enough years living just outside consensus and you stop assuming systems are naturally legible. You start asking whether they were ever designed to be.
