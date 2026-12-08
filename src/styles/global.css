@@ -121,7 +121,7 @@ a:hover {
 .site-wordmark {
   display: inline-flex;
   align-items: center;
-  gap: 11.7px;
+  gap: 20px;
   transform: translateY(7px);
   color: var(--title);
   text-decoration: none;
@@ -139,7 +139,7 @@ a:hover {
   font-family: var(--font-serif);
   font-size: 2.2rem;
   line-height: 1;
-  font-weight: 500;
+  font-weight: 550;
   font-optical-sizing: auto;
   letter-spacing: -0.01em;
   color: var(--title);
@@ -989,7 +989,7 @@ font-size: 0.72em;
   }
 
   .site-wordmark {
-    gap: 7.8px;
+    gap: 14px;
   }
 
   .site-mark {
