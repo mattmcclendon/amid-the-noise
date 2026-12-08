@@ -10,96 +10,14 @@ tags: ["CIVIC SYSTEMS", "INFRASTRUCTURE", "TRANSIT"]
 tier: "tier-2"
 ---
 
-I used to stay at a hotel near the entrance to the Santa Monica Pier.
+I used to stay near the entrance to the Santa Monica Pier, where the Metro line ended a few blocks from the Pacific. I watched trains pull in, take on riders, and head back toward downtown. I studied the maps and bought a TAP card, though I never got on a train on those trips.
 
-By then, the Metro line terminated almost at the edge of the Pacific, near where the old Santa Monica mall once stood. I never actually rode the train during those trips, but I watched it constantly.
+Some of that fascination went back to watching *Volcano* in the 1990s. The Los Angeles I knew from movies was a city of freeways. I knew it had a subway, but it was hard for me to picture anyone taking it to work. When I came back to Santa Monica in 2018, there was a train to downtown a short walk from where I was staying.
 
-Trains arrived.
-Doors opened.
-People disappeared inside.
-The line left again toward downtown Los Angeles.
+I thought about those trips when the first stretch of the D Line extension opened along Wilshire. Freeways had made cross-town driving faster while [splitting neighborhoods along the way](/writing/papers/one-state-many-californias/#movement-the-promise-and-the-proof). Suddenly there were three more Wilshire stops where people could step underground and ride.
 
-I studied the maps.
-Bought a TAP card.
-Imagined routes across the city.
+In [Ken Karagozian’s photographs of the D Line extension](https://www.kenkaragozian.com/purple-line-extension-transit-project-labrea-fairfax-lacienega), you can see what went into opening those stations. His captions name Maria, an electrician at La Cienega, and Douglas, an ironworker at La Brea. Both were on the job in 2024, long before riders stepped onto the platforms. Once service starts, another set of crews keeps the signals working and handles overnight repairs so the first train can run in the morning.
 
-This was still before I would fully do such a thing myself, but something about it fascinated me.
+The older I get, the more I notice which trips stay possible when driving is no longer an option. Can you get to work without a car? Can you stay at the same school after a move? The map matters, and so does reliable service when you need it.
 
-Part of that fascination honestly traced all the way back to *Volcano* in the 1990s.
-
-For people of a certain age, Los Angeles rail almost felt fictional back then. The city was culturally synonymous with freeways, traffic, and endless automotive sprawl. The subway existed more as curiosity than identity.
-
-So when I found myself in Santa Monica in 2018, I was stunned by how much had quietly changed.
-
-The system had expanded dramatically.
-
-And it never stopped.
-
-Fast forward to today and the announcements seem nearly constant:
-new extensions,
-new funding,
-new stations,
-new corridors,
-new connections.
-
-The opening of the Metro D Line extension felt especially symbolic to me. Not because Los Angeles had suddenly solved transit, but because the city appeared willing to continue attempting something extraordinarily difficult:
-reconnecting itself physically after generations of designing around separation.
-
-That matters more than people realize.
-
-Most conversations about Los Angeles flatten the city into mythology.
-
-Celebrity.
-Traffic.
-Performance.
-Freeways.
-Sprawl.
-
-But beneath all of that exists an enormous coordination system carried by people most visitors never think about:
-planners,
-signal engineers,
-maintenance crews,
-electricians,
-construction workers,
-cleaning staff,
-operators,
-facilities teams,
-overnight repair crews.
-
-The quiet builders of Los Angeles.
-
-The older I get, the more convinced I become that infrastructure is one of the clearest expressions of what a society believes people deserve collective access to.
-
-Transit is not simply transportation.
-
-It is participation infrastructure.
-
-A train line determines whether someone can reach work without owning a car.
-Whether a senior can remain mobile after driving no longer feels safe.
-Whether a veteran can access the VA.
-Whether students can move across a city without isolation becoming permanent.
-Whether economic participation remains possible when life becomes unstable.
-
-That is why Los Angeles fascinates me so deeply.
-
-The city still feels unfinished in a way I find strangely hopeful.
-
-You can see the negotiation happening in real time between older assumptions and newer possibilities. Freeways still dominate the landscape, but beneath them another system continues threading itself slowly through the region.
-
-Not glamorous.
-Not complete.
-Not universally loved.
-
-Just persistent.
-
-I think that persistence is what I respond to emotionally.
-
-The city appears willing to keep trying despite the complexity.
-
-There is something profoundly human about that.
-
-Especially now, when so many systems seem designed primarily to optimize, extract, or fragment.
-
-Los Angeles still appears interested in the difficult work of connection.
-
-And honestly, I think that may be why the city increasingly feels like somewhere I could belong.
+I still think about that TAP card and the routes I traced without riding. Back then, I was figuring out how I might get around Los Angeles. Over time, I started picturing what it would take to live there. That is a big part of why Los Angeles increasingly feels like a place I could belong.
