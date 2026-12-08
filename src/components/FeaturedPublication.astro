@@ -28,16 +28,18 @@ const {
 
 <article class="featured-publication">
   <a class="featured-link" href={href} aria-labelledby="featured-publication-title">
-    <img
-      src={heroImage}
-      alt={heroAlt}
-      width={heroWidth}
-      height={heroHeight}
-      loading="lazy"
-      decoding="async"
-    />
-    <div class="featured-copy">
+    <div class="featured-hero">
+      <img
+        src={heroImage}
+        alt={heroAlt}
+        width={heroWidth}
+        height={heroHeight}
+        loading="lazy"
+        decoding="async"
+      />
       <h3 id="featured-publication-title">{title}</h3>
+    </div>
+    <div class="featured-copy">
       <p class="featured-meta">
         {format}
         {date && <><span aria-hidden="true"> · </span><time datetime={datetime}>{date}</time></>}
@@ -62,16 +64,31 @@ const {
     height: auto;
   }
 
-  .featured-copy {
-    padding-top: 20px;
-  }
-
-  .featured-copy h3 {
-    margin: 0 0 .35rem;
+  .featured-hero h3 {
+    margin: 1rem 0 .35rem;
     font-size: clamp(1.24rem, 1.8vw, 1.42rem);
     line-height: 1.18;
     letter-spacing: -.014em;
     font-weight: 700;
+  }
+
+  @media (min-width: 48rem) {
+    .featured-hero {
+      position: relative;
+    }
+
+    .featured-hero h3 {
+      position: absolute;
+      inset-inline-start: 5%;
+      inset-block-start: 50%;
+      width: 38%;
+      margin: 0;
+      transform: translateY(-50%);
+    }
+
+    .featured-copy {
+      padding-top: 1rem;
+    }
   }
 
   .featured-copy .featured-meta {
