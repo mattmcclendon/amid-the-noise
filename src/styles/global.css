@@ -109,7 +109,7 @@ a:hover {
 .site-header-inner {
   display: flex;
   justify-content: space-between;
-  align-items: center;
+  align-items: baseline;
   gap: 24px;
   padding: 20px 0;
 }
