@@ -20,7 +20,7 @@ Living with it feels different. It’s more like standing slightly outside visua
 
 Recipes call for “golden brown” with astonishing confidence. Chicken stops being pink at some point. Bananas turn yellow. Avocados reveal themselves to people who seem to have been briefed in advance. Meanwhile, I’m in Safeway holding fruit under three different lights like I’m authenticating stolen diamonds.
 
-LEDs are worse. Tiny status lights shift from red to orange to green as if every person reads those shifts the same way. Without context, I often can’t tell what color they are at all.
+LEDs are worse. Tiny status lights shift from red to orange to green as if every person reads those shifts the same way. Sometimes I can tell what color a light is by which part lights up, but here it’s the same spot every time. Without context, I often can’t tell what color they are at all.
 
 People say, “You’ll know when it changes.”
 
