@@ -1,7 +1,7 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "The City Was Still Awake"
-subtitle: "A city at night, briefly softer than usual"
+subtitle: "How many more Christmases?"
 description: "A late-night drive home becomes a reflection on recovery, endurance, and the quiet warmth cities sometimes reveal in winter."
 pubDate: "2026-12-13"
 heroImage: "/images/writing/the-city-was-still-awake.png"
@@ -10,58 +10,24 @@ tags: ["RECOVERY", "CITIES", "REFLECTION"]
 tier: "tier-2"
 ---
 
-I left the meeting later than usual.
+Yesterday I heard someone say, “I probably only have another 30 summers with all of you.”
 
-The chair had gone long in the best possible way. Not rambling. Not performative. Just honest enough that nobody seemed eager to interrupt it. By the end of the night there were twenty-eight of us in the room, spread across folding chairs and paper coffee cups, all there for the same reason despite wildly different lives outside those walls.
+I kept thinking about the last part. Thirty summers sounds like a fair amount of time until you add *with all of you*. I started wondering how many more Christmases I have. I don’t know—probably fewer than I’d like.
 
-Six days sober.
-Thirty-nine years sober.
-No meaningful difference once the meeting starts.
+I thought first of the Christmas lights I saw one night after leaving a meeting late. The chair had gone long because they were being honest in a way that made it easy to stay and listen. There were twenty-eight of us by the end, in folding chairs with paper coffee cups. Six days sober. Thirty-nine years sober.
 
-Walking back to the car, the air had that particular Northern California December sharpness to it. Not East Coast cold. Nothing dramatic. Just enough bite to make the warmth inside the meeting linger for a few extra minutes.
+Once the meeting starts, both people get the same room and the same hour.
 
-The city was still awake.
+Outside, the Northern California cold had just enough bite that I could still feel the warmth of the room for a few minutes. There was fog over the hills and enough Christmas lights to make out where the houses climbed the slopes.
 
-The sky had settled into that deep violet color that only seems to exist between winter storms. Faint fog hung above the hills while scattered Christmas lights climbed the neighborhoods along the slopes. Some houses went tasteful and restrained. Others looked like they had lost an argument with a power company.
+Some people had been very restrained about it. Others looked like they’d lost an argument with the power company. I was glad to see both.
 
-Honestly, both felt reassuring.
+I’ve spent plenty of nights in this valley paying attention to which places were still open and where I could sit in my car for a while without drawing attention. Those were things I needed to know. All that time, people were putting lights up and taking them down again. The late VTA train still came through downtown.
 
-There was something comforting about all those small signals of people trying.
+I think I wanted that drive home to tell me something tidy about recovery. The reality is that life goes on whether I’m relapsing or sober. I’ve missed whole seasons a few blocks from home.
 
-Trying to stay warm.
-Trying to create tradition.
-Trying to make home feel like something worth arriving back to.
+When I ask myself how many more Christmases I have, part of me wants to turn the question into an instruction. Pay attention. Don’t waste it. I’m sure I’ll still spend some of the next one distracted or wishing somebody would turn down the music.
 
-Recovery has changed the way I look at cities at night.
+What got to me about “with all of you” was how casually it named the part we can’t count on. You can have another summer and still miss the particular people who made it feel like summer.
 
-I used to experience them transactionally. Which places were still open. Which exits were safe. Which parking lots had enough lighting to disappear inside for a while without attracting attention. Addiction reduces entire metropolitan regions into survival geometry.
-
-Sobriety slowly gives dimension back.
-
-Now I notice things like apartment windows glowing amber against the cold. A late VTA train moving through downtown. Groups of people lingering outside restaurants beneath patio heaters. Someone hanging lights slightly crooked along a balcony because perfection stopped mattering somewhere around strand number three.
-
-The city feels inhabited again instead of merely occupied.
-
-That may be one of recovery’s quietest gifts.
-
-Not happiness.
-Not clarity.
-Not transformation.
-
-Reinhabitation.
-
-The gradual return of emotional depth to places that once flattened into infrastructure.
-
-By the time I reached home, traffic had thinned out enough that the valley felt almost suspended in place. Red taillights drifted through the dark at measured intervals while radio towers blinked steadily above the hills like distant metronomes.
-
-For a moment, everything felt strangely proportional.
-
-The mistakes.
-The progress.
-The loneliness.
-The hope.
-
-None of it erased.
-None of it winning completely either.
-
-Just held together for another night beneath the same cold sky.
+By the time I got home that night, traffic had thinned enough that I could see the taillights a long way ahead of me. The radio towers were blinking over the hills. Somewhere back downtown, somebody had run a strand of lights a little crooked along a balcony. I can still picture it.
