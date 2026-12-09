@@ -10,60 +10,16 @@ tags: ["Systems", "AI", "Science-Fiction"]
 tier: "tier-1"
 ---
 
-One of the details I have always loved about *HALO* is how crude human slipspace travel actually was.
+One of my favorite details in Halo is that humans figured out how to travel faster than light and still had to estimate where they’d come out.
 
-The UNSC could travel faster than light, but barely in a controlled sense. Human ships more or less punched themselves violently into slipspace and relied on predictive mathematics to estimate where they would eventually emerge. The process worked often enough to build an interstellar civilization, though it remained dangerous, imprecise, and not entirely understood by the people operating it.
+A ship could punch its way into slipspace, and the navigation math could get it close enough to where it needed to be. Close enough turned out to be enough to build a civilization across several worlds. By the time the Covenant showed up, humans had every reason to think their drives were good. They’d been using them for years.
 
-Scientists working on the drives had a bad habit of disappearing.
+Then they saw what Covenant ships could do. In *Halo: First Strike*, Cortana gets access to a Covenant ship and discovers what she can do with its drive. The jumps can be much shorter and more precise than humans are used to. What I like about that moment is that it changes the meaning of all those earlier trips. The ships had gotten where they needed to go. There was a lot more to learn about getting there.
 
-That detail always stayed with me.
+I think about that when I see a good result from an AI system. Suppose I give one a meeting transcript and ask what was decided. It comes back with a clean list, and I recognize everything on it. If I’d been in that meeting, I’d probably read the list, think *that sounds right*, and move on.
 
-Humanity had operationalized something larger than its actual comprehension.
+The next meeting might end with someone saying, “I think we’re leaning that way,” and nobody taking a vote. Can the system preserve that uncertainty when I ask for the decisions? If it turns the discussion into a list of commitments, the summary might look every bit as good as the first one. I’d have to go back to the transcript to see that it had quietly changed what happened.
 
-Then the Covenant arrived.
+There’s real expertise in figuring out where a system makes that kind of mistake, how often it does it, and whether people can catch it. There’s also a difference between using the summary to jog my memory and making it the record everyone else works from. The moment I do the second thing, I need to know more about when the summary can be trusted. The first meeting gave me very little reason to ask.
 
-Suddenly humanity realized there were entirely different levels of understanding possible. Covenant ships navigated slipspace with extraordinary precision compared to human vessels. Cortana eventually interfaced with Covenant systems and recognized navigation techniques humanity had never even considered. Entry vectors became cleaner. Exit points became exact. What humans viewed as advanced engineering started looking more like controlled improvisation beside a civilization operating from a fundamentally deeper understanding of the medium itself.
-
-That shift fascinates me because it mirrors something profoundly human.
-
-Civilizations often mistake successful use for genuine mastery.
-
-The difference matters more than we usually admit.
-
-A person operating a smartphone would appear godlike to someone from the 14th century. Most modern users still could not explain semiconductor fabrication, packet switching, electromagnetic transmission, operating system kernels, or GPU architecture in meaningful detail. The system works, therefore the system feels understood.
-
-Operational capability creates the illusion of comprehension.
-
-I think about this constantly while watching modern conversations around artificial intelligence.
-
-Right now humanity feels very much like the UNSC in early *HALO* lore. We can do extraordinary things with AI already. We can generate language, images, music, synthetic reasoning, predictive systems, and increasingly autonomous workflows. Entire industries are reorganizing themselves around tools that barely existed publicly a few years ago.
-
-That progress is real.
-
-So is the overconfidence surrounding it.
-
-People routinely speak about AI with the certainty of settled science when the reality feels much closer to frontier navigation. We have learned how to make systems function long before fully understanding the long-term topology of what we are building inside.
-
-None of us are truly AI experts.
-
-We are pioneers.
-
-That distinction feels important to maintain.
-
-Pioneers work at the edge of operational knowledge. They discover methods through experimentation, approximation, partial theory, intuition, accident, and repetition. Sometimes the systems function before the operators fully understand why they function. Sometimes the mathematics outruns the philosophy surrounding it. Sometimes capability arrives decades before governance, ethics, or comprehension catch up.
-
-Human history is filled with examples like this.
-
-We used electricity long before fully understanding electromagnetism. We split the atom before fully grasping the geopolitical consequences of nuclear deterrence. Financial systems became globally interdependent long before regulators understood systemic fragility. Social media reshaped human psychology before society had language for algorithmic reinforcement loops.
-
-Artificial intelligence feels similar.
-
-That does not make the technology fake, dangerous by definition, or overhyped beyond usefulness. Quite the opposite. Humanity may eventually discover forms of machine cognition that make today's systems look as primitive as UNSC slipspace drives beside Forerunner technology.
-
-That possibility should inspire humility rather than certainty.
-
-The older I get, the less interested I become in people claiming mastery over frontier systems. I am far more interested in people capable of admitting the scale of what remains unknown.
-
-There is wisdom in recognizing the difference between using something successfully and truly understanding what it is.
-
-Civilizations survive that distinction best when they remember it exists.
+That’s what I keep coming back to about slipspace. A crew can make the same trip for years and have excellent evidence that they know how to get there. It takes a different trip to find out how much of the navigation they understood.
