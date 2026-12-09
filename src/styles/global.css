@@ -103,7 +103,8 @@ a:hover {
 }
 
 .site-header {
-  border-bottom: 1px solid var(--line);
+  background-color: #e8e5de;
+  border-bottom: 1px solid #dcd8cf;
 }
 
 .site-header-inner {
