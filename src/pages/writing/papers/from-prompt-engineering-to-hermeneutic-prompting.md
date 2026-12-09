@@ -8,7 +8,6 @@ heroImage: "/images/papers/hermeneutic-prompting/hero.png"
 heroAlt: "From Prompt Engineering to Hermeneutic Prompting. How an open question survives revision and review. A person pauses at a fork in a path through misty hills."
 heroWidth: 1717
 heroHeight: 916
-draft: true
 ---
 
 <style>

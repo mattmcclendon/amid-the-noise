@@ -12,8 +12,6 @@ const shouldIncludeInSitemap = (page) => {
   if (pathname.startsWith('/research/field-studies')) return false;
   if (pathname.startsWith('/research/papers')) return false;
 
-  if (pathname === '/writing/papers/from-prompt-engineering-to-hermeneutic-prompting') return false;
-
   return true;
 };
 
