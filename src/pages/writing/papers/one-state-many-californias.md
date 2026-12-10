@@ -44,6 +44,8 @@ Infrastructure does not stay successful just because it once worked. Success has
 
 That is the work before California now.
 
+---
+
 ## A State Built in Rushes
 
 From the Gold Rush through aerospace and Silicon Valley, no California rush was singularly Californian in origin. The Central Valley Project is federal, interstate highways are federal-state systems, defense procurement helped build the aerospace and computing economies, and federal agencies still manage much of the Sierra. Private achievements in this state are real, yet public systems created the conditions under which private ambition could compound.
@@ -57,6 +59,8 @@ It also requires candor about responsibility. Government is not an outside force
 The useful question is not who escapes blame. It is whether California can build forms of shared responsibility strong enough to govern a transition.
 
 Water, forests, and high-speed rail reveal three requirements of that work: reciprocal accountability within a shared resource, durable regional capacity during a managed transition, and public trust across long execution.
+
+---
 
 ## Water: The System Beneath the Field
 
@@ -84,6 +88,8 @@ The “Congress Created Dust Bowl” campaign began during the water fights of t
 
 Allocation and pumping rules can indeed idle farmland, yet the causal certainty on the billboard does not hold. The [Public Policy Institute of California](https://www.ppic.org/publication/managing-water-and-farmland-transitions-in-the-san-joaquin-valley/) estimates that groundwater sustainability mandates drive most of the valley’s projected long-term water reduction, with climate change and environmental flows adding pressure. In PPIC’s most restrictive modeled scenario, with no new water supplies or water trading, nearly 900,000 acres could be fallowed. A [2025 study in Communications Earth & Environment](https://www.nature.com/articles/s43247-025-02306-0) also found fallowed farmland to be a major human-caused dust source in California. Yet dust alone does not assign blame to one actor: a field dried by aquifer depletion and one dried by a pumping cap can both generate dust while carrying very different histories of responsibility.
 
+---
+
 ### The Reciprocal Account
 
 From outside the valley, it is easy to answer a one-sided billboard with a moral counter-accusation: farmers overpumped, planted water-thirsty permanent crops, and pushed the aquifer’s costs onto others, so fallowing is simply a reckoning. Even where those premises hold, the conclusion misses half the picture.
@@ -98,6 +104,8 @@ Government owes residents clear allocation rules, long-term signals, investment 
 
 Sacramento’s levees illustrate the same permanent bargain. [Since the flood of 1850](https://www.cityofsacramento.gov/content/dam/portal/cdd/Planning/Environmental-Impact-Reports/Railyards-Specific-Plan/44Cultural-Resources.pdf), the city and state have built and rebuilt levees, raised streets, and rechanneled rivers so daily life could proceed inside a floodplain. After the 1997 floods exposed deep underseepage weaknesses, the [U.S. Army Corps of Engineers](https://www.spk.usace.army.mil/Missions/Civil-Works/Sacramento-Levee-Upgrades/Sac-River-Levees/) continued installing cutoff walls and reinforcements across a flood system [DWR describes as a divided responsibility](https://water.ca.gov/Programs/Flood-Management/Community-Resources/Flood-Frequently-Asked-Questions) among federal, state, and local agencies. Divided authority often feels like red tape, yet it reflects reality: a levee’s success makes a city possible and creates an ongoing promise to inspect, fund, repair, and upgrade it. The aqueduct carries the same promise.
 
+---
+
 ## Forests: When Protection Is Not Yet Stewardship
 
 In the Sierra foothills, timber grew alongside the Gold Rush and became a core pillar of county economies by the early twentieth century, as [Tuolumne County’s historical planning record](https://www.tuolumnecounty.ca.gov/DocumentCenter/View/29498/TBR-Public-Review-Final) notes. In a state policy debate, “logging” can sound like a generic extraction label. In a foothill town, it meant the path by which a grandparent worked, a school stayed open, and a community knew why it existed.
@@ -106,6 +114,8 @@ When that path frays, the loss reaches well beyond payroll numbers, though the n
 
 That gap helps explain why calls to “restore logging” endure. A state can authorize forest treatments, but if local mills, trained crews, haulers, and markets for low-value wood are gone, authorization alone does not create working capacity on the ground. The signs ask for economic continuity in the vocabulary of a past industry. Continuity and restoration are not the same thing.
 
+---
+
 ### What the Old Story Leaves Out
 
 California did not regulate an ecologically neutral practice out of existence. As [UC Cooperative Extension’s post-fire guidance](https://ucanr.edu/site/forest-research-and-outreach/document/pfmcvro) documents, historic harvesting removed large, fire-tolerant trees while fire suppression interrupted the frequent, low-intensity burns through which Indigenous people and lightning had shaped these landscapes. Regrowth, drought, and warming then produced dense forests with heavy fuel loads, raising the risk of drought die-off and high-severity fire. Extraction and exclusion produced the hazard together.
@@ -113,6 +123,8 @@ California did not regulate an ecologically neutral practice out of existence. A
 That history makes a return to old-style industrial logging indefensible, and hands-off protection insufficient. Depending on local conditions, a protected forest can still require cultural or prescribed fire, thinning, replanting, watershed repair, or biomass removal. [CAL FIRE’s natural-resource programs](https://www.fire.ca.gov/what-we-do/natural-resource-management) increasingly connect wood products, bioenergy, fire, habitat, and workforce training as parts of one management problem, yet the state has not made that system economically durable in every forest community.
 
 The [State of Jefferson movement, dating back to 1941](https://ajud.assembly.ca.gov/sites/ajud.assembly.ca.gov/files/Appendix%20A%20Historical%20and%20Constitutional%20Background.pdf), captures that strain. Modern Jefferson politics carries commitments I do not share; secession would create new inequities without dissolving shared watersheds, fire risk, roads, power grids, or markets. Still, when a regional identity organizes around departure, the state should pay attention to what made belonging feel unrewarding. Communities can romanticize destructive industries, and demands for local control can crowd out Tribal sovereignty, workers, wildlife, and downstream water users. Yet a government that responds only by correcting the narrative misses what “restore logging” can signal: fewer land-based jobs, less local say over the work, and rules arriving through distant processes without a matching sense of agency.
+
+---
 
 ### Building a Working Stewardship Economy
 
@@ -132,6 +144,8 @@ The state’s role goes beyond issuing grants. Stewardship takes capacity that o
 
 Forests need protection as a boundary and stewardship as a continuing relationship.
 
+---
+
 ## Movement: The Promise and the Proof
 
 Postwar California freeways expanded access to land and work while splitting neighborhoods, reinforcing segregation, and tying daily life to driving. Caltrans now documents that record through its [Equity Transformation work](https://dot.ca.gov/programs/eta/resources), showing that repair begins when an agency can name damage caused by its own achievement without erasing the achievement itself. Freeways proved California can build at scale. They also proved why buildout alone cannot be the only standard.
@@ -147,6 +161,8 @@ The distance between the ballot promise and current reality is equally real. Cos
 Environmental review plays a role. [An LAO review](https://lao.ca.gov/Publications/Report/4785) notes that some CEQA court challenges can take several years to resolve. California’s 2025 budget package added [targeted CEQA exemptions](https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB131) for qualifying high-speed-rail stations and maintenance facilities. Managerial failures also increased costs: a [2018 State Auditor report](https://information.auditor.ca.gov/reports/2018-108/summary.html) found the Authority began Central Valley construction before securing enough land, settling utility relocations, or locking in third-party agreements, with weak contract oversight compounding the damage. A 2008 estimate is not directly comparable to a 2026 year-of-expenditure projection after inflation and scope changes, yet treating the gap as a purely technical footnote is politically tone-deaf.
 
 Voters were asked to back a clear picture and have lived through a moving one.
+
+---
 
 ### The Central Valley Is Not a Detour
 
@@ -165,6 +181,8 @@ Conventional infrastructure politics focuses on passing the measure and cutting 
   </picture>
   <figcaption>Delivery work overlaps and changes between authorization and passenger service. Stewardship requires a public account of what changed, why, who answers, and what happens next. This schematic shows the work, not a schedule. Sources: <a href="https://information.auditor.ca.gov/reports/2018-108/summary.html">California State Auditor</a> and <a href="https://hsr.ca.gov/wp-content/uploads/2026/06/2026-Final-Business-Plan-060126-A11Y.pdf">2026 Business Plan</a>.</figcaption>
 </figure>
+
+---
 
 ## The Stewardship Test
 
@@ -192,6 +210,8 @@ These questions also reshape statewide leadership. California is too big and var
 
 Stewardship keeps decentralization from turning into abandonment and statewide reach from turning into detachment.
 
+---
+
 ## The Next Rush
 
 The next rush is already underway. Artificial intelligence is pulling capital, electricity demand, data-center builds, talent, water use, regulatory focus, and public unease toward California, while clean energy is reshaping grids, transit, buildings, and land.
@@ -201,6 +221,8 @@ A data center plugs into a power grid, a watershed, a tax base, a labor market, 
 California could wave through the buildout, discover side effects later, regulate after trust erodes, and leave affected towns to voice their frustration on roadside signs. Or it can apply the stewardship test before the new system hardens into landscape: asking what public capacity this builds beyond private profit, where energy, water, land, and labor costs concentrate, what disclosures keep resource use and automated decisions transparent, and who can step in when a system causes harm.
 
 Uncertainty will never vanish before construction starts. The duty is to build clear lines of responsibility alongside the infrastructure while what we learn can still shape what we build. Residents do not need a vote on every substation, forest plot, water schedule, or rail contract. They need reliable ways to see how a system works, weigh in before key choices are locked in, and see how evidence shaped the outcome. Good participation widens institutional sightlines rather than rubber-stamping plans or creating another trigger for gridlock.
+
+---
 
 ## Many Californias, One Account
 
