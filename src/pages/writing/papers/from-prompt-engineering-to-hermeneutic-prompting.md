@@ -37,9 +37,13 @@ heroHeight: 916
 
 By Matthew McClendon
 
+---
+
 ## Abstract
 
 Reading an AI-generated answer can change a person’s understanding of what they asked. I use hermeneutic prompting to describe how someone working through a response comes to reconsider the assumptions or purpose of a request. A difficulty arises when the wording changes again. The question that made the revision necessary can disappear from view while it still matters to the person who will approve the work. Through a personal account and an illustrative design scenario, I propose a way to carry that question across revisions, including changes that divide one design element into several. I outline a study comparing how returning authors and incoming reviewers recognize unresolved judgments using version histories, ordinary comments, or linked question records.
+
+---
 
 ## 1. The note I was considering sending
 
@@ -50,6 +54,8 @@ The draft was competent. Reading it helped me understand why I had asked the sec
 From the client, the compliment had been an expression of appreciation. From me, reporting it to my colleagues, the same compliment could sound like a request for recognition. Every fact could survive the retelling while the social meaning changed.
 
 Tone could certainly change how my colleagues read the note. What I found myself wondering, even as I considered how to phrase it, was what I wanted them to do with the information. I could imagine a perfectly gracious way of passing along the compliment and still have trouble answering that question.
+
+---
 
 ## 2. What changes when we read the answer?
 
@@ -76,6 +82,8 @@ Dorst and Cross (2001) describe how a designer’s understanding of a problem ca
 
 A later draft could omit the compliment altogether. Someone reading it would have little reason to suspect that I was still deciding whether to send the note. The revision can remove the very thing that made a question visible. How might we keep that question available to the next person who needs to consider it?
 
+---
+
 ## 3. What the response can establish
 
 The note gave me something I could read from the position of a possible recipient. My familiarity with my colleagues and the circumstances gave me grounds for taking that reading seriously. How they would actually have received the note remained an open question.
@@ -91,6 +99,8 @@ Emily Bender and Alexander Koller's [distinction between linguistic form and mea
 An assistant with access to relevant records could supply grounds for some claims, and those grounds can be examined. Even then, the circumstances represented in the available material may be incomplete. A history of correspondence, for example, might tell me something about how my colleagues ordinarily communicate while revealing very little about how they would receive this particular message.
 
 The usefulness of the exchange does not require me to settle whether the machine understands the situation in the same sense that I do. I do need to distinguish what the response has helped me consider from what I am subsequently entitled to conclude.
+
+---
 
 ## 4. What, exactly, ended?
 
@@ -111,6 +121,8 @@ A request for a clearer word has become a question about the information archite
 The distinction matters because the assistant could have performed the original assignment quite well.
 
 I have paired this scenario with the personal account because they put pressure on the same distinction in different ways. In one, working out what the note would do requires an understanding of a relationship. In the other, working out what the label would convey requires knowing which object and which event the system is describing. Both requests could produce usable wording while leaving a material question about its use open.
+
+---
 
 ## 5. When the draft moves on
 
@@ -152,6 +164,8 @@ A reviewer could reconstruct this history from a comment thread. In the proposed
 
 An assistant could point to a heading that says “Agreement” above rows labeled “Version” and show both passages. That is a reason to check the scope of the label. The wording supplies no evidence that the agreement ended. I would let the designer decide whether to carry the question forward. Saving every possible ambiguity would give a reviewer a considerable amount of reading to do. If the field disappears, I would have the editor confirm where the question belongs.
 
+---
+
 ### 5.1 Evaluating the proposal
 
 I would test whether reviewers who inherit a revised design recognize an unresolved question more often with linked question records than with ordinary anchored comments. The hardest case is the split in Figure 2. A reviewer can find a perfectly good answer about one field and mistake it for an answer about both.
@@ -165,6 +179,8 @@ Before mentioning questions, I would ask participants what they would approve an
 A pause to check a termination clause may be time well spent. A pause to find the control for moving a comment is a cost of the interface. I would pair activity logs with brief participant accounts during replay, code evidence review and interface operations separately, and retain mixed or uncertain intervals. I would report time and interruptions for authors and reviewers separately, alongside missed concerns that nobody recorded.
 
 Before data collection, teams would specify the smallest useful gain over comments. I would estimate the difference in recognition rates with a 95% confidence interval accounting for repeated reviewers and cases. An upper bound below that minimum would weigh against adoption here. An interval spanning it would leave the practical benefit uncertain.
+
+---
 
 ## 6. Before anyone approves the work
 
@@ -183,6 +199,8 @@ With the note, I would want to be able to recover the question I had worked my w
 What would my colleagues understand me to be asking of them by sending it?
 
 That question could remain open even if there was nothing left to edit.
+
+---
 
 ## References
 
