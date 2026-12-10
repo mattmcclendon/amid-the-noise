@@ -2,7 +2,7 @@
 layout: "../../../layouts/PublicationLayout.astro"
 title: "The Accelerator as a Listening System"
 subtitle: "What early ventures helped CA Technologies learn from customers beyond its core business"
-description: "Inside the CA Accelerator, I worked with founders and engineers to scope new ventures and test their assumptions with prospective customers. At whozoo.io, conversations with HR and M&A leaders changed how we approached a problem CA’s infrastructure business rarely brought to the table: how do you find the right expertise inside a company?"
+description: "Inside the CA Accelerator, I worked with founders and engineers across a portfolio of early ventures. One incubation, WhoZoo, brought us into conversations with HR and M&A leaders who wanted a better way to find expertise inside their companies. What they ruled out changed what we were prepared to build."
 pubDate: "2018-02-15"
 heroImage: "/images/writing/field-study-ca-technologies.png"
 heroAlt: "Abstract visualization of interconnected emerging technology systems and operational signal flows"
@@ -14,7 +14,9 @@ Inside the CA Accelerator, we could agree that an idea needed validation and sti
 
 As a Principal Product Designer, I worked with founders and engineers while those questions were still open. My agency experience helped me estimate what an idea would take to build. Learning whether the problem mattered usually started with a conversation. Sometimes we learned enough in that first exchange to change what we would put in front of a customer next.
 
-That happened with whozoo.io, a venture exploring how people find expertise inside a large organization. One early idea was to use machine learning to infer employees’ skills from their work email. We talked it through with prospective buyers, including leaders in HR and M&A. They were interested in finding people with particular skills. They objected to reading employee messages to do it.
+The CA Accelerator’s incubations included Instant Agenda, KaizenOps, Qubeship, WhoZoo, BlueLantern, CodePilot, Forty2.io, FreshTracks, Jarvis, KnowThings, Waffle.io, and Yipee.io. I keep coming back to one conversation from WhoZoo (whozoo.io) because the buyers helped us separate two assumptions we had bundled together.
+
+The venture was exploring how people find expertise inside a large organization. One early idea was to infer employees’ skills from their work email. When we described it to HR and M&A leaders, they wanted help finding people with particular skills. They also told us that reading employee messages was off the table.
 
 Either answer in isolation would have been easy to misread. If we had heard only the interest in mapping expertise, we might have gone ahead with email ingestion. If we had heard the objection as a rejection of the venture, we might have walked away from a problem those buyers wanted help solving. We dropped direct email ingestion and kept working on the question their objection had opened: how else could we gather skills information these organizations would be willing to use?
 
