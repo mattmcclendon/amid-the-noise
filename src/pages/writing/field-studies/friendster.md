@@ -278,29 +278,31 @@ This was an infrastructure problem with direct implications for trust.
 
 Another revealing mismatch emerged through geographic usage.
 
-Between midnight and 4 a.m. California time, we regularly saw traffic spikes originating in the Philippines. Our operational response was to filter that traffic off the system.
+Between midnight and 4 a.m. California time, we regularly saw traffic spikes originating in the Philippines. Those hours were also when we needed to update systems and work on some of Friendster's fundamental technical problems.
 
-At the time, this was treated as a way to manage a recurring operational problem. Looking back, what strikes me is that the traffic represented people using Friendster during their own afternoon or evening, when participation was entirely unsurprising. The precise local hours varied with California's daylight saving time.
+To preserve that maintenance and repair window, we routinely filtered the Philippine traffic off the system.
 
-The filtering decision made the gap between organizational assumptions and lived use particularly concrete.
+At the time, this was a practical response to an infrastructure already under strain. Engineering needed time to make changes and address failures, and heavy traffic made that work harder.
 
-From the company's perspective, the spike arrived during the middle of the night. From the perspective of people in the Philippines, Friendster was part of an active social day.
+But the traffic was not an anomaly from the perspective of the people generating it. In the Philippines, that California overnight window fell during the afternoon or evening, when participation in an active social network was entirely understandable. The precise local hours varied with California's daylight saving time.
 
-The platform had become meaningful to a community whose rhythms did not fit the California-centered expectations shaping how we operated it.
+The tension was real on both sides.
 
-That is the distinction I missed at the time.
+We needed a period of reduced load to improve a system that was struggling to support its users. The people using it needed a service that worked during their own ordinary hours.
 
-It was not simply a matter of inconvenient traffic or an awkward maintenance window. We were treating a pattern of real participation as something to manage away rather than as evidence that our understanding of the audience needed to change.
+What looked like a reasonable operational window from California could mean interrupting participation in another part of the world.
 
-I cannot reconstruct the exact filtering mechanism or quantify the resulting user impact from memory alone. What I remember is the recurring spike, the overnight California window, and the routine operational decision to filter it.
+I cannot reconstruct the exact filtering mechanism or quantify the user impact from memory alone. What I remember is the recurring traffic, the midnight-to-4 a.m. repair window, and the decision to filter that traffic so we could work on the underlying technology.
 
-Friendster had grown beyond the context in which many of its assumptions were formed.
+This was not simply a failure to recognize an international audience. It was a conflict between keeping an unstable platform running and making time to repair it.
 
-The organization was still learning how to recognize that change.
+Friendster had grown beyond the operating assumptions on which it depended.
+
+The organization was trying to catch up, sometimes by limiting access to the very social activity that made the platform significant.
 
 <figure class="publication-figure">
-  <img src="/images/writing/friendster-organizational-social-time.svg" alt="Conceptual diagram showing recurring Philippine traffic spikes during midnight to 4 a.m. California time and the operational response of filtering that traffic from Friendster. These hours correspond to afternoon or evening in the Philippines." loading="lazy" />
-  <figcaption><strong>Figure 2. Organizational time versus social time.</strong> Overnight California traffic spikes reflected active Philippine participation. The routine response was to filter the traffic, exposing a mismatch between operating assumptions and actual use. Conceptual reconstruction, not measured traffic data.</figcaption>
+  <img src="/images/writing/friendster-organizational-social-time.svg" alt="Conceptual diagram of a midnight-to-4 a.m. California maintenance and repair window overlapping recurring traffic from the Philippines, with the traffic routinely filtered to allow systems work. Not measured traffic data." loading="lazy" />
+  <figcaption><strong>Figure 2. Organizational time versus social time.</strong> The system needed an overnight California window for repairs while Philippine users were active. Filtering traffic preserved maintenance time at the cost of participation. Conceptual reconstruction, not measured traffic data.</figcaption>
 </figure>
 
 ## The Competitive Fog
@@ -478,7 +480,7 @@ The profiles we wanted to customize were becoming personal spaces.
 
 The friend counts our servers struggled to maintain represented relationships people cared about.
 
-The overnight California traffic we routinely filtered reflected communities participating on their own schedules.
+The Philippine traffic we filtered during overnight repairs exposed the tension between restoring technical stability and supporting communities on their own schedules.
 
 The constant feature experiments reflected an organization still searching for the right understanding of the product.
 
