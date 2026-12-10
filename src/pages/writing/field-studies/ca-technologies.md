@@ -1,8 +1,8 @@
 ---
 layout: "../../../layouts/PublicationLayout.astro"
 title: "The Accelerator as a Listening System"
-subtitle: "Why the most valuable output of an innovation program may be what the organization learns to notice"
-description: "What the CA Accelerator taught me about precomposed capability, shared language, strategic perception, and creating new ventures without asking an organization to think less."
+subtitle: "What early ventures helped CA Technologies learn from customers beyond its core business"
+description: "Inside the CA Accelerator, I worked with founders and engineers to scope new ventures and test their assumptions with prospective customers. At whozoo.io, conversations with HR and M&A leaders changed how we approached a problem CA’s infrastructure business rarely brought to the table: how do you find the right expertise inside a company?"
 pubDate: "2018-02-15"
 heroImage: "/images/writing/field-study-ca-technologies.png"
 heroAlt: "Abstract visualization of interconnected emerging technology systems and operational signal flows"
@@ -10,126 +10,61 @@ tags: ["Field Studies", "Organizational Design", "Emerging Technology"]
 tier: "tier-1"
 ---
 
-Innovation programs are usually evaluated by what they produce.
+Inside the CA Accelerator, we could agree that an idea needed validation and still mean three different things. A founder might have heard a customer say they wanted it. A researcher wanted to understand how that customer handled the problem today. Someone responsible for sales wanted to know who could sign a pilot agreement.
 
-How many ventures launched? How quickly did they reach an MVP? How much funding did they attract? Which technologies made their way into the portfolio? These are reasonable questions. A program created to explore the future should eventually produce something the organization can point to.
+As a Principal Product Designer, I worked with founders and engineers while those questions were still open. My agency experience helped me estimate what an idea would take to build. Learning whether the problem mattered usually started with a conversation. Sometimes we learned enough in that first exchange to change what we would put in front of a customer next.
 
-At the CA Accelerator, we could spin up a new startup in under a month. Funding, hiring, problem validation, MVP definition, rough design and engineering estimates, and the beginnings of marketing and sales plans could all move within that window. Multiple ventures advanced from concept toward viable product directions, and several supported Series A–level outcomes.
+That happened with whozoo.io, a venture exploring how people find expertise inside a large organization. One early idea was to use machine learning to infer employees’ skills from their work email. We talked it through with prospective buyers, including leaders in HR and M&A. They were interested in finding people with particular skills. They objected to reading employee messages to do it.
 
-Those results mattered.
+Either answer in isolation would have been easy to misread. If we had heard only the interest in mapping expertise, we might have gone ahead with email ingestion. If we had heard the objection as a rejection of the venture, we might have walked away from a problem those buyers wanted help solving. We dropped direct email ingestion and kept working on the question their objection had opened: how else could we gather skills information these organizations would be willing to use?
 
-The longer I worked inside the Accelerator, however, the more interested I became in another form of output. Each venture gave CA a reason to enter customer conversations the company’s established technology stack would not naturally have initiated. Containers, predictive operations, natural-language systems, automation, IoT, and new developer experiences opened different doors. They brought us into contact with emerging teams, unfamiliar buyers, and operational problems that sat beyond the gravitational field of the existing portfolio.
+## The Gravity of an Existing Portfolio
 
-Before a venture became a product, it could become an instrument of perception.
+CA Technologies had a large enterprise software business with deep roots in mainframe and infrastructure systems. That business gave the Accelerator access to funding, engineering expertise, and commercial relationships. It also shaped who CA ordinarily heard from. An account team with a good reason to discuss infrastructure with a customer had little occasion to ask an M&A leader how they found expertise across the organization. Whozoo.io gave us a reason to have that conversation.
 
-The Accelerator expanded what CA could build. It also expanded what the company could notice.
+I came to see how much of a company’s view of its customers is determined before anyone walks into a meeting. The products it sells influence who gets invited. The people in the room bring the problems they own. An account team can listen carefully, serve those people well, and come away knowing very little about the work happening elsewhere in the same company.
 
----
+The Accelerator gave emerging ventures room to follow a question beyond those established relationships. Teams had some protection from quarterly revenue expectations, while still being able to draw on capabilities a startup would otherwise have to assemble on its own. Within roughly a month, a venture could secure initial funding, begin hiring, frame the customer problem, define an MVP, and rough out the design and engineering effort. That pace was possible because the people who could help make those decisions were available early.
 
-## The Gravity of an Existing Business
+<figure class="publication-figure">
+  <img src="/images/writing/ca-accelerator-customer-conversations.svg" width="636" height="330" alt="CA account teams reached infrastructure buyers. The Accelerator drew on enterprise capabilities to bring whozoo.io into conversations with HR and M&amp;A leaders. Buyer evidence could then travel back to CA." loading="lazy" />
+  <figcaption><strong>Figure 1. Which Customer Conversations Reach the Company?</strong> Conceptual reconstruction.</figcaption>
+</figure>
 
-CA Technologies operated one of the world’s largest enterprise software portfolios, with deep commercial strength in mainframe and infrastructure systems. That success made exploration possible. It also shaped what the organization could easily recognize as valuable.
+## Scoping the Work and Testing the Premise
 
-Established companies develop perceptual habits around the markets they serve. Their products determine which customers they meet, the customers determine which problems enter the organization, and those problems reinforce the categories the portfolio already knows how to address. Over time, the business becomes exceptionally capable inside its field of view while the boundary of that field becomes harder to see.
+Years of scoping agency engagements had taught me to put approximate hours and roles against a concept before every requirement was settled. Inside the Accelerator, that turned out to be useful well before anyone needed a budget. A founder could describe an MVP in a few sentences. Estimating it meant working through what a designer would have to resolve, what an engineer would have to build, and which parts depended on expertise the team had yet to bring in.
 
-The narrowing need not indicate complacency; it can be a structural consequence of competence.
+The estimate gave us a way to question the size of the bet. If a supposedly small first release required substantial engineering work to test one uncertain premise, it was worth asking what we could learn before committing those people and hours. The whozoo.io conversations are a good example. We could have scoped the work of extracting skills from email in considerable detail. No estimate would have told us whether a prospective buyer would accept that source of information. Talking through the proposition did.
 
-An accelerator creates a partially protected environment in which different questions can survive long enough to become legible. The emerging ventures at CA explored technologies and developer ecosystems that did not always resemble the business that had made the company successful. They needed autonomy from conventional planning cycles, existing revenue expectations, and the instinct to evaluate every proposition through the architecture of the current portfolio.
+Early problem validation was verbal. As a venture took shape, we also put simple MVP prototypes in front of early customers. Sometimes we made a short demonstration video in the spirit of the early Dropbox demo. A prototype let someone try an interaction. A video let us show how a proposed service would work while it was still inexpensive to change. Both gave customers something specific to respond to as we continued testing our understanding of the problem and the fit of the proposed product.
 
-Autonomy alone was insufficient. An incubator can easily become a collection of enthusiastic teams moving quickly in unrelated directions, each rediscovering the same operational mistakes with admirable energy. The ventures needed enough connection to the enterprise to access its capabilities and enough separation to avoid inheriting its conclusions before the work had produced evidence.
+At whozoo.io, the consequential turn came in conversation. By the time we had something to demonstrate, one important design decision had already been made.
 
-The design problem lived in that boundary.
+<figure class="publication-figure">
+  <img src="/images/writing/ca-accelerator-work-and-customer.svg" width="636" height="325" alt="The estimate exposes roles, hours, and technical unknowns. In verbal discovery, whozoo.io buyers wanted skill mapping and ruled out employee email. The team decided to find another source of skills data." loading="lazy" />
+  <figcaption><strong>Figure 2. What an Estimate Can Tell You, and What a Customer Can Tell You.</strong> Conceptual reconstruction.</figcaption>
+</figure>
 
----
+## Why the Bookshelf Mattered
 
-## Speed Arrives Before the Sprint
+Ash Maurya partnered with us, and every founder received a signed copy of his book. Our shelves filled up with Lean literature. We had *Lean UX*, *The Lean Startup*, and canvases for working through the assumptions behind a venture. Had someone published *Lean Lunch*, we probably would have bought that too.
 
-When organizations want innovation to move faster, they often compress the visible activities: shorter workshops, optional research, an MVP defined by whatever fits the date, and implementation beginning before uncertainty has had a chance to become inconvenient.
+I remember the bookshelf because the words in those books found their way into ordinary working conversations. When someone said an idea had been validated, a colleague from another discipline could ask which assumption we had tested and what the customer had actually said or done. At whozoo.io, that precision mattered. We had heard evidence that buyers cared about locating expertise. We had also heard a clear objection to a proposed data source. Those findings belonged next to each other in whatever the next person read about the venture.
 
-The calendar improves because ambiguity has been omitted from the plan. It returns later as rework, organizational resistance, technical debt, or a product that arrived efficiently at the wrong market.
+That shared vocabulary helped us move people between ventures without losing the reasoning behind the work. A researcher could join when the team needed to understand a customer’s current practice. An engineer could come in when feasibility had become the open question. A commercial lead could help distinguish the person who wanted the product from the person who could buy it. When assumptions, evidence, and decisions had been recorded in a recognizable form, a specialist entering the conversation could see where their judgment was needed.
 
-Our speed at CA came from preparation outside the individual venture.
+<figure class="publication-figure">
+  <img src="/images/writing/ca-accelerator-expertise-between-ventures.svg" width="636" height="334" alt="Research and product design help investigate whether a problem recurs. Engineering helps test feasibility. Commercial leads investigate who can authorize a pilot. Assumptions, evidence, and decisions stay with each venture." loading="lazy" />
+  <figcaption><strong>Figure 3. How Expertise Moved Between Ventures.</strong> Conceptual reconstruction.</figcaption>
+</figure>
 
-The Accelerator had precomposed many of the capabilities a startup would otherwise spend months locating and negotiating. Funding, hiring, design, engineering, research, product strategy, marketing, and sales were available while a proposition was still malleable instead of waiting downstream for a founder to produce a finished idea.
+## What Came Back from the Conversation
 
-The topology of the work changed. A technical constraint could shape the MVP before it became a commitment. Customer evidence could alter the proposition before marketing fossilized it into language. Commercial expertise could reveal that an elegant product had no credible route to a buyer. Design could expose that the proposed workflow solved a problem customers did not experience, or that a modest interaction revealed a larger opportunity than the original technology suggested.
+An accelerator can count how many ventures it starts, how quickly teams define an MVP, and which ideas attract further investment. Those measures tell part of the story. They leave out something I came to value at CA: who we got to hear from while a venture was still a question.
 
-Early friction prevented late reversal.
+For the wider organization, the opportunity depended on whether that learning could travel. A team reporting that customers were interested in skills mapping would have carried back a much less useful finding than a team able to explain which buyers cared, what they wanted to accomplish, and where they drew the line. Preserving that distinction mattered even if the eventual product took a different form.
 
-Velocity therefore appeared as a lagging indicator of a well-composed system. We moved faster because relevant forms of intelligence could reach the venture earlier, while the cost of revision remained low.
+I think back to the whozoo.io calls because the outcome was so specific. The people we spoke with wanted a better way to find expertise inside their companies. They had also given us a boundary we would not have discovered by making an email classifier more accurate. An unfamiliar venture had brought CA into the room. Listening carefully changed what we were prepared to build when we left it.
 
----
-
-## Designing the Venture, Not Decorating the MVP
-
-UX was hands-on from the beginning. We worked with founders to determine whether the proposed problem deserved to be solved, who experienced it, what behavior surrounded it, and which portion of the idea could generate meaningful evidence.
-
-The object under design was the venture’s emerging theory of reality.
-
-Research tested whether the problem existed with the frequency and consequence the founder imagined. Product framing converted technical potential into a proposition someone could evaluate. Interaction design gave assumptions an experiential form. Prototypes created occasions for customers to reveal behavior that interviews alone could not reach. The MVP became an instrument for learning rather than the smallest collection of features a team could persuade itself to ship.
-
-My agency experience resurfaced here. Years of scoping ambiguous client work had taught me how to translate a developing concept into approximate design and engineering hours, identify the capabilities required to produce it, and create a plausible statement of work before every detail was known.
-
-Inside the Accelerator, an estimate did more than support a budget. It tested whether the declared MVP was actually minimal, whether the current team could build it, where technical ambiguity was hiding, and which capability would become the limiting factor. The estimate converted a founder’s aspiration into a provisional allocation of time, people, and uncertainty that the larger group could inspect.
-
-It made the idea discussable without pretending the discussion had made it certain.
-
----
-
-## The Bookshelf
-
-Assembling those capabilities around a venture did not make them naturally interoperable.
-
-Founders, engineers, designers, researchers, executives, and commercial leaders arrived with different professional dialects and different intuitions about what counted as progress. A validated idea might mean customer enthusiasm to one person, observable behavior to another, and a signed agreement to someone responsible for revenue.
-
-Shared reading became part of the Accelerator’s connective tissue. Ash Maurya partnered with us, and every founder received a signed copy of his book. We accumulated a bookshelf of Lean literature: *Lean Canvas*, *Lean UX*, *The Lean Startup*—Lean everything. Had someone published *Lean Lunch*, we probably would have bought that too.
-
-The library was not devotional, and we harbored no illusion that a sufficiently complete collection of canvases would cause a business to emerge spontaneously from the wall.
-
-Its value was linguistic.
-
-Hypothesis, assumption, experiment, evidence, validation, customer segment, problem–solution fit, and minimum viable product gave different disciplines a common way to interrogate a venture. A founder could articulate what they believed. Research could specify what evidence would alter that belief. Design could turn uncertainty into an observable interaction. Engineering could identify the smallest credible implementation. Commercial partners could examine whether the learning connected to a market.
-
-Shared vocabulary reduced the overhead of translation. We spent less energy establishing what someone meant and more energy examining whether it was true.
-
-People could think differently without becoming mutually unintelligible; uniform cognition was never the goal.
-
----
-
-## Reconfiguration as a Capability
-
-Traditional product organizations compose stable teams around durable roadmaps. Accelerators operate under a different temporal logic. The problem, customer, product, and sometimes the venture itself may change before the team has developed a fixed identity.
-
-Reconfiguration became one of the program’s most valuable capabilities.
-
-Design and strategy support could move toward a venture facing acute uncertainty. Specialized technical knowledge could enter when an architectural question became decisive. Research could intensify before an expensive assumption crossed into implementation. Marketing and sales could shape the proposition while it was still forming instead of being asked to package it after the product existed.
-
-When evidence contradicted a belief, we could change the composition of the conversation. A venture might narrow its market, revise the MVP, recruit a missing capability, pursue a different application of the technology, or stop before momentum became its only justification.
-
-Shared frameworks made this movement coherent. People could enter a venture without reconstructing its entire intellectual history because assumptions, evidence, experiments, and decisions had a recognizable form. The surface supported mobility without demanding amnesia.
-
-I came to see the Accelerator as a precomposed capability system rather than a collection of startups. The relevant expertise existed before any particular venture knew exactly when it would need it. Capabilities could enter consequential contact with a problem, alter its direction, and be recomposed elsewhere as the portfolio learned.
-
-This form of scale leaves the ventures distinct while making the organization increasingly capable of discovering what each one needs to become.
-
----
-
-## The Conversation Before the Product
-
-The emerging technologies created access to customers and categories the core business would not have reached on its own. Those conversations were potential commercial opportunities, but their strategic value began earlier.
-
-They allowed CA to hear how customers were reorganizing work, which new roles were accumulating authority, where technical categories were forming, and which problems mattered before the established portfolio had developed language for them. A venture did not need to achieve scale before it increased the organization’s capacity to perceive the market.
-
-That perceptual function receives far less attention than venture output.
-
-Innovation programs are often framed as engines for producing future products. They can also operate as listening systems positioned outside the perceptual habits of the current business. Their ventures become probes. The customer conversations they generate return signals that ordinary account relationships, product roadmaps, and sales motions are structurally unlikely to detect.
-
-That signal is useful only if the parent organization can hear it. A protected innovation program can become so isolated that its learning never crosses back into the institution. The same collaborative design required inside a venture is needed at the boundary surrounding the program: shared language, credible evidence, relationships capable of carrying unfamiliar information, and enough executive curiosity to let the future arrive in a form the current portfolio does not recognize.
-
-The Accelerator gave CA a way to investigate possibilities beyond its established business without destabilizing the systems that still sustained it. Some ventures advanced. Some changed. Some generated learning more valuable than the proposition that produced it.
-
-The durable outcome was organizational optionality. We helped startups move quickly, but speed was only the visible behavior of a system with a repeatable capacity to find, compose, and redirect the intelligence required to explore what the company could not yet see clearly. An accelerator should produce products while leaving the organization with a larger field of view.
-
----
-
-This article is supporting content for [Designing the Collaborative Surface](/writing/papers/designing-the-collaborative-surface/). For my role, the operating model, and venture outcomes, read the professional case study: [Precomposing Velocity at CA Technologies](https://mattm.cc/case-studies/ca-technologies/).
+*This field study supports [Designing the Collaborative Surface](/writing/papers/designing-the-collaborative-surface/). For my role, the Accelerator operating model, and venture outcomes, read the companion case study, <a href="https://mattm.cc/case-studies/ca-technologies/" target="_blank" rel="noopener noreferrer">Precomposing Velocity at CA Technologies</a>.*

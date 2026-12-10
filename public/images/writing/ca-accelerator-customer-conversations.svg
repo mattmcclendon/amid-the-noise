@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="636" height="330" viewBox="0 0 636 330" role="img" aria-labelledby="title desc">
+<title id="title">Which Customer Conversations Reach the Company?</title><desc id="desc">CA account teams reached infrastructure buyers. The Accelerator drew on enterprise capabilities to bring whozoo.io into conversations with HR and M&amp;A leaders. Buyer evidence could then travel back to CA.</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="m1 1 6 3-6 3" fill="none" stroke="#383932"/></marker></defs>
+<style>text{font:16px ui-monospace,Menlo,monospace;fill:#31322e;font-variant-numeric:tabular-nums}.head{font-weight:bold}.sm{font-size:14px}.line,.rule,.arrow,.box,.dash,.gate{stroke:#383932;stroke-width:1;fill:none;vector-effect:non-scaling-stroke}.box{fill:#f7f6f2}.gate{fill:#eadb9d}.arrow{marker-end:url(#arrow)}.dash{stroke-dasharray:4 5}.rule{opacity:.55}</style>
+<rect width="636" height="330" fill="#f7f6f2"/>
+<text x="24" y="34" class="head">Established portfolio</text>
+<text x="345" y="34" class="head">Accelerator venture</text>
+<path d="M323 50v252" class="dash"/>
+<rect x="24" y="60" width="260" height="58" class="box"/>
+<text x="39" y="85" class="">Mainframe &amp;</text>
+<text x="39" y="105" class="">infrastructure</text>
+<rect x="345" y="60" width="265" height="58" class="box"/>
+<text x="360" y="95" class="">whozoo.io</text>
+<path d="M284 88h57" class="arrow"/>
+<text x="24" y="145" class="sm">Enterprise capabilities →</text>
+<path d="M144 152v26" class="arrow"/>
+<path d="M479 152v26" class="arrow"/>
+<rect x="24" y="185" width="260" height="58" class="box"/>
+<text x="40" y="220" class="">Infrastructure buyers</text>
+<rect x="345" y="185" width="265" height="58" class="box"/>
+<text x="361" y="220" class="">HR and M&amp;A leaders</text>
+<path d="M477 244v38H329" class="arrow"/>
+<rect x="27" y="267" width="298" height="32" class="gate"/>
+<text x="38" y="288" class="sm">Buyer evidence available to CA</text>
+</svg>

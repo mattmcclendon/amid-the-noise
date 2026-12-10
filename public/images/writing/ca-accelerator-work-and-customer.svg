@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="636" height="325" viewBox="0 0 636 325" role="img" aria-labelledby="title desc">
+<title id="title">What an Estimate Can Tell You, and What a Customer Can Tell You</title><desc id="desc">The estimate exposes roles, hours, and technical unknowns. In verbal discovery, whozoo.io buyers wanted skill mapping and ruled out employee email. The team decided to find another source of skills data.</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="m1 1 6 3-6 3" fill="none" stroke="#383932"/></marker></defs>
+<style>text{font:16px ui-monospace,Menlo,monospace;fill:#31322e;font-variant-numeric:tabular-nums}.head{font-weight:bold}.sm{font-size:14px}.line,.rule,.arrow,.box,.dash,.gate{stroke:#383932;stroke-width:1;fill:none;vector-effect:non-scaling-stroke}.box{fill:#f7f6f2}.gate{fill:#eadb9d}.arrow{marker-end:url(#arrow)}.dash{stroke-dasharray:4 5}.rule{opacity:.55}</style>
+<rect width="636" height="325" fill="#f7f6f2"/>
+<text x="24" y="36" class="head">Scoping the work</text>
+<text x="325" y="36" class="head">Testing the premise</text>
+<path d="M24 53h587M304 72v154" class="rule"/>
+<text x="24" y="89" class="">Founder’s proposition</text>
+<path d="M39 102v29" class="arrow"/>
+<text x="24" y="160" class="">Roles and hours</text>
+<text x="24" y="186" class="">Technical unknowns</text>
+<text x="325" y="89" class="">whozoo.io buyer calls</text>
+<path d="M342 102v29" class="arrow"/>
+<text x="325" y="160" class="">Skill mapping still wanted</text>
+<text x="325" y="191" class="">Employee email ruled out</text>
+<path d="M465 204v37" class="arrow"/>
+<rect x="127" y="248" width="484" height="52" class="gate"/>
+<text x="148" y="280" class="head">Find another source of skills data</text>
+</svg>

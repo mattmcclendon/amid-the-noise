@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="636" height="334" viewBox="0 0 636 334" role="img" aria-labelledby="title desc">
+<title id="title">How Expertise Moved Between Ventures</title><desc id="desc">Research and product design help investigate whether a problem recurs. Engineering helps test feasibility. Commercial leads investigate who can authorize a pilot. Assumptions, evidence, and decisions stay with each venture.</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="m1 1 6 3-6 3" fill="none" stroke="#383932"/></marker></defs>
+<style>text{font:16px ui-monospace,Menlo,monospace;fill:#31322e;font-variant-numeric:tabular-nums}.head{font-weight:bold}.sm{font-size:14px}.line,.rule,.arrow,.box,.dash,.gate{stroke:#383932;stroke-width:1;fill:none;vector-effect:non-scaling-stroke}.box{fill:#f7f6f2}.gate{fill:#eadb9d}.arrow{marker-end:url(#arrow)}.dash{stroke-dasharray:4 5}.rule{opacity:.55}</style>
+<rect width="636" height="334" fill="#f7f6f2"/>
+<text x="24" y="35" class="head">Specialists</text>
+<text x="314" y="35" class="head">Open venture question</text>
+<path d="M24 52h587" class="rule"/>
+<text x="24" y="95" class="">Research + design</text>
+<path d="M216 90h78" class="arrow"/>
+<text x="314" y="95" class="">Does the problem recur?</text>
+<text x="24" y="155" class="">Engineering</text>
+<path d="M216 150h78" class="arrow"/>
+<text x="314" y="155" class="">Can this approach work?</text>
+<text x="24" y="215" class="">Commercial strategy</text>
+<path d="M216 210h78" class="arrow"/>
+<text x="314" y="215" class="">Who can authorize a pilot?</text>
+<path d="M314 239h295M461 239v19" class="line"/>
+<rect x="24" y="265" width="585" height="45" class="gate"/>
+<text x="38" y="293" class="sm">Venture record: assumptions · evidence · decisions</text>
+</svg>
