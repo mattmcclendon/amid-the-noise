@@ -117,7 +117,6 @@ The difficulty was not experimentation itself.
 
 It was trying to develop a coherent product while the definition of that product kept changing.
 
----
 
 ### The Hottie Gumball Machine
 
@@ -147,7 +146,6 @@ Looking back, the concept is interesting less for its novelty than for what it r
 
 We were exploring interaction models before the industry had settled on what social networking was supposed to accomplish.
 
----
 
 ### The Pressure to Personalize
 
@@ -347,7 +345,6 @@ Our customization experiments were one example.
 
 The constant pursuit of new capabilities was another.
 
----
 
 ### The Blast
 
