@@ -232,3 +232,12 @@ Otherwise, even sophisticated systems can collapse under institutional uncertain
 The future of enterprise AI will not be defined solely by capability. It will also depend on whether organizations can build systems in which people remain able to understand, question, and govern the decisions being made around them.
 
 The lesson extends beyond banking. If institutions struggle to govern algorithms influencing financial decisions, they may face similar challenges as automated systems shape public services, civic infrastructure, and public trust.
+
+## Conceptual Foundations
+
+Two established research traditions help situate this work. Star and Griesemer's concept of *boundary objects* explains how a shared artifact can remain useful to groups with different responsibilities and interpretations. That lens is particularly relevant to the AI Sprint Kit's canvases and alignment maps. Lee and See's work on *appropriate reliance* clarifies why trust in automation should be calibrated to its capabilities and limits, rather than maximized indiscriminately. It informs the emphasis here on inspectable signals, correction, and human review.
+
+These references provide conceptual context for the design approach. They do not independently substantiate the operational outcomes reported in this study.
+
+- Star, Susan Leigh, and James R. Griesemer. (1989). [“Institutional Ecology, 'Translations' and Boundary Objects: Amateurs and Professionals in Berkeley's Museum of Vertebrate Zoology, 1907–39.”](https://doi.org/10.1177/030631289019003001) *Social Studies of Science*, 19(3), 387–420.
+- Lee, John D., and Katrina A. See. (2004). [“Trust in Automation: Designing for Appropriate Reliance.”](https://doi.org/10.1518/hfes.46.1.50_30392) *Human Factors*, 46(1), 50–80.
