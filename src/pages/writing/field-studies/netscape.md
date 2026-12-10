@@ -83,7 +83,7 @@ At the time, the immediate challenge was more modest: helping people feel that t
 
 Years later, I would encounter related questions at Yahoo!, where personalization operated at a much larger scale.
 
-<figure>
+<figure class="publication-figure">
   <img src="/images/writing/netscape-broadcast-configurable.svg" alt="Comparison of a uniform published homepage and a modular homepage arranged around an individual's interests and priorities." loading="lazy" />
   <figcaption><strong>Figure 1. From broadcast to configurable space.</strong> Early portals shifted some control over information organization from publishers to users. Later systems increasingly inferred preferences rather than relying on explicit configuration.</figcaption>
 </figure>
@@ -164,7 +164,7 @@ Looking back, I think much of the design challenge can be expressed through a si
 
 That question remains relevant well beyond the early internet.
 
-<figure>
+<figure class="publication-figure">
   <img src="/images/writing/netscape-aol-operating-layer.svg" alt="Layer diagram showing familiar everyday participation above AOL's integrated identity, messaging, navigation, billing, and support services, with internet infrastructure beneath." loading="lazy" />
   <figcaption><strong>Figure 2. AOL as an operating layer.</strong> AOL mediated early internet complexity through an integrated environment. That familiarity lowered barriers while defining the boundaries of the experience.</figcaption>
 </figure>
@@ -221,7 +221,7 @@ The goal is not to make a complex system seem infallible.
 
 It is to make the system usable without requiring people to surrender their judgment.
 
-<figure>
+<figure class="publication-figure">
   <img src="/images/writing/netscape-absorbing-complexity.svg" alt="Comparison between a simple-looking interface that leaves hidden dependencies and failures to the user, and one backed by managed dependencies, communicated uncertainty, and recoverable escalation." loading="lazy" />
   <figcaption><strong>Figure 3. Removing versus absorbing complexity.</strong> Removing complexity from view does not remove its burden. Absorbing it means managing dependencies, communicating uncertainty, and making failure recoverable.</figcaption>
 </figure>
