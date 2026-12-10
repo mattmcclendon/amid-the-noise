@@ -1,288 +1,234 @@
 ---
 layout: "../../../layouts/PublicationLayout.astro"
-title: "Wells Fargo"
-subtitle: "Field Study"
-description: "A field study on designing trustworthy AI systems inside a regulated financial institution, focusing on governance, human oversight, operational alignment, and scalable experimentation."
-pubDate: "2018-09-15"
+title: "Designing Human-Governed AI in a Regulated Enterprise"
+subtitle: "How Wells Fargo operationalized AI experimentation, trust, and decision governance across 17 business units"
+description: "A practitioner field study on the AI Sprint Kit, cross-functional decision boundaries, and human oversight in regulated enterprise AI."
+pubDate: "2019-09-15"
+revisionDate: "2026-12-09"
 heroImage: "/images/writing/field-study-wells-fargo.png"
 heroAlt: "Abstract visualization of layered decision systems and governed AI workflows"
 tags: ["AI Governance", "Decision Systems", "Enterprise AI"]
 tier: "tier-1"
 ---
 
-# Designing Human-Governed AI in a Regulated Enterprise
->How Wells Fargo operationalized AI experimentation, trust, and decision governance across 17 business units
-
----
 ## Context
 
-In 2019, Wells Fargo’s AI Enterprise Solutions organization faced a problem that had little to do with model capability.
+In 2019, Wells Fargo's AI Enterprise Solutions organization faced a problem that had little to do with model capability.
 
 The institution had talent. It had data. It had executive interest in artificial intelligence.
 
 What it lacked was operational alignment.
 
-Teams across fraud, operations, compliance, and customer service were attempting to explore machine learning in parallel, often without shared language, governance structure, or clear ownership of risk. Some groups viewed AI as transformational. Others viewed it as a regulatory liability waiting to happen.
+Teams across fraud, operations, compliance, and customer service were exploring machine learning in parallel, often without shared language, governance structures, or clear ownership of risk. Some groups viewed AI as transformational. Others saw a potential regulatory liability.
 
-Most initiatives stalled long before deployment.
+Many initiatives stalled long before deployment.
 
 The challenge was not simply designing AI systems.
 
-The challenge was designing organizational trust around them.
+**The challenge was designing organizational trust around them.**
 
-This work focused on helping Wells Fargo create repeatable, human-centered frameworks for AI experimentation that could survive inside a highly regulated environment without collapsing under ambiguity, fear, or procedural friction.
+My work focused on creating repeatable, human-centered approaches to AI experimentation that could function within a highly regulated institution without collapsing under ambiguity, fear, or procedural friction.
 
----
+## A Note on Perspective
+
+This field study draws on my direct work in Wells Fargo's AI Enterprise Solutions organization, including a design thinking playbook, workshop frameworks, alignment canvases, and AI-assisted workflow explorations.
+
+It is a retrospective practitioner account, not a controlled experiment or a comprehensive corporate history. The operational outcomes described here reflect internal pilot tracking and observations rather than independently audited benchmarks. I distinguish design intent, observed changes, and broader organizational interpretation wherever the available evidence permits.
+
+The inquiry connects to established ideas in human-computer interaction and organizational sensemaking, particularly distributed cognition, boundary objects, and calibrated trust: how shared artifacts can make different disciplines' assumptions visible, and how people decide when technical assistance deserves reliance.
+
 ## The Institutional Problem
 
-Across 17 business units, teams struggled with the same recurring questions:
+Across 17 business units, teams faced recurring questions:
 
 - Who owns model accountability?
 - What level of interpretability is required?
 - How should legal and compliance teams participate?
-- Where does human judgment remain mandatory?
-- What qualifies as experimentation versus production risk?
+- Where must human judgment remain mandatory?
+- What separates experimentation from production risk?
 
-Most teams were not blocked by technology.
+Many teams were not blocked primarily by technology.
 
 They were blocked by uncertainty.
 
-The absence of a shared operational framework created hesitation at every stage of the process. Data science teams could build prototypes, but business leaders often lacked confidence in deployment pathways. Compliance teams entered conversations too late. Product discussions drifted into abstract ambition without clear hypotheses, governance boundaries, or measurable decision logic.
+Without a shared operational framework, hesitation surfaced at every stage. Data scientists could develop prototypes while business leaders lacked confidence in the path to deployment. Compliance sometimes entered conversations late. Product discussions drifted into abstract ambition without clear hypotheses, governance boundaries, or measurable decision logic.
 
 The organization did not need more AI enthusiasm.
 
-It needed systems capable of making AI legible.
+**It needed systems capable of making AI legible.**
 
----
+<figure class="publication-figure">
+  <img src="/images/writing/wells-fargo-decision-boundaries.svg" alt="Conceptual contrast: data science, product, legal and operations pass work through fragmented handoffs, versus a shared framing layer that establishes scope, review checkpoints and escalation before a pilot." loading="lazy" />
+  <figcaption><strong>Figure 1. Fragmented silos versus shared decision boundaries.</strong> Isolated handoffs stall when ownership and risk remain implicit. Shared checkpoints make responsibilities visible before experimentation.</figcaption>
+</figure>
+
 ## Designing Trust Before Scale
 
-The work began with a simple premise:
-
-AI adoption inside regulated environments depends less on raw model capability than on whether institutions can understand, govern, and intervene in the decision process.
+The work began with a premise: AI adoption in regulated environments depends not only on model capability, but also on whether institutions can understand, govern, and intervene in the decision process.
 
 This shifted the focus away from speculative product thinking and toward operational design.
 
-Discovery sessions were conducted with stakeholders across legal, fraud, customer operations, compliance, product, and data governance. Rather than treating governance as a downstream constraint, governance became part of the design process itself.
-
+Discovery sessions brought together stakeholders across legal, fraud, customer operations, compliance, product, and data governance. Rather than treating governance as a constraint to satisfy at the end, we brought it into the design process.
 
 The goal was to reduce ambiguity before scaling experimentation.
 
-One recurring example involved the use of natural language processing to identify quiet warning signs buried inside large volumes of customer communications. The technical feasibility was rarely the point of debate.
+One recurring example involved natural language processing to identify warning signals within large volumes of customer communications. The technical feasibility was not the only question.
 
-Product teams saw an opportunity to surface signals earlier. Compliance teams worried about explainability and escalation responsibility. Data scientists could build models, but ownership of decisions remained unclear.
+Product teams saw opportunities to surface signals earlier. Compliance teams raised concerns about explanation and escalation. Data scientists could build models, but decision ownership was harder to establish.
 
-The initiative spent months circulating between stakeholders because nobody could clearly articulate where human judgment ended and automated assistance began.
+The initiative spent months moving among stakeholders as questions about the boundary between automated assistance and human authority remained unresolved.
 
-Once those questions became explicit, the conversation changed.
+Once those questions were explicit, the conversation changed.
 
-The problem was no longer whether AI should be used.
+The question was no longer simply whether AI should be used.
 
-The problem became how it could be tested safely.
+It became **how the idea could be tested responsibly**.
 
-Several core principles emerged:
+Several principles shaped the work:
 
-- Human override must remain visible and intentional
-- Interpretability matters as much as predictive accuracy
-- Escalation pathways should be designed before deployment
-- AI pilots should be framed as testable hypotheses, not executive mandates
-- Shared language reduces organizational resistance
+- Human override should be visible and intentional.
+- Interpretability must be considered alongside predictive performance.
+- Escalation paths should be designed before deployment.
+- AI pilots should begin with testable hypotheses, not executive mandates.
+- Shared language can reduce friction across organizational boundaries.
 
-These principles became foundational across multiple initiatives.
-
----
 ## The AI Sprint Kit
 
-One major initiative involved designing a repeatable framework for AI discovery and experimentation across business units.
+One of my principal contributions was designing the **AI Sprint Kit**, a structured framework within our design thinking playbook for discovering, framing, and evaluating AI opportunities across business units.
 
+The goal was not simply to document potential applications of machine learning.
 
-The resulting system became known internally as the AI Sprint Kit.
+It was to change how conversations happened.
 
-The goal was not simply to document AI opportunities.
+Many governance discussions began as presentation decks and ended as circular debates. Teams disagreed about risk, ownership, and feasibility without a common structure for making assumptions visible.
 
-The goal was to change how conversations happened.
+**The Sprint Kit changed the geometry of the room.**
 
-Many governance discussions began as presentation decks and ended as circular debates. Teams argued about risk, ownership, and feasibility without a common structure for making assumptions visible.
+Through shared canvases, stakeholder alignment maps, and hypothesis-driven exercises, I designed a process that brought technical feasibility, operational constraints, and governance questions into the same conversation.
 
-The Sprint Kit changed the geometry of the room.
-
-Shared canvases, alignment maps, and hypothesis frameworks moved discussions away from abstract ambition and toward explicit decisions. Ownership became visible. Dependencies became visible. Escalation paths became visible.
+Ownership became visible. Dependencies became visible. Escalation paths became visible.
 
 Ambiguity became harder to hide.
 
-A blank section on a canvas was no longer an abstract concern. It was a visible gap in ownership, accountability, or decision-making. Teams could no longer disagree in the abstract. They had to point to the specific assumption, checkpoint, or dependency creating friction.
+A blank section on a canvas was no longer an abstract concern. It marked a specific gap in accountability, evidence, or decision-making. Participants could point to the assumption or checkpoint causing friction rather than disagreeing only in general terms.
 
-The kit introduced structured workflows that helped teams move from executive enthusiasm for AI toward testable operational concepts grounded in governance, feasibility, and user value.
+The playbook organized the work around four connected components:
 
-Core components included:
+- **AI Framing Canvas:** Define the problem, expected model behavior, data readiness, operational dependencies, human checkpoints, and decision ownership.
+- **Stakeholder Alignment Maps:** Clarify who owns data, decisions, escalation authority, compliance review, and post-launch accountability.
+- **Scientific Method Playbook:** Turn ambitions into testable hypotheses, success criteria, and measurable experiments.
+- **Trust and Feedback Loops:** Establish review checkpoints for interpretability, auditability, correction, and reflection after pilots.
 
----
-### AI Framing Canvas
+<figure class="publication-figure">
+  <img src="/images/writing/wells-fargo-ai-sprint-kit.svg" alt="Conceptual reconstruction of the AI Sprint Kit workflow: framing, stakeholder alignment, hypothesis-driven experimentation, and review connect in a loop that returns unresolved assumptions to the framing stage." loading="lazy" />
+  <figcaption><strong>Figure 2. The AI Sprint Kit as a shared decision workflow.</strong> Structured canvases turned abstract debate into explicit questions of ownership, risk, and testability. Conceptual reconstruction, not an original Wells Fargo artifact.</figcaption>
+</figure>
 
-A structured framework for defining:
+The framework helped teams connect executive expectations to engineering work and establish more deliberate routes toward experimentation.
 
-- problem space
-- expected model behavior
-- data readiness
-- operational dependencies
-- human checkpoints
-- decision ownership
+Internal pilot tracking indicated that participating groups reduced the average time from concept to a testable initiative by approximately sixfold. That figure is an internally reported outcome, not an independently verified benchmark, and it should not be read as a claim about every business unit.
 
----
-### Stakeholder Alignment Maps
+The more enduring change was a shared operational language for AI. Four shifts became visible in the way participating teams framed their work:
 
-Visual systems that clarified who owned:
+- **Risk** became something to define and test, rather than only avoid.
+- **Governance** became an early design partnership, rather than solely a final approval gate.
+- **Human oversight** became part of the workflow, rather than merely an emergency escalation.
+- **AI pilots** became hypotheses to evaluate, rather than promises to deliver.
 
-- data
-- decisions
-- escalation authority
-- compliance review
-- post-launch accountability
-
----
-### Scientific Method Playbook
-
-A hypothesis-driven structure that reframed AI initiatives as measurable experiments rather than aspirational product narratives.
-
----
-### Trust and Feedback Loops
-
-Embedded review checkpoints designed to preserve interpretability, auditability, and post-pilot reflection.
-
-The system reduced confusion between executive expectations and engineering execution while helping teams establish safer experimentation pathways.
-
-Pilot groups reduced average time from concept to testable initiative by approximately sixfold.
-
-
-More importantly, the organization began developing a shared operational language around AI.
-
-That shift showed up in four practical ways:
-
-- **Risk** moved from something to avoid toward a hypothesis to test.
-- **Governance** moved from an approval gate toward a design partnership.
-- **Human oversight** moved from an escalation point toward active participation.
-- **AI pilots** moved from executive aspiration toward testable hypotheses.
-
----
 ## Human-in-the-Loop Governance
 
-Another major area of focus centered on human oversight inside AI-assisted workflows.
+Another area of focus was human oversight within AI-assisted workflows.
 
-Rather than positioning machine learning systems as autonomous decision-makers, the work emphasized AI as a support layer for human judgment.
+Rather than treating machine learning as an autonomous decision-maker, we explored its role as a support layer for human judgment.
 
-This became especially important in customer operations environments where language, urgency, and compliance risk did not simply intersect. They collided in real time.
+This mattered in customer operations, where language, urgency, and compliance risk could converge in real time.
 
-The NLP initiative focused on turning unstructured customer communication into usable signal, including:
+The NLP work examined how to turn unstructured customer communications, including support notes, chat transcripts, escalation reports, and service interactions, into usable signals.
 
-- support notes
-- chat transcripts
-- escalation reports
-- customer service interactions
+Several interaction patterns were important:
 
-Several interaction patterns emerged as critical.
+- **Inline confidence indicators:** Make prediction confidence and sentiment signals inspectable rather than treating automated classifications as unquestionable facts.
+- **Feedback and correction:** Allow frontline operators to validate, reject, or correct model outputs within their workflows.
+- **Escalation signals:** Surface language patterns associated with compliance risk, retention concerns, or operational urgency so that staff can consider earlier intervention.
 
----
-### Inline Confidence Scores
+These patterns are best understood as the design of meaningful human checkpoints, not evidence that model predictions were themselves sufficient grounds for consequential decisions.
 
-Prediction confidence and sentiment scoring remained visible to users rather than hidden behind opaque automation.
+Internal workflow observations suggested reduced response lag for high-risk customer communications and greater confidence in triage priorities. The available account does not establish a controlled causal estimate or a generalizable performance benchmark.
 
----
-### Feedback and Correction Modes
-
-Frontline operators could validate, reject, or correct model outputs directly inside the workflow.
-
-This transformed operational usage into an ongoing learning system rather than a static deployment.
-
----
-### Escalation Signal Layers
-
-Language patterns associated with compliance risk, customer retention concerns, or operational urgency were surfaced proactively to support earlier intervention.
-
-The resulting workflows reduced average response lag for high-risk customer communications while improving user confidence in triage prioritization.
-
-The broader lesson was clear:
+The broader lesson was clear.
 
 Trust does not emerge from automation alone.
 
-Trust emerges when people understand how decisions are being shaped and retain meaningful authority within the system.
+**Trust emerges when people can understand how decisions are being shaped and retain meaningful authority within the system.**
 
----
+<figure class="publication-figure">
+  <img src="/images/writing/wells-fargo-human-triage.svg" alt="Human-in-the-loop triage model: incoming customer communication produces inspectable risk and confidence signals; a frontline operator validates, corrects, or escalates a case to specialist review, with feedback returning to signal evaluation." loading="lazy" />
+  <figcaption><strong>Figure 3. Human-in-the-loop triage and escalation.</strong> Inspectable signals and explicit review paths support human authority rather than turning operators into passive approvers. Conceptual workflow reconstruction.</figcaption>
+</figure>
+
 ## Cross-Functional Alignment as System Design
 
-One of the most important outcomes of the engagement had little to do with interfaces.
+One of the most important aspects of the engagement had little to do with interface screens.
 
-The deeper challenge involved aligning organizational incentives across teams that historically operated in isolation.
+The deeper challenge was aligning institutional incentives across groups that traditionally worked in isolation.
 
 Legal teams evaluated exposure.
 
-Data science teams optimized for model performance.
+Data science teams optimized model performance.
 
-Product groups prioritized delivery velocity.
+Product groups prioritized delivery.
 
 Operations teams focused on stability and escalation handling.
 
-Without a shared framework, every AI conversation fragmented.
+Without a shared framework, AI conversations could fragment along those boundaries.
 
-The work introduced collaborative rituals and governance structures that allowed these groups to participate earlier and more constructively in the design process.
+The work introduced collaborative rituals and design artifacts that invited these groups into the same discussion earlier, with shared terms for the decisions they needed to make.
 
-This changed the institutional posture toward experimentation.
+Some previously stalled machine learning initiatives were subsequently reevaluated and moved toward deployment as governance and interpretability expectations became clearer. That progression involved many teams and cannot be attributed to the Sprint Kit alone.
 
-Several dormant machine learning initiatives that had previously stalled were eventually reevaluated and approved for deployment once governance and interpretability structures became clearer.
+The change in posture was nevertheless significant.
 
-The cultural shift was subtle but important.
+Instead of ending at *“We cannot do this safely,”* teams could begin asking, *“How would we test this responsibly?”*
 
-The organization moved from:
+That distinction altered what was possible to discuss, evaluate, and authorize.
 
-> “We cannot do this safely.”
-
-toward:
-
-> “Here is how we test this responsibly.”
-
-That distinction changed the trajectory of adoption.
-
----
 ## Outcomes
 
-The collective initiatives contributed to measurable operational and organizational outcomes:
+Across the engagement, internal tracking and practitioner observation pointed to several outcomes:
 
-- AI sprint adoption across 17 business units
-- Faster movement from concept to pilot validation
-- Increased confidence in AI-assisted triage workflows
-- Improved interpretability and governance visibility
-- Stronger collaboration between compliance, product, and data science teams
-- Re-evaluation and deployment of previously stalled ML initiatives
-- Reduction in response lag for high-risk operational communications
+- AI experimentation frameworks were introduced across an organization spanning 17 business units; the depth of adoption varied by initiative.
+- Participating pilot groups moved more quickly from initial concept toward testable proposals, with an internally reported approximately sixfold improvement.
+- Stakeholders gained clearer visibility into governance roles and decision checkpoints.
+- Cross-functional collaboration improved as product, data science, operations, and compliance shared framing artifacts.
+- Previously stalled initiatives could be reconsidered with more explicit requirements for testing and oversight.
+- Customer-communication triage explorations suggested opportunities to reduce response lag while keeping consequential review with people.
 
-More importantly, the work helped establish institutional muscle memory around governed experimentation.
+These observations should not be confused with an audited institution-wide impact study. The clearer conclusion is that the work helped teams build a repeatable practice for governed experimentation.
 
 The systems were not designed to remove human judgment.
 
-They were designed to support it under pressure.
+**They were designed to support it under pressure.**
 
----
 ## Reflections
 
-Large institutions rarely fail because they lack intelligence.
+Large institutions rarely struggle because they lack intelligence.
 
-They fail because decision-making becomes fragmented across systems, incentives, and organizational boundaries.
+They struggle when decision-making becomes fragmented across systems, incentives, and organizational boundaries.
 
-AI amplifies that problem if governance, accountability, and interpretability are treated as secondary concerns.
+AI can amplify that fragmentation if governance, accountability, and interpretability remain secondary concerns.
 
+The work at Wells Fargo left a lasting mark on how I think about enterprise AI. The hardest problems were often organizational and human, even when the technical questions were substantial.
 
-The work at Wells Fargo reinforced a principle that continues to shape my approach today.
-
-It also permanently changed how I think about enterprise AI. The hardest problems were rarely technical. They were organizational, human, and ultimately questions of trust.
+In probabilistic systems, plausible outputs can conceal uncertainty. Clear escalation rules, inspectable evidence, and genuine opportunities for correction help keep people from carrying unexamined risk or becoming passive rubber stamps.
 
 The most important layer in enterprise AI is often not the model itself.
 
-It is the layer where human beings decide whether the system deserves trust.
+**It is the layer where human beings decide whether the system deserves trust.**
 
 That layer must be designed deliberately.
 
-Otherwise, even sophisticated systems collapse under institutional uncertainty.
+Otherwise, even sophisticated systems can collapse under institutional uncertainty.
 
-The future of enterprise AI will not be defined solely by capability.
+The future of enterprise AI will not be defined solely by capability. It will also depend on whether organizations can build systems in which people remain able to understand, question, and govern the decisions being made around them.
 
-It will be defined by whether organizations can build systems where people remain capable of understanding, questioning, and governing the decisions being made around them.
-
-The lesson extends well beyond banking. If institutions struggle to govern the algorithms that influence financial decisions, they will struggle even more with the systems that increasingly shape public services, civic infrastructure, and public trust.
+The lesson extends beyond banking. If institutions struggle to govern algorithms influencing financial decisions, they may face similar challenges as automated systems shape public services, civic infrastructure, and public trust.
