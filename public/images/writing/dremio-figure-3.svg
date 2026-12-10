@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-labelledby="title desc">
+  <title id="title">The SQL Operational Cockpit</title>
+  <desc id="desc">The repository and branch stay in view as the analyst selects a table, runs a query, inspects its results, and returns to the catalog.</desc>
+  <style>
+    text { font: 16px ui-monospace, Menlo, monospace; fill: #31322e; font-variant-numeric: tabular-nums }
+    .note { font-size: 14px }
+    .head { font-weight: bold }
+    .line, .arrow, .old, .box, .gate { stroke: #383932; stroke-width: 1; vector-effect: non-scaling-stroke; fill: none }
+    .arrow { marker-end: url(#arrow) }
+    .old { stroke-dasharray: 4 5 }
+    .gate { fill: #eadb9d }
+  </style>
+  <defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="m1 1 6 3-6 3" fill="none" stroke="#383932"/></marker></defs>
+  <rect width="640" height="300" fill="#f7f6f2"/>
+  <rect class="box" x="22" y="22" width="596" height="256"/>
+  <path class="line" d="M22 80h596M204 80v198M204 177h414"/>
+  <text class="head" x="40" y="56">Repository / Branch Context</text>
+  <text x="39" y="111">Catalog Tree</text>
+  <path class="line" d="M47 130v84m0-72h18m-18 35h18m-18 35h18"/>
+  <text class="note" x="75" y="148">Source</text><text class="note" x="75" y="183">Schema</text><text class="note" x="75" y="218">Table</text>
+  <text x="226" y="113">SQL Authoring</text><path class="line" d="M227 132h108m-108 9h78"/>
+  <text x="226" y="209">Live Execution / Results</text>
+  <path class="line" d="M228 223h106m-106 10h106m-106 10h106m-73-20v20m39-20v20"/>
+  <path class="arrow" d="M128 212h47v-63h47"/>
+  <path class="arrow" d="M477 116h66v80"/><text class="note" x="552" y="159">Run</text>
+  <path class="arrow" d="M444 232v25H148v-32"/>
+</svg>

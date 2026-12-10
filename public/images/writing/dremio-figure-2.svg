@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 288" role="img" aria-labelledby="title desc">
+  <title id="title">Where the Git Analogy Diverges</title>
+  <desc id="desc">A text merge leads to tests and runtime verification. A schema and table merge leads to human inspection of the impact on downstream reports.</desc>
+  <style>
+    text { font: 16px ui-monospace, Menlo, monospace; fill: #31322e; font-variant-numeric: tabular-nums }
+    .note { font-size: 14px }
+    .head { font-weight: bold }
+    .line, .arrow, .old, .box, .gate { stroke: #383932; stroke-width: 1; vector-effect: non-scaling-stroke; fill: none }
+    .arrow { marker-end: url(#arrow) }
+    .old { stroke-dasharray: 4 5 }
+    .gate { fill: #eadb9d }
+  </style>
+  <defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="m1 1 6 3-6 3" fill="none" stroke="#383932"/></marker></defs>
+  <rect width="640" height="288" fill="#f7f6f2"/>
+  <path class="line" d="M320 23v242M24 62h592"/>
+  <text class="head" x="30" y="44">Code Repository</text><text class="head" x="348" y="44">Data Lakehouse</text>
+  <text x="30" y="100">Branch</text><text x="348" y="100">Branch</text>
+  <path class="arrow" d="M40 112v29"/><path class="arrow" d="M358 112v29"/>
+  <text x="30" y="167">Text merge</text><text x="348" y="167">Schema &amp; table merge</text>
+  <path class="arrow" d="M40 178v26"/><path class="arrow" d="M358 178v26"/>
+  <text x="30" y="234">Runtime / test</text><text x="30" y="255">verification</text>
+  <rect class="gate" x="340" y="207" width="276" height="61"/>
+  <text x="354" y="231">Human inspection gate</text><text class="note" x="354" y="254">Downstream report impact</text>
+</svg>

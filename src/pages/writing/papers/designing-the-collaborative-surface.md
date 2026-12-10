@@ -254,8 +254,8 @@ The philosophy becomes more useful when examined under the pressure of actual wo
   </a>
   <a class="supporting-field-study" href="/writing/field-studies/dremio/">
     <span class="supporting-field-study-kicker">Dremio · Field Study</span>
-    <strong>The Edge of What We Know</strong>
-    <span>Outsider perception, situated learning, shared language, and the way collaborative teams move the boundary of expertise.</span>
+    <strong>Before the Query Runs</strong>
+    <span>At Dremio, the person who wanted to query the data rarely held the permissions to connect it. Designing for that handoff shaped how we approached branches, SQL authoring, and changes to live tables.</span>
   </a>
   <a class="supporting-field-study" href="/writing/field-studies/ca-technologies/">
     <span class="supporting-field-study-kicker">CA Technologies · Field Study</span>

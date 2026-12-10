@@ -11,9 +11,9 @@ const fieldStudyModules = import.meta.glob('./*.md', { eager: true });
 const fieldStudyMetadata: Record<string, { title: string; meta: string; description: string }> = {
   'dremio': {
     meta: 'Dremio',
-    title: 'The Edge of What We Know',
+    title: 'Before the Query Runs',
     description:
-      'What designing at Dremio revealed about outsider perception, situated learning, shared language, and the way collaborative teams move the boundary of expertise.',
+      'At Dremio, the person who wanted to query the data rarely held the permissions to connect it. Designing for that handoff shaped how we approached branches, SQL authoring, and changes to live tables.',
   },
   'automation-anywhere': {
     meta: 'Automation Anywhere',
