@@ -37,6 +37,8 @@ Meanwhile, users were developing their own ideas about what the platform meant t
 
 That tension shaped almost everything we designed.
 
+---
+
 ## A Note on Perspective
 
 This field study draws on my experience as Friendster's first designer, alongside earlier work with Mark Weinstein on SuperGroups, SuperFamily, and SuperFriends.
@@ -48,6 +50,8 @@ Memory is selective, and later developments inevitably influence how earlier eve
 The underlying inquiry is familiar within human-computer interaction: people do not simply use systems as designed. They interpret, adapt, and incorporate them into their lives, often in ways their creators did not anticipate.
 
 At Friendster, I encountered that distinction almost daily.
+
+---
 
 ## When Relationships Became the Interface
 
@@ -87,6 +91,8 @@ Friendster brought many of these questions into a different setting, with rapid 
 
 The scale changed the nature of the work.
 
+---
+
 ## Designing for a Moving Target
 
 One of the defining characteristics of designing at Friendster was the speed at which product direction changed.
@@ -110,6 +116,8 @@ Some experimentation was inevitable. Social networking was an emerging category,
 The difficulty was not experimentation itself.
 
 It was trying to develop a coherent product while the definition of that product kept changing.
+
+---
 
 ### The Hottie Gumball Machine
 
@@ -139,6 +147,8 @@ Looking back, the concept is interesting less for its novelty than for what it r
 
 We were exploring interaction models before the industry had settled on what social networking was supposed to accomplish.
 
+---
+
 ### The Pressure to Personalize
 
 MySpace introduced another pressure.
@@ -158,6 +168,8 @@ Changing a background color gives someone a degree of control over presentation.
 It does not necessarily give them control over how they communicate identity, establish social conventions, or make a space feel like their own.
 
 That distinction became more apparent through another experience.
+
+---
 
 ## When Users Claimed the Interface
 
@@ -208,6 +220,8 @@ The mistake is assuming that the meaning of an interaction is fully captured by 
 People had invested the space with meaning we had not adequately accounted for.
 
 Their response made that visible.
+
+---
 
 ## The Servers Were Losing Reality
 
@@ -274,6 +288,8 @@ This was an infrastructure problem with direct implications for trust.
   <figcaption><strong>Figure 1. Static page delivery versus living social graph state.</strong> Social networks depend on consistent representations of shared relationships. When that state diverges, a technical inconsistency can become a social uncertainty.</figcaption>
 </figure>
 
+---
+
 ## The Philippines Problem
 
 Another revealing mismatch emerged through geographic usage.
@@ -305,6 +321,8 @@ The organization was trying to catch up, sometimes by limiting access to the ver
   <figcaption><strong>Figure 2. Organizational time versus social time.</strong> The system needed an overnight California window for repairs while Philippine users were active. Filtering traffic preserved maintenance time at the cost of participation. Conceptual reconstruction, not measured traffic data.</figcaption>
 </figure>
 
+---
+
 ## The Competitive Fog
 
 Friendster operated within a rapidly changing landscape.
@@ -328,6 +346,8 @@ A competitor's interface could be copied more readily than the social conditions
 Our customization experiments were one example.
 
 The constant pursuit of new capabilities was another.
+
+---
 
 ### The Blast
 
@@ -362,6 +382,8 @@ From inside the earlier experiments, it looked much less orderly.
 Ideas circulated. Features appeared. Assumptions changed.
 
 We were discovering the behavior while trying to design the product.
+
+---
 
 ## The Internet Becomes Behavioral
 
@@ -404,6 +426,8 @@ It is that the more deeply a system becomes embedded in people's relationships a
 The product is no longer only what the company builds.
 
 It is also what people do with it.
+
+---
 
 ## What Friendster Really Was
 
@@ -461,6 +485,8 @@ It helped me recognize them.
   <img src="/images/writing/friendster-social-infrastructure.svg" alt="Three linked layers of a social platform: interface choices such as visibility and expression, social behaviors such as belonging and community habits, and organizational responsibilities such as infrastructure and operating routines." loading="lazy" />
   <figcaption><strong>Figure 3. From product features to social infrastructure.</strong> As people build social practices around a platform, interface decisions acquire consequences beyond the original feature. Design, infrastructure, and governance become interdependent.</figcaption>
 </figure>
+
+---
 
 ## Reflections
 
