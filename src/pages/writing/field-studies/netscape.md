@@ -7,7 +7,7 @@ pubDate: "2001-06-15"
 revisionDate: "2026-12-09"
 heroImage: "/images/writing/field-study-netscape.png"
 heroAlt: "Abstract browser windows, messaging signals, and connected interface geometry surrounding the Netscape logo on a soft off-white background."
-tags: ["Netscape", "Field Study", "Internet History"]
+tags: ["Netscape", "Retrospective Reflection", "Internet History"]
 tier: "tier-1"
 ---
 
