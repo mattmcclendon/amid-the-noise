@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="314" viewBox="0 0 640 314" role="img" aria-labelledby="title desc">
+<title id="title">Two Ways into the Same Portfolio Change</title><desc id="desc">Both views show the same portfolio at Friday close: Holding A fell 20 dollars, Holding B rose 5, and the total fell 15 dollars over the week. Either view gives access to the figures and the explanation.</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="m1 1 6 3-6 3" fill="none" stroke="#383932"/></marker></defs>
+<style>text{font:16px ui-monospace,Menlo,monospace;fill:#31322e;font-variant-numeric:tabular-nums}.head{font-weight:bold}.sm{font-size:14px}.box,.gate,.line,.rule,.arrow{stroke:#383932;stroke-width:1;fill:none;vector-effect:non-scaling-stroke}.gate{fill:#eadb9d}.rule{opacity:.55}.arrow{marker-end:url(#arrow)}</style>
+<rect width="640" height="314" fill="#f7f6f2"/>
+<text x="20" y="30" class="head">Start with the figures</text>
+<text x="330" y="30" class="head">Start with the explanation</text>
+<rect x="20" y="47" width="291" height="233" class="box"/>
+<text x="32" y="72" class="sm">One week · Friday close</text>
+<path d="M30 85h270" class="rule"/>
+<rect x="330" y="47" width="291" height="233" class="box"/>
+<text x="342" y="72" class="sm">One week · Friday close</text>
+<path d="M340 85h270" class="rule"/>
+<rect x="31" y="97" width="268" height="73" class="gate"/>
+<text x="43" y="123" class="sm">Holding A −$20 · B +$5</text>
+<text x="43" y="151" class="sm">Portfolio change: −$15</text>
+<text x="33" y="202" class="sm">A’s decline outweighed</text>
+<text x="33" y="223" class="sm">B’s smaller gain.</text>
+<text x="33" y="259" class="sm">Read explanation</text>
+<rect x="341" y="97" width="268" height="73" class="gate"/>
+<text x="351" y="124" class="sm">A’s decline outweighed</text>
+<text x="351" y="148" class="sm">B’s smaller gain.</text>
+<text x="342" y="202" class="sm">Holding A −$20 · B +$5</text>
+<text x="342" y="223" class="sm">Portfolio change: −$15</text>
+<text x="342" y="259" class="sm">Inspect figures</text>
+<text x="20" y="304" class="sm">Illustrative holdings and values</text>
+</svg>

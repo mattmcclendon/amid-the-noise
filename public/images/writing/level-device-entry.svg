@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="275" viewBox="0 0 640 275" role="img" aria-labelledby="title desc">
+<title id="title">Three Ways to Enter Fidelity</title><desc id="desc">Three independent views of the same illustrative holding at 10:30. The iPhone highlights an alert trigger, the iPad a historical comparison, and the desktop an order review.</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="m1 1 6 3-6 3" fill="none" stroke="#383932"/></marker></defs>
+<style>text{font:16px ui-monospace,Menlo,monospace;fill:#31322e;font-variant-numeric:tabular-nums}.head{font-weight:bold}.sm{font-size:14px}.box,.gate,.line,.rule,.arrow{stroke:#383932;stroke-width:1;fill:none;vector-effect:non-scaling-stroke}.gate{fill:#eadb9d}.rule{opacity:.55}.arrow{marker-end:url(#arrow)}</style>
+<rect width="640" height="275" fill="#f7f6f2"/>
+<text x="20" y="30" class="head">iPhone</text>
+<rect x="20" y="48" width="188" height="175" class="box"/>
+<text x="30" y="75" class="sm">Holding A · 10:30</text>
+<path d="M30 88h167" class="rule"/>
+<text x="30" y="113" class="">Stock alert</text>
+<rect x="28" y="128" width="171" height="48" class="gate"/>
+<text x="36" y="158" class="sm">Change: −2.0%</text>
+<text x="30" y="201" class="sm">Weekly move alert</text>
+<text x="228" y="30" class="head">iPad</text>
+<rect x="228" y="48" width="188" height="175" class="box"/>
+<text x="238" y="75" class="sm">Holding A · 10:30</text>
+<path d="M238 88h167" class="rule"/>
+<text x="238" y="113" class="">Price history</text>
+<rect x="236" y="128" width="171" height="48" class="gate"/>
+<text x="244" y="158" class="sm">Week: −2.0%</text>
+<text x="238" y="201" class="sm">Compare periods</text>
+<text x="436" y="30" class="head">Desktop</text>
+<rect x="436" y="48" width="188" height="175" class="box"/>
+<text x="446" y="75" class="sm">Holding A · 10:30</text>
+<path d="M446 88h167" class="rule"/>
+<text x="446" y="113" class="">Order review</text>
+<rect x="444" y="128" width="171" height="48" class="gate"/>
+<text x="452" y="158" class="sm">Buy · 5 shares</text>
+<text x="446" y="201" class="sm">Review details</text>
+<text x="20" y="252" class="sm">Illustrative holding and values</text>
+</svg>

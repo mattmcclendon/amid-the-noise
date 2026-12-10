@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-labelledby="title desc">
+<title id="title">What a Team Does with a Behavioral Finding</title><desc id="desc">An observation about urgency informs a team decision. One possible design makes terms and returning later visible. Another emphasizes immediacy and makes acting now the easiest path.</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="m1 1 6 3-6 3" fill="none" stroke="#383932"/></marker></defs>
+<style>text{font:16px ui-monospace,Menlo,monospace;fill:#31322e;font-variant-numeric:tabular-nums}.head{font-weight:bold}.sm{font-size:14px}.box,.gate,.line,.rule,.arrow{stroke:#383932;stroke-width:1;fill:none;vector-effect:non-scaling-stroke}.gate{fill:#eadb9d}.rule{opacity:.55}.arrow{marker-end:url(#arrow)}</style>
+<rect width="640" height="300" fill="#f7f6f2"/>
+<text x="25" y="32" class="head">Research observation</text>
+<text x="25" y="65" class="sm">Urgency can change how people weigh a choice.</text>
+<path d="M319 77v26" class="arrow"/>
+<rect x="183" y="110" width="272" height="40" class="gate"/>
+<text x="197" y="136" class="head">Team chooses a response</text>
+<path d="M319 151v22H164v25" class="arrow"/>
+<path d="M319 173h153v25" class="arrow"/>
+<rect x="20" y="205" width="290" height="78" class="box"/>
+<rect x="329" y="205" width="290" height="78" class="box"/>
+<text x="32" y="233" class="head">Show terms</text>
+<text x="32" y="258" class="sm">Make returning later easy.</text>
+<text x="341" y="233" class="head">Emphasize immediacy</text>
+<text x="341" y="258" class="sm">Make acting now easiest.</text>
+</svg>

@@ -1,185 +1,72 @@
 ---
 layout: "../../../layouts/PublicationLayout.astro"
-title: "LEVEL Studios"
-subtitle: "Field Study"
-description: "A field study on agency life, behavioral systems, mobile strategy, and the transition from desktop-era interaction to continuous digital presence."
+title: "Portable Trust"
+subtitle: "What mobile strategy at Fidelity taught me about attention, financial guidance, and the limits of personalization"
+description: "At LEVEL Studios, I worked across accounts including Fidelity, NetApp, Cisco, Saba, and VMware. The Fidelity work raised a question that stayed with me: if an investor understood a stock alert and put the iPhone away, had the app done its job? Behavioral research for Fidelity and Walmart made me think harder about whose interests shape what an interface encourages someone to do next."
 pubDate: "2009-10-12"
 heroImage: "/images/writing/field-study-level-studios.png"
 heroAlt: "Abstract mobile interface geometry and connected behavioral patterns surrounding the LEVEL Studios logo on a soft off-white background."
-tags: ["LEVEL Studios", "Field Study", "Mobile Strategy"]
+tags: ["Field Studies","Mobile Strategy","Behavioral Systems"]
 tier: "tier-1"
 ---
 
-# Portable Trust
-> Inside LEVEL Studios, where institutions learned the internet would follow people everywhere.
+For nearly six months, I lived in Boston. I worked directly for LEVEL Studios, dividing my time among several clients. At Fidelity, one conversation I kept having was about what belonged in a native iPhone app. Someone with an iPhone could already open Fidelity’s website in a browser. A feature list told us what we could put on the phone. It told us very little about why an investor would reach for it.
 
-For nearly six months, I lived in Boston working with Fidelity Investments through LEVEL Studios. At the time, the financial industry was still trying to understand what mobile technology actually meant.
+A stock alert made the question concrete. I might want to know which stock had moved, what triggered the alert, and when it happened. Once I knew those things, I might put the phone back in my pocket. From the investor’s side, that was a complete interaction. I had learned what I came to learn. There was no missing step where I should have placed a trade.
 
-Most institutions approached mobile as a smaller desktop.
-
-That assumption did not survive very long.
-
-The real shift was behavioral.
-
-People were no longer interacting with systems from fixed locations at predictable times. Financial systems were becoming ambient. A portfolio could suddenly exist in a pocket, on a train platform, inside a grocery line, or in the middle of an anxious moment at two in the morning.
-
-That changed the emotional cadence of digital interaction completely.
+At LEVEL, I remember our team being consulted on gestures for Apple’s Human Interface Guidelines. People were still working out what to expect when they touched a screen, and a great deal of care went into making an action feel natural under someone’s finger. The Fidelity work kept taking me back to a question that came before choosing a gesture: what had the person picked up the device to do?
 
 ---
 
-## The Agency as Adaptation Engine
+## Where the Investor Enters
 
-Agency life during that period operated at a strange velocity. Every client represented a different worldview, different technical constraints, and different assumptions about user behavior.
+At Fidelity in 2009, the iPhone and the desktop gave us two different starting points: noticing a change and sitting down ready to trade. Soon after, when the iPad arrived in 2010, I had a third way to explain what I meant by *portable experience touchpoints*. Someone might pick up a tablet with a question about a company and spend the whole session researching it. Each device made sense as a place to begin.
 
-At LEVEL Studios, the work spanned companies including:
-- Fidelity Investments
-- Cisco
-- NetApp
-- HTC
-- Vizio
-- Saba
+A desktop trader could have arrived knowing exactly which order they wanted to enter. Designing a sequence that sent everyone from phone to tablet to desktop would have made the investor do extra work to satisfy our diagram.
 
-The environments changed constantly.
+I rarely thought a native app needed feature parity with the website. What mattered was which tasks it handled well and how faithfully it represented the account. A phone could offer fewer research tools and still earn an investor’s trust. If an alert named a price and the desktop showed a different figure without a timestamp that explained the difference, an omitted feature was the least of our problems. The investor now had to decide which version of Fidelity to believe.
 
-One week involved enterprise infrastructure.
-The next focused on consumer hardware.
-Another revolved around financial trust systems.
-
-The connective tissue between all of them was translation.
-
-Large organizations often understood their products deeply while struggling to understand how ordinary people experienced them emotionally. My role frequently involved translating institutional complexity into systems that felt coherent, navigable, and trustworthy.
-
-That work became increasingly important as digital systems moved from destination-based experiences into continuous presence.
-
-The internet was no longer a place people visited.
-
-It was becoming infrastructure.
+<figure class="publication-figure">
+  <img src="/images/writing/level-device-entry.svg" width="640" height="275" alt="Three independent views of the same illustrative holding at 10:30. The iPhone highlights an alert trigger, the iPad a historical comparison, and the desktop an order review." loading="lazy" />
+  <figcaption><strong>Figure 1. Three Ways to Enter Fidelity.</strong> Conceptual reconstruction of the device strategy as it evolved from 2009 into 2010.</figcaption>
+</figure>
 
 ---
 
-## Designing for Behavioral Difference
+## How Much Explanation Comes First?
 
-One of the most important lessons from that period came from segmentation work.
+Knowing the device told us something about the occasion. It couldn’t tell us how someone preferred to make sense of financial information. An investor looking at a phone might want every underlying number. Someone with a large desktop monitor might still want one plain sentence explaining what had changed.
 
-At Fidelity, we developed multiple behavioral learning segments designed to tailor information and communication strategies to different types of investors. The important insight was not demographic. It was psychological.
+At Fidelity, we developed behavioral learning segments to help shape communications for investors. Two people with similar holdings could want different ways into the same information. One might look first for a historical comparison and want to inspect the figures behind it. Another might want to understand how a change related to a longer-term goal before deciding whether the figures deserved a closer look.
 
-People do not process risk, complexity, or financial uncertainty the same way.
+That distinction mattered because a preference for explanation tells you very little, on its own, about a person’s willingness to take financial risk. Someone can understand a complicated investment and appreciate a clear account of it. A cautious investor may be the person most interested in the details. Treating either preference as a permanent type would make the segment a poor guide the moment the person’s question changed.
 
-Some users wanted depth and analysis.
-Others wanted reassurance.
-Some needed guidance framed around long-term planning.
-Others responded more strongly to immediacy, simplicity, or emotional clarity.
+Consider a portfolio whose value has fallen. One account view could lead with the figures and make the comparison period immediately visible. Another could begin by saying which holdings contributed most to the change, then offer the same figures for inspection. The design decision is where the explanation begins. Both investors should be able to check the evidence and come to a conclusion the institution didn’t choose for them.
 
-The systems had to adapt accordingly.
-
-At the time, that level of behavioral targeting felt sophisticated. Looking back now, it also represented something larger beginning to emerge across the digital economy:
-- predictive personalization
-- adaptive content systems
-- behavioral segmentation
-- emotionally calibrated interfaces
-
-The internet was learning how to model people.
-
-That realization became even more pronounced during segmentation studies conducted for Walmart. The scale of the research was enormous, involving dozens of behavioral segments operating alongside traditional demographic models.
-
-The findings were extraordinarily effective.
-
-They were also deeply revealing.
-
-Some purchasing behaviors correlated less with income or geography and more with subconscious patterns:
-- impulse regulation
-- aspirational identity
-- stress response
-- reward sensitivity
-- financial self-control
-
-The systems learned how to identify not merely who people were, but how they behaved under pressure.
-
-The longer I worked around these systems, the harder it became not to notice the asymmetry underneath them.
-
-The same infrastructure capable of reducing friction and improving accessibility could also exploit compulsion, amplify debt, and manipulate vulnerability.
-
-Same mechanics.
-Different incentives.
+<figure class="publication-figure">
+  <img src="/images/writing/level-investor-context.svg" width="640" height="314" alt="Both views show the same portfolio at Friday close: Holding A fell 20 dollars, Holding B rose 5, and the total fell 15 dollars over the week. Either view gives access to the figures and the explanation." loading="lazy" />
+  <figcaption><strong>Figure 2. Two Ways into the Same Portfolio Change.</strong> Illustration of a communication strategy. The panels do not reproduce shipped Fidelity screens.</figcaption>
+</figure>
 
 ---
 
-## Mobile Changed the Emotional Contract
+## What the Same Knowledge Makes Possible
 
-Desktop interaction once implied intention.
+Working at an agency let me see behavioral research used to answer a different set of questions. Segmentation studies for Walmart examined purchasing patterns across dozens of groups alongside traditional demographic measures. Income and geography could describe aspects of a customer’s circumstances. They left open questions about why a purchase felt urgent, what made a reward appealing, or how stress figured into a decision.
 
-A person sat down at a computer for a reason. The interaction had edges. Beginning and ending points existed naturally.
+Looking back at that work alongside Fidelity, I became more interested in what happened *after* a team had learned something about the people it served. A research finding describes a pattern across people and occasions. It gives a designer a question to investigate. It doesn’t establish that a particular person looking at a particular screen is anxious, impulsive, or in need of reassurance.
 
-Mobile systems dissolved those boundaries.
+Even a well-supported observation leaves an institutional choice. If people tend to act quickly when a situation feels urgent, a team can make the terms easier to inspect and give someone room to reconsider. A team rewarded for immediate action might see a reason to make the opportunity feel more fleeting. Both responses are available to people reading the same research. My concern is with that latitude: the better we become at understanding a decision, the more responsibility we have for what we put in front of the person making it.
 
-That shift forced institutions to rethink trust itself.
-
-A banking interface no longer competed only with other financial products. It competed with distraction, stress, fragmented attention, environmental interruptions, and emotional exhaustion. Systems had to function clearly under entirely different cognitive conditions.
-
-The challenge was no longer simply usability.
-
-The challenge became continuity.
-
-How do systems maintain coherence as users move between:
-- devices
-- locations
-- emotional states
-- levels of urgency
-- levels of confidence
-
-That question has quietly followed nearly every phase of my career since.
+<figure class="publication-figure">
+  <img src="/images/writing/level-behavioral-finding.svg" width="640" height="300" alt="An observation about urgency informs a team decision. One possible design makes terms and returning later visible. Another emphasizes immediacy and makes acting now the easiest path." loading="lazy" />
+  <figcaption><strong>Figure 3. What a Team Does with a Behavioral Finding.</strong> Conceptual illustration of an ethical question raised by the research. Neither branch depicts a Fidelity or Walmart deployment.</figcaption>
+</figure>
 
 ---
 
-## The Shape of Modern Systems
+## When the Phone Goes Back in the Pocket
 
-Looking back now, the LEVEL Studios years feel like a transition point between two versions of the internet.
+I still come back to the stock alert because it offers a simple test of the strategy. Say the investor sees the alert, understands what happened, and goes on with their morning. What would the team count? A measure built around session length or progression toward a trade could make the encounter look unfinished. Asking the investor what they needed to know might produce a different answer.
 
-The earlier web emphasized exploration.
-The emerging web emphasized persistence.
-
-Systems were becoming:
-- continuous
-- personalized
-- predictive
-- adaptive
-- emotionally aware
-
-At the time, those capabilities still felt innovative.
-
-Today, they form the foundation of nearly every major digital platform.
-
-What changed most for me during that period was my understanding of influence.
-
-Design was no longer simply about navigation or aesthetics. Behavioral systems had become powerful enough to shape:
-- attention
-- spending
-- emotional response
-- confidence
-- trust
-- decision-making itself
-
-Once that realization becomes visible, it is difficult to stop seeing it.
-
----
-
-## What Stayed With Me
-
-The most important thing I carried forward from LEVEL Studios was not mobile strategy or behavioral segmentation.
-
-It was the realization that systems are never neutral.
-
-Every interface carries assumptions about:
-- what matters
-- who matters
-- how people should behave
-- what outcomes are rewarded
-- which vulnerabilities become economically useful
-
-The internet had matured beyond experimentation by then.
-
-It was beginning to shape daily life structurally.
-
-Looking back now, I think many institutions understood the technical implications of that shift long before they understood the ethical ones.
-
-In many ways, we still do.
+That was the responsibility I felt in helping a financial institution find its place on a personal device. A customer who gave Fidelity permission to interrupt them had extended a particular kind of trust. What the institution did with the next few seconds mattered. Sometimes the best outcome was that the person understood the change, made a decision to leave things alone, and put the phone away.
