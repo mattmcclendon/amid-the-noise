@@ -70,13 +70,13 @@
   {
     "pubDate": "2012-04-01",
     "title": "Palette as Exploration",
-    "subtitle": "Evernote",
+    "subtitle": "What preschool fingerpainting changed about the way we approached color in Skitch",
     "slug": "evernote-research",
-    "description": "What observing children at a preschool revealed about color, constraint, and how people actually explore interfaces.",
+    "description": "When our Skitch design reviews kept returning to swatch grids, I suggested we watch preschoolers fingerpaint. Seeing how one mark informed the next changed the question we brought back to Evernote: what did someone need to see on the image before choosing how to emphasize it?",
     "tags": [
-      "Design",
-      "User Research",
-      "Systems"
+      "Field Studies",
+      "Interaction Architecture",
+      "User Research"
     ],
     "tier": "",
     "heroImage": "",

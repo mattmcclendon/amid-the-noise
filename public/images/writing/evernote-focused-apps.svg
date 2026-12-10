@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="306" viewBox="0 0 640 306" role="img" aria-labelledby="title desc">
+<title id="title">One Focused App, One Testable Question</title><desc id="desc">Hello helped people remember a person, Food a meal, and Skitch a mark on an image. The Skitch review moves from seeing the mark to judging its emphasis and adjusting it if needed.</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="m1 1 6 3-6 3" fill="none" stroke="#383932"/></marker></defs>
+<style>text{font:16px ui-monospace,Menlo,monospace;fill:#31322e;font-variant-numeric:tabular-nums}.bold{font-weight:bold}.sm{font-size:14px}.box,.rule,.arrow,.line,.callout,.selection,.gate{fill:none;stroke:#383932;stroke-width:1;vector-effect:non-scaling-stroke}.gate{fill:#eadb9d}.rule{opacity:.55}.callout{stroke:#9e7f35}.arrow{marker-end:url(#arrow)}.paint{fill:none;stroke:#b9b8af;stroke-width:18;stroke-linecap:round}.darker{stroke:#84857c;opacity:.83}.darkest{stroke:#676960;opacity:.78}</style>
+<rect width="640" height="306" fill="#f7f6f2"/>
+<text x="26" y="35" class="bold">Companion app</text>
+<text x="260" y="35" class="bold">Activity</text>
+<path d="M24 52h586" class="rule"/>
+<text x="26" y="86" class="">Evernote Hello</text>
+<text x="260" y="86" class="">Remember a person</text>
+<text x="26" y="125" class="">Evernote Food</text>
+<text x="260" y="125" class="">Remember a meal</text>
+<text x="26" y="164" class="">Skitch</text>
+<text x="260" y="164" class="">Mark an image to share</text>
+<path d="M289 177v25H96v22" class="arrow"/>
+<text x="22" y="251" class="">See the mark</text>
+<path d="M148 246h31" class="arrow"/>
+<rect x="188" y="219" width="238" height="56" class="gate"/>
+<text x="200" y="241" class="">Does the detail</text>
+<text x="200" y="262" class="">stand out?</text>
+<path d="M427 246h32" class="arrow"/>
+<text x="469" y="251" class="sm">Adjust if needed</text>
+</svg>

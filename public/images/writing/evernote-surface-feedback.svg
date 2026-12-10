@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="270" viewBox="0 0 640 270" role="img" aria-labelledby="title desc">
+<title id="title">What the Surface Gives Back</title><desc id="desc">Three views of the same sheet show one broad mark, a crossing gesture, and a return to their overlap. The visible result can inform the next movement.</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="m1 1 6 3-6 3" fill="none" stroke="#383932"/></marker></defs>
+<style>text{font:16px ui-monospace,Menlo,monospace;fill:#31322e;font-variant-numeric:tabular-nums}.bold{font-weight:bold}.sm{font-size:14px}.box,.rule,.arrow,.line,.callout,.selection,.gate{fill:none;stroke:#383932;stroke-width:1;vector-effect:non-scaling-stroke}.gate{fill:#eadb9d}.rule{opacity:.55}.callout{stroke:#9e7f35}.arrow{marker-end:url(#arrow)}.paint{fill:none;stroke:#b9b8af;stroke-width:18;stroke-linecap:round}.darker{stroke:#84857c;opacity:.83}.darkest{stroke:#676960;opacity:.78}</style>
+<rect width="640" height="270" fill="#f7f6f2"/>
+<text x="22" y="36" class="">First mark</text>
+<text x="231" y="36" class="">Crossing gesture</text>
+<text x="436" y="36" class="">Return to overlap</text>
+<rect x="20" y="53" width="184" height="144" class="box"/>
+<g transform="translate(20 73)"><path d="M18 70Q48 44 80 54T144 39" class="paint"/></g>
+<rect x="226" y="53" width="184" height="144" class="box"/>
+<g transform="translate(226 73)"><path d="M18 70Q48 44 80 54T144 39" class="paint"/><path d="M53 19Q76 40 89 63T133 91" class="paint darker"/></g>
+<rect x="432" y="53" width="184" height="144" class="box"/>
+<g transform="translate(432 73)"><path d="M18 70Q48 44 80 54T144 39" class="paint"/><path d="M53 19Q76 40 89 63T133 91" class="paint darker"/><path d="M133 91Q93 99 84 60" class="paint darkest"/></g>
+<path d="M514 133l-38 93H349" class="callout"/>
+<text x="25" y="233" class="sm">Visible result of the previous gesture</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="286" viewBox="0 0 640 286" role="img" aria-labelledby="title desc">
+<title id="title">The Same Color in Two Places</title><desc id="desc">A selected gray swatch appears beside an unmarked screenshot. The same gray circles a label on an identical screenshot, losing contrast where it crosses the darker background.</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="m1 1 6 3-6 3" fill="none" stroke="#383932"/></marker></defs>
+<style>text{font:16px ui-monospace,Menlo,monospace;fill:#31322e;font-variant-numeric:tabular-nums}.bold{font-weight:bold}.sm{font-size:14px}.box,.rule,.arrow,.line,.callout,.selection,.gate{fill:none;stroke:#383932;stroke-width:1;vector-effect:non-scaling-stroke}.gate{fill:#eadb9d}.rule{opacity:.55}.callout{stroke:#9e7f35}.arrow{marker-end:url(#arrow)}.paint{fill:none;stroke:#b9b8af;stroke-width:18;stroke-linecap:round}.darker{stroke:#84857c;opacity:.83}.darkest{stroke:#676960;opacity:.78}</style>
+<rect width="640" height="286" fill="#f7f6f2"/>
+<text x="24" y="37" class="bold">Choose from the palette</text>
+<text x="331" y="37" class="bold">Judge it on the image</text>
+<g transform="translate(24 70)"><rect x="0" y="0" width="269" height="140" class="box"/><rect x="133" y="1" width="135" height="138" fill="#a7a69e"/><path d="M12 18h60m-60 12h91" class="rule"/><text x="96" y="86" class="bold">Label</text></g>
+<g transform="translate(331 70)"><rect x="0" y="0" width="269" height="140" class="box"/><rect x="133" y="1" width="135" height="138" fill="#a7a69e"/><path d="M12 18h60m-60 12h91" class="rule"/><text x="96" y="86" class="bold">Label</text></g>
+<rect x="40" y="222" width="114" height="36" class="box"/>
+<rect x="48" y="230" width="22" height="20" fill="#40433f"/>
+<rect x="82" y="230" width="22" height="20" fill="#a7a69e"/>
+<rect x="116" y="230" width="22" height="20" fill="#dddcd5"/>
+<rect x="79" y="226" width="28" height="28" class="selection"/>
+<ellipse cx="465" cy="150" rx="54" ry="33" fill="none" stroke="#a7a69e" stroke-width="5"/>
+<path d="M511 169l26 65h51" class="callout"/>
+<text x="330" y="261" class="sm">Mark crosses both tones</text>
+</svg>
