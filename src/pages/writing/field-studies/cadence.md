@@ -15,6 +15,8 @@ Checking a constraint asked something different of an engineer. The value they n
 
 As we worked on IC6, those observations helped me decide where a change to the interface could do some good. Moving a familiar command could interrupt a sequence an engineer had spent years mastering. Bringing a constraint value back to the element it described could spare that same engineer a trip through a dialog. A practiced user made both kinds of work look fluent. We had to pay attention to what that fluency was doing for them.
 
+---
+
 ## What an Engineer Could Carry from One Tool to the Next
 
 The Virtuoso product groups had developed different ways of working with UX. A team might bring us an individual screen to review, even when the interaction on that screen was one an engineer would encounter across several tools. A change that made sense within one product group could give an engineer another convention to learn elsewhere.
@@ -27,6 +29,8 @@ That question gave teams something specific to review together. Two tools could 
   <img src="/images/writing/cadence-cross-tool-inspection.svg" width="626" height="279" alt="Two tools expose different properties through the same inspect gesture beside the selected element. Both follow shared Human Interface Guidelines." loading="lazy" />
   <figcaption><strong>Figure 1. Carrying an Inspection Habit Across Tools.</strong> Conceptual reconstruction of the shared inspection behavior.</figcaption>
 </figure>
+
+---
 
 ## Bringing the Constraint Back to the Canvas
 
@@ -44,6 +48,8 @@ We explored three ways to keep diagnostic information attached to the work:
 </figure>
 
 The glyph and overlay did different jobs. A marker could tell an engineer where to look. The value beside it could help them decide whether anything needed to change. Keeping both in view mattered most at that moment of judgment, when the engineer wanted to inspect the circuit and still had a hand in the work.
+
+---
 
 ## Exploring Machine Learning for Verification Errors
 

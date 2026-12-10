@@ -16,6 +16,8 @@ At Automation Anywhere, I designed the operator verification queue and the admin
 
 Early in the pandemic, I invested heavily in data science coursework and earned IBM Watson certification so I could design around how probabilistic models actually behave rather than treating confidence scores as guarantees. Raising the confidence threshold sent more invoices to review. A misread value could still score high enough to pass.
 
+---
+
 ## Two Distances from the Work: In the Loop and On the Loop
 
 Designing reliable human oversight meant separating two roles that act on extracted records from different distances:
@@ -28,6 +30,8 @@ An administrator sits on the loop, supervising throughput across hundreds or tho
   <img src="/images/writing/automation-anywhere-figure-1.svg" width="640" height="334" alt="Records below threshold or failing initial checks wait for verification. Accepted records proceed downstream. A later discrepancy alerts an administrator in Control Center." loading="lazy" />
   <figcaption><strong>Figure 1. Two Paths After Extraction.</strong> Workflow reconstruction.</figcaption>
 </figure>
+
+---
 
 ## The Operator Queue: Verifying Against Primary Evidence
 
@@ -45,6 +49,8 @@ I structured the verification interface around three operational requirements:
   <img src="/images/writing/automation-anywhere-figure-2.svg" width="640" height="324" alt="Illustrative invoice with a source tax amount of 18.00, an extraction of 13.00, and the operator’s inline correction and confirmation control." loading="lazy" />
   <figcaption><strong>Figure 2. Evidence-Anchored Operator Verification.</strong> Workflow reconstruction.</figcaption>
 </figure>
+
+---
 
 ## The Administrator Cockpit: Catching What Cleared the Queue
 

@@ -16,6 +16,8 @@ A cloud data lakehouse brings people with different forms of authority into the 
 
 I joined Dremio without deep fluency in SQL, lakehouse storage engines, or versioned data repositories. For the first few months, I still noticed the steps that experienced users took for granted. Insiders know how to step around a broken handoff or translate internal jargon on the fly. A newcomer hits the seam directly. Soon a designer is explaining the system through the exact vocabulary that once obscured it. The practical work was capturing where orientation broke before familiarity made those rough edges invisible.
 
+---
+
 ## Onboarding as System Architecture
 
 My first substantial work focused on the first-time experience. Rather than serving as a surface tutorial, onboarding functioned as a compressed map of Dremio's conceptual model. Designing it forced the team to decide what someone needed to understand first, which dependencies could stay latent, and how the product held state across a split setup.
@@ -29,6 +31,8 @@ When the practitioner hit the AWS credential boundary without an administrative 
   <figcaption><strong>Figure 1. Split-Authority Onboarding Handoff.</strong></figcaption>
 </figure>
 
+---
+
 ## Shared Vernacular and Where the Git Analogy Breaks
 
 As the work moved from onboarding into daily data workflows, the central problem shifted from permissions to shared language. A data engineer can trace the downstream consequence of a schema change with precision, yet that knowledge stays trapped if it remains locked in database dialect. A designer can see that users lose their sense of location inside a repository, yet that observation goes nowhere if it never reaches the team defining the underlying model.
@@ -41,6 +45,8 @@ Working through those edge cases made the limits of the analogy clear. Source co
   <img src="/images/writing/dremio-figure-2.svg" width="640" height="288" alt="A text merge leads to tests and runtime verification. A schema and table merge leads to human inspection of the impact on downstream reports." loading="lazy" />
   <figcaption><strong>Figure 2. Where the Git Analogy Diverges.</strong></figcaption>
 </figure>
+
+---
 
 ## Designing Specialized Surfaces Without Becoming the Specialist
 
@@ -58,6 +64,8 @@ With that distinction established, the design work focused on three operational 
 </figure>
 
 Solving those problems took enough domain fluency to understand what each action risked, direct access to engineers and data practitioners to test edge cases, and steady focus on human requirements: orientation, continuity, recovery, and accountability.
+
+---
 
 ## What Stayed from the Work
 

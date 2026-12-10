@@ -11,6 +11,8 @@ tags: ["AI Governance", "Decision Systems", "Enterprise AI"]
 tier: "tier-1"
 ---
 
+---
+
 ## Context
 
 In 2019, Wells Fargo's AI Enterprise Solutions organization faced a problem that had little to do with model capability.

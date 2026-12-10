@@ -18,6 +18,8 @@ Intake for housing, benefits, and crisis support often spans several offices. Ea
 
 What interests me about that interval is who does the work. If neither office tells the resident that the referral arrived, it falls to the resident to find the right number, get someone on the phone, and explain enough of the situation for a staff member to locate the request. An apparently small omission in a notice has given someone another job to do.
 
+---
+
 ## What Should Travel with a Referral?
 
 Consider two questions a receiving office might ask. *Has anyone checked your proof of address?* is a question about work another office may already have completed. *Can you tell me why you had to leave your housing?* asks for a personal account. An intake form can make those look like two more empty fields. To the person answering, they are markedly different requests.
@@ -32,6 +34,8 @@ That is the distinction I would design around. Offices need to carry forward eno
   <img src="/images/writing/civic-intake-referral.svg" width="640" height="336" alt="The intake desk sends referral progress to the receiving office. The personal account stays separate. If more detail would help, the receiving worker explains its purpose and asks the resident." loading="lazy" />
   <figcaption><strong>Figure 1. What Travels with the Referral?</strong> Illustrative handoff between programs that can rely on the same address check.</figcaption>
 </figure>
+
+---
 
 ## Making the Next Move Clear
 
@@ -49,6 +53,8 @@ I’d design the notice around three pieces of information:
 </figure>
 
 “There’s nothing you need to do today” is a useful sentence only if the person can rely on it. Someone has to own the review. Staff answering the phone need access to the same status. If Friday passes, the notice needs to change. Writing the message is a way to discover whether those arrangements exist. Sometimes the hardest part of improving a confirmation screen is finding the person who can make its last sentence true.
+
+---
 
 ## What Needs to Be Asked Today?
 

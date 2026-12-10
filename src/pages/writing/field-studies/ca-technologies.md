@@ -20,6 +20,8 @@ The venture was exploring how people find expertise inside a large organization.
 
 Either answer in isolation would have been easy to misread. If we had heard only the interest in mapping expertise, we might have gone ahead with email ingestion. If we had heard the objection as a rejection of the venture, we might have walked away from a problem those buyers wanted help solving. We dropped direct email ingestion and kept working on the question their objection had opened: how else could we gather skills information these organizations would be willing to use?
 
+---
+
 ## The Gravity of an Existing Portfolio
 
 CA Technologies had a large enterprise software business with deep roots in mainframe and infrastructure systems. That business gave the Accelerator access to funding, engineering expertise, and commercial relationships. It also shaped who CA ordinarily heard from. An account team with a good reason to discuss infrastructure with a customer had little occasion to ask an M&A leader how they found expertise across the organization. Whozoo.io gave us a reason to have that conversation.
@@ -32,6 +34,8 @@ The Accelerator gave emerging ventures room to follow a question beyond those es
   <img src="/images/writing/ca-accelerator-customer-conversations.svg" width="636" height="330" alt="CA account teams reached infrastructure buyers. The Accelerator drew on enterprise capabilities to bring whozoo.io into conversations with HR and M&amp;A leaders. Buyer evidence could then travel back to CA." loading="lazy" />
   <figcaption><strong>Figure 1. Which Customer Conversations Reach the Company?</strong> Conceptual reconstruction.</figcaption>
 </figure>
+
+---
 
 ## Scoping the Work and Testing the Premise
 
@@ -48,6 +52,8 @@ At whozoo.io, the consequential turn came in conversation. By the time we had so
   <figcaption><strong>Figure 2. What an Estimate Can Tell You, and What a Customer Can Tell You.</strong> Conceptual reconstruction.</figcaption>
 </figure>
 
+---
+
 ## Why the Bookshelf Mattered
 
 Ash Maurya partnered with us, and every founder received a signed copy of his book. Our shelves filled up with Lean literature. We had *Lean UX*, *The Lean Startup*, and canvases for working through the assumptions behind a venture. Had someone published *Lean Lunch*, we probably would have bought that too.
@@ -60,6 +66,8 @@ That shared vocabulary helped us move people between ventures without losing the
   <img src="/images/writing/ca-accelerator-expertise-between-ventures.svg" width="636" height="334" alt="Research and product design help investigate whether a problem recurs. Engineering helps test feasibility. Commercial leads investigate who can authorize a pilot. Assumptions, evidence, and decisions stay with each venture." loading="lazy" />
   <figcaption><strong>Figure 3. How Expertise Moved Between Ventures.</strong> Conceptual reconstruction.</figcaption>
 </figure>
+
+---
 
 ## What Came Back from the Conversation
 
