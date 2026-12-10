@@ -4,8 +4,8 @@ title: "Every Square Had an Owner"
 subtitle: "Redesigning the Yahoo! homepage and My Yahoo! inside Yahoo Front Doors"
 description: "In 2006, my team at Yahoo Front Doors redesigned a homepage where nearly every 50-by-50-pixel square had its own product manager. On Yahoo’s main page, we set the hierarchy; on My Yahoo!, users arranged it themselves. I took my team to Stanford improv to practice extending a sketch before traffic critiques began."
 pubDate: "2006-09-15"
-heroImage: ""
-heroAlt: ""
+heroImage: "/images/writing/field-study-yahoo.webp"
+heroAlt: "Purple Yahoo! Field Study wordmark beside an illustration of the purple-and-gold Yahoo! freeway billboard in San Francisco."
 tags: ["Field Studies", "Systems Design", "Organizational Dynamics"]
 ---
 
