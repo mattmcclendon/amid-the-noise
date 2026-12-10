@@ -88,7 +88,6 @@ The “Congress Created Dust Bowl” campaign began during the water fights of t
 
 Allocation and pumping rules can indeed idle farmland, yet the causal certainty on the billboard does not hold. The [Public Policy Institute of California](https://www.ppic.org/publication/managing-water-and-farmland-transitions-in-the-san-joaquin-valley/) estimates that groundwater sustainability mandates drive most of the valley’s projected long-term water reduction, with climate change and environmental flows adding pressure. In PPIC’s most restrictive modeled scenario, with no new water supplies or water trading, nearly 900,000 acres could be fallowed. A [2025 study in Communications Earth & Environment](https://www.nature.com/articles/s43247-025-02306-0) also found fallowed farmland to be a major human-caused dust source in California. Yet dust alone does not assign blame to one actor: a field dried by aquifer depletion and one dried by a pumping cap can both generate dust while carrying very different histories of responsibility.
 
----
 
 ### The Reciprocal Account
 
@@ -114,7 +113,6 @@ When that path frays, the loss reaches well beyond payroll numbers, though the n
 
 That gap helps explain why calls to “restore logging” endure. A state can authorize forest treatments, but if local mills, trained crews, haulers, and markets for low-value wood are gone, authorization alone does not create working capacity on the ground. The signs ask for economic continuity in the vocabulary of a past industry. Continuity and restoration are not the same thing.
 
----
 
 ### What the Old Story Leaves Out
 
@@ -124,7 +122,6 @@ That history makes a return to old-style industrial logging indefensible, and ha
 
 The [State of Jefferson movement, dating back to 1941](https://ajud.assembly.ca.gov/sites/ajud.assembly.ca.gov/files/Appendix%20A%20Historical%20and%20Constitutional%20Background.pdf), captures that strain. Modern Jefferson politics carries commitments I do not share; secession would create new inequities without dissolving shared watersheds, fire risk, roads, power grids, or markets. Still, when a regional identity organizes around departure, the state should pay attention to what made belonging feel unrewarding. Communities can romanticize destructive industries, and demands for local control can crowd out Tribal sovereignty, workers, wildlife, and downstream water users. Yet a government that responds only by correcting the narrative misses what “restore logging” can signal: fewer land-based jobs, less local say over the work, and rules arriving through distant processes without a matching sense of agency.
 
----
 
 ### Building a Working Stewardship Economy
 
@@ -162,7 +159,6 @@ Environmental review plays a role. [An LAO review](https://lao.ca.gov/Publicatio
 
 Voters were asked to back a clear picture and have lived through a moving one.
 
----
 
 ### The Central Valley Is Not a Detour
 
