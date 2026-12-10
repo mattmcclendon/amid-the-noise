@@ -21,6 +21,8 @@ An agreement might cover more than one service or title. A provider could be inv
 
 I came away thinking that adding services would test what we meant by a contract system. We already had reasons to care about what an agreement authorized, which titles it covered, and when those rights applied. Services brought another set of questions into view: What did someone agree to do? Who would know when it happened? What work could go ahead once it did?
 
+---
+
 ## What happens between signing and payment?
 
 Construction gives me a way to see the difference more clearly. The [AIA’s instructions for applying for payment](https://help.aiacontracts.com/hc/en-us/articles/1500009308242-instructions-g702-1992-application-and-certificate-for-payment) describe a workflow in which a contractor reports completed work, previous payments, and the amount being requested. An architect reviews the application and certifies an amount for payment. The contract establishes what was agreed; the application gives the parties a way to deal with what has happened since.
@@ -34,11 +36,15 @@ We later narrowed part of the discovery to advances. That put a finer point on t
   <figcaption>The agreed terms give people a starting point. Evidence and payments can arrive on different schedules.</figcaption>
 </figure>
 
+---
+
 ## What would we actually need to build?
 
 Once I could see the work after signing, I started wondering how much of it already belonged in procurement or finance. [Oracle Fusion Cloud Procurement, for example](https://docs.oracle.com/en/cloud/saas/readiness/scm/26a/ssproc26a/26A-ssproc-wn-f41605.htm), supports confirming completed work against a progress payment schedule and sending it for approval. That capability makes it worth testing what an existing system could handle before planning a new workflow from the ground up.
 
 I’d give that test the same attention as a design review. Could an existing tool handle a delivery confirmation and get it to the person who approves payment? Could it carry a reference back to the agreement and the titles involved? The answers would tell us where configuration was enough and where an integration or a focused design investment might be warranted. For Deal Operations, I’d spend design time on the connection between the agreement, the service, and the title if that was the part people still had to reconstruct themselves.
+
+---
 
 ## Where I’d start
 
