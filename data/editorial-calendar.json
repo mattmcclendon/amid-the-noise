@@ -154,10 +154,10 @@
   },
   {
     "pubDate": "2020-10-15",
-    "title": "Automation Anywhere",
-    "subtitle": "Field Study",
+    "title": "When the Bot Is Almost Sure",
+    "subtitle": "Designing and shipping human oversight at Automation Anywhere",
     "slug": "automation-anywhere",
-    "description": "As enterprise automation evolved from deterministic bots toward adaptive AI systems, the central challenge shifted from execution speed to operational trust.",
+    "description": "When IQ Bot moved invoice extraction from fixed templates to probabilistic models, high-confidence errors became harder to catch than outright failures. I designed both sides of the oversight architecture: an operator queue that held unverified records out of downstream systems, and an administrator cockpit connected to Control Center alerts that surfaced recurring field failures for model tuning.",
     "tags": [
       "Field Studies",
       "AI Systems",

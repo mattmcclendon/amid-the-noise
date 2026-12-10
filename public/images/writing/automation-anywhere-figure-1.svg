@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="334" viewBox="0 0 640 334" role="img" aria-labelledby="title desc">
+  <title id="title">Two Paths After Extraction</title>
+  <desc id="desc">Records below threshold or failing initial checks wait for verification. Accepted records proceed downstream. A later discrepancy alerts an administrator in Control Center.</desc>
+  <defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="m1 1 6 3-6 3" fill="none" stroke="#383932"/></marker></defs>
+  <style>
+    text { font: 16px ui-monospace, Menlo, monospace; fill: #31322e; font-variant-numeric: tabular-nums }
+    .sm { font-size: 14px } .head { font-weight: bold }
+    .line,.rule,.arr,.box,.gate { stroke:#383932; stroke-width:1; fill:none; vector-effect:non-scaling-stroke }
+    .rule { opacity:.5 } .arr { marker-end:url(#arrow) } .gate { fill:#eadb9d }
+  </style>
+  <rect width="640" height="334" fill="#f7f6f2"/>
+  <text x="24" y="38" class="head">Below threshold or fails an initial check</text>
+  <rect x="24" y="62" width="288" height="55" class="gate"/>
+  <text x="38" y="86">Operator verification queue</text>
+  <text x="38" y="106" class="sm">In the loop</text>
+  <path d="M312 89h50" class="arr"/>
+  <text x="374" y="94">Verified → advance</text>
+  <path d="M157 117v29" class="arr"/>
+  <text x="37" y="170">Unverified → held</text>
+  <path d="M24 190h592" class="rule"/>
+  <text x="24" y="221" class="head">Meets threshold and passes initial checks</text>
+  <text x="24" y="262">Downstream</text>
+  <text x="24" y="282">processing</text>
+  <path d="M139 266h62" class="arr"/>
+  <text x="212" y="262">Later</text>
+  <text x="212" y="282">discrepancy</text>
+  <path d="M325 266h43" class="arr"/>
+  <rect x="378" y="238" width="238" height="56" class="gate"/>
+  <text x="391" y="261">Control Center alert</text>
+  <text x="391" y="282" class="sm">On the loop</text>
+  <text x="378" y="319" class="sm">↳ IQ Bot dashboard</text>
+</svg>

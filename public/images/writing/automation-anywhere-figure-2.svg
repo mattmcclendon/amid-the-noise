@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="324" viewBox="0 0 640 324" role="img" aria-labelledby="title desc">
+  <title id="title">Evidence-Anchored Operator Verification</title>
+  <desc id="desc">Illustrative invoice with a source tax amount of 18.00, an extraction of 13.00, and the operator’s inline correction and confirmation control.</desc>
+  <defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="m1 1 6 3-6 3" fill="none" stroke="#383932"/></marker></defs>
+  <style>
+    text { font: 16px ui-monospace, Menlo, monospace; fill: #31322e; font-variant-numeric: tabular-nums }
+    .sm { font-size: 14px } .head { font-weight: bold }
+    .line,.rule,.arr,.box,.gate { stroke:#383932; stroke-width:1; fill:none; vector-effect:non-scaling-stroke }
+    .rule { opacity:.5 } .arr { marker-end:url(#arrow) } .gate { fill:#eadb9d }
+  </style>
+  <rect width="640" height="324" fill="#f7f6f2"/>
+  <rect x="20" y="20" width="600" height="280" class="box"/>
+  <path d="M295 20v280" class="line"/>
+  <text x="37" y="50" class="head">Source invoice</text>
+  <text x="315" y="50" class="head">Field verification</text>
+  <path d="M20 68h600" class="line"/>
+  <rect x="38" y="86" width="236" height="185" class="box"/>
+  <text x="52" y="115">Invoice 0248</text>
+  <path d="M52 128h208" class="rule"/>
+  <text x="52" y="156">Subtotal</text>
+  <text x="171" y="156">200.00</text>
+  <rect x="48" y="168" width="213" height="32" class="box"/>
+  <text x="53" y="190">Tax</text>
+  <text x="180" y="190">18.00</text>
+  <text x="52" y="231">Total</text>
+  <text x="171" y="231">218.00</text>
+  <text x="315" y="106">Tax</text>
+  <text x="315" y="134">Extracted</text>
+  <text x="500" y="134">13.00</text>
+  <text x="315" y="160">Confidence</text>
+  <text x="500" y="160">Low</text>
+  <path d="M261 184h52" class="arr"/>
+  <rect x="316" y="174" width="272" height="32" class="box"/>
+  <text x="326" y="196">Correction</text>
+  <text x="498" y="196">18.00</text>
+  <rect x="316" y="229" width="202" height="42" class="gate"/>
+  <text x="330" y="256">Confirm field</text>
+  <text x="38" y="290" class="sm">Illustrative values</text>
+</svg>

@@ -1,8 +1,8 @@
 ---
 layout: "../../../layouts/PublicationLayout.astro"
-title: "Automation Anywhere"
-subtitle: "Field Study"
-description: "As enterprise automation evolved from deterministic bots toward adaptive AI systems, the central challenge shifted from execution speed to operational trust."
+title: "When the Bot Is Almost Sure"
+subtitle: "Designing and shipping human oversight at Automation Anywhere"
+description: "When IQ Bot moved invoice extraction from fixed templates to probabilistic models, high-confidence errors became harder to catch than outright failures. I designed both sides of the oversight architecture: an operator queue that held unverified records out of downstream systems, and an administrator cockpit connected to Control Center alerts that surfaced recurring field failures for model tuning."
 pubDate: "2020-10-15"
 heroImage: "/images/writing/field-study-automation-anywhere.png"
 heroAlt: "Abstract automation workflows intersecting with human oversight and adaptive systems"
@@ -10,182 +10,57 @@ tags: ["Field Studies", "AI Systems", "Enterprise Automation"]
 tier: "tier-1"
 ---
 
->Designing trust, explainability, and human oversight inside AI-assisted enterprise automation
+Rule-based automation failed loudly. In early invoice-processing workflows, a script looked for a value in a fixed coordinate on a page. When a vendor changed a layout or a scan arrived skewed, the bot stopped and threw an exception. Operators knew immediately why it halted and which rule needed repair. Introducing machine learning into IQ Bot changed the failure mode. Bots could now extract fields from semi-structured invoices across thousands of vendor formats. They could also be wrong while reporting high confidence.
 
-Enterprise automation historically depended on predictability.
+At Automation Anywhere, I designed the operator verification queue and the administrator cockpit we shipped for IQ Bot. An operator could hold an invoice and correct a field before it moved downstream. The harder design problem was giving an administrator enough evidence to investigate an invoice the bot had already accepted.
 
-Rules were defined.
-Conditions were evaluated.
-Actions executed.
+Early in the pandemic, I invested heavily in data science coursework and earned IBM Watson certification so I could design around how probabilistic models actually behave rather than treating confidence scores as guarantees. Raising the confidence threshold sent more invoices to review. A misread value could still score high enough to pass.
 
-The workflow behaved consistently because the logic itself remained fixed.
+## Two Distances from the Work: In the Loop and On the Loop
 
-As machine learning and AI-assisted systems entered enterprise automation environments, that stability began to change.
+Designing reliable human oversight meant separating two roles that act on extracted records from different distances:
 
-Bots could now:
-- interpret semi-structured information,
-- classify edge cases,
-- adapt to changing inputs,
-- and improve performance over time.
+An operator sits inside the loop on a single transaction. When an extraction falls below the confidence threshold or fails an immediate formatting rule, the invoice stops in a verification queue. Nothing moves forward without human confirmation. If the operator verifies or corrects the flagged fields, the record advances; if the record goes unverified, it stays excluded from downstream execution.
 
-The technical capabilities expanded rapidly.
+An administrator sits on the loop, supervising throughput across hundreds or thousands of invoices. In that layer, high-confidence records proceed into downstream systems so automation keeps moving, while system telemetry tracks where extraction accuracy starts to slip across fields and document groups.
 
-The larger challenge became human trust.
+<figure class="publication-figure">
+  <img src="/images/writing/automation-anywhere-figure-1.svg" width="640" height="334" alt="Records below threshold or failing initial checks wait for verification. Accepted records proceed downstream. A later discrepancy alerts an administrator in Control Center." loading="lazy" />
+  <figcaption><strong>Figure 1. Two Paths After Extraction.</strong> Workflow reconstruction.</figcaption>
+</figure>
 
-Across enterprise environments in healthcare, finance, logistics, and IT operations, one pattern surfaced repeatedly:
+## The Operator Queue: Verifying Against Primary Evidence
 
-Organizations were no longer simply automating tasks.
+At the transaction level, operators working under queue pressure did not need model weights or abstract explainability charts. They needed to confirm whether an extracted value matched the source invoice and clear exceptions quickly.
 
-They were introducing systems capable of probabilistic interpretation into operational workflows previously governed by deterministic logic.
+I structured the verification interface around three operational requirements:
 
-That distinction changed the user experience entirely.
+- **Selective escalation over blanket review.** High-confidence extractions that passed initial structural checks processed automatically, routing only low-confidence or rule-failing records to human review. Compared with manual inspection across incoming invoices, selective escalation reduced manual intervention by 35 percent.
 
----
+- **Source-to-output traceability.** Review screens linked every extracted field directly to its highlighted bounding region on the original invoice scan. Anchoring the model's output to primary visual evidence allowed operators to confirm or edit values in seconds without searching multi-page files.
 
-## From Static Execution to Adaptive Assistance
+- **Explicit confirmation gates.** Operators could accept, edit inline, or escalate a flagged record, with clear field-level status indicators showing what still required verification before the invoice could leave the queue.
 
-Traditional automation systems performed well inside tightly structured environments.
+<figure class="publication-figure">
+  <img src="/images/writing/automation-anywhere-figure-2.svg" width="640" height="324" alt="Illustrative invoice with a source tax amount of 18.00, an extraction of 13.00, and the operator’s inline correction and confirmation control." loading="lazy" />
+  <figcaption><strong>Figure 2. Evidence-Anchored Operator Verification.</strong> Workflow reconstruction.</figcaption>
+</figure>
 
-The moment variability entered the workflow, failure rates increased sharply.
+## The Administrator Cockpit: Catching What Cleared the Queue
 
-Rules multiplied.
-Maintenance overhead expanded.
-Operational confidence weakened.
+An operator queue can only govern the records sent to it. When an extraction cleared the confidence threshold with an inaccurate value, it bypassed the queue and moved downstream.
 
-Machine learning introduced a different model.
+Catching those errors required a second diagnostic loop built around post-threshold discrepancies. When an accepted invoice later failed a cross-field total check or triggered a downstream reconciliation discrepancy, the system generated a notification in Control Center. Clicking that alert took the administrator directly into an IQ Bot dashboard aggregating exceptions that required review.
 
-Instead of requiring explicit instructions for every scenario, systems could:
-- recognize patterns,
-- adapt to new inputs,
-- and improve classification behavior over time.
+Rather than forcing the administrator to inspect isolated invoices one by one, the dashboard grouped failures by field and document group. Seeing the same line-item or tax field fail repeatedly across a vendor layout turned isolated errors into a recognizable pattern. From that view, the administrator could inspect the underlying extraction behavior, adjust confidence thresholds, or update the document group's training rules without halting daily queue operations for everyone else.
 
-This dramatically reduced operational brittleness across enterprise workflows.
+<figure class="publication-figure">
+  <img src="/images/writing/automation-anywhere-figure-3.svg" width="640" height="327" alt="A reconciliation discrepancy opens an alert. The IQ Bot dashboard groups exceptions by field and document group so an administrator can inspect recurring tax-field failures and adjust a threshold or training rule." loading="lazy" />
+  <figcaption><strong>Figure 3. Control Center Alert to IQ Bot Exceptions Dashboard.</strong> Workflow reconstruction.</figcaption>
+</figure>
 
-In several environments:
-- bot failure rates dropped significantly,
-- false positives decreased,
-- and edge-case handling improved without requiring constant manual rule creation.
+In deterministic automation, the core engineering problem was keeping a script from breaking when an input layout shifted. In adaptive document extraction, the risk shifted to quiet drift: a model continuing to process invoices at high confidence while gradually misreading a field across an entire vendor group.
 
-More importantly, user interventions declined as confidence in system behavior increased.
+Separating single-record verification from supervisory telemetry gave each role clear authority. Operators protected transaction accuracy by gating low-confidence records before release. Administrators watched the aggregate behavior of records the bot had already accepted, using Control Center alerts and field-level exception patterns in the IQ Bot dashboard to catch what the model was sure about.
 
-The automation no longer felt fragile.
-
-It felt collaborative.
-
----
-
-## Trust Became the Product
-
-The most important UX challenge was not automation itself.
-
-It was interpretability.
-
-Users needed to understand:
-- why the system behaved a certain way,
-- when confidence was weak,
-- what changed over time,
-- and when human oversight remained necessary.
-
-Several design patterns consistently improved trust and adoption:
-- confidence scoring,
-- explainability dashboards,
-- progressive disclosure,
-- visible retraining signals,
-- contextual recommendations,
-- and transparent escalation pathways.
-
-These mechanisms reduced cognitive friction while preserving operational accountability.
-
-One insight became especially clear:
-
-People trusted adaptive systems far more when uncertainty itself became visible.
-
-Opaque confidence destroys adoption.
-
-Visible confidence enables calibrated trust.
-
----
-
-## Human Oversight Did Not Disappear
-
-AI-assisted automation did not eliminate human involvement.
-
-It changed where humans contributed most effectively.
-
-Instead of managing repetitive execution paths manually, users increasingly focused on:
-- exception handling,
-- reviewing low-confidence outputs,
-- validating ambiguous classifications,
-- monitoring operational drift,
-- and guiding retraining behavior.
-
-The workflow evolved from direct execution toward supervised orchestration.
-
-This distinction mattered operationally.
-
-The strongest systems preserved clear accountability boundaries even as automation capabilities expanded.
-
-Several workflow patterns consistently improved outcomes:
-- routing low-confidence tasks toward human review,
-- preserving contextual histories,
-- surfacing reasoning pathways,
-- and embedding inline feedback loops that improved future model behavior.
-
-The result was not fully autonomous automation.
-
-It was governed adaptability.
-
----
-
-## Designing for Operational Confidence
-
-Across enterprise deployments, the systems that scaled most successfully shared several traits:
-- users understood the boundaries of automation,
-- confidence thresholds were visible,
-- escalation pathways remained legible,
-- and system behavior could be interrogated rather than merely observed.
-
-This significantly improved operational trust.
-
-In several deployments:
-- task completion accuracy improved substantially,
-- manual intervention rates declined,
-- support overhead decreased,
-- and overall usability scores increased.
-
-The larger outcome, however, was behavioral.
-
-Users stopped treating automation as brittle infrastructure requiring constant vigilance.
-
-They began treating it as an operational collaborator.
-
-That psychological transition mattered more than any individual feature.
-
----
-
-## The Larger Pattern
-
-Enterprise AI systems increasingly operate inside environments where:
-- ambiguity exists,
-- inputs shift constantly,
-- edge cases emerge unpredictably,
-- and human accountability still matters.
-
-In these environments, automation alone is insufficient.
-
-Organizations need systems capable of balancing:
-- adaptability,
-- interpretability,
-- governance,
-- confidence calibration,
-- and human oversight simultaneously.
-
-That balance is not achieved through model performance alone.
-
-It emerges through the quality of interaction between people and adaptive systems.
-
-As enterprise workflows become increasingly AI-mediated, the future will belong not to the systems that automate the most tasks, but to the systems people trust enough to operationalize at scale.
-
-That is ultimately a design problem.
-
-Not simply a machine learning problem.
+This field study supports [The Reciprocal Intelligence Doctrine](/writing/papers/the-reciprocal-intelligence-doctrine/). For workflow screens and interface architecture, read the case study: <a href="https://mattm.cc/case-studies/automation-anywhere/" target="_blank" rel="noopener noreferrer">Human-in-the-Loop Control</a>.
