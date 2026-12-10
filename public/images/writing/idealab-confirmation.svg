@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-labelledby="title desc">
+<title id="title">What happens after the click?</title><desc id="desc">A car selection with model, options, and price branches into a purchase confirmation or a request sent to a dealer.</desc>
+<style>text{font:15px ui-monospace,Menlo,monospace;fill:#31322e}.head{font-weight:bold}</style>
+<rect width="640" height="300" fill="#f7f6f2"/>
+<text x="20" y="31" class="head">Choosing a car online</text>
+<rect x="155" y="49" width="330" height="114" stroke="#383932" fill="none"/>
+<path d="M155 67h330" fill="none" stroke="#383932"/>
+<text x="171" y="91">Model · Options · ZIP code</text>
+<text x="171" y="117">Price</text>
+<rect x="347" y="120" width="118" height="31" stroke="#383932" fill="#eadb9d"/>
+<text x="368" y="141">Continue</text>
+<path d="M406 152v36H169v34m237 -34h64v34" fill="none" stroke="#383932"/>
+<rect x="24" y="224" width="284" height="50" stroke="#383932" fill="none"/>
+<path d="M24 236h284" fill="none" stroke="#383932"/>
+<text x="34" y="260">Purchase confirmed</text>
+<rect x="332" y="224" width="284" height="50" stroke="#383932" fill="none"/>
+<path d="M332 236h284" fill="none" stroke="#383932"/>
+<text x="342" y="260">Request sent to dealer</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-labelledby="title desc">
+<title id="title">Who has the controls?</title><desc id="desc">The aquarium camera supplies a website and a TV broadcast. Two visitors see the rover feed, but only one has a control connection.</desc>
+<style>text{font:15px ui-monospace,Menlo,monospace;fill:#31322e}.head{font-weight:bold}</style>
+<rect width="640" height="300" fill="#f7f6f2"/>
+<text x="18" y="30" class="head">Aquarium feed</text>
+<text x="342" y="30" class="head">Proposed rover feed</text>
+<path d="M320 48v230" fill="none" stroke="#383932"/>
+<rect x="85" y="62" width="126" height="63" stroke="#383932" fill="none"/>
+<path d="M92 76q14 -6 28 0t28 0t28 0t28 0 M133 98q10 -13 26 0q-16 13 -26 0l-9 5v-10z" fill="none" stroke="#383932"/>
+<rect x="62" y="81" width="18" height="14" stroke="#383932" fill="none"/>
+<path d="M71 95l-11 24m11 -24 11 24 M147 126v32H84v30m63 -30h86v30" fill="none" stroke="#383932"/>
+<rect x="18" y="188" width="134" height="50" stroke="#383932" fill="none"/>
+<path d="M18 200h134" fill="none" stroke="#383932"/>
+<text x="28" y="224">Website</text>
+<rect x="170" y="188" width="128" height="50" stroke="#383932" fill="none"/>
+<path d="M170 200h128" fill="none" stroke="#383932"/>
+<text x="180" y="224">TV broadcast</text>
+<path d="M433 98h86l-10 22h-60z M468 97V75h24v12h-24" fill="none" stroke="#383932"/>
+<circle cx="455" cy="126" r="7" fill="none" stroke="#383932"/>
+<circle cx="477" cy="126" r="7" fill="none" stroke="#383932"/>
+<circle cx="500" cy="126" r="7" fill="none" stroke="#383932"/>
+<path d="M476 136v22h-78v30m78 -30h77v30" fill="none" stroke="#383932"/>
+<rect x="340" y="188" width="120" height="50" stroke="#383932" fill="none"/>
+<path d="M340 200h120" fill="none" stroke="#383932"/>
+<text x="350" y="224">Visitor 1</text>
+<rect x="492" y="188" width="128" height="50" stroke="#383932" fill="none"/>
+<path d="M492 200h128" fill="none" stroke="#383932"/>
+<text x="502" y="224">Visitor 2</text>
+<rect x="360" y="248" width="82" height="27" stroke="#383932" fill="#eadb9d"/>
+<text x="368" y="267">Control</text>
+<path d="M360 261h-26V101h87m-6 -4 6 4-6 4" fill="none" stroke="#383932"/>
+</svg>

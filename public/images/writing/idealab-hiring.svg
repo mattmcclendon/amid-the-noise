@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-labelledby="title desc">
+<title id="title">The work behind the job description.</title><desc id="desc">An eLease timeline connects an early user flow and annotated screen to scoping a role and hiring.</desc>
+<style>text{font:15px ui-monospace,Menlo,monospace;fill:#31322e}.head{font-weight:bold}</style>
+<rect width="640" height="300" fill="#f7f6f2"/>
+<text x="20" y="31" class="head">eLease · First funded months</text>
+<path d="M30 73h580m-8 -5 8 5-8 5" fill="none" stroke="#383932"/>
+<text x="26" y="61">Funding</text>
+<text x="529" y="61">Hiring</text>
+<rect x="20" y="113" width="174" height="122" stroke="#383932" fill="none"/>
+<text x="31" y="141" class="head">Early user flow</text>
+<rect x="32" y="162" width="53" height="32" stroke="#383932" fill="none"/>
+<rect x="125" y="162" width="54" height="32" stroke="#383932" fill="none"/>
+<path d="M85 178h40m-7 -5 7 5-7 5" fill="none" stroke="#383932"/>
+<text x="32" y="217">First steps</text>
+<rect x="216" y="113" width="193" height="122" stroke="#383932" fill="none"/>
+<text x="226" y="141" class="head">Annotated screen</text>
+<rect x="228" y="157" width="87" height="51" stroke="#383932" fill="none"/>
+<path d="M228 167h87m-75 11h40m16 13h43l7 -10h40m-37 11h37" fill="none" stroke="#383932"/>
+<rect x="431" y="113" width="189" height="122" stroke="#383932" fill="none"/>
+<text x="443" y="141" class="head">Role description</text>
+<rect x="444" y="157" width="160" height="28" stroke="#383932" fill="#eadb9d"/>
+<text x="451" y="176">Scope the role</text>
+<text x="444" y="215">Hire for the work</text>
+</svg>
