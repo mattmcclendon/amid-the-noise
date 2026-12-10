@@ -164,7 +164,6 @@ A reviewer could reconstruct this history from a comment thread. In the proposed
 
 An assistant could point to a heading that says “Agreement” above rows labeled “Version” and show both passages. That is a reason to check the scope of the label. The wording supplies no evidence that the agreement ended. I would let the designer decide whether to carry the question forward. Saving every possible ambiguity would give a reviewer a considerable amount of reading to do. If the field disappears, I would have the editor confirm where the question belongs.
 
----
 
 ### 5.1 Evaluating the proposal
 
