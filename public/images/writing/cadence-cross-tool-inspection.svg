@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="626" height="279" viewBox="0 0 626 279" role="img" aria-labelledby="title desc">
+<title id="title">Carrying an Inspection Habit Across Tools</title>
+<desc id="desc">Two tools expose different properties through the same inspect gesture beside the selected element. Both follow shared Human Interface Guidelines.</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="m1 1 6 3-6 3" fill="none" stroke="#383932"/></marker></defs>
+<style>
+text{font:16px ui-monospace,Menlo,monospace;fill:#31322e;font-variant-numeric:tabular-nums}.head{font-weight:bold}.sm{font-size:14px}
+.line,.box,.arrow,.dash,.trace,.signal{stroke:#383932;stroke-width:1;vector-effect:non-scaling-stroke;fill:none}.box{fill:#f7f6f2}.signal{fill:#eadb9d}.dash{stroke-dasharray:4 4}.trace{opacity:.7}.arrow{marker-end:url(#arrow)}
+</style>
+<rect width="626" height="279" fill="#f7f6f2"/>
+<text x="20" y="33" class="head">Tool A · layout</text>
+<text x="328" y="33" class="head">Tool B · schematic</text>
+<rect x="18" y="49" width="282" height="162" class="box"/>
+<rect x="326" y="49" width="282" height="162" class="box"/>
+<g transform="translate(39 72)"><path d="M0 16h29V0h45v16h36v35H84v15H54V48H20v18H0 M0 26h38V10h26v16h37v15H74v15H64V38H10v18H0" class="trace"/><rect x="32" y="27" width="14" height="8" class="box"/><rect x="50" y="16" width="9" height="9" class="box"/></g>
+<path d="M348 107h35l9-14 12 27 12-27 12 27 8-13h54" class="trace"/>
+<circle cx="120" cy="103" r="6" class="signal"/>
+<circle cx="425" cy="103" r="6" class="signal"/>
+<path d="M120 110v28h22" class="line"/>
+<path d="M425 110v28h22" class="line"/>
+<rect x="141" y="121" width="144" height="69" class="box"/>
+<rect x="446" y="121" width="146" height="69" class="box"/>
+<text x="152" y="145" class="head">Inspect</text>
+<text x="152" y="172" class="sm">Layer · metal</text>
+<text x="458" y="145" class="head">Inspect</text>
+<text x="458" y="172" class="sm">Type · resistor</text>
+<path d="M157 212v17h309v-17" class="line"/>
+<text x="171" y="258" class="sm">Shared Human Interface Guidelines</text>
+</svg>

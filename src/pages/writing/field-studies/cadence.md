@@ -1,222 +1,59 @@
 ---
 layout: "../../../layouts/PublicationLayout.astro"
-title: "Cadence Design Systems"
-subtitle: "Field Study"
-description: "Field study on rebuilding user experience systems for Cadence Virtuoso and DaVinci during the transition toward AI-assisted semiconductor design workflows."
+title: "Modernizing Without Breaking Muscle Memory"
+subtitle: "Expert workflows, in-canvas diagnostics, and early machine learning exploration in Cadence Virtuoso"
+description: "Engineers using Cadence Virtuoso could work from memory until a constraint check sent them away from the layout and into a separate form. I helped define interaction standards across the Virtuoso tools and explored how to bring diagnostic information back to the circuit element an engineer was inspecting."
 pubDate: "2015-06-15"
 heroImage: "/images/writing/field-study-cadence.png"
 heroAlt: "Abstract semiconductor visualization with layered circuit structures and spatial design systems"
-tags: ["Field Studies", "AI Systems", "Enterprise UX"]
+tags: ["Field Studies", "Complex Systems", "Enterprise Tooling"]
 ---
 
-# Cadence Design Systems
-> Designing Human-Guided Systems for Semiconductor Complexity
+Some of the engineers we worked with still preferred IC5141, an older version of Cadence Virtuoso. After years in the tool, they knew where to reach for the next command without looking. During an onsite research session at a Cadence office in Raleigh, North Carolina, I watched a circuit designer spend nearly an hour laying out a power loop by hand. He did that several times a week. He told us he liked doing it.
 
----
+Checking a constraint asked something different of an engineer. The value they needed was in a separate form. The circuit element it described was back on the canvas. To verify one parameter, they had to remember where they had been looking, find the value in a nested dialog, then return to the layout and reconstruct the relationship between the value and the geometry.
 
-## Context
+As we worked on IC6, those observations helped me decide where a change to the interface could do some good. Moving a familiar command could interrupt a sequence an engineer had spent years mastering. Bringing a constraint value back to the element it described could spare that same engineer a trip through a dialog. A practiced user made both kinds of work look fluent. We had to pay attention to what that fluency was doing for them.
 
-Cadence operates inside one of the most technically demanding environments in software.
+## What an Engineer Could Carry from One Tool to the Next
 
-The products are not consumer-facing. They are infrastructure.
+The Virtuoso product groups had developed different ways of working with UX. A team might bring us an individual screen to review, even when the interaction on that screen was one an engineer would encounter across several tools. A change that made sense within one product group could give an engineer another convention to learn elsewhere.
 
-The people using them are designing the physical substrate of modern computing itself: semiconductors, circuit architectures, manufacturing pathways, and signal systems measured in nanometers.
+I helped define how the groups engaged with UX, authored Human Interface Guidelines, and worked with engineering teams to align our roadmaps. Overlays and embedded assistants gave the guidelines a practical test. Once an engineer learned how to inspect a selected element in one tool, how much of that knowledge would still serve them when they opened the next one?
 
-By the time I joined the organization, the challenge was no longer simply feature growth.
+That question gave teams something specific to review together. Two tools could expose different properties and still let an engineer reach for them in a familiar way.
 
-The challenge was cognitive scale.
+<figure class="publication-figure">
+  <img src="/images/writing/cadence-cross-tool-inspection.svg" width="626" height="279" alt="Two tools expose different properties through the same inspect gesture beside the selected element. Both follow shared Human Interface Guidelines." loading="lazy" />
+  <figcaption><strong>Figure 1. Carrying an Inspection Habit Across Tools.</strong> Conceptual reconstruction of the shared inspection behavior.</figcaption>
+</figure>
 
-The tooling ecosystem had become increasingly powerful, but also increasingly dense. Teams were navigating massive technical surfaces, fragmented interaction models, and workflows that assumed expert-level institutional memory.
+## Bringing the Constraint Back to the Canvas
 
-At the same time, the industry itself was shifting:
+Where a value appeared mattered because location was part of its meaning. An engineer checking a constraint needed to see which element it applied to and how that element related to the geometry around it. As designs extended across layers, there was more of that relationship to reconstruct after closing a form.
 
-- increasing transistor density
-- movement toward 3D circuit design
-- advanced node manufacturing
-- growing exploration into carbon nanotube architectures
-- escalating design complexity
-- dramatically larger error and telemetry datasets
+We explored three ways to keep diagnostic information attached to the work:
 
-The systems were evolving faster than the human interfaces surrounding them.
+- **In-canvas glyphs** could mark the circuit element that needed attention. The indicator would hold its place while the engineer inspected the surrounding layout.
+- **Contextual overlays** could reveal a constraint or parameter beside that marker. The engineer could read the value while the relevant geometry was still in view.
+- **Selection-aware assistants** could keep a panel open during a longer investigation. Its contents would follow the current selection while the engineer continued working directly on the layout.
 
-That gap became the work.
+<figure class="publication-figure">
+  <img src="/images/writing/cadence-constraint-in-context.svg" width="626" height="291" alt="Identical circuit geometry and a minimum spacing value appear in both panels. A detached form separates the value from the element on the left. A glyph anchors an overlay to that element on the right." loading="lazy" />
+  <figcaption><strong>Figure 2. One Constraint, Two Ways to Inspect It.</strong> Reconstruction of the interaction models explored. Values are illustrative.</figcaption>
+</figure>
 
----
+The glyph and overlay did different jobs. A marker could tell an engineer where to look. The value beside it could help them decide whether anything needed to change. Keeping both in view mattered most at that moment of judgment, when the engineer wanted to inspect the circuit and still had a hand in the work.
 
-## The Assignment
+## Exploring Machine Learning for Verification Errors
 
-My focus centered primarily on the Virtuoso ecosystem.
+Verification logs raised a related question at a different scale. When similar errors appeared throughout a large log, how much inspection did an engineer have to do before they could recognize a recurring pattern?
 
-The work included:
+We explored whether machine learning could group similar failures in verification logs and telemetry, or surface an anomaly worth investigating. The useful result we had in mind was a narrower place to begin looking. An engineer would still need to inspect the underlying errors, return to the relevant geometry, and decide whether the apparent pattern explained anything about the circuit. Any change to the layout would remain theirs to make.
 
-- large-scale user research across engineering teams
-- workflow analysis and heuristic evaluation
-- UX governance and maturity development
-- interface modernization
-- contextual interaction models
-- in-canvas functionality exploration
-- feature discoverability systems
-- machine-learning-assisted workflow analysis
-- long-range UX strategy for advanced semiconductor tooling
+<figure class="publication-figure">
+  <img src="/images/writing/cadence-exploratory-verification.svg" width="626" height="352" alt="A proposed clustering step identifies a candidate pattern in verification logs and telemetry. The engineer checks the underlying errors alongside the layout and decides where to investigate." loading="lazy" />
+  <figcaption><strong>Figure 3. Exploratory Model for Investigating Recurring Verification Errors.</strong></figcaption>
+</figure>
 
-This was not traditional consumer UX.
-
-The users were highly specialized engineers operating inside environments where ambiguity carried operational cost.
-
-The design objective was not simplification for its own sake.
-
-
-The objective was preserving expert power while reducing cognitive friction.
-
-One of the unusual constraints of the environment was that many customers were still deeply attached to older Virtuoso IC5141-era workflows, even as newer IC6 platforms emerged.
-
-In practice, many engineering teams preferred stability over novelty.
-
-Muscle memory mattered.
-
-Workflow predictability mattered.
-
-Even relatively minor interface changes could generate resistance if they interrupted highly optimized expert behaviors developed over years of daily use.
-
-In some environments, adding or moving a single icon could create frustration.
-
-That tension created an important design constraint:
-
-Modernization could not come at the expense of operational familiarity.
-
----
-
-## UX as Operational Infrastructure
-
-One of the most important realizations during the engagement was that the organization did not merely need interface improvements.
-
-It needed operational UX infrastructure.
-
-At the time, UX maturity across groups varied significantly. Some processes existed, but there was no consistent organizational framework governing interaction patterns, engagement models, or long-term experience strategy.
-
-Part of the work involved helping move the organization from reactive UX implementation toward a more defined systems-based model.
-
-That included:
-
-- UX engagement frameworks
-- human interface guideline development
-- assistant and overlay guidelines
-- organizational UX consultation
-- roadmap convergence between UX and engineering
-- baseline metrics discussions
-- formalized discovery and design processes
-
-The internal framing at the time centered around a phrase that still feels accurate:
-
-> Optimizing the Design Experience.
-
-Not optimizing screens.
-
-Optimizing how engineers interacted with complexity itself.
-
----
-
-## In-Canvas Systems
-
-One of the recurring themes across the work was reducing dependency on fragmented form-heavy interaction patterns.
-
-The interfaces were dense. Valuable information was often separated from the canvas where engineers were actively working.
-
-We explored several approaches intended to collapse distance between action, context, and interpretation.
-
-These included:
-
-- heads-up display concepts
-- contextual overlays
-- direct manipulation systems
-- floating docked assistants
-- in-canvas glyphs
-- progressive disclosure models
-
-The underlying principle was straightforward:
-
-The closer information lives to the point of decision-making, the lower the cognitive burden required to use it.
-
-That principle later became deeply relevant again during the rise of AI-assisted workflows.
-
----
-
-## Early AI-Assisted Workflow Exploration
-
-One of the more forward-looking aspects of the work involved exploring how machine learning could assist semiconductor workflows.
-
-At the time, the industry conversation around AI was still relatively immature compared to today.
-
-Most discussions centered around analytics, prediction, or automation in isolation.
-
-What interested me more was operational assistance.
-
-We began exploring whether large-scale error logs and system telemetry could be analyzed through machine learning models to identify recurring patterns, reduce repetitive troubleshooting, and potentially automate portions of the design process.
-
-The important distinction was this:
-
-The goal was not replacing engineers.
-
-The goal was augmenting human judgment inside environments already operating at the edge of cognitive overload.
-
-That framing now feels remarkably contemporary.
-
-Much of modern enterprise AI still struggles with the same question:
-
-How do intelligent systems support expert decision-making without eroding trust, comprehension, or control?
-
----
-
-## Spatial Complexity
-
-Another major shift happening during this period involved movement toward increasingly spatial forms of design.
-
-The transition toward 3D circuit architectures fundamentally altered how complexity behaved.
-
-The interaction challenges were no longer purely hierarchical or form-driven.
-
-They became spatial.
-
-Information density increased.
-
-Relationships between systems became harder to visualize.
-
-Context became easier to lose.
-
-At advanced manufacturing nodes, even tiny misunderstandings could cascade into significant downstream cost.
-
-That environment reinforced something I continue to believe strongly:
-
-Design is not decoration.
-
-In sufficiently complex systems, design becomes operational infrastructure.
-
----
-
-## What Stayed With Me
-
-The Cadence work permanently changed how I think about systems.
-
-It reinforced the idea that the hardest design problems rarely involve aesthetics.
-
-They involve:
-
-- interpretation
-- trust
-- discoverability
-- signal clarity
-- workflow cognition
-- operational resilience
-- human comprehension under pressure
-
-Those themes now appear across nearly everything I write and build.
-
-The throughline from semiconductor tooling to AI governance is actually quite direct.
-
-Both involve designing environments where humans must supervise increasingly complex systems without losing visibility into how decisions are made.
-
-The interfaces may change.
-
-The underlying challenge does not.
-
-█
+I still think about that hour in Raleigh. Timing the power-loop task told me how long it took. Hearing the designer say he liked doing it by hand changed what I made of that hour. The constraint check gave us a more useful place to intervene. We could bring the engineer one piece of information at the point they needed it and leave the circuit in their hands.

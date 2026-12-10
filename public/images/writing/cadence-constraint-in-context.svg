@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="626" height="291" viewBox="0 0 626 291" role="img" aria-labelledby="title desc">
+<title id="title">One Constraint, Two Ways to Inspect It</title>
+<desc id="desc">Identical circuit geometry and a minimum spacing value appear in both panels. A detached form separates the value from the element on the left. A glyph anchors an overlay to that element on the right.</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="m1 1 6 3-6 3" fill="none" stroke="#383932"/></marker></defs>
+<style>
+text{font:16px ui-monospace,Menlo,monospace;fill:#31322e;font-variant-numeric:tabular-nums}.head{font-weight:bold}.sm{font-size:14px}
+.line,.box,.arrow,.dash,.trace,.signal{stroke:#383932;stroke-width:1;vector-effect:non-scaling-stroke;fill:none}.box{fill:#f7f6f2}.signal{fill:#eadb9d}.dash{stroke-dasharray:4 4}.trace{opacity:.7}.arrow{marker-end:url(#arrow)}
+</style>
+<rect width="626" height="291" fill="#f7f6f2"/>
+<text x="20" y="32" class="head">Detached form</text>
+<text x="328" y="32" class="head">In-canvas context</text>
+<rect x="18" y="49" width="282" height="132" class="box"/>
+<rect x="326" y="49" width="282" height="132" class="box"/>
+<g transform="translate(55 75)"><path d="M0 16h29V0h45v16h36v35H84v15H54V48H20v18H0 M0 26h38V10h26v16h37v15H74v15H64V38H10v18H0" class="trace"/><rect x="32" y="27" width="14" height="8" class="box"/><rect x="50" y="16" width="9" height="9" class="box"/></g>
+<g transform="translate(363 75)"><path d="M0 16h29V0h45v16h36v35H84v15H54V48H20v18H0 M0 26h38V10h26v16h37v15H74v15H64V38H10v18H0" class="trace"/><rect x="32" y="27" width="14" height="8" class="box"/><rect x="50" y="16" width="9" height="9" class="box"/></g>
+<circle cx="136" cy="106" r="6" class="signal"/>
+<circle cx="444" cy="106" r="6" class="signal"/>
+<path d="M136 112v80h-11v11" class="dash"/>
+<path d="M450 106h12" class="line"/>
+<rect x="462" y="82" width="136" height="64" class="box"/>
+<text x="471" y="107" class="sm">Min. spacing</text>
+<text x="471" y="130" class="">0.20 µm</text>
+<rect x="44" y="204" width="220" height="67" class="box"/>
+<text x="55" y="229" class="head">Parameter form</text>
+<text x="55" y="252" class="sm">Min. spacing  0.20 µm</text>
+<text x="328" y="224" class="sm">The glyph holds the location.</text>
+<text x="328" y="248" class="sm">The overlay holds the value.</text>
+</svg>

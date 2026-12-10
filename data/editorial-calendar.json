@@ -86,14 +86,14 @@
   },
   {
     "pubDate": "2015-06-15",
-    "title": "Cadence Design Systems",
-    "subtitle": "Field Study",
+    "title": "Modernizing Without Breaking Muscle Memory",
+    "subtitle": "Expert workflows, in-canvas diagnostics, and early machine learning exploration in Cadence Virtuoso",
     "slug": "cadence",
-    "description": "Field study on rebuilding user experience systems for Cadence Virtuoso and DaVinci during the transition toward AI-assisted semiconductor design workflows.",
+    "description": "Engineers using Cadence Virtuoso could work from memory until a constraint check sent them away from the layout and into a separate form. I helped define interaction standards across the Virtuoso tools and explored how to bring diagnostic information back to the circuit element an engineer was inspecting.",
     "tags": [
       "Field Studies",
-      "AI Systems",
-      "Enterprise UX"
+      "Complex Systems",
+      "Enterprise Tooling"
     ],
     "tier": "",
     "heroImage": "/images/writing/field-study-cadence.png",
