@@ -1,6 +1,6 @@
 ---
 layout: "../../../layouts/PublicationLayout.astro"
-title: "Designing Human-Governed AI in a Regulated Enterprise"
+title: "Who Owns the Decision?"
 subtitle: "How Wells Fargo operationalized AI experimentation, trust, and decision governance across 17 business units"
 description: "A practitioner field study on the AI Sprint Kit, cross-functional decision boundaries, and human oversight in regulated enterprise AI."
 pubDate: "2019-09-15"

@@ -129,7 +129,7 @@ export const conceptGroups: LexiconSectionData[] = [
           'A paper-style essay defining how auditability, control, and signal integrity become enforceable at the system level.',
       },
       {
-        title: 'Designing Human-Governed AI in a Regulated Enterprise',
+        title: 'Who Owns the Decision?',
         href: '/writing/field-studies/wells-fargo',
         meta: 'Field Study',
         description:
