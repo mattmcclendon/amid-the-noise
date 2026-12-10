@@ -33,6 +33,8 @@ Looking back, I see those experiences differently than I did at the time. They w
 
 **How do you help people develop confidence in systems whose underlying complexity they cannot reasonably be expected to understand?**
 
+---
+
 ## A Note on Perspective
 
 This retrospective reflection draws on my experience working on Netscape and AOL products in the late 1990s and early 2000s, alongside subsequent work at Yahoo! and in enterprise and AI systems.
@@ -42,6 +44,8 @@ It is a retrospective interpretation, not a comprehensive history of those organ
 Memory is selective, and later experience changes how earlier work becomes meaningful. The observations that follow are best understood as practitioner reflections, informed by recollections of projects and their design challenges rather than as definitive claims about user behavior.
 
 That distinction matters because the subject of this inquiry is interpretation itself: how people bring existing expectations to unfamiliar systems, form workable mental models, and gradually learn what those systems can be trusted to do. This concern also runs through established work on situated action and human-computer interaction.
+
+---
 
 ## Making the Internet Personal
 
@@ -88,6 +92,8 @@ Years later, I would encounter related questions at Yahoo!, where personalizatio
   <figcaption><strong>Figure 1. From broadcast to configurable space.</strong> Early portals shifted some control over information organization from publishers to users. Later systems increasingly inferred preferences rather than relying on explicit configuration.</figcaption>
 </figure>
 
+---
+
 ## When Messaging Escaped the Desktop
 
 Another core project involved IM2SMS.
@@ -123,6 +129,8 @@ The successful experience would eventually be one in which people no longer had 
 The complexity remained.
 
 The burden of navigating it began to move away from the user.
+
+---
 
 ## Designing Trust at Scale
 
@@ -168,6 +176,8 @@ That question remains relevant well beyond the early internet.
   <img src="/images/writing/netscape-aol-operating-layer.svg" alt="Layer diagram showing familiar everyday participation above AOL's integrated identity, messaging, navigation, billing, and support services, with internet infrastructure beneath." loading="lazy" />
   <figcaption><strong>Figure 2. AOL as an operating layer.</strong> AOL mediated early internet complexity through an integrated environment. That familiarity lowered barriers while defining the boundaries of the experience.</figcaption>
 </figure>
+
+---
 
 ## Simplification as Infrastructure
 
@@ -225,6 +235,8 @@ It is to make the system usable without requiring people to surrender their judg
   <img src="/images/writing/netscape-absorbing-complexity.svg" alt="Comparison between a simple-looking interface that leaves hidden dependencies and failures to the user, and one backed by managed dependencies, communicated uncertainty, and recoverable escalation." loading="lazy" />
   <figcaption><strong>Figure 3. Removing versus absorbing complexity.</strong> Removing complexity from view does not remove its burden. Absorbing it means managing dependencies, communicating uncertainty, and making failure recoverable.</figcaption>
 </figure>
+
+---
 
 ## What the Early Internet Understood
 
