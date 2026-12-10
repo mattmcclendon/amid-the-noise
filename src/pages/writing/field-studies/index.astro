@@ -5,7 +5,6 @@ import ContentRow from '../../../components/ContentRow.astro';
 
 const title = 'Field Studies | Writing | Amid the Noise';
 const description = 'Field studies from Matthew McClendon on enterprise systems, civic systems, product design, and decision infrastructure.';
-const sectionIntro = 'The stress test. Direct observations from real systems where theory meets lived operational conditions.';
 
 const fieldStudyModules = import.meta.glob('./*.md', { eager: true });
 
@@ -157,9 +156,12 @@ const fieldStudies = Object.entries(fieldStudyModules)
   <SectionPage
     section="field-studies"
     title="Field Studies"
-    intro={sectionIntro}
     showHeader={false}
   >
+    <span slot="intro" class="field-studies-intro">
+      <span>Field studies examine design in practice, inside the organizations, technologies, and institutions that shape what is possible.</span>
+      <span>Grounded in direct work, each study traces the constraints, decisions, tradeoffs, and consequences that emerge when principles meet operational reality. They separate observation from interpretation, naming what the evidence supports, what remains uncertain, and what might transfer elsewhere.</span>
+    </span>
     <section class="field-studies-section">
       <div class="content-list" aria-label="Published field studies">
         {fieldStudies.map((study) => (
@@ -179,6 +181,18 @@ const fieldStudies = Object.entries(fieldStudyModules)
 </Layout>
 
 <style>
+  .field-studies-intro {
+    display: block;
+  }
+
+  .field-studies-intro > span {
+    display: block;
+  }
+
+  .field-studies-intro > span + span {
+    margin-top: 0.85rem;
+  }
+
   .field-studies-section {
     margin-top: 0rem;
     margin-bottom: 2rem;
