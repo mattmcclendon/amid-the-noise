@@ -29,6 +29,8 @@ The challenge was not simply designing AI systems.
 
 My work focused on creating repeatable, human-centered approaches to AI experimentation that could function within a highly regulated institution without collapsing under ambiguity, fear, or procedural friction.
 
+---
+
 ## A Note on Perspective
 
 This field study draws on my direct work in Wells Fargo's AI Enterprise Solutions organization, including a design thinking playbook, workshop frameworks, alignment canvases, and AI-assisted workflow explorations.
@@ -36,6 +38,8 @@ This field study draws on my direct work in Wells Fargo's AI Enterprise Solution
 It is a retrospective practitioner account, not a controlled experiment or a comprehensive corporate history. The operational outcomes described here reflect internal pilot tracking and observations rather than independently audited benchmarks. I distinguish design intent, observed changes, and broader organizational interpretation wherever the available evidence permits.
 
 The inquiry connects to established ideas in human-computer interaction and organizational sensemaking, particularly distributed cognition, boundary objects, and calibrated trust: how shared artifacts can make different disciplines' assumptions visible, and how people decide when technical assistance deserves reliance.
+
+---
 
 ## The Institutional Problem
 
@@ -61,6 +65,8 @@ The organization did not need more AI enthusiasm.
   <img src="/images/writing/wells-fargo-decision-boundaries.svg" alt="Conceptual contrast: data science, product, legal and operations pass work through fragmented handoffs, versus a shared framing layer that establishes scope, review checkpoints and escalation before a pilot." loading="lazy" />
   <figcaption><strong>Figure 1. Fragmented silos versus shared decision boundaries.</strong> Isolated handoffs stall when ownership and risk remain implicit. Shared checkpoints make responsibilities visible before experimentation.</figcaption>
 </figure>
+
+---
 
 ## Designing Trust Before Scale
 
@@ -91,6 +97,8 @@ Several principles shaped the work:
 - Escalation paths should be designed before deployment.
 - AI pilots should begin with testable hypotheses, not executive mandates.
 - Shared language can reduce friction across organizational boundaries.
+
+---
 
 ## The AI Sprint Kit
 
@@ -135,6 +143,8 @@ The more enduring change was a shared operational language for AI. Four shifts b
 - **Human oversight** became part of the workflow, rather than merely an emergency escalation.
 - **AI pilots** became hypotheses to evaluate, rather than promises to deliver.
 
+---
+
 ## Human-in-the-Loop Governance
 
 Another area of focus was human oversight within AI-assisted workflows.
@@ -166,6 +176,8 @@ Trust does not emerge from automation alone.
   <figcaption><strong>Figure 3. Human-in-the-loop triage and escalation.</strong> Inspectable signals and explicit review paths support human authority rather than turning operators into passive approvers. Conceptual workflow reconstruction.</figcaption>
 </figure>
 
+---
+
 ## Cross-Functional Alignment as System Design
 
 One of the most important aspects of the engagement had little to do with interface screens.
@@ -192,6 +204,8 @@ Instead of ending at *“We cannot do this safely,”* teams could begin asking,
 
 That distinction altered what was possible to discuss, evaluate, and authorize.
 
+---
+
 ## Outcomes
 
 Across the engagement, internal tracking and practitioner observation pointed to several outcomes:
@@ -208,6 +222,8 @@ These observations should not be confused with an audited institution-wide impac
 The systems were not designed to remove human judgment.
 
 **They were designed to support it under pressure.**
+
+---
 
 ## Reflections
 
@@ -232,6 +248,8 @@ Otherwise, even sophisticated systems can collapse under institutional uncertain
 The future of enterprise AI will not be defined solely by capability. It will also depend on whether organizations can build systems in which people remain able to understand, question, and govern the decisions being made around them.
 
 The lesson extends beyond banking. If institutions struggle to govern algorithms influencing financial decisions, they may face similar challenges as automated systems shape public services, civic infrastructure, and public trust.
+
+---
 
 ## Conceptual Foundations
 
