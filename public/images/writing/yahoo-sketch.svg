@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-labelledby="title desc">
+<title id="title">Give the second designer a turn.</title><desc id="desc">Two sketches start with the same move. One stops for a traffic question. In the other, a second designer uses the newly open space before review.</desc>
+<style>text{font:15px ui-monospace,Menlo,monospace;fill:#31322e;font-variant-numeric:tabular-nums}.head{font-size:17px;font-weight:bold}</style>
+<rect width="640" height="300" fill="#f7f6f2"/>
+<text x="20" y="31" class="head">Early review</text>
+<rect x="20" y="47" width="86" height="61" fill="none" stroke="#383932"/>
+<rect x="26" y="53" width="74" height="19" fill="none" stroke="#383932"/>
+<text x="31" y="67" class="">···</text>
+<rect x="26" y="80" width="74" height="20" fill="none" stroke="#383932"/>
+<text x="31" y="95" class="">Finance</text>
+<path d="M117 78h42m-6 -5 6 5-6 5" fill="none" stroke="#383932"/>
+<rect x="171" y="57" width="240" height="41" fill="none" stroke="#383932"/>
+<text x="184" y="82" class="">What happens to traffic?</text>
+<path d="M20 133h600" fill="none" stroke="#383932"/>
+<text x="20" y="168" class="head">Extend the sketch</text>
+<rect x="20" y="184" width="86" height="61" fill="none" stroke="#383932"/>
+<rect x="26" y="190" width="74" height="19" fill="none" stroke="#383932"/>
+<text x="31" y="204" class="">···</text>
+<rect x="26" y="217" width="74" height="20" fill="none" stroke="#383932"/>
+<text x="31" y="232" class="">Finance</text>
+<path d="M116 215h55m-6 -5 6 5-6 5" fill="none" stroke="#383932"/>
+<rect x="183" y="184" width="86" height="61" fill="none" stroke="#383932"/>
+<rect x="189" y="190" width="74" height="19" fill="#eadb9d" stroke="#383932"/>
+<text x="194" y="204" class="">News</text>
+<rect x="189" y="217" width="74" height="20" fill="none" stroke="#383932"/>
+<text x="194" y="232" class="">Finance</text>
+<path d="M282 215h64m-6 -5 6 5-6 5" fill="none" stroke="#383932"/>
+<rect x="359" y="195" width="236" height="41" fill="#eadb9d" stroke="#383932"/>
+<text x="373" y="220" class="">Review both moves</text>
+<text x="20" y="274" class="">Move Finance</text>
+<text x="183" y="274" class="">Use open space</text>
+</svg>

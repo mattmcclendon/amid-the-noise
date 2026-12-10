@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-labelledby="title desc">
+<title id="title">Two ways to arrange a front page.</title><desc id="desc">News leads on the editorial homepage. Weather leads on a personal homepage with the same module controls.</desc>
+<style>text{font:15px ui-monospace,Menlo,monospace;fill:#31322e;font-variant-numeric:tabular-nums}.head{font-size:17px;font-weight:bold}</style>
+<rect width="640" height="300" fill="#f7f6f2"/>
+<text x="22" y="32" class="head">yahoo.com</text>
+<rect x="22" y="53" width="276" height="221" fill="none" stroke="#383932"/>
+<rect x="35" y="69" width="250" height="53" fill="#eadb9d" stroke="#383932"/>
+<text x="46" y="93" class="">News</text>
+<path d="M46 105h96m9 0h44 M252 87h16m-16 5h16" fill="none" stroke="#383932"/>
+<rect x="35" y="134" width="250" height="53" fill="none" stroke="#383932"/>
+<text x="46" y="158" class="">Weather</text>
+<path d="M46 170h96m9 0h44 M252 152h16m-16 5h16" fill="none" stroke="#383932"/>
+<rect x="35" y="199" width="250" height="53" fill="none" stroke="#383932"/>
+<text x="46" y="223" class="">Finance</text>
+<path d="M46 235h96m9 0h44 M252 217h16m-16 5h16" fill="none" stroke="#383932"/>
+<text x="342" y="32" class="head">my.yahoo.com</text>
+<rect x="342" y="53" width="276" height="221" fill="none" stroke="#383932"/>
+<rect x="355" y="69" width="250" height="53" fill="#eadb9d" stroke="#383932"/>
+<text x="366" y="93" class="">Weather</text>
+<path d="M366 105h96m9 0h44 M572 87h16m-16 5h16" fill="none" stroke="#383932"/>
+<rect x="355" y="134" width="250" height="53" fill="none" stroke="#383932"/>
+<text x="366" y="158" class="">Finance</text>
+<path d="M366 170h96m9 0h44 M572 152h16m-16 5h16" fill="none" stroke="#383932"/>
+<rect x="355" y="199" width="250" height="53" fill="none" stroke="#383932"/>
+<text x="366" y="223" class="">News</text>
+<path d="M366 235h96m9 0h44 M572 217h16m-16 5h16" fill="none" stroke="#383932"/>
+</svg>

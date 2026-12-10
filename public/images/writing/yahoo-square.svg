@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-labelledby="title desc">
+<title id="title">Who owned the page?</title><desc id="desc">A homepage wireframe with a single square enlarged and dimensioned 50 pixels on both sides.</desc>
+<style>text{font:15px ui-monospace,Menlo,monospace;fill:#31322e;font-variant-numeric:tabular-nums}.head{font-size:17px;font-weight:bold}</style>
+<rect width="640" height="300" fill="#f7f6f2"/>
+<rect x="22" y="52" width="265" height="210" fill="none" stroke="#383932"/>
+<path d="M22 90H287" fill="none" stroke="#383932"/>
+<text x="35" y="77" class="head">Yahoo! homepage</text>
+<rect x="35" y="105" width="150" height="70" fill="none" stroke="#383932"/>
+<text x="48" y="131" class="">News</text>
+<path d="M48 145h96m-96 10h71" fill="none" stroke="#383932"/>
+<rect x="197" y="105" width="75" height="70" fill="none" stroke="#383932"/>
+<text x="209" y="145" class="">Mail</text>
+<rect x="35" y="186" width="237" height="59" fill="none" stroke="#383932"/>
+<text x="48" y="221" class="">Finance</text>
+<rect x="238" y="210" width="28" height="28" fill="#eadb9d" stroke="#383932"/>
+<path d="M266 210l147 -104m-147 132 147 8" fill="none" stroke="#383932"/>
+<rect x="413" y="106" width="140" height="140" fill="#eadb9d" stroke="#383932"/>
+<path d="M413 88h140m-140 -5v10m140 -10v10m18 13v140m-5 -140h10m-10 140h10" fill="none" stroke="#383932"/>
+<text x="459" y="77" class="">50 px</text>
+<text x="581" y="181" class="">50 px</text>
+<text x="22" y="30" class="head">Front Doors</text>
+<text x="413" y="30" class="head">Ownership detail</text>
+</svg>
