@@ -338,33 +338,16 @@ const modifiedTime = frontmatter.revisionDate ? new Date(frontmatter.revisionDat
     opacity: 0.6;
   }
 
+  .publication-body hr + h2 {
+    margin-top: 2em;
+  }
+
   .publication-body h2 {
-    position: relative;
     margin: 3.3em 0 0.8em;
     font-size: 1.15rem;
     line-height: 1.35;
     font-weight: 600;
     color: var(--title);
-  }
-
-  /* Match the existing faint horizontal rules without duplicating authored dividers. */
-  .publication-body > h2:not(:first-of-type)::before {
-    content: "";
-    position: absolute;
-    top: -1.65em;
-    left: 0;
-    right: 0;
-    height: 1px;
-    background: var(--line);
-    opacity: 0.6;
-  }
-
-  .publication-body > hr + h2 {
-    margin-top: 2em;
-  }
-
-  .publication-body > hr + h2::before {
-    content: none;
   }
 
   .publication-body h3 {
