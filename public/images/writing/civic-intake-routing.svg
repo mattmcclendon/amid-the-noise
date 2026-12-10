@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="350" viewBox="0 0 640 350" role="img" aria-labelledby="title desc">
+<title id="title">Ask What the Next Decision Requires</title><desc id="desc">Upfront intake asks for routing information and program documents together. Staged intake identifies an office, confirms receipt, and collects evidence for review before eligibility is determined.</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="m1 1 6 3-6 3" fill="none" stroke="#383932"/></marker></defs>
+<style>text{font:16px ui-monospace,Menlo,monospace;fill:#31322e;font-variant-numeric:tabular-nums}.head{font-weight:bold}.sm{font-size:14px}.box,.gate,.line,.rule,.arrow{stroke:#383932;stroke-width:1;fill:none;vector-effect:non-scaling-stroke}.gate{fill:#eadb9d}.rule{opacity:.5}.arrow{marker-end:url(#arrow)}</style>
+<rect width="640" height="350" fill="#f7f6f2"/>
+<text x="24" y="33" class="head">Upfront collection</text>
+<text x="322" y="33" class="head">Staged intake</text>
+<path d="M24 50h592" class="rule"/>
+<rect x="23" y="72" width="268" height="82" class="box"/>
+<text x="36" y="97" class="">Routing questions</text>
+<text x="36" y="120" class="sm">and program-specific</text>
+<text x="36" y="140" class="sm">documentation</text>
+<path d="M150 155v29" class="arrow"/>
+<text x="33" y="211" class="sm">Identify receiving office</text>
+<rect x="319" y="72" width="295" height="56" class="gate"/>
+<text x="332" y="96" class="sm">Which office can take</text>
+<text x="332" y="117" class="sm">the next step?</text>
+<path d="M345 129v23" class="arrow"/>
+<text x="329" y="176" class="">Referral accepted</text>
+<path d="M345 187v20" class="arrow"/>
+<text x="329" y="232" class="">Request program evidence</text>
+<text x="329" y="253" class="sm">Review documentation</text>
+<path d="M345 262v22" class="arrow"/>
+<rect x="319" y="292" width="295" height="38" class="box"/>
+<text x="332" y="317" class="">Eligibility determined</text>
+</svg>

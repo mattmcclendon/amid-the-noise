@@ -250,7 +250,7 @@ export const conceptGroups: LexiconSectionData[] = [
           'A formal civic systems framework connecting belonging, infrastructure, connectors, continuity, and public trust.',
       },
       {
-        title: 'Designing Dignity Inside Public Systems Under Stress',
+        title: 'When Intake Becomes the Barrier',
         href: '/writing/field-studies/civic-systems',
         meta: 'Field Study',
         description:

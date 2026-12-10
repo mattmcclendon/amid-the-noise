@@ -1,213 +1,68 @@
 ---
 layout: "../../../layouts/PublicationLayout.astro"
-title: "Civic Systems"
-subtitle: "Field Study"
-description: "Public systems rarely fail because people refuse help. They fail because the path to receiving help becomes cognitively exhausting, emotionally punishing, or operationally impossible to navigate."
+title: "When Intake Becomes the Barrier"
+subtitle: "What a confirmation notice, a referral, and a repeated question reveal about public services"
+description: "A reference number tells someone their application arrived. It may leave them guessing who has it, what happens next, or whether they’ll have to tell their story again. This study looks at how public services can carry progress across offices while giving residents a say in how their personal histories are shared."
 pubDate: "2026-11-14"
 heroImage: "/images/writing/field-study-civic-systems.png"
 heroAlt: "Abstract civic infrastructure and human pathways intersecting across a public system"
-tags: ["Field Studies", "Civic Systems", "Human-Centered Design"]
+tags: ["Field Studies","Civic Systems","Service Architecture"]
 tier: "tier-1"
 ---
 
->Designing dignity, navigability, and human trust inside public systems under stress
+*Application submitted. Reference 1842.*
 
-Public systems are often discussed as logistical systems.
+A notice like this gives an office enough information to count an application and a resident enough information to call about it. The resident may still need to know whether the office received the document they attached, whether anyone has reviewed it, and whether a deadline is approaching. The most consequential question can be the simplest: is the office waiting for me, or am I waiting for the office?
 
-Housing capacity.
-Shelter beds.
-Funding allocation.
-Case management throughput.
+Intake for housing, benefits, and crisis support often spans several offices. Each has its own responsibilities and its own definition of a completed step. A caseworker may have done everything required to send a referral. The receiving office may still need to acknowledge it. Both offices can accurately describe their part of the process while the person seeking help has no way to tell where the referral stands.
 
-Those constraints matter.
+What interests me about that interval is who does the work. If neither office tells the resident that the referral arrived, it falls to the resident to find the right number, get someone on the phone, and explain enough of the situation for a staff member to locate the request. An apparently small omission in a notice has given someone another job to do.
 
-But across civic environments, another pattern repeatedly emerged:
+## What Should Travel with a Referral?
 
-People were not simply navigating services.
+Consider two questions a receiving office might ask. *Has anyone checked your proof of address?* is a question about work another office may already have completed. *Can you tell me why you had to leave your housing?* asks for a personal account. An intake form can make those look like two more empty fields. To the person answering, they are markedly different requests.
 
-They were navigating uncertainty, exhaustion, trauma, fragmented communication, and institutional distrust simultaneously.
+When a program can rely on a check performed by another office, a useful handoff might say that the document was received, who checked it, and when. If the next program needs a more recent document or applies a different requirement, staff can explain what is missing and why. Either way, the resident has a starting point. They can correct an error or supply what is new without having to reconstruct the first office’s work from memory.
 
-The systems themselves frequently amplified those conditions.
+A personal history deserves a different decision. Someone may have told a caseworker about a frightening experience because it mattered to the help they needed that day. Requiring them to recount it at every desk can be exhausting. Automatically sending the account to every office named in a referral can also take a decision out of their hands. A receiving worker can often start with a narrower fact: a referral was requested, it concerns housing support, and the resident is expecting contact. If more detail would help, the worker can explain what they need, who would see it, and what choice the resident has about sharing it.
 
-Applications became cognitively overwhelming. Intake processes required repeated retelling of traumatic experiences. Navigation pathways fragmented across disconnected agencies with conflicting rules, inconsistent language, and little operational continuity.
+That is the distinction I would design around. Offices need to carry forward enough progress to honor work already done. How much of a person’s story accompanies that progress is a separate question, worth asking at the point where the answer matters.
 
-The issue was rarely a single broken touchpoint.
+<figure class="publication-figure">
+  <img src="/images/writing/civic-intake-referral.svg" width="640" height="336" alt="The intake desk sends referral progress to the receiving office. The personal account stays separate. If more detail would help, the receiving worker explains its purpose and asks the resident." loading="lazy" />
+  <figcaption><strong>Figure 1. What Travels with the Referral?</strong> Illustrative handoff between programs that can rely on the same address check.</figcaption>
+</figure>
 
-The issue was systems friction accumulated across an already vulnerable population.
+## Making the Next Move Clear
 
-That distinction fundamentally changed the design problem.
+A resident checking a case on a phone between shifts may have time for one decision: do I need to do something today? A portal that says *pending* leaves several possibilities open. A reviewer could have everything they need. A document could be missing. The application could be waiting for another office to accept it. Each calls for a different response, and refreshing the page does nothing to resolve the difference.
 
----
+I’d design the notice around three pieces of information:
 
-## Designing for Human Reality
+- **What has happened.** Name the item and its actual state. *Proof of address received* tells the resident the upload arrived. *Proof of address accepted* makes a further claim that someone has checked it. Using those words consistently can spare both the resident and a caseworker a call.
+- **Who acts next.** If an intake worker has the next action, say so. If the resident needs to send something, name the item, explain why it is needed, and give them a way to provide it. They should be able to reach the same understanding from a letter, a phone call, or the portal.
+- **When to check again.** Give a review date the office can stand behind, or a date by which it will provide an update. Tell the resident whom to contact if that date passes. That gives them a way to distinguish an ordinary wait from a handoff that needs attention.
 
-Many civic systems are structured around institutional logic rather than human behavior.
+<figure class="publication-figure">
+  <img src="/images/writing/civic-intake-notices.svg" width="640" height="328" alt="For the same application and received proof of address, a basic notice gives only reference 1842. The actionable notice names the intake team, Friday review date, no action today, and a contact route if Friday passes." loading="lazy" />
+  <figcaption><strong>Figure 2. One Application, Two Confirmation Notices.</strong> Illustrative notices for the same application and received document.</figcaption>
+</figure>
 
-Forms mirror departmental boundaries.
-Processes mirror compliance requirements.
-Interfaces mirror internal organizational charts.
+“There’s nothing you need to do today” is a useful sentence only if the person can rely on it. Someone has to own the review. Staff answering the phone need access to the same status. If Friday passes, the notice needs to change. Writing the message is a way to discover whether those arrangements exist. Sometimes the hardest part of improving a confirmation screen is finding the person who can make its last sentence true.
 
-Users, however, experience these systems differently.
+## What Needs to Be Asked Today?
 
-They experience:
-- uncertainty,
-- time pressure,
-- cognitive overload,
-- transportation instability,
-- inconsistent access to devices,
-- trauma responses,
-- and rapidly shifting personal conditions.
+Some intake questions appear early because someone, somewhere in the process, will eventually need the answer. Collecting them all at the first encounter can seem efficient from inside an agency. For the resident, the sequence matters. They may spend an afternoon locating documents before learning whether they have even reached the right program.
 
-Under those conditions, even small friction points compound rapidly.
+I’d begin with the decision a worker can actually make at that stage. If the immediate task is to route a request, ask what the worker needs to identify a plausible next office and make contact. Once that office accepts the referral, it can explain which program-specific evidence is needed for review. A question that determines the route belongs early. One that matters only after a program has been identified has a reason to wait.
 
-Across multiple service environments, several operational patterns emerged repeatedly:
-- redundant paperwork,
-- inconsistent terminology,
-- poor status visibility,
-- fragmented communication,
-- inaccessible digital systems,
-- and little meaningful feedback after submission.
+There are limits to what staging can accomplish. Some requirements apply at the outset. Different programs may need to verify the same circumstance in different ways. Plain language helps most when it explains that difference honestly: *The first office checked where you receive mail. This program also needs to confirm where you currently live.* The resident may still have work to do, but they can understand why the earlier answer did not settle the question.
 
-The result was predictable:
-- disengagement,
-- distrust,
-- service abandonment,
-- and repeated system reentry.
+<figure class="publication-figure">
+  <img src="/images/writing/civic-intake-routing.svg" width="640" height="350" alt="Upfront intake asks for routing information and program documents together. Staged intake identifies an office, confirms receipt, and collects evidence for review before eligibility is determined." loading="lazy" />
+  <figcaption><strong>Figure 3. Ask What the Next Decision Requires.</strong> Conceptual comparison of intake sequences.</figcaption>
+</figure>
 
-The systems were technically functioning.
+The reference number at the start of this study is useful. A staff member can use it to find a record; a resident can use it to follow up. The trouble begins when the number is the only thing the institution carries forward and the person has to carry everything else.
 
-The human experience inside them was not.
-
----
-
-## Navigation Is a Form of Care
-
-One insight became especially clear:
-
-People experiencing instability do not merely need access.
-
-They need orientation.
-
-Several design interventions consistently improved usability and trust:
-- simplified intake pathways,
-- role-aware communication,
-- visible progress indicators,
-- contextual next-step guidance,
-- multilingual navigation systems,
-- and reduced repetition across services.
-
-These changes were operationally small.
-
-Their psychological impact was substantial.
-
-Users reported feeling:
-- more confident,
-- less overwhelmed,
-- more willing to continue engagement,
-- and more capable of navigating the broader system independently.
-
-The most successful interventions did not remove complexity entirely.
-
-They reduced ambiguity.
-
-That distinction matters.
-
----
-
-## Dignity Is Operational
-
-Trust inside civic systems is often discussed abstractly.
-
-In practice, trust emerges through repeated operational interactions.
-
-People evaluate systems constantly through signals such as:
-- whether instructions remain consistent,
-- whether communication arrives predictably,
-- whether staff interactions feel respectful,
-- whether progress is visible,
-- whether documentation disappears,
-- and whether the system remembers prior interactions.
-
-Small failures accumulate quickly.
-
-A missed callback.
-An expired form.
-A lost intake packet.
-A conflicting instruction.
-
-Over time, these moments teach users that the system itself is unstable.
-
-Once trust collapses, participation often collapses with it.
-
-This is why dignity cannot be treated as branding language layered atop institutional systems.
-
-Dignity is operational.
-
-It emerges through clarity, continuity, responsiveness, and psychological safety embedded directly into the service experience itself.
-
----
-
-## Designing for Different Cognitive States
-
-One-size-fits-all interfaces consistently failed across civic environments.
-
-Users entered systems with dramatically different:
-- literacy levels,
-- digital familiarity,
-- emotional regulation capacity,
-- language fluency,
-- neurodivergence profiles,
-- and trauma histories.
-
-Many existing systems implicitly assumed calm, linear, highly organized behavior.
-
-Real human behavior rarely resembled those assumptions.
-
-Several design principles repeatedly improved accessibility:
-- icon-driven navigation,
-- progressive disclosure,
-- plain-language communication,
-- persistent contextual reminders,
-- mobile-first interactions,
-- and multimodal support pathways.
-
-These interventions improved more than usability.
-
-They increased participation.
-
-People are more likely to engage with systems that feel survivable.
-
----
-
-## The Larger Pattern
-
-Civic systems increasingly operate under conditions of chronic strain:
-- staffing shortages,
-- rising service demand,
-- fragmented infrastructure,
-- political volatility,
-- and public distrust.
-
-Under those conditions, systems often become optimized for institutional defensibility rather than human navigability.
-
-The result is a quiet inversion:
-
-The people most in need of support are frequently required to navigate the highest levels of operational complexity.
-
-That is not merely a policy problem.
-
-It is a systems-design problem.
-
-Across every environment, the same principle continued to hold:
-
-> People do not experience institutions through policy documents. They experience them through workflows.
-
-As public systems continue digitizing intake, communication, triage, and service coordination, the quality of those workflows increasingly shapes whether trust grows or collapses.
-
-The future of civic infrastructure will not be determined solely by funding levels or technology procurement.
-
-It will also be determined by whether institutions can design systems that remain cognitively navigable during moments of instability, vulnerability, and stress.
-
-That is ultimately a human-centered design challenge.
-
-Not simply an administrative one.
+The standard I’d use is modest enough to test at any handoff. Can the person tell what the next office has received, what that office is responsible for, and whether anything is due from them? Can they get there without repeating a difficult account just to establish that someone has already heard it? Those are practical questions about how a service works. For the person waiting on the answer, they are also where dignity becomes tangible.

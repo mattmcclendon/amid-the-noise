@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="336" viewBox="0 0 640 336" role="img" aria-labelledby="title desc">
+<title id="title">What Travels with the Referral?</title><desc id="desc">The intake desk sends referral progress to the receiving office. The personal account stays separate. If more detail would help, the receiving worker explains its purpose and asks the resident.</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="m1 1 6 3-6 3" fill="none" stroke="#383932"/></marker></defs>
+<style>text{font:16px ui-monospace,Menlo,monospace;fill:#31322e;font-variant-numeric:tabular-nums}.head{font-weight:bold}.sm{font-size:14px}.box,.gate,.line,.rule,.arrow{stroke:#383932;stroke-width:1;fill:none;vector-effect:non-scaling-stroke}.gate{fill:#eadb9d}.rule{opacity:.5}.arrow{marker-end:url(#arrow)}</style>
+<rect width="640" height="336" fill="#f7f6f2"/>
+<text x="24" y="35" class="head">Intake desk</text>
+<text x="346" y="35" class="head">Receiving office</text>
+<path d="M24 52h592" class="rule"/>
+<text x="24" y="90" class="">Referral requested</text>
+<text x="24" y="119" class="">Address check completed</text>
+<path d="M255 102h72" class="arrow"/>
+<rect x="342" y="75" width="273" height="57" class="box"/>
+<text x="355" y="99" class="">Receiving office</text>
+<text x="355" y="120" class="">acknowledged</text>
+<path d="M24 161h592" class="rule"/>
+<text x="24" y="197" class="head">Personal account</text>
+<text x="24" y="225" class="sm">Stays with the resident</text>
+<text x="24" y="247" class="sm">unless further detail</text>
+<text x="24" y="269" class="sm">is requested and shared.</text>
+<rect x="342" y="181" width="273" height="49" class="gate"/>
+<text x="355" y="211" class="">Request further detail?</text>
+<text x="355" y="258" class="sm">Explain why it would help,</text>
+<text x="355" y="280" class="sm">who would see it, and what</text>
+<text x="355" y="302" class="sm">choice the resident has.</text>
+</svg>

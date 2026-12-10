@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="328" viewBox="0 0 640 328" role="img" aria-labelledby="title desc">
+<title id="title">One Application, Two Confirmation Notices</title><desc id="desc">For the same application and received proof of address, a basic notice gives only reference 1842. The actionable notice names the intake team, Friday review date, no action today, and a contact route if Friday passes.</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="m1 1 6 3-6 3" fill="none" stroke="#383932"/></marker></defs>
+<style>text{font:16px ui-monospace,Menlo,monospace;fill:#31322e;font-variant-numeric:tabular-nums}.head{font-weight:bold}.sm{font-size:14px}.box,.gate,.line,.rule,.arrow{stroke:#383932;stroke-width:1;fill:none;vector-effect:non-scaling-stroke}.gate{fill:#eadb9d}.rule{opacity:.5}.arrow{marker-end:url(#arrow)}</style>
+<rect width="640" height="328" fill="#f7f6f2"/>
+<text x="24" y="34" class="head">Receipt only</text>
+<text x="317" y="34" class="head">Receipt and next step</text>
+<rect x="20" y="53" width="269" height="250" class="box"/>
+<rect x="305" y="53" width="312" height="250" class="box"/>
+<text x="34" y="87" class="">Application submitted</text>
+<text x="34" y="118" class="sm">Reference 1842</text>
+<text x="319" y="87" class="head">Reference 1842</text>
+<text x="319" y="118" class="sm">Proof of address received.</text>
+<rect x="315" y="138" width="291" height="54" class="gate"/>
+<text x="326" y="160" class="sm">The intake team will</text>
+<text x="326" y="181" class="sm">review it by Friday.</text>
+<text x="319" y="216" class="sm">There’s nothing you need</text>
+<text x="319" y="236" class="sm">to do today.</text>
+<path d="M319 251h281" class="rule"/>
+<text x="319" y="272" class="sm">No update after Friday?</text>
+<text x="319" y="292" class="sm">Contact the intake team →</text>
+</svg>
