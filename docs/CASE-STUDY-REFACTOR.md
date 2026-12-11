@@ -18,7 +18,7 @@ The canonical manuscripts live in `src/pages/work/`. Matthew is also revising th
 
 - [ ] **CS-04: Keep CA’s timing claim precise.** The [CA case](../src/pages/work/ca-technologies.md) describes arranging funding, staffing, problem validation, MVP definition, estimates, and early commercial plans in roughly a month. Do not turn venture formation and scoping into a claim that a complete product shipped in a month. Verify the language around venture outcomes separately from the operating model.
 
-- [ ] **CS-05: Separate the two Dremio cases and explain the measured result.** [Moving the Edge](../src/pages/work/dremio-enterprise-systems.md) contains domain learning and detailed workflow screens extending into SQL authoring and merges. [Decision Clarity](../src/pages/work/dremio.md) currently emphasizes exploration, dataset previews, permissions, and lineage. Give each a distinct central problem and make its collection blurb match the body. Matthew confirmed that the **75 percent improvement covers the full path from signup to a usable workspace**, and corrected the delivery timing to **around six months for the SQL, versioning, and merge workflows**. The six-month confirmation supersedes his earlier eight-month estimate. Before-and-after timing values have not been supplied; do not invent them or treat the listing as independent evidence. Review the second case’s 20-times query-performance and 80-percent data-preparation claims separately for scope and attribution.
+- [ ] **CS-05: Finish separating the two Dremio cases.** Matthew locked the revised [Moving the Edge](../src/pages/work/dremio-enterprise-systems.md) flagship and matching directory blurb after review. The **75 percent improvement covers the full path from signup to a usable workspace**, and the **SQL authoring, versioned data, and merge workflows shipped within roughly six months**. This supersedes the earlier eight-month estimate. The existing merge screenshots specifically show a **commit-order conflict and manual reordering**, not selection between competing row values. Before-and-after timing values have not been supplied; do not invent them or treat the listing as independent evidence. **Still pending:** give [Decision Clarity](../src/pages/work/dremio.md) a distinct central problem around exploration, dataset previews, permissions, and lineage; align its collection blurb with that scope; and review its 20-times query-performance and 80-percent data-preparation claims separately for scope and attribution.
 
 - [ ] **CS-06: Preserve Dremio’s split-authority problem.** The [Dremio Field Study](../src/pages/writing/field-studies/dremio.md) supports a setup screen that asked an evaluator for credentials held by a cloud administrator, and a handoff that preserved pending project context. It does not establish that every analyst personally had to configure AWS before reaching a usable workspace, or that Matthew watched a particular usability-test session. Keep those distinctions in case prose and related-content blurbs.
 
@@ -50,7 +50,7 @@ Keep three or four useful tags, explicit 60-percent hairlines above H2s, and the
 
 ## Manuscript queue
 
-Titles below are a snapshot for identification. Stable routes identify the work as titles evolve. The Autodesk body refactor is complete; body refactoring remains pending for the other ten entries.
+Titles below are a snapshot for identification. Stable routes identify the work as titles evolve. The Autodesk and Moving the Edge at Dremio body refactors are complete; body refactoring remains pending for the other nine entries.
 
 | Current title | Stable route |
 | --- | --- |
@@ -69,6 +69,8 @@ Titles below are a snapshot for identification. Stable routes identify the work 
 ## Case-study refactors completed
 
 - [x] **Autodesk: Composing the Transition.** Matthew approved the full revised case and directory blurb after editorial review. The case now includes the production feature running under a designer’s desk, two senior information architects with roughly 45 years of combined experience, six weeks of stakeholder conversations, the EVP’s account-domain ownership decision, and self-service license management and credit purchasing. Preserve the corrected recognition: the CEO named the group a top-performing team, and Matthew was one of the top three leaders to watch in 2013. The recognition reference in the companion essay, *Transformation Without Amnesia*, was aligned with this correction. The portal figure is a conceptual illustration, not a historical screenshot or an exact backend diagram. Related reading links to *Designing Invisible Systems* and *Designing the Collaborative Surface*.
+
+- [x] **Dremio: Moving the Edge.** Matthew locked the full revised case and directory blurb with three final phrasing edits. Preserve the signup-to-usable-workspace measurement, roughly six-month delivery timing, three-person design team, split AWS setup handoff, and all thirteen existing screenshots in sequence. The commit review and merge captions now describe the actual screens, including the commit-order conflict. Related reading remains *Before the Query Runs*.
 
 ## Work-page changes completed in this pass
 
