@@ -9,6 +9,7 @@ interface CaseStudyModule {
     description: string;
     company: string;
     timeframe: string;
+    listingTimeframe?: string;
     group: string;
     order: number;
     draft?: boolean;
@@ -26,7 +27,7 @@ const caseStudyDescriptions: Record<string, string> = {
   'dremio-enterprise-systems':
     'Working with Dremio’s founder, I redesigned onboarding and reduced the time from signup to a usable workspace by 75 percent. Our three-person design team built on that work to ship SQL authoring, versioned data, and merge workflows within roughly six months.',
   'ca-technologies':
-    'At the CA Accelerator, we could scope, fund, and staff a new venture in roughly a month. I worked with founders and engineers on problem framing, prototypes, and rough estimates to see what a first release would require. Those early decisions exposed gaps in the team before the work became a larger engineering commitment.',
+    'At the CA Accelerator, I led five designers supporting 12 early ventures. I worked with founders and engineers to frame customer problems, estimate first releases, and identify staffing needs, assigning designers to individual incubations and moving them as ventures advanced, changed direction, or paused.',
   'dremio':
     'At Dremio, finding a dataset did not tell an analyst whether it was ready to use. I worked on previews, permissions, and lineage so people could inspect its structure and history before running a query, with enough context to explore without depending on an engineer for every next step.',
   'automation-anywhere':
@@ -81,7 +82,7 @@ const groups = [
               <ContentRow
                 title={study.frontmatter.title}
                 href={study.url}
-                meta={`${study.frontmatter.company} · ${study.frontmatter.timeframe}`}
+                meta={`${study.frontmatter.company} · ${study.frontmatter.listingTimeframe ?? study.frontmatter.timeframe}`}
                 description={study.description}
                 accent="var(--accent-case-studies)"
                 stretchAccentBar
