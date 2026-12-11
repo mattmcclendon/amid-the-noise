@@ -4,12 +4,14 @@ title: "Which contract terms apply?"
 shortTitle: Contract Management
 description: "An expired agreement could appear active. I redesigned Audible’s contract workflows to show which version governed and when its terms applied."
 company: Audible via Punchcut
-role: Senior Interaction Designer
+role: Senior Interaction Designer (Punchcut) / Principal UX Designer (Audible)
 timeframe: July–December 2026
 group: selected-work
 order: 0
 tags:
   - Contract lifecycle
+  - Enterprise Systems
+  - Workflow Design
 relatedContent:
 - title: After the Contract Is Signed
   href: /writing/field-studies/audible/

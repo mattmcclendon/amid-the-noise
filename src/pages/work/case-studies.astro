@@ -71,10 +71,6 @@ const groups = [
     title="Case Studies"
     intro="These are accounts of product and systems work across data platforms, AI automation, licensing infrastructure, and civic operations. They follow the problems I encountered, the decisions I helped shape, and what I learned along the way."
   >
-    <nav class="work-return" aria-label="Work navigation">
-      <a href="/work/">← Work and résumé</a>
-    </nav>
-
     {groups.map((group) => (
       <section class="case-study-group" aria-labelledby={group.key}>
         <h2 id={group.key}>{group.title}</h2>
@@ -98,17 +94,6 @@ const groups = [
 </Layout>
 
 <style>
-  .work-return {
-    font-family: var(--font-ui);
-    font-size: var(--type-meta);
-    line-height: 1.5;
-  }
-
-  .work-return a:focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 4px;
-  }
-
   .case-study-group h2 {
     margin: 0;
     font-family: var(--font-ui);

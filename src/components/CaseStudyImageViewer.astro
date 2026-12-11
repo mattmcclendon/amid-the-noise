@@ -94,10 +94,15 @@
         return;
       }
 
-      // Enlarge from the displayed size so SVGs grow as reliably as PNGs.
-      const fittedWidth = image.getBoundingClientRect().width;
+      // Use the painted size, including object-fit, for a predictable zoom on
+      // narrow screens. Source-sized PNGs would jump several times farther.
+      const bounds = image.getBoundingClientRect();
+      const aspectRatio = image.naturalHeight
+        ? image.naturalWidth / image.naturalHeight
+        : bounds.width / bounds.height;
+      const fittedWidth = Math.min(bounds.width, bounds.height * aspectRatio);
       if (!fittedWidth) return;
-      image.style.width = `${Math.max(fittedWidth * 2, image.naturalWidth)}px`;
+      image.style.width = `${fittedWidth * 2}px`;
       zoomed = true;
       dialog.classList.add('is-zoomed');
       zoomButton.textContent = 'Fit image';
@@ -267,6 +272,7 @@
     padding: 1rem;
     overflow: auto;
     overscroll-behavior: contain;
+    touch-action: auto;
   }
 
   .case-image-viewer-image {
@@ -310,6 +316,17 @@
 
     .case-image-viewer-toolbar {
       padding: max(0.5rem, env(safe-area-inset-top)) max(0.5rem, env(safe-area-inset-right)) 0.5rem max(0.5rem, env(safe-area-inset-left));
+    }
+
+    .case-image-viewer-toolbar h2 {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      margin: -1px;
+      padding: 0;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
     }
 
     .case-image-viewer-stage {

@@ -4,39 +4,29 @@
   color: var(--text);
 }
 
-.case-study-breadcrumb {
-  margin-bottom: 1.35rem;
-  font-size: var(--type-meta);
-  line-height: 1.4;
-  color: var(--secondary);
-}
-
-.case-study-breadcrumb ol,
-.case-study-breadcrumb li {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0.6rem;
-  margin: 0;
-  padding: 0;
-  list-style: none;
+.case-study-header {
+  margin-bottom: 3rem;
 }
 
 .case-study-header h1 {
   margin: 0 0 1rem;
-  max-width: 32ch;
+  max-width: 34ch;
   font-family: var(--font-display);
-  font-size: clamp(1.85rem, 2.6vw, 2.25rem);
-  line-height: 1.15;
+  font-size: clamp(1.72rem, 2.2vw, 1.95rem);
+  line-height: 1.18;
   font-weight: 600;
   letter-spacing: -0.018em;
+  color: var(--title);
   text-wrap: balance;
+  overflow-wrap: normal;
+  hyphens: none;
 }
 
 .case-study-description {
   margin: 0;
-  font-size: 1.05rem;
-  line-height: 1.65;
+  max-width: 46rem;
+  font-size: 1.08rem;
+  line-height: 1.55;
   color: var(--secondary);
 }
 
@@ -44,8 +34,8 @@
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
-  gap: 0.25rem 0.65rem;
-  margin: 1.5rem 0 2.5rem;
+  gap: 0.5rem 0.65rem;
+  margin: 1.5rem 0 0;
 }
 
 .case-study-meta dt {
@@ -62,13 +52,15 @@
 
 .case-study-meta dd {
   margin: 0;
-  font-size: var(--type-meta);
+  font-size: var(--type-caption);
   line-height: 1.55;
+  letter-spacing: 0.01em;
   color: var(--secondary);
+  overflow-wrap: anywhere;
 }
 
 .case-study-meta-organization dd {
-  font-weight: 600;
+  font-weight: 500;
   color: var(--text);
 }
 
@@ -76,26 +68,33 @@
   margin-right: 0.65rem;
 }
 
-.case-study-meta-role,
-.case-study-meta-focus {
+.case-study-meta-role {
   flex-basis: 100%;
   min-width: 0;
 }
 
-.case-study-meta-focus {
-  margin-top: 0.35rem;
-}
-
-.case-study-focus {
-  margin: 0;
+.case-study-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 1.25rem 0 0;
   padding: 0;
   list-style: none;
-  font-size: var(--type-label);
-  line-height: 1.65;
 }
 
-.case-study-focus li {
-  display: inline;
+/* Match the publication header's outlined tag treatment. */
+.case-study-tags .tag {
+  box-sizing: border-box;
+  max-width: 100%;
+  font-size: var(--type-label);
+  line-height: 1.25;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--secondary);
+  border: 1px solid var(--line);
+  padding: 5px 8px;
+  background: transparent;
+  overflow-wrap: anywhere;
 }
 
 .case-study-body {
@@ -209,26 +208,37 @@
 }
 
 .case-study-image-link {
+  position: relative;
   display: block;
   color: var(--accent);
+  cursor: zoom-in;
+  touch-action: auto;
 }
 
 .case-study-image-action {
-  display: block;
-  margin-top: 0.4rem;
-  font-size: var(--type-label);
-  line-height: 1.45;
-  text-align: right;
-  text-decoration: underline;
-  text-underline-offset: 0.16em;
+  position: absolute;
+  right: 0.6rem;
+  bottom: 0.6rem;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  box-sizing: border-box;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--secondary);
+  box-shadow: 0 1px 4px rgb(15 23 42 / 10%);
+  pointer-events: none;
 }
 
 .case-study-image-link:hover {
   text-decoration: none;
 }
 
-.case-study-image-link:hover .case-study-image-action {
-  text-decoration-thickness: 2px;
+.case-study-image-link:hover .case-study-image-action,
+.case-study-image-link:focus-visible .case-study-image-action {
+  border-color: var(--accent);
+  color: var(--accent);
 }
 
 .case-study-body figcaption {
@@ -326,6 +336,20 @@
 }
 
 @media (max-width: 720px) {
+  .case-study-header {
+    margin-bottom: 2.5rem;
+  }
+
+  .case-study-header h1 {
+    max-width: 100%;
+    font-size: clamp(1.45rem, 6vw, 1.65rem);
+    line-height: 1.22;
+  }
+
+  .case-study-description {
+    font-size: 1rem;
+  }
+
   .case-study-body {
     font-size: 1rem;
     line-height: 1.86;
