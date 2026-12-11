@@ -56,11 +56,12 @@ const description = "A short profile of Matthew McClendon and the work behind Am
       <h2>Writing and other places I spend time</h2>
     </div>
     <p>Writing is often how I find out what I think. In <a href="/writing/books/"><em>Exit Wounds</em></a>, I write about recovery, memory, attachment, and survival. Some experiences have been easier for me to approach with poetry.</p>
-    <p>I also maintain <em>USS Kepler</em> and its companion project, <em>Aurelia Reach</em>. Both grew out of Star Trek-inspired worldbuilding. Imagining a society beyond scarcity still leaves ordinary questions to answer. How would a school work? What would a public institution remember after the people who built it were gone? Some of those questions eventually find their way into essays here. <a href="https://usskepler.org/" target="_blank" rel="noopener">USS Kepler ↗</a> · <a href="https://aureliareach.org/" target="_blank" rel="noopener">Aurelia Reach ↗</a></p>
+    <p>I also maintain <em>USS Kepler</em> and its companion project, <em>Aurelia Reach</em>. Both grew out of Star Trek-inspired worldbuilding. Imagining a society beyond scarcity still leaves ordinary questions to answer. How would a school work? What would a public institution remember after the people who built it were gone? Some of those questions eventually find their way into essays here.</p>
+    <p class="project-links"><a href="https://usskepler.org/" target="_blank" rel="noopener">USS Kepler ↗</a> · <a href="https://aureliareach.org/" target="_blank" rel="noopener">Aurelia Reach ↗</a></p>
     <p>Away from screens, I spend time on California’s forest trails, coastlines, and mountain roads. I like a long walk, an old town, and a quiet morning with enough time to notice a place I might otherwise pass through.</p>
   </section>
 
-  <section class="section" data-pagefind-ignore>
+  <section class="section affiliations" data-pagefind-ignore>
     <div class="section-heading">
       <h2>Affiliations</h2>
     </div>
@@ -75,8 +76,6 @@ const description = "A short profile of Matthew McClendon and the work behind Am
       <li>Contributor, <a href="https://uxdesign.cc/" target="_blank" rel="noopener">UX Collective</a></li>
     </ul>
 
-    <br />
-
     <p><strong>Civic, policy & community</strong></p>
     <ul>
       <li>Election Operations, <a href="https://www.sccvote.org" target="_blank" rel="noopener">Santa Clara County Registrar of Voters</a></li>
@@ -88,8 +87,6 @@ const description = "A short profile of Matthew McClendon and the work behind Am
       <li>Member, <a href="https://www.seiu521.org" target="_blank" rel="noopener">SEIU Local 521</a></li>
       <li>Volunteer, <a href="https://www.castrocountryclub.org/" target="_blank" rel="noopener">Castro Country Club</a>, San Francisco, California</li>
     </ul>
-
-    <br />
 
     <p><strong>Professional & fraternal</strong></p>
     <ul>
@@ -123,13 +120,42 @@ const description = "A short profile of Matthew McClendon and the work behind Am
       I build <em>Amid the Noise</em> with <a href="https://astro.build">Astro</a>, maintain it through <a href="https://github.com">GitHub</a>, and publish it on <a href="https://vercel.com">Vercel</a>. The site uses <a href="https://pagefind.app">Pagefind</a> for search, Google Analytics for analytics, and Source Serif 4, Georgia, and system UI type.
     </p>
     <p class="colophon-imprint">
-      Published from San José, California · Est. 1997
+      Published from San José, California<br />
+      Est. 1997
     </p>
     <div class="colophon-mark" aria-hidden="true">⟡</div>
   </section>
 </Layout>
 
 <style>
+  .project-links a {
+    white-space: nowrap;
+  }
+
+  .affiliations p {
+    margin-bottom: 0.35rem;
+  }
+
+  .affiliations ul {
+    margin: 0 0 1.35rem;
+    padding-inline-start: 1.1rem;
+    max-width: 48rem;
+  }
+
+  .affiliations ul:last-child {
+    margin-bottom: 0;
+  }
+
+  .affiliations li {
+    font-size: 0.9rem;
+    line-height: 1.55;
+    margin-bottom: 0.2rem;
+  }
+
+  .affiliations li::marker {
+    font-size: 0.72em;
+  }
+
   .about-grid {
     display: grid;
     grid-template-columns: minmax(0, 1fr) 300px;
