@@ -75,7 +75,7 @@ const resumeEntries = [
     links: [
       { kind: 'Case study', title: 'Composing the Transition at Autodesk', href: '/work/autodesk-composing-the-transition/' },
       { kind: 'Case study', title: 'Early Lessons in Platform Design', href: '/work/designing-systems-before-they-were-called-systems/' },
-      { kind: 'Field studies', title: 'Explore the career archive', href: '/writing/field-studies/' },
+      { kind: 'Field study', title: 'Every Square Had an Owner', href: '/writing/field-studies/stanford-improv/' },
     ],
   },
 ];
@@ -113,15 +113,15 @@ const howIWork = [
     meta: 'Dremio · Field study',
     readLabel: 'Read field study',
     accent: 'var(--accent-field-studies)',
-    description: 'I joined Dremio without deep fluency in SQL or versioned data. Working through a split onboarding flow with engineers and practitioners gave me a way into the domain, then into the harder questions about branches, queries, and merges.',
+    description: 'Dremio’s setup screen asked data practitioners for AWS credentials they often did not have. I redesigned the handoff to preserve the pending project while a cloud administrator completed configuration, letting the practitioner return to a workspace ready for queries.',
   },
   {
-    title: 'The Accelerator as a Listening System',
-    href: '/writing/field-studies/ca-technologies/',
-    meta: 'CA Technologies · Field study',
+    title: 'When the Bot Is Almost Sure',
+    href: '/writing/field-studies/automation-anywhere/',
+    meta: 'Automation Anywhere · Field study',
     readLabel: 'Read field study',
     accent: 'var(--accent-field-studies)',
-    description: 'A founder, researcher, and sales lead could all say an idea needed validation and mean different things. Working across early ventures taught me to separate those questions and bring the right expertise into each decision.',
+    description: 'An invoice field could clear IQ Bot’s confidence threshold with the wrong value. I needed administrators to follow a later reconciliation alert back to repeated field failures, extending human oversight beyond the records that reached the operator’s verification queue.',
   },
   {
     title: 'Designing Invisible Systems',
@@ -161,7 +161,7 @@ const howIWork = [
         </div>
 
         <div class="resume-summary">
-          <p>I’m a principal product designer working across enterprise software, data platforms, and AI. At <a href="/work/dremio-enterprise-systems/">Dremio</a>, I learned the domain while redesigning AWS onboarding with the founder, cutting setup time by 75 percent. The IQ Bot operator queue and administrator cockpit I designed at <a href="/work/automation-anywhere/">Automation Anywhere</a> helped people review uncertain outputs and investigate confident mistakes.</p>
+          <p>I’m a principal product designer working across enterprise software, data platforms, and AI. At <a href="/work/dremio-enterprise-systems/">Dremio</a>, I learned the domain while redesigning AWS onboarding with the founder, cutting setup time by 75 percent. The IQ Bot operator queue and administrator cockpit I designed at <a href="/work/automation-anywhere/">Automation Anywhere</a>{' '}helped people review uncertain outputs and investigate confident mistakes.</p>
           <p>I’ve managed teams of three to thirty-plus people alongside my own product work, including teams distributed across U.S. and international offices. At the <a href="/work/ca-technologies/">CA Accelerator</a>, I led five designers supporting 12 early ventures, helping founders test ideas and decide what to build.</p>
         </div>
 
@@ -230,21 +230,19 @@ const howIWork = [
       <section class="work-section contact-section" aria-labelledby="continue-the-conversation">
         <h2 id="continue-the-conversation">Continue the Conversation</h2>
         <p>Whether you’re hiring, working through a design challenge, or responding to something you’ve read here, I’d like to hear from you.</p>
-        <ul class="contact-links" aria-label="Contact Matthew McClendon" role="list">
-          <li><a class="contact-email" href="mailto:matthew@amidthenoise.com">matthew@amidthenoise.com</a></li>
-          <li>
-            <a
-              class="linkedin-link"
-              href="https://www.linkedin.com/in/mattmcclendon"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Matthew McClendon on LinkedIn (opens in a new tab)"
-            >
-              <LinkedInIcon />
-              <span>LinkedIn <span aria-hidden="true">↗</span></span>
-            </a>
-          </li>
-        </ul>
+        <address class="contact-links" aria-label="Contact Matthew McClendon">
+          <a class="contact-email" href="mailto:matthew@amidthenoise.com">matthew@amidthenoise.com</a>
+          <a
+            class="linkedin-link"
+            href="https://www.linkedin.com/in/mattmcclendon"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Matthew McClendon on LinkedIn (opens in a new tab)"
+          >
+            <LinkedInIcon />
+            <span>LinkedIn <span aria-hidden="true">↗</span></span>
+          </a>
+        </address>
       </section>
     </SectionPage>
   </div>
@@ -289,11 +287,7 @@ const howIWork = [
     gap: 0.5rem 1.5rem;
     margin: 1rem 0 0;
     padding: 0;
-    list-style: none;
-  }
-
-  .contact-links li {
-    max-width: 100%;
+    font-style: normal;
   }
 
   .contact-email {

@@ -46,7 +46,7 @@ The Papers index lists **Toward a Human-Governed Intelligence Infrastructure** a
 
 **Status:** Open. Compare the PDF and web text before deciding whether the title variation reflects a revision, adaptation, or inconsistency. No titles or routes changed.
 
-**Source files:** `src/pages/writing/papers/index.astro`; `src/pages/writing/toward-a-human-centered-intelligence-infrastructure.md`; `src/pages/writing/system-architecture-for-governed-intelligence.md`; `src/pages/career/case-studies/content/harmonic-framework.md`.
+**Source files:** `src/pages/writing/papers/index.astro`; `src/pages/writing/toward-a-human-centered-intelligence-infrastructure.md`; `src/pages/writing/system-architecture-for-governed-intelligence.md`; `src/pages/work/harmonic-framework.md`.
 
 ## Priority 3: operational empathy
 
@@ -73,6 +73,12 @@ This is useful thematic recurrence when each term retains a concrete referent. T
 **Source files:** The correspondingly named Markdown files under `src/pages/writing/`.
 
 ## Ongoing editorial test
+
+### Case-study title pass, December 11, 2026
+
+Matthew is refactoring the eleven AtN case studies and removing the repeated “Designing” construction from their titles. The [case-study refactor punch list](CASE-STUDY-REFACTOR.md) tracks the manuscript queue, evidence questions, and title-consistency surfaces. Preserve existing routes. This decision does not automatically rename papers or essays with “Designing” in their titles.
+
+### Review questions
 
 Before adopting a new title or named concept, answer:
 
