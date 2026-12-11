@@ -290,6 +290,10 @@
   margin-top: 3.5rem;
 }
 
+.case-study-related-list {
+  font-family: var(--font-reading);
+}
+
 .case-study-related h2 {
   margin: 0 0 1rem;
   font-size: var(--type-label);
