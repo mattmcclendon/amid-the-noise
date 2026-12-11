@@ -1,6 +1,7 @@
 ---
 import Layout from './Layout.astro';
 import CaseStudyImageViewer from '../components/CaseStudyImageViewer.astro';
+import ContentRow from '../components/ContentRow.astro';
 import '../styles/case-study.css';
 
 interface RelatedContent {
@@ -33,6 +34,13 @@ const slugifyTag = (tag: string) =>
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-|-$/g, '');
 const relatedContent = frontmatter.relatedContent ?? [];
+const relatedContentAccents: Record<string, string> = {
+  essay: 'var(--accent-writing)',
+  paper: 'var(--accent-papers)',
+  'web paper': 'var(--accent-papers)',
+  'field study': 'var(--accent-field-studies)',
+  'case study': 'var(--accent-case-studies)',
+};
 const hideFromSearch = frontmatter.draft === true || frontmatter.unlisted === true;
 const renderedBody = await Astro.slots.render('default');
 const siteHostname = Astro.site?.hostname || Astro.url.hostname;
@@ -138,14 +146,17 @@ caseStudyBody = caseStudyBody.replace(
     {relatedContent.length > 0 && (
       <section class="case-study-related" aria-labelledby="case-study-related-heading" data-pagefind-ignore>
         <h2 id="case-study-related-heading">Related writing</h2>
-        <ul>
+        <div class="case-study-related-list">
           {relatedContent.map((item) => (
-            <li>
-              {item.type && <span class="case-study-related-type">{item.type}</span>}
-              <a href={item.href}>{item.title}</a>
-            </li>
+            <ContentRow
+              title={item.title}
+              href={item.href}
+              meta={item.type}
+              accent={relatedContentAccents[item.type?.trim().toLowerCase() ?? ''] ?? 'var(--accent-writing)'}
+              stretchAccentBar
+            />
           ))}
-        </ul>
+        </div>
       </section>
     )}
 
