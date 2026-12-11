@@ -80,15 +80,6 @@ const resumeEntries = [
   },
 ];
 
-const managementExperience = [
-  { company: 'Dremio', teamSize: 3 },
-  { company: 'Automation Anywhere', teamSize: 3 },
-  { company: 'CA Technologies', teamSize: 5 },
-  { company: 'Cadence', teamSize: 3 },
-  { company: 'Autodesk', teamSize: 12 },
-  { company: 'LEVEL Studios', teamSize: 17 },
-];
-
 const managementDisciplines = [
   'Product Designers',
   'Information Architects',
@@ -168,7 +159,7 @@ const howIWork = [
 
         <div class="resume-summary">
           <p>I’m a principal product designer working across enterprise software, data platforms, and AI. At <a href="/work/dremio-enterprise-systems/">Dremio</a>, I learned the domain while redesigning AWS onboarding with the founder, cutting setup time by 75 percent. The IQ Bot operator queue and administrator cockpit I designed at <a href="/work/automation-anywhere/">Automation Anywhere</a> helped people review uncertain outputs and investigate confident mistakes.</p>
-          <p>I’ve managed teams of three to 17 people alongside my own product work, including teams distributed across U.S. and international offices. At the <a href="/work/ca-technologies/">CA Accelerator</a>, I led five designers supporting 12 early ventures, helping founders test ideas and decide what to build.</p>
+          <p>I’ve managed full-time teams of three to 17 people alongside my own product work, including teams distributed across U.S. and international offices. At the <a href="/work/ca-technologies/">CA Accelerator</a>, I led five designers supporting 12 early ventures, helping founders test ideas and decide what to build.</p>
         </div>
 
         <p class="archive-link"><a href="/work/case-studies/">Browse all case studies <span aria-hidden="true">→</span></a></p>
@@ -213,22 +204,12 @@ const howIWork = [
 
         <section class="resume-subsection" aria-labelledby="management-experience">
           <h3 class="resume-subheading" id="management-experience">Management Experience</h3>
-          <p class="management-intro">My management experience spans more than a decade and includes teams of three to 17 people. As a director, I’ve also managed managers.</p>
+          <p class="management-intro">My management experience spans nearly two decades. I’ve led full-time teams of three to 17 people, with total headcount reaching the low 30s at Autodesk when contractors joined. As a director, I’ve also managed managers.</p>
 
           <p class="management-label" id="disciplines-managed">Disciplines managed</p>
           <ul class="management-disciplines" aria-labelledby="disciplines-managed">
             {managementDisciplines.map((discipline) => <li>{discipline}</li>)}
           </ul>
-
-          <p class="management-label" id="teams-managed">Teams managed</p>
-          <dl class="management-teams" aria-labelledby="teams-managed">
-            {managementExperience.map((entry) => (
-              <div>
-                <dt>{entry.company}</dt>
-                <dd><span aria-hidden="true">· </span>{entry.teamSize} people</dd>
-              </div>
-            ))}
-          </dl>
         </section>
       </section>
 
@@ -358,40 +339,6 @@ const howIWork = [
     color: var(--secondary);
   }
 
-  .management-teams {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 0.55rem 1.25rem;
-    margin: 0;
-  }
-
-  .management-teams > div {
-    display: flex;
-    align-items: baseline;
-    flex-wrap: wrap;
-    gap: 0 0.45rem;
-  }
-
-  .management-teams dt {
-    margin: 0;
-    font-family: var(--font-display);
-    font-size: 1rem;
-    font-weight: 600;
-    line-height: 1.45;
-    color: var(--title);
-  }
-
-  .management-teams dd {
-    margin: 0;
-    font-family: var(--font-ui);
-    font-size: 0.86rem;
-    font-weight: 400;
-    line-height: 1.5;
-    white-space: nowrap;
-    font-variant-numeric: tabular-nums;
-    color: var(--secondary);
-  }
-
   .skills-list li {
     max-width: 100%;
   }
@@ -513,8 +460,7 @@ const howIWork = [
   }
 
   @media (max-width: 600px) {
-    .management-disciplines,
-    .management-teams {
+    .management-disciplines {
       grid-template-columns: minmax(0, 1fr);
     }
 
