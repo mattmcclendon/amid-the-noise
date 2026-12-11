@@ -6,7 +6,7 @@ description: "Engineers using Cadence Virtuoso could work from memory until a co
 pubDate: "2015-06-15"
 heroImage: "/images/writing/field-study-cadence.png"
 heroAlt: "Abstract semiconductor visualization with layered circuit structures and spatial design systems"
-tags: ["Field Studies", "Complex Systems", "Enterprise Tooling"]
+tags: ["Field Studies", "Complex Systems", "Enterprise Tooling", "Design Systems"]
 ---
 
 Some of the engineers we worked with still preferred IC5141, an older version of Cadence Virtuoso. After years in the tool, they knew where to reach for the next command without looking. During an onsite research session at a Cadence office in Raleigh, North Carolina, I watched a circuit designer spend nearly an hour laying out a power loop by hand. He did that several times a week. He told us he liked doing it.

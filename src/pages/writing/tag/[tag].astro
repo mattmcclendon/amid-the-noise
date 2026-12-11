@@ -7,14 +7,14 @@ import { tagMetadata } from '../../../data/tagMetadata';
 
 export const prerender = true;
 
-const postModules = import.meta.glob('../*.md', { eager: true });
-
-function slugifyTag(tag: string) {
-  return tag
-    .toLowerCase()
-    .replace(/&/g, 'and')
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-|-$/g, '');
+interface TaggedEntry {
+  href: string;
+  title: string;
+  description: string;
+  pubDate: Date | string | null;
+  tags: string[];
+  contentType: string;
+  accent: string;
 }
 
 function titleCaseTag(tag: string) {
@@ -25,8 +25,20 @@ function titleCaseTag(tag: string) {
     .join(' ');
 }
 
-function getPosts() {
-  return Object.entries(postModules)
+export function getStaticPaths() {
+  const contentModules = import.meta.glob(
+    ['../*.md', '../field-studies/*.md', '../papers/*.md', '../../work/*.md'],
+    { eager: true }
+  );
+
+  const slugifyTag = (tag: string) =>
+    tag
+      .toLowerCase()
+      .replace(/&/g, 'and')
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/^-|-$/g, '');
+
+  const entries = Object.entries(contentModules)
     .map(([path, module]) => {
       const mod = module as {
         frontmatter?: {
@@ -40,15 +52,29 @@ function getPosts() {
       };
 
       const frontmatter = mod.frontmatter ?? {};
-      const slug = path.replace('../', '').replace('.md', '');
+      const isCaseStudy = path.startsWith('../../work/');
+      const isFieldStudy = path.startsWith('../field-studies/');
+      const isPaper = path.startsWith('../papers/');
+      const slug = path.split('/').pop()!.replace(/\.md$/, '');
+      const href = isCaseStudy
+        ? `/work/${slug}/`
+        : `/writing/${path.replace('../', '').replace(/\.md$/, '')}/`;
 
       return {
-        slug,
+        href,
         title: frontmatter.title ?? slug,
         description: frontmatter.description ?? '',
         pubDate: frontmatter.pubDate ?? frontmatter.date ?? null,
         tags: frontmatter.tags ?? [],
         draft: frontmatter.draft ?? false,
+        contentType: isCaseStudy ? 'Case Study' : isFieldStudy ? 'Field Study' : isPaper ? 'Web Paper' : 'Essay',
+        accent: isCaseStudy
+          ? 'var(--accent-case-studies)'
+          : isFieldStudy
+            ? 'var(--accent-field-studies)'
+            : isPaper
+              ? 'var(--accent-papers)'
+              : 'var(--accent-writing)',
       };
     })
     .filter((post) => !post.draft)
@@ -57,33 +83,11 @@ function getPosts() {
       const dateB = b.pubDate ? new Date(b.pubDate).getTime() : 0;
       return dateB - dateA;
     });
-}
-
-export function getStaticPaths() {
-  const pathPostModules = import.meta.glob('../*.md', { eager: true });
-
-  const pathSlugifyTag = (tag: string) =>
-    tag
-      .toLowerCase()
-      .replace(/&/g, 'and')
-      .replace(/[^a-z0-9]+/g, '-')
-      .replace(/^-|-$/g, '');
-
   const tagMap = new Map<string, string>();
 
-  Object.values(pathPostModules).forEach((module) => {
-    const mod = module as {
-      frontmatter?: {
-        tags?: string[];
-        draft?: boolean;
-      };
-    };
-
-    const frontmatter = mod.frontmatter ?? {};
-    if (frontmatter.draft) return;
-
-    (frontmatter.tags ?? []).forEach((tag) => {
-      const tagSlug = pathSlugifyTag(tag);
+  entries.forEach((entry) => {
+    entry.tags.forEach((tag) => {
+      const tagSlug = slugifyTag(tag);
       if (!tagMap.has(tagSlug)) {
         tagMap.set(tagSlug, tag);
       }
@@ -92,26 +96,25 @@ export function getStaticPaths() {
 
   return Array.from(tagMap.entries()).map(([tagSlug, label]) => ({
     params: { tag: tagSlug },
-    props: { label },
+    props: {
+      label,
+      taggedEntries: entries.filter((entry) =>
+        entry.tags.some((entryTag) => slugifyTag(entryTag) === tagSlug)
+      ),
+    },
   }));
 }
 
 const { tag } = Astro.params;
-const { label } = Astro.props;
-const posts = getPosts();
+const { label, taggedEntries } = Astro.props as { label: string; taggedEntries: TaggedEntry[] };
 
 const tagSlug = tag ?? '';
 const metadata = tagMetadata[tagSlug];
 
 const tagLabel = metadata?.title ?? label ?? titleCaseTag(tagSlug);
 
-const taggedPosts = posts.filter((post) =>
-  post.tags.some((postTag) => slugifyTag(postTag) === tagSlug)
-);
-
 const pageTitle = `${tagLabel} | Writing | Amid the Noise`;
-const pageDescription = `Writing tagged ${tagLabel} from Amid the Noise.`;
-// const sectionIntro = `${tagLabel} is a recurring thread across Amid the Noise. This page gathers essays and reflections where the concept appears, develops, or helps frame the work.`;
+const pageDescription = `Essays, field studies, papers, and case studies tagged ${tagLabel} from Amid the Noise.`;
 const sectionIntro =
   metadata?.description ??
   `${tagLabel} gathers writing from across Amid the Noise.`;
@@ -129,24 +132,23 @@ const formatDate = (date: Date | string | null) => {
 
 <Layout title={pageTitle} description={pageDescription}>
   <SectionPage section="writing" title={tagLabel} intro={sectionIntro} showHeader={false}>
-    <section class="tag-section" aria-labelledby="tag-title">
+    <section class="tag-section" aria-label={`Content tagged ${tagLabel}`}>
       <div class="tag-meta">
-        {taggedPosts.length} {taggedPosts.length === 1 ? 'post' : 'posts'}
+        {taggedEntries.length} {taggedEntries.length === 1 ? 'piece' : 'pieces'}
       </div>
 
-      <!-- Removed <h2 id="tag-title">Writing Tagged {tagLabel}</h2> -->
-
-      <div class="writing-list" aria-label={`Writing tagged ${tagLabel}`}>
-        {taggedPosts.map((post) => (
+      <div class="writing-list" aria-label={`Content tagged ${tagLabel}`}>
+        {taggedEntries.map((entry) => (
           <PublicationRow
-            href={`/writing/${post.slug}`}
-            title={post.title}
-            date={formatDate(post.pubDate)}
-            datetime={post.pubDate ? new Date(post.pubDate).toISOString() : undefined}
-            description={post.description}
-            tags={post.tags.slice(0, 4)}
+            href={entry.href}
+            title={entry.title}
+            contentType={entry.contentType}
+            date={formatDate(entry.pubDate)}
+            datetime={entry.pubDate ? new Date(entry.pubDate).toISOString() : undefined}
+            description={entry.description}
+            tags={entry.tags.slice(0, 4)}
             tagsAsLinks={true}
-            accent="var(--accent-writing)"
+            accent={entry.accent}
           />
         ))}
       </div>
@@ -175,8 +177,6 @@ const formatDate = (date: Date | string | null) => {
     text-transform: uppercase;
     color: var(--secondary);
   }
-
-  /* Removed .tag-section h2 { ... } */
 
   .writing-list {
     display: grid;

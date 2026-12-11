@@ -8,7 +8,7 @@ role: "Principal Product Designer, Entrepreneur-in-Residence"
 timeframe: "2017–2019"
 group: "selected-work"
 order: 15
-tags: ["Design Philosophy", "0→1 Product Design", "Venture Systems", "Organizational Design"]
+tags: ["Design Management", "0→1 Product Design", "Venture Systems", "Organizational Design"]
 relatedContent:
 - title: The Accelerator as a Listening System
   href: /writing/field-studies/ca-technologies/

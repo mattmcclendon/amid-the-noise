@@ -26,6 +26,12 @@ interface Props {
 
 const { frontmatter } = Astro.props;
 const tags = frontmatter.tags ?? [];
+const slugifyTag = (tag: string) =>
+  tag
+    .toLowerCase()
+    .replace(/&/g, 'and')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '');
 const relatedContent = frontmatter.relatedContent ?? [];
 const hideFromSearch = frontmatter.draft === true || frontmatter.unlisted === true;
 const renderedBody = await Astro.slots.render('default');
@@ -118,7 +124,9 @@ caseStudyBody = caseStudyBody.replace(
 
       {tags.length > 0 && (
         <ul class="case-study-tags" aria-label="Topics" role="list">
-          {tags.map((tag) => <li class="tag">{tag}</li>)}
+          {tags.map((tag) => (
+            <li><a class="tag" href={`/writing/tag/${slugifyTag(tag)}/`}>{tag}</a></li>
+          ))}
         </ul>
       )}
     </header>
@@ -148,3 +156,19 @@ caseStudyBody = caseStudyBody.replace(
   </article>
   <CaseStudyImageViewer />
 </Layout>
+
+<style>
+  .case-study-tags li {
+    display: flex;
+    max-width: 100%;
+  }
+
+  .case-study-tags a.tag {
+    text-decoration: none;
+  }
+
+  .case-study-tags a.tag:hover {
+    color: var(--accent);
+    border-color: var(--accent);
+  }
+</style>

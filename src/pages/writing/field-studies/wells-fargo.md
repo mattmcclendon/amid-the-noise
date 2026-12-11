@@ -7,7 +7,7 @@ pubDate: "2019-09-15"
 revisionDate: "2026-12-09"
 heroImage: "/images/writing/field-study-wells-fargo.png"
 heroAlt: "Abstract visualization of layered decision systems and governed AI workflows"
-tags: ["AI Governance", "Decision Systems", "Enterprise AI"]
+tags: ["AI Governance", "Decision Systems", "Enterprise AI", "Workshop Facilitation"]
 tier: "tier-1"
 ---
 

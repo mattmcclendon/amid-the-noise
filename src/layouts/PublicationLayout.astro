@@ -2,6 +2,12 @@
 import Layout from './Layout.astro';
 
 const { frontmatter } = Astro.props;
+const slugifyTag = (tag: string) =>
+  tag
+    .toLowerCase()
+    .replace(/&/g, 'and')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '');
 const isDraft = frontmatter.draft === true;
 const renderedBody = await Astro.slots.render('default');
 const siteHostname = Astro.site?.hostname || Astro.url.hostname;
@@ -155,11 +161,11 @@ const modifiedTime = frontmatter.revisionDate ? new Date(frontmatter.revisionDat
       )}
 
       {frontmatter.tags && frontmatter.tags.length > 0 && (
-        <div class="publication-tags">
+        <nav class="publication-tags" aria-label="Topics">
           {frontmatter.tags.map((tag) => (
-            <span class="tag">{tag}</span>
+            <a class="tag" href={`/writing/tag/${slugifyTag(tag)}/`}>{tag}</a>
           ))}
-        </div>
+        </nav>
       )}
     </header>
 
@@ -318,6 +324,20 @@ const modifiedTime = frontmatter.revisionDate ? new Date(frontmatter.revisionDat
     border: 1px solid var(--line);
     padding: 5px 8px;
     background: transparent;
+  }
+
+  .publication-tags a.tag {
+    text-decoration: none;
+  }
+
+  .publication-tags a.tag:hover {
+    color: var(--accent);
+    border-color: var(--accent);
+  }
+
+  .publication-tags a.tag:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
   }
 
   .publication-body {

@@ -73,4 +73,4 @@ Within six months, the work had expanded from cloud onboarding into SQL authorin
 
 At the credential screen, the design question had been who could take the next step. By the time we were working on merges, we also had to ask who would have to account for what changed.
 
-This field study supports [Designing the Collaborative Surface](/writing/papers/designing-the-collaborative-surface/). For product screens, workflow architecture, and measured onboarding outcomes, read the case study: <a href="https://mattm.cc/case-studies/dremio-enterprise-systems/" target="_blank" rel="noopener noreferrer">Moving the Edge at Dremio</a>.
+This field study supports [Designing the Collaborative Surface](/writing/papers/designing-the-collaborative-surface/). For product screens, workflow architecture, and measured onboarding outcomes, read the case study: <a href="/work/dremio-enterprise-systems/">Moving the Edge at Dremio</a>.

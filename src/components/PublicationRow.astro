@@ -2,6 +2,7 @@
 interface Props {
   title: string;
   href: string;
+  contentType?: string;
   date?: string;
   datetime?: string;
   description?: string;
@@ -14,6 +15,7 @@ interface Props {
 const {
   title,
   href,
+  contentType,
   date,
   datetime,
   description,
@@ -33,7 +35,12 @@ const slugifyTag = (tag: string) =>
 
 <article class:list={['publication-row', { 'has-accent': showAccentBar }]} style={`--row-accent:${accent}`}>
   <h3><a href={href}>{title}</a></h3>
-  {date && <time datetime={datetime}>{date}</time>}
+  {contentType ? (
+    <div class="publication-meta">
+      <span>{contentType}</span>
+      {date && <><span aria-hidden="true"> · </span><time datetime={datetime}>{date}</time></>}
+    </div>
+  ) : date ? <time datetime={datetime}>{date}</time> : null}
   {description && <p>{description}</p>}
 
   {tags.length > 0 && (
@@ -81,11 +88,16 @@ const slugifyTag = (tag: string) =>
     text-decoration: none;
   }
 
-  .publication-row time {
+  .publication-row > time,
+  .publication-meta {
     display:block;
     margin:0 0 .65rem;
     font-size:.88rem;
     color: var(--secondary);
+  }
+
+  .publication-meta time {
+    display: inline;
   }
 
   .publication-row p {

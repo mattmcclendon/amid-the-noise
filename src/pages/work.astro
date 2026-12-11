@@ -41,7 +41,7 @@ const resumeEntries = [
     years: '2020–2021',
     role: 'Principal UX Designer',
     company: 'Automation Anywhere',
-    description: 'Managed designers while designing human review, exception handling, and operational controls for intelligent automation.',
+    description: 'Managed a three-person UX team and designed human review workflows, exception handling, and operational controls for intelligent automation.',
     links: [
       { kind: 'Case study', title: 'Human-in-the-Loop Control', href: '/work/automation-anywhere/' },
       { kind: 'Field study', title: 'When the Bot Is Almost Sure', href: '/writing/field-studies/automation-anywhere/' },
@@ -80,18 +80,31 @@ const resumeEntries = [
   },
 ];
 
+const managementExperience = [
+  { company: 'Dremio', teamSize: 3, locations: '' },
+  { company: 'Automation Anywhere', teamSize: 3, locations: '' },
+  {
+    company: 'CA Technologies',
+    teamSize: 5,
+    locations: 'Santa Clara · Boulder, Colorado · Vienna, Austria · Herzliya, Israel · Stony Brook, New York · New York City',
+  },
+  { company: 'Cadence', teamSize: 3, locations: 'San Jose · Scotland' },
+  { company: 'Autodesk', teamSize: 12, locations: 'San Francisco · San Rafael · Singapore' },
+  { company: 'LEVEL Studios', teamSize: 17, locations: 'San Jose · San Luis Obispo · Los Angeles' },
+];
+
 const skills: { label: string; href: string }[] = [
   { label: 'Product strategy', href: '/writing/tag/product-strategy/' },
   { label: 'Interaction design', href: '/writing/tag/interaction-design/' },
-  { label: 'Information architecture', href: '/writing/designing-invisible-systems/' },
-  { label: 'Design systems', href: '/writing/field-studies/cadence/' },
-  { label: 'Design management', href: '/work/ca-technologies/' },
-  { label: 'Workshop facilitation', href: '/writing/field-studies/wells-fargo/' },
-  { label: 'Cross-functional leadership', href: '/work/autodesk-composing-the-transition/' },
-  { label: 'Data platforms', href: '/work/dremio-enterprise-systems/' },
-  { label: '0→1 product development', href: '/work/ca-technologies/' },
-  { label: 'Human-in-the-loop workflows', href: '/writing/field-studies/automation-anywhere/' },
-  { label: 'AI explainability', href: '/work/harmonic-framework/' },
+  { label: 'Information architecture', href: '/writing/tag/information-architecture/' },
+  { label: 'Design systems', href: '/writing/tag/design-systems/' },
+  { label: 'Design management', href: '/writing/tag/design-management/' },
+  { label: 'Workshop facilitation', href: '/writing/tag/workshop-facilitation/' },
+  { label: 'Cross-functional leadership', href: '/writing/tag/collaborative-systems/' },
+  { label: 'Data platforms', href: '/writing/tag/data-systems/' },
+  { label: '0→1 product development', href: '/writing/tag/0-1-product-design/' },
+  { label: 'Human-in-the-loop workflows', href: '/writing/tag/human-in-the-loop/' },
+  { label: 'AI explainability', href: '/writing/tag/ai-explainability/' },
   { label: 'Decision design', href: '/writing/tag/decision-design/' },
 ];
 
@@ -148,7 +161,7 @@ const howIWork = [
 
         <div class="resume-summary">
           <p>I’m a principal product designer working across enterprise software, data platforms, and AI. At <a href="/work/dremio-enterprise-systems/">Dremio</a>, I learned the domain while redesigning AWS onboarding with the founder, cutting setup time by 75 percent. The IQ Bot operator queue and administrator cockpit I designed at <a href="/work/automation-anywhere/">Automation Anywhere</a> helped people review uncertain outputs and investigate confident mistakes.</p>
-          <p>I’ve managed and mentored designers alongside my own product work. At the <a href="/work/ca-technologies/">CA Accelerator</a>, I led five designers across 12 early ventures, helping founders test ideas and decide what to build.</p>
+          <p>I’ve managed teams of three to 17 people alongside my own product work, including teams distributed across U.S. and international offices. At the <a href="/work/ca-technologies/">CA Accelerator</a>, I led five designers supporting 12 early ventures, helping founders test ideas and decide what to build.</p>
         </div>
 
         <p class="archive-link"><a href="/work/case-studies/">Browse all case studies <span aria-hidden="true">→</span></a></p>
@@ -176,6 +189,31 @@ const howIWork = [
               </article>
             ))}
           </div>
+        </section>
+
+        <hr class="work-divider resume-divider" />
+
+        <section class="resume-subsection" aria-labelledby="management-experience">
+          <h3 class="resume-subheading" id="management-experience">Management Experience</h3>
+          <table class="management-table" aria-labelledby="management-experience">
+            <thead>
+              <tr>
+                <th scope="col">Organization</th>
+                <th scope="col" class="management-size">Team size</th>
+              </tr>
+            </thead>
+            <tbody>
+              {managementExperience.map((entry) => (
+                <tr>
+                  <th scope="row">
+                    <span class="management-company">{entry.company}</span>
+                    {entry.locations && <span class="management-locations">{entry.locations}</span>}
+                  </th>
+                  <td class="management-size">{entry.teamSize}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </section>
 
         <hr class="work-divider resume-divider" />
@@ -284,6 +322,74 @@ const howIWork = [
     margin: 0;
     padding: 0;
     list-style: none;
+  }
+
+  .management-table {
+    width: 100%;
+    margin: 0;
+    border-collapse: collapse;
+    text-align: left;
+  }
+
+  .management-table th,
+  .management-table td {
+    padding: 0.75rem 0;
+    vertical-align: top;
+  }
+
+  .management-table thead th {
+    padding-top: 0;
+    padding-bottom: 0.65rem;
+    border-bottom: 1px solid color-mix(in srgb, var(--line) 60%, transparent);
+    font-family: var(--font-ui);
+    font-size: var(--type-label);
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--secondary);
+  }
+
+  .management-table tbody th {
+    padding-right: 1.25rem;
+    font-weight: 400;
+  }
+
+  .management-company {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--title);
+  }
+
+  .management-locations {
+    display: block;
+    margin-top: 0.25rem;
+    font-family: var(--font-ui);
+    font-size: var(--type-caption);
+    line-height: 1.5;
+    color: var(--secondary);
+  }
+
+  .management-table .management-size {
+    width: 5.5rem;
+    text-align: right;
+    font-family: var(--font-ui);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .management-table tbody .management-size {
+    font-size: 1.05rem;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--title);
+  }
+
+  .management-table tbody tr:last-child th,
+  .management-table tbody tr:last-child td {
+    padding-bottom: 0;
   }
 
   .skills-list li {

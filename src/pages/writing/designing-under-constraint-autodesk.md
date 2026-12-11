@@ -116,4 +116,4 @@ Legibility cannot eliminate conflict, confer authority, or make every dependency
 
 ---
 
-This article is supporting content for [Designing the Collaborative Surface](/writing/papers/designing-the-collaborative-surface/). For my role, process, and project outcomes, read the professional case study: [Composing the Transition at Autodesk](https://mattm.cc/case-studies/autodesk-composing-the-transition/).
+This article is supporting content for [Designing the Collaborative Surface](/writing/papers/designing-the-collaborative-surface/). For my role, process, and project outcomes, read the professional case study: [Composing the Transition at Autodesk](/work/autodesk-composing-the-transition/).

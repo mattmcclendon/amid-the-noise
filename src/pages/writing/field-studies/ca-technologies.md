@@ -6,7 +6,7 @@ description: "Inside the CA Accelerator, I worked with founders and engineers ac
 pubDate: "2018-02-15"
 heroImage: "/images/writing/field-study-ca-technologies.png"
 heroAlt: "Abstract visualization of interconnected emerging technology systems and operational signal flows"
-tags: ["Field Studies", "Organizational Design", "Emerging Technology"]
+tags: ["Field Studies", "Organizational Design", "Emerging Technology", "0→1 Product Design"]
 tier: "tier-1"
 ---
 
@@ -77,4 +77,4 @@ For the wider organization, the opportunity depended on whether that learning co
 
 I think back to the whozoo.io calls because the outcome was so specific. The people we spoke with wanted a better way to find expertise inside their companies. They had also given us a boundary we would not have discovered by making an email classifier more accurate. An unfamiliar venture had brought CA into the room. Listening carefully changed what we were prepared to build when we left it.
 
-*This field study supports [Designing the Collaborative Surface](/writing/papers/designing-the-collaborative-surface/). For my role, the Accelerator operating model, and venture outcomes, read the companion case study, <a href="https://mattm.cc/case-studies/ca-technologies/" target="_blank" rel="noopener noreferrer">Precomposing Velocity at CA Technologies</a>.*
+*This field study supports [Designing the Collaborative Surface](/writing/papers/designing-the-collaborative-surface/). For my role, the Accelerator operating model, and venture outcomes, read the companion case study, <a href="/work/ca-technologies/">Precomposing Velocity at CA Technologies</a>.*

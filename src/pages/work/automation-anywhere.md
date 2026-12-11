@@ -8,7 +8,7 @@ role: "UX Strategy & Intelligent Automation Lead (Principal)"
 timeframe: "2020–2021"
 group: "selected-work"
 order: 30
-tags: ["AI Systems", "Human-in-the-Loop", "Enterprise Automation"]
+tags: ["AI Systems", "Human-in-the-Loop", "Enterprise Automation", "AI Explainability"]
 relatedContent:
 - title: When the Bot Is Almost Sure
   href: /writing/field-studies/automation-anywhere/

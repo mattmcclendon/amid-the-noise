@@ -6,7 +6,7 @@ description: "A design philosophy for composing distinct capabilities, shared ve
 pubDate: "2026-07-15"
 heroImage: "/images/writing/designing-the-collaborative-surface.png"
 heroAlt: "Distinct technical, behavioral, visual, and organizational systems converging on an architectural working surface beneath the title Designing the Collaborative Surface."
-tags: ["Design", "Leadership", "Systems Thinking"]
+tags: ["Design Management", "Leadership", "Systems Thinking", "Workshop Facilitation"]
 tier: "tier-1"
 ---
 

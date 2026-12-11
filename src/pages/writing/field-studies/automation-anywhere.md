@@ -6,7 +6,7 @@ description: "When IQ Bot moved invoice extraction from fixed templates to proba
 pubDate: "2020-10-15"
 heroImage: "/images/writing/field-study-automation-anywhere.png"
 heroAlt: "Abstract automation workflows intersecting with human oversight and adaptive systems"
-tags: ["Field Studies", "AI Systems", "Enterprise Automation"]
+tags: ["Field Studies", "AI Systems", "Enterprise Automation", "Human-in-the-Loop"]
 tier: "tier-1"
 ---
 
@@ -69,4 +69,4 @@ In deterministic automation, the core engineering problem was keeping a script f
 
 Separating single-record verification from supervisory telemetry gave each role clear authority. Operators protected transaction accuracy by gating low-confidence records before release. Administrators watched the aggregate behavior of records the bot had already accepted, using Control Center alerts and field-level exception patterns in the IQ Bot dashboard to catch what the model was sure about.
 
-This field study supports [The Reciprocal Intelligence Doctrine](/writing/papers/the-reciprocal-intelligence-doctrine/). For workflow screens and interface architecture, read the case study: <a href="https://mattm.cc/case-studies/automation-anywhere/" target="_blank" rel="noopener noreferrer">Human-in-the-Loop Control</a>.
+This field study supports [The Reciprocal Intelligence Doctrine](/writing/papers/the-reciprocal-intelligence-doctrine/). For workflow screens and interface architecture, read the case study: <a href="/work/automation-anywhere/">Human-in-the-Loop Control</a>.

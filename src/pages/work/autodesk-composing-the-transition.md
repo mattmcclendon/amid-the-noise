@@ -8,7 +8,7 @@ role: "Design & Development Lead"
 timeframe: "2012"
 group: "selected-work"
 order: 5
-tags: ["Design Philosophy", "Enterprise Systems", "Legacy Modernization", "Collaborative Systems"]
+tags: ["Design Management", "Enterprise Systems", "Legacy Modernization", "Collaborative Systems"]
 relatedContent:
 - title: Designing Invisible Systems
   href: /writing/designing-invisible-systems/
