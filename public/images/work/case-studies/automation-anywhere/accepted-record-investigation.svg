@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="780" viewBox="0 0 440 780" role="img" aria-labelledby="accepted-title accepted-description">
+  <title id="accepted-title">Inspecting an Accepted Record</title>
+  <desc id="accepted-description">Conceptual investigation workflow using illustrative values. An accepted invoice record has 95 percent confidence and passed initial checks, with an illustrative review threshold of 80 percent. A discrepancy or sampled audit provides a reason to inspect it. Only when the accepted line total of 1,250 dollars is compared with the source document's 1,025 dollars does the mismatch become visible. Investigation can group related records by the Line Total field and Invoice layout A. This does not depict automatic detection of confident errors, automatic retraining, or measured production results.</desc>
+
+  <defs>
+    <marker id="review-arrow" markerWidth="7" markerHeight="7" refX="5.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1L5 3.5L1 6" fill="none" stroke="#63717c" stroke-width="1.3"/>
+    </marker>
+  </defs>
+
+  <rect width="440" height="780" fill="#f8f7f4"/>
+
+  <g font-family="Arial, Helvetica, sans-serif" fill="#0b1220">
+    <text x="28" y="35" font-size="22">Inspecting an Accepted Record</text>
+    <text x="28" y="60" font-size="15" fill="#53606b">Conceptual illustration</text>
+
+    <g fill="#fffdf9" stroke="#b4b5b3" stroke-width="1">
+      <rect x="28" y="82" width="384" height="138" rx="3"/>
+      <rect x="28" y="256" width="384" height="86" rx="3"/>
+      <rect x="28" y="378" width="384" height="188" rx="3"/>
+      <rect x="28" y="602" width="384" height="96" rx="3"/>
+    </g>
+
+    <text x="44" y="109" font-size="15" fill="#53606b">Invoice record</text>
+    <text x="44" y="139" font-size="21">Accepted</text>
+    <text x="44" y="165" font-size="16">Passed initial checks</text>
+    <text x="396" y="109" font-size="14" text-anchor="end" fill="#53606b">Confidence</text>
+    <text x="396" y="139" font-size="24" text-anchor="end">95%</text>
+    <path d="M44 181H396" stroke="#b4b5b3" stroke-width="1"/>
+    <text x="44" y="205" font-size="15" fill="#53606b">Illustrative review threshold: 80%</text>
+
+    <g fill="none" stroke="#63717c" stroke-width="1.25" marker-end="url(#review-arrow)">
+      <path d="M220 220V250"/>
+      <path d="M220 342V372"/>
+      <path d="M220 566V596"/>
+    </g>
+
+    <text x="44" y="282" font-size="15" fill="#53606b">Reason to inspect</text>
+    <text x="44" y="314" font-size="18">Discrepancy</text>
+    <text x="182" y="314" font-size="16" fill="#53606b">or</text>
+    <text x="222" y="314" font-size="18">Sampled audit</text>
+
+    <text x="44" y="405" font-size="18">Compare with the source</text>
+    <text x="44" y="431" font-size="15" fill="#53606b">Field: Line Total</text>
+    <path d="M44 446H396 M220 446V510" stroke="#b4b5b3" stroke-width="1"/>
+    <text x="44" y="468" font-size="15" fill="#53606b">Accepted value</text>
+    <text x="236" y="468" font-size="15" fill="#53606b">Source document</text>
+    <text x="44" y="497" font-size="22">$1,250.00</text>
+    <text x="236" y="497" font-size="22" fill="#263548">$1,025.00</text>
+    <path d="M236 505H337" stroke="#263548" stroke-width="2"/>
+    <text x="44" y="540" font-size="16" fill="#263548">Mismatch found during comparison</text>
+
+    <text x="44" y="630" font-size="18">Investigate related records</text>
+    <text x="44" y="656" font-size="16">Field: Line Total</text>
+    <text x="44" y="680" font-size="16">Document group: Invoice layout A</text>
+
+    <text x="28" y="732" font-size="15" fill="#53606b">Scores, threshold, and values</text>
+    <text x="28" y="754" font-size="15" fill="#53606b">are illustrative.</text>
+  </g>
+</svg>

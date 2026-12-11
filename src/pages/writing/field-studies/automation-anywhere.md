@@ -69,4 +69,4 @@ In deterministic automation, the core engineering problem was keeping a script f
 
 Separating single-record verification from supervisory telemetry gave each role clear authority. Operators protected transaction accuracy by gating low-confidence records before release. Administrators watched the aggregate behavior of records the bot had already accepted, using Control Center alerts and field-level exception patterns in the IQ Bot dashboard to catch what the model was sure about.
 
-This field study supports [The Reciprocal Intelligence Doctrine](/writing/papers/the-reciprocal-intelligence-doctrine/). For workflow screens and interface architecture, read the case study: <a href="/work/automation-anywhere/">Human-in-the-Loop Control</a>.
+This field study supports [The Reciprocal Intelligence Doctrine](/writing/papers/the-reciprocal-intelligence-doctrine/). For workflow screens and interface architecture, read the case study: <a href="/work/automation-anywhere/">Auditing Confident Mistakes</a>.

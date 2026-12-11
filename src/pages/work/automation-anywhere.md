@@ -1,14 +1,14 @@
 ---
 layout: "../../layouts/CaseStudyLayout.astro"
-title: "Designing Human-in-the-Loop Control for AI Automation"
-shortTitle: "Human-in-the-Loop"
-description: "Restructuring AI-driven automation at Automation Anywhere to improve trust, control, and decision clarity in high-stakes workflows."
+title: "Auditing Confident Mistakes"
+shortTitle: "Auditing Confident Mistakes"
+description: "At Automation Anywhere, I was the sole UX lead for IQ Bot, designing the operator validation queue and administrator cockpit we shipped for document processing. Operators needed to verify uncertain extractions against source documents; administrators needed to investigate wrong values the bot had already accepted."
 company: "Automation Anywhere"
-role: "UX Strategy & Intelligent Automation Lead (Principal)"
-timeframe: "2020–2021"
+role: "Principal UX Designer"
+timeframe: "January 2020–September 2021"
 group: "selected-work"
 order: 30
-tags: ["AI Systems", "Human-in-the-Loop", "Enterprise Automation", "AI Explainability"]
+tags: ["Enterprise AI", "Human-on-the-Loop", "Workflow Architecture", "Systems Design"]
 relatedContent:
 - title: When the Bot Is Almost Sure
   href: /writing/field-studies/automation-anywhere/
@@ -17,90 +17,85 @@ relatedContent:
 
 ---
 
-## Context
+## Owning IQ Bot UX
 
-Automation Anywhere is an enterprise RPA platform used to automate operational workflows across finance, IT, and back-office systems. The platform was evolving from deterministic, rules-based bots to AI-enhanced automation capable of handling unstructured data and probabilistic outcomes.
+I joined Automation Anywhere in January 2020 as the company was expanding IQ Bot, its intelligent document processing product for extracting structured data from invoices, purchase orders, and business forms. The pandemic moved product, engineering, and data science teams into fully remote work soon afterward.
 
-This shift introduced a new class of risk: decisions made by models, not just scripts. Users needed to understand, trust, and control system behavior in environments with real operational and compliance impact.
+Alongside a small group of product managers, I owned the end-to-end UX of IQ Bot. I worked closely with the teams responsible for Control Room, Automation Anywhere’s central orchestration and governance platform, and ran UX reviews across data science, RPA, and cognitive products.
 
----
+I needed to understand what the model’s confidence score did and did not establish. While in the role, I earned an IBM Watson certification and studied how training data, precision and recall, and confidence thresholds affected the workflows we were designing.
 
-## The Problem
-Rules-based bots were predictable but brittle. AI-enabled bots were adaptive but opaque.
-
-A bot could extract invoice data with high statistical confidence while still misclassifying a vendor or routing a payment incorrectly. Operators often lacked enough context to determine whether the system was confidently correct or confidently wrong.
-
-Users encountered:
-- limited visibility into model behavior and decision pathways
-- unclear confidence thresholds and failure conditions
-- difficulty intervening or escalating when outcomes were uncertain
-- uncertainty in high-impact decisions without clear system rationale
-
-The system could execute work, but it did not consistently support confident human judgment.
+That knowledge helped me work through decisions with data scientists and platform engineers: which extraction problems required human review, what an operator needed to see before accepting a value, and how administrators could investigate errors that passed the initial checks.
 
 ---
 
-## Intervention
+## Where High-Volume Invoices Broke Extraction
 
-I led UX strategy to design human-in-the-loop control systems that make AI behavior observable, governable, and actionable.
+We worked directly with enterprise customers processing large volumes of invoices across thousands of suppliers. Examining their production documents exposed recurring problems that affected both extraction and review.
 
-These systems introduced control intentionally; requiring operators to validate, override, or escalate decisions at defined checkpoints. The challenge was not adding oversight universally; it was determining where uncertainty justified friction and where automation should remain invisible. This ensured that automation remained accountable in scenarios where model confidence alone was insufficient.
+- **Line items that wrapped or continued across pages.** Irregular table layouts could split quantities, unit prices, and line totals across extracted records. An operator needed to reconstruct the relationship between those values without losing their place in a multi-page invoice.
+- **Vendor-specific labels and layouts.** Suppliers used different labels for the same business concept, such as `Customer Number` and `Customer ID`, or `Purchase Order`, `PO #`, and `Order Reference`. Those variations needed to map to a consistent output field. When a supplier changed its layout, IQ Bot could select the wrong value while still reporting high confidence.
 
-Key changes included:
-
-- **Explainability at the point of action**  
-  Introduced confidence indicators, rationale surfaces, and structured summaries to support rapid validation of AI outputs.
-
-- **Human-in-the-loop control patterns**  
-  Designed clear intervention, override, and escalation pathways for sensitive workflows.
-
-- **Progressive disclosure for complexity**  
-  Revealed advanced controls and model details as users gained context, reducing onboarding friction without limiting power.
-
-- **Telemetry and system visibility**  
-  Built operational telemetry surfaces so administrators could identify drift and failure patterns before automation errors cascaded downstream.
-
-- **Workflow restructuring**  
-  Translated automation steps into decision checkpoints, aligning system output with human review and accountability.
+Some failures were visible because a value was missing or flagged. Others produced plausible values that passed the configured checks. The two cases required different ways of finding and correcting the problem.
 
 ---
 
-## Constraints
+## The Operator Queue: Verifying Against the Source
 
-The work operated within:
+Low-confidence fields or failed validation checks held a document for human review. Operators corrected the flagged values before the extracted record continued into downstream workflows. Documents that passed the configured checks could proceed without that review.
 
-- enterprise compliance and audit requirements  
-- cross-functional dependencies across product, engineering, and go-to-market teams  
-- existing customer automation pipelines and migration timelines  
+Inside the queue, operators needed to inspect exceptions quickly across long invoices and multi-page scans. When the extracted field list was disconnected from the corresponding location in the document, they had to search for each value before deciding whether it was correct.
 
+I structured the validation interface around direct visual verification. Flagged fields and line-item entries stayed linked to their highlighted regions on the source document. The interface identified which values required attention and kept the relevant evidence close to the correction controls.
 
-Design improvements had to increase clarity without degrading throughput or increasing operational overhead. Oversight was designed to activate selectively: low-risk outcomes flowed through automatically, while ambiguous or high-impact decisions triggered human validation checkpoints.
+<figure class="case-study-figure case-study-figure--oversight">
+  <img src="/images/work/case-studies/automation-anywhere/operator-validation.svg" alt="Conceptual operator validation view linking a flagged line-item value with 72 percent illustrative confidence to the highlighted region on its source invoice. The document remains awaiting validation while the operator edits or confirms the value." width="440" height="760" loading="lazy" decoding="async">
+  <figcaption>Figure 1. An operator checks a flagged line-item value against its location in the source invoice before correcting or confirming it. Conceptual workflow reconstruction; values are illustrative.</figcaption>
+</figure>
 
-This created tension between automation efficiency and human oversight, requiring careful design to preserve trust, auditability, and operator confidence without sacrificing the efficiency gains of automation.
+Keyboard navigation helped operators move through the flagged fields without repeatedly switching between the keyboard and pointer. Maintaining the connection to the source also helped them keep their place as they reviewed values across document pages.
+
+IQ Bot could also learn from supported field-value corrections and apply them to later documents, allowing some recurring errors to be corrected without another manual review.
 
 ---
 
-## Impact
+## The Administrator Cockpit: Catching Confident Errors
 
-The platform shifted from rigid execution to adaptive, controlled automation.
+Straight-through processing measured how much work the automation handled without human validation. It did not establish whether every accepted value was correct. Raising the confidence threshold sent more documents to review, but a wrong value could still score high enough to pass.
 
-Observed outcomes included:
+A supplier’s internal reference code could be mapped into `Customer ID`, or a shipping subtotal could be extracted as the invoice total. If the value passed the initial checks, the document could bypass the operator queue entirely.
 
-- **35% reduction in manual intervention** through selective escalation controls that focused human attention on ambiguous or high-impact decisions  
-- improved user trust and satisfaction with AI-assisted workflows (SUS increase and preference for AI-enhanced bots)  
-- increased task efficiency following navigation and workflow improvements  
-- reduced support burden during migration and improved adoption of new capabilities  
+Administrators needed evidence beyond the confidence score. A downstream reconciliation discrepancy or an audit of an accepted record could reveal a value that had passed those checks. The next question was whether it represented an isolated mistake or a recurring problem across a supplier’s documents.
 
-Operators who previously acted as passive recipients of automated output became active participants in governed decision-making.
+Working alongside Control Room workflows, I designed the administrator cockpit to connect those investigations with the broader behavior of document groups and learning instances. Administrators could compare straight-through processing with validation and correction patterns, identify fields that repeatedly required attention, and inspect accepted outputs against their source documents.
 
-Automation Anywhere evolved from a system that executed tasks to one that supported governed decision-making.
+Grouping problems by field and document group helped administrators see where to investigate. A change in the pattern could prompt them to examine whether a supplier had changed an invoice layout or whether the existing training and validation settings needed attention.
 
-AI did not replace the operator. It supported augmented judgment with visibility, control, and accountability.
+<figure class="case-study-figure case-study-figure--oversight">
+  <img src="/images/work/case-studies/automation-anywhere/accepted-record-investigation.svg" alt="Conceptual administrator investigation of a record accepted at 95 percent confidence against an illustrative 80 percent threshold. A reconciliation discrepancy or sampled audit leads to a source comparison that reveals a mismatch, then related failures grouped by field and document group." width="440" height="780" loading="lazy" decoding="async">
+  <figcaption>Figure 2. A record can clear the confidence threshold and still contain a wrong value. A later discrepancy or sampled audit gives the administrator a reason to inspect it, compare it with the source, and investigate related failures. Conceptual workflow reconstruction; values are illustrative.</figcaption>
+</figure>
 
-The system shifted from:
+The cockpit connected operational signals to records an administrator could examine. That connection mattered because a change in an aggregate metric could indicate a problem, but inspecting the underlying documents established what had actually gone wrong.
 
-> “Did the bot run?”
+---
 
-To:
+## Balancing Oversight Against Throughput
 
-> “Should this outcome be accepted, and why?”
+Running UX reviews across data science, RPA, and cognitive products meant keeping IQ Bot’s review workflows aligned with how customers managed automation in Control Room.
+
+Operators needed enough evidence to resolve the current exception without unnecessary confirmation steps. Administrators needed to investigate patterns across many documents without being overwhelmed by raw model telemetry.
+
+Those responsibilities shaped what each interface emphasized. The operator queue kept the source document, flagged value, and correction action together. The administrator cockpit connected processing patterns and discrepancies to the records and document groups that warranted investigation.
+
+Changes to training or validation could affect how much work returned to the operator queue. Making that relationship understandable helped administrators consider the consequences of an adjustment alongside the errors they were trying to address.
+
+---
+
+## Outcome
+
+We shipped the redesigned operator validation queue and administrator cockpit for IQ Bot, giving enterprise teams connected ways to review extraction exceptions and investigate errors discovered after acceptance.
+
+Operators could verify uncertain fields and line items directly against source documents before releasing records downstream. Administrators could trace discrepancies to the fields and document groups that needed attention, then examine whether training or validation settings should change.
+
+The work extended oversight beyond the exception queue. A record that had passed the initial checks could still be revisited, compared with its source, and investigated as part of a recurring production problem.
