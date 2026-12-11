@@ -111,6 +111,7 @@ const howIWork = [
     title: 'Before the Query Runs',
     href: '/writing/field-studies/dremio/',
     meta: 'Dremio · Field study',
+    readLabel: 'Read field study',
     accent: 'var(--accent-field-studies)',
     description: 'I joined Dremio without deep fluency in SQL or versioned data. Working through a split onboarding flow with engineers and practitioners gave me a way into the domain, then into the harder questions about branches, queries, and merges.',
   },
@@ -118,6 +119,7 @@ const howIWork = [
     title: 'The Accelerator as a Listening System',
     href: '/writing/field-studies/ca-technologies/',
     meta: 'CA Technologies · Field study',
+    readLabel: 'Read field study',
     accent: 'var(--accent-field-studies)',
     description: 'A founder, researcher, and sales lead could all say an idea needed validation and mean different things. Working across early ventures taught me to separate those questions and bring the right expertise into each decision.',
   },
@@ -125,6 +127,7 @@ const howIWork = [
     title: 'Designing Invisible Systems',
     href: '/writing/designing-invisible-systems/',
     meta: 'Essay',
+    readLabel: 'Read essay',
     accent: 'var(--accent-posts)',
     description: 'Looking back at interfaces I designed for Cisco, Autodesk, and Cadence, I kept returning to the same question: how much of the underlying system does someone need to see to make the decision in front of them?',
   },
@@ -159,7 +162,7 @@ const howIWork = [
 
         <div class="resume-summary">
           <p>I’m a principal product designer working across enterprise software, data platforms, and AI. At <a href="/work/dremio-enterprise-systems/">Dremio</a>, I learned the domain while redesigning AWS onboarding with the founder, cutting setup time by 75 percent. The IQ Bot operator queue and administrator cockpit I designed at <a href="/work/automation-anywhere/">Automation Anywhere</a> helped people review uncertain outputs and investigate confident mistakes.</p>
-          <p>I’ve managed teams of three to thirty people alongside my own product work, including teams distributed across U.S. and international offices. At the <a href="/work/ca-technologies/">CA Accelerator</a>, I led five designers supporting 12 early ventures, helping founders test ideas and decide what to build.</p>
+          <p>I’ve managed teams of three to thirty-plus people alongside my own product work, including teams distributed across U.S. and international offices. At the <a href="/work/ca-technologies/">CA Accelerator</a>, I led five designers supporting 12 early ventures, helping founders test ideas and decide what to build.</p>
         </div>
 
         <p class="archive-link"><a href="/work/case-studies/">Browse all case studies <span aria-hidden="true">→</span></a></p>
@@ -210,14 +213,38 @@ const howIWork = [
           <ul class="management-disciplines" aria-labelledby="disciplines-managed">
             {managementDisciplines.map((discipline) => <li>{discipline}</li>)}
           </ul>
+          <p class="management-reading"><strong>How I Manage:</strong> <a href="/writing/papers/designing-the-collaborative-surface/">Designing the Collaborative Surface <span aria-hidden="true">→</span></a></p>
         </section>
       </section>
 
       <hr class="work-divider" />
 
       <section class="work-section" aria-labelledby="how-i-work">
-        <h2 id="how-i-work">How I Work</h2>
+        <h2 id="how-i-work">How I Create Value</h2>
+        <p class="reading-intro">These pieces show how I become useful in unfamiliar domains, help teams make decisions, and make complex systems understandable.</p>
         {howIWork.map((piece) => <ContentRow {...piece} stretchAccentBar />)}
+      </section>
+
+      <hr class="work-divider" />
+
+      <section class="work-section contact-section" aria-labelledby="continue-the-conversation">
+        <h2 id="continue-the-conversation">Continue the Conversation</h2>
+        <p>Whether you’re hiring, working through a design challenge, or responding to something you’ve read here, I’d like to hear from you.</p>
+        <ul class="contact-links" aria-label="Contact Matthew McClendon" role="list">
+          <li><a class="contact-email" href="mailto:info@amidthenoise.com">info@amidthenoise.com</a></li>
+          <li>
+            <a
+              class="linkedin-link"
+              href="https://www.linkedin.com/in/mattmcclendon"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Matthew McClendon on LinkedIn (opens in a new tab)"
+            >
+              <LinkedInIcon />
+              <span>LinkedIn <span aria-hidden="true">↗</span></span>
+            </a>
+          </li>
+        </ul>
       </section>
     </SectionPage>
   </div>
@@ -246,6 +273,38 @@ const howIWork = [
     margin: 0;
     font-family: var(--font-ui);
     font-size: var(--type-support);
+  }
+
+  .work-page .reading-intro,
+  .work-page .contact-section > p {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  .contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 1.5rem;
+    margin: 1rem 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .contact-links li {
+    max-width: 100%;
+  }
+
+  .contact-email {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    max-width: 100%;
+    font-family: var(--font-ui);
+    font-size: 1rem;
+    font-weight: 600;
+    overflow-wrap: anywhere;
   }
 
   .resume-heading {
@@ -339,6 +398,13 @@ const howIWork = [
     color: var(--secondary);
   }
 
+  .work-page .management-reading {
+    margin: 1.25rem 0 0;
+    font-family: var(--font-ui);
+    font-size: var(--type-support);
+    line-height: 1.6;
+  }
+
   .skills-list li {
     max-width: 100%;
   }
@@ -388,8 +454,10 @@ const howIWork = [
   }
 
   .linkedin-link:focus-visible,
+  .contact-email:focus-visible,
   .resume-summary a:focus-visible,
   .resume-links a:focus-visible,
+  .management-reading a:focus-visible,
   .skills-list a:focus-visible,
   .archive-link a:focus-visible {
     outline: 2px solid var(--accent);

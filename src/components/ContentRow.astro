@@ -6,6 +6,7 @@ interface Props {
   datetime?: string;
   metaLabel?: string;
   description?: string;
+  readLabel?: string;
   tags?: string[];
   accent?: string;
   showAccentBar?: boolean;
@@ -20,6 +21,7 @@ const {
   datetime,
   metaLabel,
   description,
+  readLabel,
   tags = [],
   accent = 'var(--section-accent)',
   showAccentBar = true,
@@ -44,6 +46,7 @@ const {
         <div class="content-meta" aria-label={metaLabel}>{meta}</div>
       ) : null}
       {description && <p>{description}</p>}
+      {readLabel && <span class="content-read">{readLabel} <span aria-hidden="true">→</span></span>}
       {openInNewTab && <span class="new-tab-notice">Opens in a new tab</span>}
 
       {tags.length > 0 && (
@@ -132,6 +135,19 @@ const {
     margin:0;
     padding:0;
     list-style:none;
+  }
+
+  .content-read {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-family: var(--font-ui);
+    font-size: var(--type-support);
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 0.14em;
   }
 
   .content-tags li {
