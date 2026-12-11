@@ -1,0 +1,159 @@
+---
+import Layout from './Layout.astro';
+import '../styles/case-study.css';
+
+interface RelatedContent {
+  title: string;
+  href: string;
+  type?: string;
+}
+
+interface Props {
+  frontmatter: {
+    title: string;
+    shortTitle?: string;
+    description: string;
+    company: string;
+    role: string;
+    timeframe: string;
+    tags?: string[];
+    draft?: boolean;
+    unlisted?: boolean;
+    relatedContent?: RelatedContent[];
+  };
+}
+
+const { frontmatter } = Astro.props;
+const tags = frontmatter.tags ?? [];
+const relatedContent = frontmatter.relatedContent ?? [];
+const hideFromSearch = frontmatter.draft === true || frontmatter.unlisted === true;
+const renderedBody = await Astro.slots.render('default');
+const siteHostname = Astro.site?.hostname || Astro.url.hostname;
+
+// These enhancements are rendered into the page, so figures and tables remain
+// usable without client-side JavaScript. The authored captions and alt text stay intact.
+let caseStudyBody = renderedBody.replace(
+  /<figure\b[^>]*class="[^"]*\bcase-study-figure\b[^"]*"[^>]*>[\s\S]*?<\/figure>/g,
+  (figure) => {
+    if (/<a\b/.test(figure)) return figure;
+
+    return figure.replace(/<img\b([^>]*\bsrc="([^"]+)"[^>]*)>/, (image, attributes, src) => {
+      if (!src.startsWith('/') || src.startsWith('//')) return image;
+      const alt = attributes.match(/\balt="([^"]*)"/)?.[1];
+      const label = alt ? `View full-size image: ${alt}` : 'View full-size image';
+
+      return `<a class="case-study-image-link" href="${src}" aria-label="${label}">${image}<span class="case-study-image-action" aria-hidden="true" data-pagefind-ignore>View full-size image</span></a>`;
+    });
+  }
+);
+
+caseStudyBody = caseStudyBody.replace(
+  /<div\b([^>]*class="[^"]*\bcase-study-table\b[^"]*"[^>]*)>([\s\S]*?)<\/div>/g,
+  (_wrapper, attributes, content) => {
+    const tableLabel = content.match(/<table\b[^>]*aria-label="([^"]+)"/)?.[1] || 'Case study table';
+    let accessibleAttributes = attributes;
+    if (!/\btabindex=/.test(attributes)) accessibleAttributes += ' tabindex="0"';
+    if (!/\brole=/.test(attributes)) accessibleAttributes += ' role="region"';
+    if (!/\baria-label=/.test(attributes)) {
+      accessibleAttributes += ` aria-label="${tableLabel}. Scroll horizontally to see all columns."`;
+    }
+    return `<div${accessibleAttributes}>${content}</div>`;
+  }
+);
+
+caseStudyBody = caseStudyBody.replace(
+  /<a\b([^>]*\bhref="(https?:\/\/[^\"]+)"[^>]*)>/g,
+  (tag, attributes, href) => {
+    let hostname;
+    try {
+      hostname = new URL(href).hostname;
+    } catch {
+      return tag;
+    }
+    if (hostname === siteHostname) return tag;
+
+    let linkAttributes = attributes.replace(/\s+target="[^"]*"/g, '');
+    const existingRel = linkAttributes.match(/\brel="([^"]*)"/)?.[1] ?? '';
+    const rel = new Set(existingRel.split(/\s+/).filter(Boolean));
+    rel.add('noopener');
+    rel.add('noreferrer');
+    linkAttributes = linkAttributes.replace(/\s+rel="[^"]*"/g, '');
+    return `<a${linkAttributes} target="_blank" rel="${[...rel].join(' ')}">`;
+  }
+);
+---
+
+<Layout title={frontmatter.title} description={frontmatter.description}>
+  <Fragment slot="head">
+    {hideFromSearch && <meta name="robots" content="noindex" />}
+    <meta data-pagefind-meta="title[content]" content={frontmatter.title} />
+    <meta data-pagefind-meta="description[content]" content={frontmatter.description} />
+    <meta data-pagefind-meta="type[content]" content="Case study" />
+  </Fragment>
+
+  <article
+    class="case-study"
+    data-pagefind-body={hideFromSearch ? undefined : true}
+    data-pagefind-ignore={hideFromSearch ? 'all' : undefined}
+  >
+    <header class="case-study-header">
+      <nav class="case-study-breadcrumb" aria-label="Breadcrumb" data-pagefind-ignore>
+        <ol>
+          <li><a href="/work/">Work</a></li>
+          <li><span aria-hidden="true">/</span><span aria-current="page">Case study</span></li>
+        </ol>
+      </nav>
+
+      <h1 data-pagefind-meta="title">{frontmatter.title}</h1>
+      <p class="case-study-description">{frontmatter.description}</p>
+
+      <dl class="case-study-meta" aria-label="Case study details">
+        <div>
+          <dt>Organization</dt>
+          <dd data-pagefind-meta="organization">{frontmatter.company}</dd>
+        </div>
+        <div>
+          <dt>Role</dt>
+          <dd data-pagefind-meta="role">{frontmatter.role}</dd>
+        </div>
+        <div>
+          <dt>Timeframe</dt>
+          <dd data-pagefind-meta="timeframe">{frontmatter.timeframe}</dd>
+        </div>
+        {tags.length > 0 && (
+          <div>
+            <dt>Focus</dt>
+            <dd>
+              <ul class="case-study-focus">
+                {tags.map((tag) => <li>{tag}</li>)}
+              </ul>
+            </dd>
+          </div>
+        )}
+      </dl>
+    </header>
+
+    <div class="case-study-body">
+      <Fragment set:html={caseStudyBody} />
+    </div>
+
+    {relatedContent.length > 0 && (
+      <section class="case-study-related" aria-labelledby="case-study-related-heading" data-pagefind-ignore>
+        <h2 id="case-study-related-heading">Related writing</h2>
+        <ul>
+          {relatedContent.map((item) => (
+            <li>
+              {item.type && <span class="case-study-related-type">{item.type}</span>}
+              <a href={item.href}>{item.title}</a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    <nav class="case-study-return" aria-label="Case study navigation" data-pagefind-ignore>
+      <a href="/work/">← Back to Work</a>
+      <a href="/work/case-studies/">All case studies →</a>
+    </nav>
+  </article>
+</Layout>

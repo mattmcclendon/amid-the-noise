@@ -1,0 +1,93 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import SectionPage from '../../components/SectionPage.astro';
+import ContentRow from '../../components/ContentRow.astro';
+
+interface CaseStudyModule {
+  frontmatter: {
+    title: string;
+    description: string;
+    company: string;
+    timeframe: string;
+    group: string;
+    order: number;
+    draft?: boolean;
+  };
+  url: string;
+}
+
+const modules = import.meta.glob('./*.md', { eager: true });
+const caseStudies = Object.values(modules)
+  .map((module) => module as CaseStudyModule)
+  .filter((module) => !module.frontmatter.draft)
+  .sort((a, b) => a.frontmatter.order - b.frontmatter.order);
+
+const groups = [
+  { key: 'selected-work', title: 'Selected Work' },
+  { key: 'systems-frameworks', title: 'Systems & Frameworks' },
+];
+---
+
+<Layout
+  title="Case Studies"
+  description="Matthew McClendon's case studies in enterprise software, data platforms, AI, and civic systems."
+>
+  <SectionPage
+    section="career"
+    title="Case Studies"
+    intro="Accounts of product and systems work: the problem, the decisions I made, and what changed."
+  >
+    <nav class="work-return" aria-label="Work navigation">
+      <a href="/work/">← Work and résumé</a>
+    </nav>
+
+    {groups.map((group) => (
+      <section class="case-study-group" aria-labelledby={group.key}>
+        <h2 id={group.key}>{group.title}</h2>
+        <div class="content-list">
+          {caseStudies
+            .filter((study) => study.frontmatter.group === group.key)
+            .map((study) => (
+              <ContentRow
+                title={study.frontmatter.title}
+                href={study.url}
+                meta={`${study.frontmatter.company} · ${study.frontmatter.timeframe}`}
+                description={study.frontmatter.description}
+                accent="var(--accent-case-studies)"
+                stretchAccentBar
+              />
+            ))}
+        </div>
+      </section>
+    ))}
+  </SectionPage>
+</Layout>
+
+<style>
+  .work-return {
+    font-family: var(--font-ui);
+    font-size: var(--type-meta);
+    line-height: 1.5;
+  }
+
+  .work-return a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+  }
+
+  .case-study-group h2 {
+    margin: 0;
+    font-family: var(--font-ui);
+    font-size: 0.88rem;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--secondary);
+  }
+
+  .content-list {
+    display: grid;
+    gap: 0;
+  }
+</style>

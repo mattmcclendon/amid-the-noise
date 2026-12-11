@@ -2,98 +2,349 @@
 import Layout from '../layouts/Layout.astro';
 import SectionPage from '../components/SectionPage.astro';
 import ContentRow from '../components/ContentRow.astro';
+import LinkedInIcon from '../components/icons/linkedin.astro';
 
-const description = 'Matthew McClendon’s design practice, with selected case studies and writing on complex systems.';
+const description = 'Case studies, career history, and field studies from Matthew McClendon’s work in product design and leadership.';
 
 const caseStudies = [
   {
     title: 'Moving the Edge at Dremio',
-    href: 'https://mattm.cc/case-studies/dremio-enterprise-systems/',
-    description: 'As Principal UX Designer at Dremio, I partnered with the founder to redesign AWS data-source onboarding, cutting the path from signup to a connected workspace by 75 percent. I also designed Git-based data versioning, merge conflict resolution, and an integrated SQL authoring workspace.',
+    href: '/work/dremio-enterprise-systems/',
+    meta: 'Dremio · Case study',
+    description: 'I partnered with Dremio’s founder to redesign AWS data-source onboarding, cutting the path from signup to a connected workspace by 75 percent. The work expanded into data versioning, merge conflicts, and SQL authoring.',
   },
   {
-    title: 'Precomposing Velocity at CA Technologies',
-    href: 'https://mattm.cc/case-studies/ca-technologies/',
-    description: 'At the CA Accelerator, I worked with founders and engineers to frame the problem, scope a first release, and work out what funding and hiring a venture needed. That took roughly a month. Early estimates and prototypes helped us decide whether the idea warranted a full engineering team.',
+    title: 'Which contract terms apply?',
+    href: '/work/which-contract-terms-apply/',
+    meta: 'Audible via Punchcut · Case study',
+    description: 'An expired agreement could still appear active. I redesigned the contract workflows to distinguish the current record from the agreement in effect, so Deal Operations could inspect which version’s terms applied.',
   },
   {
     title: 'Designing Human-in-the-Loop Control for AI Automation',
-    href: 'https://mattm.cc/case-studies/automation-anywhere/',
-    description: 'As Principal UX Designer at Automation Anywhere, I designed the operator queue and administrator cockpit we shipped for IQ Bot. Operators could check an uncertain invoice field against the source document before releasing it. Administrators needed a way to investigate the harder case: a wrong value the bot had accepted with confidence.',
+    href: '/work/automation-anywhere/',
+    meta: 'Automation Anywhere · Case study',
+    description: 'I designed the operator queue and administrator cockpit we shipped for IQ Bot. Operators needed to verify uncertain invoice fields. Administrators needed to investigate the harder case: a wrong value the bot had accepted with confidence.',
   },
 ];
 
-const fieldStudies = [
+const resumeEntries = [
   {
-    meta: 'Cadence Design Systems',
-    title: 'Modernizing Without Breaking Muscle Memory',
-    href: '/writing/field-studies/cadence',
-    description:
-      'Engineers using Cadence Virtuoso could work from memory until a constraint check sent them away from the layout and into a separate form. I helped define interaction standards across the Virtuoso tools and explored how to bring diagnostic information back to the circuit element an engineer was inspecting.',
+    years: '2026–Present',
+    role: 'Senior Interaction Designer',
+    company: 'Punchcut · Audible',
+    description: 'Design contract workflows for Audible, clarifying which version governs, when terms apply, and what Deal Operations needs to review.',
+    links: [
+      { kind: 'Case study', title: 'Which contract terms apply?', href: '/work/which-contract-terms-apply/' },
+      { kind: 'Field study', title: 'After the Contract Is Signed', href: '/writing/field-studies/audible/' },
+    ],
   },
   {
-    meta: 'Wells Fargo',
-    title: 'Who Owns the Decision?',
-    href: '/writing/field-studies/wells-fargo',
-    description:
-      'At Wells Fargo, teams across 17 business units were exploring how machine learning could inform decisions, including when to escalate a customer concern. I designed the AI Sprint Kit to help product, data science, and compliance teams agree on who could act on a model’s signal, when human review was required, and how to test those decisions in a pilot.',
+    years: '2022–Present',
+    role: 'Founder & Chief Architect',
+    company: 'Amid the Noise',
+    description: 'Lead a design and research practice focused on AI-assisted decisions, human oversight, and the responsibilities that remain when people work with automated systems.',
+    links: [
+      { kind: 'Framework', title: 'HARMONIC', href: '/work/harmonic-framework/' },
+      { kind: 'Case study', title: 'Decision Systems Under Uncertainty', href: '/work/designing-decision-systems-under-uncertainty/' },
+    ],
   },
   {
-    meta: 'Evernote',
-    title: 'Palette as Exploration',
-    href: '/writing/field-studies/evernote-research',
-    description:
-      "When our Skitch design reviews kept returning to swatch grids, I suggested we watch preschoolers fingerpaint. Seeing how one mark informed the next changed the question we brought back to Evernote: what did someone need to see on the image before choosing how to emphasize it?",
+    years: '2021–2022',
+    role: 'Principal UX Designer',
+    company: 'Dremio',
+    description: 'Led UX strategy and a three-person design team for a data analytics platform. Designed collaborative SQL workflows and reduced AWS onboarding time by 75 percent.',
+    links: [
+      { kind: 'Case study', title: 'Moving the Edge at Dremio', href: '/work/dremio-enterprise-systems/' },
+      { kind: 'Field study', title: 'Before the Query Runs', href: '/writing/field-studies/dremio/' },
+    ],
+  },
+  {
+    years: '2020–2021',
+    role: 'Principal UX Designer',
+    company: 'Automation Anywhere',
+    description: 'Managed designers while designing human review, exception handling, and operational controls for intelligent automation.',
+    links: [
+      { kind: 'Case study', title: 'Human-in-the-Loop Control', href: '/work/automation-anywhere/' },
+      { kind: 'Field study', title: 'When the Bot Is Almost Sure', href: '/writing/field-studies/automation-anywhere/' },
+    ],
+  },
+  {
+    years: '2019',
+    role: 'Lead Design Thinker, AI Enterprise Solutions',
+    company: 'Wells Fargo',
+    description: 'Worked with executive leadership and teams across 17 business units to turn early AI and machine-learning ideas into product concepts that could be tested in a regulated environment.',
+    links: [
+      { kind: 'Case study', title: 'Decision Governance in Regulated AI', href: '/work/wells-fargo/' },
+      { kind: 'Field study', title: 'Who Owns the Decision?', href: '/writing/field-studies/wells-fargo/' },
+    ],
+  },
+  {
+    years: '2016–2019',
+    role: 'Principal Product Designer',
+    company: 'CA Technologies',
+    description: 'Managed a five-person multidisciplinary design team supporting 12 early ventures, working with founders from problem discovery through validation and development.',
+    links: [
+      { kind: 'Case study', title: 'Precomposing Velocity', href: '/work/ca-technologies/' },
+      { kind: 'Field study', title: 'The Accelerator as a Listening System', href: '/writing/field-studies/ca-technologies/' },
+    ],
+  },
+  {
+    years: '1996–2016',
+    role: 'Product Design & Systems Innovation',
+    company: 'Netscape · Friendster · Yahoo! · Autodesk · Evernote',
+    description: 'Designed consumer and enterprise software across personalization, social platforms, mobile products, software licensing, and professional tools.',
+    links: [
+      { kind: 'Case study', title: 'Composing the Transition at Autodesk', href: '/work/autodesk-composing-the-transition/' },
+      { kind: 'Case study', title: 'Early Lessons in Platform Design', href: '/work/designing-systems-before-they-were-called-systems/' },
+      { kind: 'Field studies', title: 'Explore the career archive', href: '/writing/field-studies/' },
+    ],
+  },
+];
+
+const howIWork = [
+  {
+    title: 'Before the Query Runs',
+    href: '/writing/field-studies/dremio/',
+    meta: 'Dremio · Field study',
+    accent: 'var(--accent-field-studies)',
+    description: 'I joined Dremio without deep fluency in SQL or versioned data. Working through a split onboarding flow with engineers and practitioners gave me a way into the domain, then into the harder questions about branches, queries, and merges.',
+  },
+  {
+    title: 'The Accelerator as a Listening System',
+    href: '/writing/field-studies/ca-technologies/',
+    meta: 'CA Technologies · Field study',
+    accent: 'var(--accent-field-studies)',
+    description: 'A founder, researcher, and sales lead could all say an idea needed validation and mean different things. Working across early ventures taught me to separate those questions and bring the right expertise into each decision.',
+  },
+  {
+    title: 'Designing Invisible Systems',
+    href: '/writing/designing-invisible-systems/',
+    meta: 'Essay',
+    accent: 'var(--accent-posts)',
+    description: 'Looking back at interfaces I designed for Cisco, Autodesk, and Cadence, I kept returning to the same question: how much of the underlying system does someone need to see to make the decision in front of them?',
   },
 ];
 ---
 
 <Layout title="Work" description={description}>
-  <SectionPage section="career" title="Work">
-    <Fragment slot="intro">
-      I design complex software and lead the teams that build it. My work spans data platforms, semiconductor tools, AI automation, and financial systems. Across those settings, I use information architecture and interaction design to help people understand what a system is doing and decide what to do next.
-    </Fragment>
+  <div class="work-page" data-pagefind-body>
+    <SectionPage section="career" title="Work">
+      <Fragment slot="intro">
+        I design complex software and lead the teams that build it. My work spans data platforms, semiconductor tools, AI automation, and financial systems.
+      </Fragment>
 
-    <section aria-labelledby="start-here">
-      <h2 id="start-here">Start Here</h2>
-      <ContentRow
-        title="Designing Invisible Systems"
-        href="/writing/designing-invisible-systems/"
-        description="A network administrator sees an upgrade recommendation while the connection is still working. What would help them decide whether to act? Looking back at interfaces I designed for Cisco, Autodesk, and Cadence, I kept coming back to the same question: how much of the underlying system does someone need to see to make the decision in front of them?"
-        stretchAccentBar
-      />
-    </section>
+      <section class="work-section" aria-labelledby="start-here">
+        <h2 id="start-here">Start Here</h2>
+        {caseStudies.map((study) => <ContentRow {...study} stretchAccentBar />)}
+        <p class="archive-link"><a href="/work/case-studies/">Browse all case studies <span aria-hidden="true">→</span></a></p>
+      </section>
 
-    <p class="portfolio-link">
-      For full case studies and professional background, visit
-      <strong><a href="https://mattm.cc/" target="_blank" rel="noopener noreferrer" aria-label="mattm.cc (opens in a new tab)">mattm.cc <span aria-hidden="true">↗</span></a></strong>.
-    </p>
+      <hr class="work-divider" />
 
-    <section aria-labelledby="case-studies">
-      <h2 id="case-studies">Case Studies on mattm.cc</h2>
-      {caseStudies.map((study) => <ContentRow {...study} openInNewTab stretchAccentBar />)}
-    </section>
+      <section class="work-section" aria-labelledby="resume">
+        <h2 id="resume">Résumé</h2>
+        <div class="resume-heading">
+          <div>
+            <p class="resume-name">Matthew McClendon</p>
+            <p class="resume-focus">Product Design &amp; Leadership</p>
+          </div>
+          <a
+            class="linkedin-link"
+            href="https://www.linkedin.com/in/mattmcclendon"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Matthew McClendon on LinkedIn (opens in a new tab)"
+          >
+            <LinkedInIcon />
+            <span>LinkedIn <span aria-hidden="true">↗</span></span>
+          </a>
+        </div>
 
-    <section aria-labelledby="selected-field-studies">
-      <h2 id="selected-field-studies">Selected Field Studies</h2>
-      {fieldStudies.map((study) => <ContentRow {...study} stretchAccentBar />)}
-    </section>
-  </SectionPage>
+        <div class="resume-list">
+          {resumeEntries.map((entry) => (
+            <article class="resume-entry">
+              <p class="resume-years">{entry.years}</p>
+              <div class="resume-entry-body">
+                <h3>{entry.company}</h3>
+                <p class="resume-role">{entry.role}</p>
+                <p class="resume-description">{entry.description}</p>
+                <ul class="resume-links" aria-label={`${entry.company} work and reflections`}>
+                  {entry.links.map((link) => (
+                    <li>
+                      <a href={link.href}><span class="resume-link-kind">{link.kind}:</span> {link.title}</a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <hr class="work-divider" />
+
+      <section class="work-section" aria-labelledby="how-i-work">
+        <h2 id="how-i-work">How I Work</h2>
+        {howIWork.map((piece) => <ContentRow {...piece} stretchAccentBar />)}
+      </section>
+    </SectionPage>
+  </div>
 </Layout>
 
 <style>
-  .portfolio-link {
-    max-width: 42rem;
-    margin: 0;
-  }
-
-  h2 {
-    margin: 0 0 1rem;
+  .work-section > h2 {
+    margin: 0 0 0.75rem;
     font-size: 0.95rem;
     font-weight: 700;
     letter-spacing: 0.14em;
     line-height: 1.2;
     text-transform: uppercase;
     color: var(--secondary);
+  }
+
+  .work-divider {
+    width: 100%;
+    margin: 0;
+    border: 0;
+    border-top: 1px solid var(--line);
+    opacity: 0.6;
+  }
+
+  .work-page .archive-link {
+    margin: 0;
+    font-family: var(--font-ui);
+    font-size: var(--type-support);
+  }
+
+  .resume-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem 1.5rem;
+    margin: 1.5rem 0 2.25rem;
+  }
+
+  .work-page .resume-name {
+    margin: 0 0 0.25rem;
+    font-family: var(--font-display);
+    font-size: clamp(1.4rem, 2.2vw, 1.8rem);
+    font-weight: 550;
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+    color: var(--title);
+  }
+
+  .work-page .resume-focus {
+    margin: 0;
+    font-family: var(--font-ui);
+    font-size: var(--type-support);
+    line-height: 1.4;
+    color: var(--secondary);
+  }
+
+  .linkedin-link {
+    display: inline-flex;
+    align-items: center;
+    flex: 0 0 auto;
+    gap: 0.4rem;
+    min-height: 44px;
+    font-family: var(--font-ui);
+    font-size: var(--type-support);
+    font-weight: 600;
+    line-height: 1.3;
+  }
+
+  .linkedin-link :global(svg) {
+    width: 1.4rem;
+    height: 1.4rem;
+    fill: currentColor;
+    flex: 0 0 auto;
+  }
+
+  .linkedin-link:focus-visible,
+  .resume-links a:focus-visible,
+  .archive-link a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+  }
+
+  .resume-entry {
+    display: grid;
+    grid-template-columns: 6.3rem minmax(0, 1fr);
+    gap: 1.2rem;
+  }
+
+  .resume-entry + .resume-entry {
+    margin-top: 2.15rem;
+  }
+
+  .work-page .resume-years {
+    margin: 0;
+    padding-top: 0.15rem;
+    font-family: var(--font-ui);
+    font-size: var(--type-meta);
+    line-height: 1.45;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+    color: var(--secondary);
+  }
+
+  .resume-entry-body {
+    min-width: 0;
+  }
+
+  .resume-entry h3 {
+    margin: 0 0 0.25rem;
+    font-family: var(--font-display);
+    font-size: 1.12rem;
+    font-weight: 600;
+    line-height: 1.35;
+    color: var(--title);
+  }
+
+  .work-page .resume-role {
+    margin: 0 0 0.7rem;
+    font-family: var(--font-ui);
+    font-size: var(--type-support);
+    line-height: 1.45;
+    color: var(--secondary);
+  }
+
+  .work-page .resume-description {
+    margin: 0 0 0.65rem;
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  .resume-links {
+    display: grid;
+    gap: 0.35rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-family: var(--font-ui);
+    font-size: var(--type-support);
+    line-height: 1.5;
+  }
+
+  .resume-link-kind {
+    font-weight: 600;
+  }
+
+  @media (max-width: 600px) {
+    .resume-entry {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0.35rem;
+    }
+
+    .work-page .resume-years {
+      padding-top: 0;
+    }
+
+    .resume-heading {
+      align-items: flex-start;
+      margin-bottom: 1.75rem;
+    }
   }
 </style>

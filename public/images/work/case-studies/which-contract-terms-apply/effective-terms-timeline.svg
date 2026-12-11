@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 244">
+  <title>Which terms apply by sale date and processing date?</title>
+  <desc>A June sale falls under V1. The amendment takes effect July 1, so processing the same sale in August falls under V2.</desc>
+  <rect width="680" height="244" rx="8" fill="#f2f4f6"/>
+  <rect x="16" y="16" width="648" height="212" rx="8" fill="#f7f8fa" stroke="#c7ced6"/>
+  <path d="M40 111H640 M340 91V128 M237 111V151 M492 111V151" fill="none" stroke="#52657a" stroke-width="2"/>
+  <circle cx="237" cy="111" r="5" fill="#223044"/>
+  <circle cx="492" cy="111" r="5" fill="#223044"/>
+  <g font-family="Arial, sans-serif" fill="#223044">
+    <g font-size="23" font-weight="700">
+      <text x="40" y="55">V1 · Original terms</text>
+      <text x="360" y="55">V2 · Amended terms</text>
+    </g>
+    <g font-size="20">
+      <text x="40" y="84">Effective January 1</text>
+      <text x="360" y="84">Effective July 1</text>
+    </g>
+    <g font-size="23" font-weight="700">
+      <text x="237" y="181" text-anchor="middle">June sale date</text>
+      <text x="492" y="181" text-anchor="middle">August processing date</text>
+    </g>
+    <g font-size="20">
+      <text x="237" y="207" text-anchor="middle">Lookup returns V1</text>
+      <text x="492" y="207" text-anchor="middle">Lookup returns V2</text>
+    </g>
+  </g>
+</svg>

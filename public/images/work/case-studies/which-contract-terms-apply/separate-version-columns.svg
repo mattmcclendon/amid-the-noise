@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 206">
+  <title>Agreement list with separate version columns</title>
+  <rect width="680" height="206" rx="8" fill="#f2f4f6"/>
+  <rect x="16" y="16" width="648" height="174" rx="8" fill="#f7f8fa" stroke="#c7ced6"/>
+  <path d="M16 67H664 M16 129H664" stroke="#c7ced6"/>
+  <g font-family="Arial, sans-serif" font-size="22" fill="#223044">
+    <g font-weight="700">
+      <text x="36" y="49">Agreement</text>
+      <text x="242" y="49">Current version</text>
+      <text x="447" y="49">Draft version</text>
+    </g>
+    <text x="36" y="107" font-weight="400">North Street</text>
+    <text x="242" y="107" font-weight="700">V2</text>
+    <text x="447" y="107" font-weight="400">V3</text>
+    <text x="36" y="168" font-weight="400">River House</text>
+    <text x="242" y="168" font-weight="700">V3</text>
+    <text x="447" y="168" font-weight="400">—</text>
+  </g>
+</svg>
