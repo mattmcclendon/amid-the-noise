@@ -102,7 +102,7 @@ That is transformation without amnesia.
 
 The resulting platform was, honestly, a quantum leap from the experience it replaced. Customers gained a more comprehensible way to manage licensing and access. Internal teams gained a shared operational view. Support friction declined because fewer issues required translation across incompatible systems and ownership boundaries. The company could support new commercial models without requiring its legacy architecture to vanish in a ceremonial switch-flip.
 
-I was later named to Autodesk’s CEO Top 5 Up-and-Coming list. I appreciated the recognition, but the more durable achievement was less individual: a system no one fully understood became coherent enough for many people to change together.
+I was named one of Autodesk’s top three leaders to watch in 2013. I appreciated the recognition, but the more durable achievement was less individual: a system no one fully understood became coherent enough for many people to change together.
 
 I think of that condition as collective legibility.
 

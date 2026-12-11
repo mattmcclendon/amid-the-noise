@@ -44,7 +44,7 @@ Keep three or four useful tags, explicit 60-percent hairlines above H2s, and the
 
 ## Manuscript queue
 
-Titles below are a snapshot for identification. Stable routes identify the work as titles evolve. Body refactoring remains pending for all eleven entries.
+Titles below are a snapshot for identification. Stable routes identify the work as titles evolve. The Autodesk body refactor is complete; body refactoring remains pending for the other ten entries.
 
 | Current title | Stable route |
 | --- | --- |
@@ -59,6 +59,10 @@ Titles below are a snapshot for identification. Stable routes identify the work 
 | Designing Access in Civic Decision Systems | `/work/santa-clara-county-registrar-of-voters/` |
 | Designing Decision Systems Under Uncertainty | `/work/designing-decision-systems-under-uncertainty/` |
 | Designing Systems Before They Were Called Systems | `/work/designing-systems-before-they-were-called-systems/` |
+
+## Case-study refactors completed
+
+- [x] **Autodesk: Composing the Transition.** Matthew approved the full revised case and directory blurb after editorial review. The case now includes the production feature running under a designer’s desk, two senior information architects with roughly 45 years of combined experience, six weeks of stakeholder conversations, the EVP’s account-domain ownership decision, and self-service license management and credit purchasing. Preserve the corrected recognition: the CEO named the group a top-performing team, and Matthew was one of the top three leaders to watch in 2013. The recognition reference in the companion essay, *Transformation Without Amnesia*, was aligned with this correction. The portal figure is a conceptual illustration, not a historical screenshot or an exact backend diagram. Related reading links to *Designing Invisible Systems* and *Designing the Collaborative Surface*.
 
 ## Work-page changes completed in this pass
 

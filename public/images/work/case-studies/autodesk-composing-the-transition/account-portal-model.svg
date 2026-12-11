@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="466" viewBox="0 0 680 466" role="img" aria-labelledby="portal-title portal-description">
+  <title id="portal-title">One Autodesk account portal across licensing models</title>
+  <desc id="portal-description">Conceptual diagram of customers managing licenses and buying cloud credits through account.autodesk.com. The shared portal supports perpetual licenses, cloud subscriptions, and consumable credits while existing licensing services remain in use.</desc>
+
+  <rect width="680" height="466" fill="#f8f7f4"/>
+
+  <g fill="none" stroke="#92989d" stroke-width="1.5">
+    <path d="M177 128V158H503V128 M340 158V190"/>
+    <path d="M340 274V318 M131 346V318H549V346 M340 318V346"/>
+  </g>
+
+  <g fill="#fffdf9" stroke="#b4b5b3" stroke-width="1">
+    <rect x="36" y="58" width="282" height="70" rx="3"/>
+    <rect x="362" y="58" width="282" height="70" rx="3"/>
+    <rect x="36" y="346" width="190" height="84" rx="3"/>
+    <rect x="245" y="346" width="190" height="84" rx="3"/>
+    <rect x="454" y="346" width="190" height="84" rx="3"/>
+  </g>
+
+  <rect x="154" y="190" width="372" height="84" rx="3" fill="#263548"/>
+
+  <g font-family="Arial, Helvetica, sans-serif" fill="#0b1220">
+    <g font-size="18" letter-spacing="1.5" fill="#53606b">
+      <text x="36" y="37">CUSTOMER TASKS</text>
+      <text x="36" y="300">MODELS SUPPORTED</text>
+    </g>
+
+    <g font-size="24" text-anchor="middle">
+      <text x="177" y="102">Manage licenses</text>
+      <text x="503" y="102">Buy cloud credits</text>
+
+      <text x="131" y="382">Perpetual<tspan x="131" y="411">licenses</tspan></text>
+      <text x="340" y="382">Cloud<tspan x="340" y="411">subscriptions</tspan></text>
+      <text x="549" y="382">Consumable<tspan x="549" y="411">credits</tspan></text>
+    </g>
+
+    <g text-anchor="middle" fill="#f8f7f4">
+      <text x="340" y="217" font-size="16" letter-spacing="1.2">SHARED ACCOUNT EXPERIENCE</text>
+      <text x="340" y="249" font-size="27">account.autodesk.com</text>
+    </g>
+  </g>
+</svg>
