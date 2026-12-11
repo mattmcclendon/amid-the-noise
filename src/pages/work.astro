@@ -6,27 +6,6 @@ import LinkedInIcon from '../components/icons/linkedin.astro';
 
 const description = 'Case studies, career history, and field studies from Matthew McClendon’s work in product design and leadership.';
 
-const caseStudies = [
-  {
-    title: 'Moving the Edge at Dremio',
-    href: '/work/dremio-enterprise-systems/',
-    meta: 'Dremio · Case study',
-    description: 'I partnered with Dremio’s founder to redesign AWS data-source onboarding, cutting the path from signup to a connected workspace by 75 percent. The work expanded into data versioning, merge conflicts, and SQL authoring.',
-  },
-  {
-    title: 'Which contract terms apply?',
-    href: '/work/which-contract-terms-apply/',
-    meta: 'Audible via Punchcut · Case study',
-    description: 'An expired agreement could still appear active. I redesigned the contract workflows to distinguish the current record from the agreement in effect, so Deal Operations could inspect which version’s terms applied.',
-  },
-  {
-    title: 'Designing Human-in-the-Loop Control for AI Automation',
-    href: '/work/automation-anywhere/',
-    meta: 'Automation Anywhere · Case study',
-    description: 'I designed the operator queue and administrator cockpit we shipped for IQ Bot. Operators needed to verify uncertain invoice fields. Administrators needed to investigate the harder case: a wrong value the bot had accepted with confidence.',
-  },
-];
-
 const resumeEntries = [
   {
     years: '2026–Present',
@@ -126,20 +105,12 @@ const howIWork = [
 ];
 ---
 
-<Layout title="Work" description={description}>
+<Layout title="Matthew McClendon · Work" description={description}>
   <div class="work-page" data-pagefind-body>
-    <SectionPage section="career" title="Work">
+    <SectionPage section="career" title="WORK">
       <Fragment slot="intro">
         I design complex software and lead the teams that build it. My work spans data platforms, semiconductor tools, AI automation, and financial systems.
       </Fragment>
-
-      <section class="work-section" aria-labelledby="start-here">
-        <h2 id="start-here">Start Here</h2>
-        {caseStudies.map((study) => <ContentRow {...study} stretchAccentBar />)}
-        <p class="archive-link"><a href="/work/case-studies/">Browse all case studies <span aria-hidden="true">→</span></a></p>
-      </section>
-
-      <hr class="work-divider" />
 
       <section class="work-section" aria-labelledby="resume">
         <h2 id="resume">Résumé</h2>
@@ -160,6 +131,12 @@ const howIWork = [
           </a>
         </div>
 
+        <div class="resume-summary">
+          <p>I’m a principal product designer working across enterprise software, data platforms, and AI. At <a href="/work/dremio-enterprise-systems/">Dremio</a>, I learned the domain while redesigning AWS onboarding with the founder, cutting setup time by 75 percent. The <a href="/work/automation-anywhere/">IQ Bot operator queue and administrator cockpit</a> I designed at Automation Anywhere helped people review uncertain outputs and investigate confident mistakes.</p>
+          <p>I’ve managed and mentored designers alongside my own product work. At the <a href="/work/ca-technologies/">CA Accelerator</a>, I led five designers across 12 early ventures, helping founders test ideas and decide what to build.</p>
+        </div>
+
+        <p class="archive-link"><a href="/work/case-studies/">Browse all case studies <span aria-hidden="true">→</span></a></p>
         <div class="resume-list">
           {resumeEntries.map((entry) => (
             <article class="resume-entry">
@@ -222,7 +199,7 @@ const howIWork = [
     align-items: center;
     flex-wrap: wrap;
     gap: 1rem 1.5rem;
-    margin: 1.5rem 0 2.25rem;
+    margin: 1.25rem 0;
   }
 
   .work-page .resume-name {
@@ -241,6 +218,20 @@ const howIWork = [
     font-size: var(--type-support);
     line-height: 1.4;
     color: var(--secondary);
+  }
+
+  .resume-summary {
+    margin-bottom: 1.25rem;
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  .resume-summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  .resume-list {
+    margin-top: 1.75rem;
   }
 
   .linkedin-link {
@@ -263,6 +254,7 @@ const howIWork = [
   }
 
   .linkedin-link:focus-visible,
+  .resume-summary a:focus-visible,
   .resume-links a:focus-visible,
   .archive-link a:focus-visible {
     outline: 2px solid var(--accent);
@@ -344,7 +336,6 @@ const howIWork = [
 
     .resume-heading {
       align-items: flex-start;
-      margin-bottom: 1.75rem;
     }
   }
 </style>
