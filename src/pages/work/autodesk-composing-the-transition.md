@@ -67,7 +67,7 @@ We designed `account.autodesk.com` as the shared place where customers could man
 That coexistence shaped the design. A customer needed to understand what they held and what they could purchase without having to understand which product group or licensing service maintained the underlying record.
 
 <figure class="case-study-figure case-study-figure--compact">
-  <img src="/images/work/case-studies/autodesk-composing-the-transition/account-portal-model.svg" alt="Conceptual diagram: customers manage licenses and buy cloud credits through account.autodesk.com, which supports perpetual licenses, cloud subscriptions, and consumable credits." width="680" height="466" loading="lazy" decoding="async" />
+  <img src="/images/work/case-studies/autodesk-composing-the-transition/account-portal-model.svg" alt="Conceptual diagram: customers manage licenses and buy cloud credits through account.autodesk.com, which supports perpetual licenses, cloud subscriptions, and consumable credits." width="680" height="352" loading="lazy" decoding="async" />
   <figcaption>Figure 1. Conceptual view of the account portal. Customers could manage licenses and buy cloud credits through one experience while existing licensing services continued to support their accounts.</figcaption>
 </figure>
 

@@ -297,32 +297,6 @@
   letter-spacing: 0.09em;
 }
 
-.case-study-related ul {
-  display: grid;
-  gap: 1.2rem;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.case-study-related li {
-  display: grid;
-  gap: 0.25rem;
-}
-
-.case-study-related-type {
-  font-size: var(--type-label);
-  line-height: 1.4;
-  color: var(--secondary);
-}
-
-.case-study-related a {
-  font-family: var(--font-display);
-  font-size: 1.12rem;
-  font-weight: 600;
-  line-height: 1.4;
-}
-
 .case-study-return {
   display: flex;
   flex-wrap: wrap;
