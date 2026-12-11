@@ -18,7 +18,7 @@ The canonical manuscripts live in `src/pages/work/`. Matthew is also revising th
 
 - [x] **CS-04: Keep CA’s timing claim precise.** The [CA case](../src/pages/work/ca-technologies.md) now limits the roughly one-month claim to initial venture formation and scoping: securing initial funding, beginning hiring, framing the customer problem, defining an MVP, and estimating effort. Subsequent investment depends on evidence and approval. Jarvis’s exit to CA’s mainstream product organization and Waffle.io’s integration announced by June 2018 are separately sourced; neither establishes a one-month product launch.
 
-- [ ] **CS-05: Finish separating the two Dremio cases.** Matthew locked the revised [Moving the Edge](../src/pages/work/dremio-enterprise-systems.md) flagship and matching directory blurb after review. The **75 percent improvement covers the full path from signup to a usable workspace**, and the **SQL authoring, versioned data, and merge workflows shipped within roughly six months**. This supersedes the earlier eight-month estimate. The existing merge screenshots specifically show a **commit-order conflict and manual reordering**, not selection between competing row values. Before-and-after timing values have not been supplied; do not invent them or treat the listing as independent evidence. **Still pending:** give [Decision Clarity](../src/pages/work/dremio.md) a distinct central problem around exploration, dataset previews, permissions, and lineage; align its collection blurb with that scope; and review its 20-times query-performance and 80-percent data-preparation claims separately for scope and attribution.
+- [x] **CS-05: Separate the two Dremio cases.** Matthew locked both manuscripts and their directory blurbs. [Moving the Edge](../src/pages/work/dremio-enterprise-systems.md) covers onboarding into SQL authoring, versioned data, and merge workflows. Its **75 percent improvement covers the full path from signup to a usable workspace**, and the later workflows shipped within **roughly six months**, superseding the earlier eight-month estimate. The merge screenshots show a **commit-order conflict and manual reordering**, not selection between competing row values. Before-and-after timing values have not been supplied; do not invent them. [Inspecting Data Before the Query](../src/pages/work/dremio.md) now covers dataset selection, previews, documentation, permissions, and lineage. Its earlier 20-times query-performance and 80-percent data-preparation figures were removed from the locked revision rather than attributed to this work without a measurement basis.
 
 - [ ] **CS-06: Preserve Dremio’s split-authority problem.** The [Dremio Field Study](../src/pages/writing/field-studies/dremio.md) supports a setup screen that asked an evaluator for credentials held by a cloud administrator, and a handoff that preserved pending project context. It does not establish that every analyst personally had to configure AWS before reaching a usable workspace, or that Matthew watched a particular usability-test session. Keep those distinctions in case prose and related-content blurbs.
 
@@ -55,6 +55,16 @@ Matthew locked the CA revision and approved production publication with the stag
 
 Matthew asked for concrete phrasing in the Dremio review and subsequent case-study work. Avoid recurring abstractions such as “intersection” and “surface,” and remove em dashes from new case-study prose and captions. Name the actual screen, workflow, decision, or team interaction. Preserve canonical titles of linked publications unless a title change is separately approved.
 
+## Dremio inspection illustration decisions
+
+Matthew confirmed that this case combines his firsthand knowledge and design scope with verified public information about Dremio datasets. The two illustrations are conceptual reconstructions, not exact historical product screenshots.
+
+- **Dataset inspection:** show the Space path, dataset name, Wiki note defining the row grain, ordinary topic tags, a separate Reflection availability area, and an illustrative preview grid. Do not introduce Certified or Curated Space approval badges. Reflection availability concerns performance; the query planner decides whether a query can use it.
+- **Lineage comparison:** keep the selected dataset and an authorized downstream view constant across three panels. Change privileges on one upstream parent: SELECT, READ METADATA alone, and neither. In the third panel, omit the parent and its connector. Explain the omission outside the graph; do not add a Restricted source placeholder or ghost edge.
+- Preserve the final locked wording: “The design problem was making those relationships useful within the visibility the system permitted” and “before writing queries or building reports.” Do not copy citation chips or trailing source labels into prose, captions, or illustration notes.
+
+Technical references: [dataset and Reflection concepts](https://docs.dremio.com/current/what-is-dremio/key-concepts/), [lineage visibility](https://docs.dremio.com/current/data-products/govern/lineage/), and [object privileges](https://docs.dremio.com/current/security/rbac/privileges/). These references support the product semantics; Matthew’s firsthand account establishes his role and experience.
+
 ## Title and description consistency
 
 The case-study collection reads the canonical title from frontmatter. The case layout also derives the H1, Pagefind title, and document metadata from it. These update together.
@@ -71,7 +81,7 @@ Keep three or four useful tags, explicit 60-percent hairlines above H2s, and the
 
 ## Manuscript queue
 
-Titles below are a snapshot for identification. Stable routes identify the work as titles evolve. The Autodesk, Moving the Edge at Dremio, and CA Technologies body refactors are complete; body refactoring remains pending for the other eight entries.
+Titles below are a snapshot for identification. Stable routes identify the work as titles evolve. The Autodesk, both Dremio, and CA Technologies body refactors are complete; body refactoring remains pending for the other seven entries.
 
 | Current title | Stable route |
 | --- | --- |
@@ -79,7 +89,7 @@ Titles below are a snapshot for identification. Stable routes identify the work 
 | Composing the Transition at Autodesk | `/work/autodesk-composing-the-transition/` |
 | Moving the Edge at Dremio | `/work/dremio-enterprise-systems/` |
 | Precomposing Velocity at CA Technologies | `/work/ca-technologies/` |
-| Designing Decision Clarity in Distributed Data Systems | `/work/dremio/` |
+| Inspecting Data Before the Query | `/work/dremio/` |
 | Designing Human-in-the-Loop Control for AI Automation | `/work/automation-anywhere/` |
 | Designing Decision Governance in Regulated AI Systems | `/work/wells-fargo/` |
 | HARMONIC: Designing Trust Under Uncertainty | `/work/harmonic-framework/` |
@@ -94,6 +104,8 @@ Titles below are a snapshot for identification. Stable routes identify the work 
 - [x] **Dremio: Moving the Edge.** Matthew locked the full revised case and directory blurb with three final phrasing edits. Preserve the signup-to-usable-workspace measurement, roughly six-month delivery timing, three-person design team, split AWS setup handoff, and all thirteen existing screenshots in sequence. The commit review and merge captions now describe the actual screens, including the commit-order conflict. Related reading remains *Before the Query Runs*.
 
 - [x] **CA Technologies: Precomposing Velocity.** Matthew locked the revised case and directory blurb with the official funding-stage illustration. The case documents venture formation and scoping, a five-person team supporting 12 ventures over the engagement, designers assigned primarily by incubation, the dedicated floating designer, and the WhoZoo buyer decision. The adapted figure distinguishes approved stage advancement from monthly Persist, Pivot, or Pause decisions; it includes one attribution paragraph linking the company’s published models. Preserve the title and route, August 2016–February 2019 timeframe, Principal Product Designer role, four tags, and companion Field Study. The closing outcomes distinguish Jarvis’s exit to the product organization from Waffle.io’s shipped integration. Program closure follows Matthew’s firsthand account; the independent announcement verifies the November 2018 acquisition.
+
+- [x] **Dremio: Inspecting Data Before the Query.** Matthew locked the revised title, full case, directory blurb, and two conceptual illustrations after the final citation cleanup and two phrasing edits. Preserve the stable `/work/dremio/` route, Principal UX Designer role, 2021–2022 timeframe, and four tags. The case explains how practitioners inspect dataset meaning, structure, documentation, and permitted dependencies. Related reading links to both *Before the Query Runs* and *Moving the Edge at Dremio*. The earlier onboarding and broad performance claims are not repeated here.
 
 ## Work-page changes completed in this pass
 

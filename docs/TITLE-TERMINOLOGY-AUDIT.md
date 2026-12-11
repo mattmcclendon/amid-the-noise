@@ -78,6 +78,14 @@ This is useful thematic recurrence when each term retains a concrete referent. T
 
 Matthew is refactoring the eleven AtN case studies and removing the repeated “Designing” construction from their titles. The [case-study refactor punch list](CASE-STUDY-REFACTOR.md) tracks the manuscript queue, evidence questions, and title-consistency surfaces. Preserve existing routes. This decision does not automatically rename papers or essays with “Designing” in their titles.
 
+### Dremio case separation, December 11, 2026
+
+Matthew approved **Inspecting Data Before the Query** for the case at the stable `/work/dremio/` route. Its subject is choosing and inspecting datasets, their documented meaning, and the dependencies a practitioner is permitted to see. **Moving the Edge at Dremio** follows onboarding into SQL authoring, versioned data, and merge workflows. **Before the Query Runs** begins with the observed AWS setup handoff and split authority.
+
+The shared query language connects distinct parts of the work. Keep the new case’s deck and directory blurb focused on dataset inspection, preserve both neighboring titles, and link to the two companion pieces.
+
+The older AtN route `/career/case-studies/content/dremio/` redirects to the canonical case using the site's existing static Astro redirect pattern. The legacy Career overview links directly to the new title and route, and its case list imports the canonical manuscript metadata instead of keeping an older copy. mattm.cc is unchanged.
+
 ### Review questions
 
 Before adopting a new title or named concept, answer:

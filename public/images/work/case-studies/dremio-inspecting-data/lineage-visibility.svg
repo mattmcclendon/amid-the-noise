@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="640" viewBox="0 0 440 640" role="img" aria-labelledby="lineage-title lineage-description">
+  <title id="lineage-title">The Same Dependency, Different Visibility</title>
+  <desc id="lineage-description">Conceptual comparison of three lineage views. Only the viewer's privileges on one upstream parent dataset change. With SELECT, the parent and its relationship to the selected dataset appear. With READ METADATA alone, the parent appears with limited structural information and no access to its data. With neither privilege, the parent node and its connecting edge are omitted. The selected dataset and an authorized downstream view remain visible in every panel.</desc>
+
+  <defs>
+    <marker id="lineage-arrow" markerWidth="7" markerHeight="7" refX="5.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1L5 3.5L1 6" fill="none" stroke="#63717c" stroke-width="1.3"/>
+    </marker>
+  </defs>
+
+  <rect width="440" height="640" fill="#f8f7f4"/>
+
+  <g font-family="Arial, Helvetica, sans-serif" fill="#0b1220">
+    <text x="24" y="33" font-size="20">The Same Dependency,</text>
+    <text x="24" y="59" font-size="20">Different Visibility</text>
+    <text x="24" y="87" font-size="15" fill="#53606b">Privileges vary on the parent dataset.</text>
+
+    <text x="24" y="119" font-size="16" font-weight="600">SELECT</text>
+    <g fill="#fffdf9" stroke="#b4b5b3" stroke-width="1">
+      <rect x="24" y="136" width="112" height="64" rx="3"/>
+      <rect x="304" y="136" width="112" height="64" rx="3"/>
+    </g>
+    <rect x="164" y="136" width="112" height="64" rx="3" fill="#263548"/>
+    <g fill="none" stroke="#63717c" stroke-width="1.25" marker-end="url(#lineage-arrow)">
+      <path d="M136 168H160"/>
+      <path d="M276 168H300"/>
+    </g>
+    <g font-size="17" text-anchor="middle">
+      <text x="80" y="162">Parent</text>
+      <text x="80" y="184">dataset</text>
+      <text x="220" y="162" fill="#f8f7f4">Selected</text>
+      <text x="220" y="184" fill="#f8f7f4">dataset</text>
+      <text x="360" y="162">Downstream</text>
+      <text x="360" y="184">view</text>
+    </g>
+    <text x="24" y="227" font-size="15" fill="#53606b">Parent dataset and relationship visible.</text>
+
+    <path d="M24 248H416" fill="none" stroke="#b4b5b3" stroke-width="1"/>
+
+    <text x="24" y="279" font-size="16" font-weight="600">READ METADATA only</text>
+    <rect x="24" y="296" width="112" height="64" rx="3" fill="#fffdf9" stroke="#63717c" stroke-width="1" stroke-dasharray="4 3"/>
+    <rect x="304" y="296" width="112" height="64" rx="3" fill="#fffdf9" stroke="#b4b5b3" stroke-width="1"/>
+    <rect x="164" y="296" width="112" height="64" rx="3" fill="#263548"/>
+    <g fill="none" stroke="#63717c" stroke-width="1.25" marker-end="url(#lineage-arrow)">
+      <path d="M136 328H160"/>
+      <path d="M276 328H300"/>
+    </g>
+    <g font-size="17" text-anchor="middle">
+      <text x="80" y="322">Parent</text>
+      <text x="80" y="344">dataset</text>
+      <text x="220" y="322" fill="#f8f7f4">Selected</text>
+      <text x="220" y="344" fill="#f8f7f4">dataset</text>
+      <text x="360" y="322">Downstream</text>
+      <text x="360" y="344">view</text>
+    </g>
+    <text x="24" y="387" font-size="15" fill="#53606b">Limited structure; no data or query action.</text>
+
+    <path d="M24 408H416" fill="none" stroke="#b4b5b3" stroke-width="1"/>
+
+    <text x="24" y="439" font-size="16" font-weight="600">Neither privilege</text>
+    <rect x="304" y="456" width="112" height="64" rx="3" fill="#fffdf9" stroke="#b4b5b3" stroke-width="1"/>
+    <rect x="164" y="456" width="112" height="64" rx="3" fill="#263548"/>
+    <path d="M276 488H300" fill="none" stroke="#63717c" stroke-width="1.25" marker-end="url(#lineage-arrow)"/>
+    <g font-size="17" text-anchor="middle">
+      <text x="220" y="482" fill="#f8f7f4">Selected</text>
+      <text x="220" y="504" fill="#f8f7f4">dataset</text>
+      <text x="360" y="482">Downstream</text>
+      <text x="360" y="504">view</text>
+    </g>
+    <text x="24" y="547" font-size="15" fill="#53606b">Dataset omitted from this view.</text>
+
+    <text x="24" y="593" font-size="15" fill="#53606b">Other dataset permissions stay the same.</text>
+  </g>
+</svg>

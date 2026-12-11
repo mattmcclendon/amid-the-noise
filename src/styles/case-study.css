@@ -198,6 +198,10 @@
   max-width: 27.5rem;
 }
 
+.case-study-body .case-study-figure--inspection {
+  max-width: 27.5rem;
+}
+
 .case-study-body img {
   display: block;
   box-sizing: border-box;
