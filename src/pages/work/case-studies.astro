@@ -16,9 +16,43 @@ interface CaseStudyModule {
   url: string;
 }
 
+// Collection blurbs follow the Field Studies reading-list treatment.
+// Article headers retain their own concise frontmatter descriptions.
+const caseStudyDescriptions: Record<string, string> = {
+  'which-contract-terms-apply':
+    'An expired agreement could still appear active in Audible’s contract system. I redesigned the list and detail views to distinguish the current record from the agreement in effect. The proposed workflows let Deal Operations inspect which terms applied and exposed a royalty question Product still needed to resolve: which date should govern the calculation?',
+  'autodesk-composing-the-transition':
+    'Autodesk’s licensing tools had grown apart across product lines, and no team held the whole picture. I brought design, architecture, product, support, and operations together to map the dependencies and shape a shared licensing portal. The transition had to give customers a clearer way to manage access while keeping essential legacy services running.',
+  'dremio-enterprise-systems':
+    'I joined Dremio without deep fluency in distributed data systems. Working with the founder, I led an AWS onboarding redesign that cut setup time by 75 percent. Starting there gave me and the design team enough footing to take on SQL authoring, version histories, and merges.',
+  'ca-technologies':
+    'At the CA Accelerator, we could scope, fund, and staff a new venture in roughly a month. I worked with founders and engineers on problem framing, prototypes, and rough estimates to see what a first release would require. Those early decisions exposed gaps in the team before the work became a larger engineering commitment.',
+  'dremio':
+    'At Dremio, finding a dataset did not tell an analyst whether it was ready to use. I worked on previews, permissions, and lineage so people could inspect its structure and history before running a query, with enough context to explore without depending on an engineer for every next step.',
+  'automation-anywhere':
+    'At Automation Anywhere, I designed the operator queue and administrator cockpit we shipped for IQ Bot. Operators needed to compare an uncertain invoice field with the source document before releasing it. Administrators faced the harder question: how do you find a wrong value the bot has already accepted with confidence?',
+  'wells-fargo':
+    'At Wells Fargo, a blank section on a workshop canvas could expose a decision no team had agreed to own. I designed the AI Sprint Kit to help product, data science, and compliance teams work through those gaps before a pilot. The framework supported experimentation across an organization spanning 17 business units.',
+  'harmonic-framework':
+    'A model can return a confidence score while the interface presents its answer as certain. I developed HARMONIC to help teams show what the model knows, what it may be missing, and when a person needs to intervene.',
+  'santa-clara-county-registrar-of-voters':
+    'At a vote center check-in table, a language mismatch or unfamiliar procedure can leave someone unsure how to proceed. Working inside Santa Clara County’s vote centers, I saw how multilingual staff, clear escalation paths, and visible ballot procedures helped people participate and understand the process.',
+  'designing-decision-systems-under-uncertainty':
+    'A team can have a working model and still disagree about who gets to act on its output. In advisory work, I trace where those decisions already happen, clarify who owns them, and define when an outcome needs further review.',
+  'designing-systems-before-they-were-called-systems':
+    'Friendster’s core interactions became unreliable as it grew; Autodesk’s established tools grew harder to change. At Evernote, testing standalone apps raised a different question: could something work on its own without belonging in the larger product? These experiences shaped how I look for problems beneath a functioning interface.',
+};
+
 const modules = import.meta.glob('./*.md', { eager: true });
-const caseStudies = Object.values(modules)
-  .map((module) => module as CaseStudyModule)
+const caseStudies = Object.entries(modules)
+  .map(([path, module]) => {
+    const study = module as CaseStudyModule;
+    const slug = path.replace('./', '').replace(/\.md$/, '');
+    return {
+      ...study,
+      description: caseStudyDescriptions[slug] ?? study.frontmatter.description,
+    };
+  })
   .filter((module) => !module.frontmatter.draft)
   .sort((a, b) => a.frontmatter.order - b.frontmatter.order);
 
@@ -35,7 +69,7 @@ const groups = [
   <SectionPage
     section="career"
     title="Case Studies"
-    intro="Accounts of product and systems work: the problem, the decisions I made, and what changed."
+    intro="These are accounts of product and systems work across data platforms, AI automation, licensing infrastructure, and civic operations. They follow the problems I encountered, the decisions I helped shape, and what I learned along the way."
   >
     <nav class="work-return" aria-label="Work navigation">
       <a href="/work/">← Work and résumé</a>
@@ -52,7 +86,7 @@ const groups = [
                 title={study.frontmatter.title}
                 href={study.url}
                 meta={`${study.frontmatter.company} · ${study.frontmatter.timeframe}`}
-                description={study.frontmatter.description}
+                description={study.description}
                 accent="var(--accent-case-studies)"
                 stretchAccentBar
               />
