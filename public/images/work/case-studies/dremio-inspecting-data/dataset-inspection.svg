@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="640" viewBox="0 0 440 640" role="img" aria-labelledby="inspection-title inspection-description">
+  <title id="inspection-title">Inspecting a Dataset in Context</title>
+  <desc id="inspection-description">Conceptual reconstruction of a dataset inspection view. Analytics / Revenue contains monthly_revenue. A Wiki explains that each row represents one month and region, with revenue reported in US dollars. Finance and Revenue are ordinary topic tags. A separate acceleration area reports that a Reflection is available, with the query planner choosing whether to use it. A sample grid contains month, region, and revenue columns with illustrative values. No tag or acceleration indicator certifies that the data is appropriate for every use.</desc>
+
+  <rect width="440" height="640" fill="#f8f7f4"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#0b1220">
+    <text x="28" y="35" font-size="22">Inspecting a Dataset in Context</text>
+    <text x="28" y="60" font-size="15" fill="#53606b">Conceptual reconstruction</text>
+
+    <rect x="28" y="80" width="384" height="472" rx="3" fill="#fffdf9" stroke="#b4b5b3" stroke-width="1"/>
+    <text x="44" y="107" font-size="16" fill="#53606b">Analytics / Revenue</text>
+    <text x="44" y="137" font-size="22">monthly_revenue</text>
+    <path d="M28 157H412" stroke="#b4b5b3" stroke-width="1"/>
+
+    <text x="44" y="184" font-size="14" letter-spacing="1" fill="#53606b">WIKI</text>
+    <text x="44" y="209" font-size="17">One row per month and region.</text>
+    <text x="44" y="233" font-size="17">Revenue is reported in USD.</text>
+
+    <g fill="none" stroke="#b4b5b3" stroke-width="1">
+      <rect x="44" y="251" width="76" height="29" rx="3"/>
+      <rect x="130" y="251" width="86" height="29" rx="3"/>
+    </g>
+    <g font-size="15" fill="#53606b">
+      <text x="56" y="271">Finance</text>
+      <text x="142" y="271">Revenue</text>
+    </g>
+
+    <path d="M28 299H412" stroke="#b4b5b3" stroke-width="1"/>
+    <path d="M44 318V366" stroke="#263548" stroke-width="3"/>
+    <text x="58" y="337" font-size="18" fill="#263548">Reflection available</text>
+    <text x="58" y="361" font-size="15" fill="#53606b">Use depends on the query plan</text>
+    <path d="M28 385H412" stroke="#b4b5b3" stroke-width="1"/>
+
+    <rect x="29" y="386" width="382" height="57" fill="#f0efeb"/>
+    <g stroke="#b4b5b3" stroke-width="1">
+      <path d="M156 385V552 M262 385V552"/>
+      <path d="M28 443H412 M28 480H412 M28 517H412"/>
+    </g>
+    <g font-size="16">
+      <text x="44" y="409">month</text>
+      <text x="172" y="409">region</text>
+      <text x="278" y="409">revenue_usd</text>
+    </g>
+    <g font-size="13" fill="#53606b">
+      <text x="44" y="431">DATE</text>
+      <text x="172" y="431">VARCHAR</text>
+      <text x="278" y="431">DECIMAL</text>
+    </g>
+    <g font-size="16">
+      <text x="44" y="467">2022-01-01</text>
+      <text x="172" y="467">West</text>
+      <text x="396" y="467" text-anchor="end">125,000.00</text>
+      <text x="44" y="504">2022-01-01</text>
+      <text x="172" y="504">East</text>
+      <text x="396" y="504" text-anchor="end">98,500.00</text>
+      <text x="44" y="541">2022-02-01</text>
+      <text x="172" y="541">West</text>
+      <text x="396" y="541" text-anchor="end">131,200.00</text>
+    </g>
+
+    <text x="28" y="584" font-size="15" fill="#53606b">Sample rows with illustrative values</text>
+  </g>
+</svg>
