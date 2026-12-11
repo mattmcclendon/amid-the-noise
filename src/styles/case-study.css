@@ -41,36 +41,61 @@
 }
 
 .case-study-meta {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.5rem 2rem;
-  margin: 2rem 0 3rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.65rem;
+  margin: 1.5rem 0 2.5rem;
 }
 
 .case-study-meta dt {
-  margin: 0 0 0.4rem;
-  font-size: var(--type-label);
-  line-height: 1.35;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--secondary);
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
 }
 
 .case-study-meta dd {
   margin: 0;
   font-size: var(--type-meta);
   line-height: 1.55;
+  color: var(--secondary);
+}
+
+.case-study-meta-organization dd {
+  font-weight: 600;
   color: var(--text);
 }
 
+.case-study-meta-divider {
+  margin-right: 0.65rem;
+}
+
+.case-study-meta-role,
+.case-study-meta-focus {
+  flex-basis: 100%;
+  min-width: 0;
+}
+
+.case-study-meta-focus {
+  margin-top: 0.35rem;
+}
+
 .case-study-focus {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.25rem 0.75rem;
   margin: 0;
   padding: 0;
   list-style: none;
+  font-size: var(--type-label);
+  line-height: 1.65;
+}
+
+.case-study-focus li {
+  display: inline;
 }
 
 .case-study-body {
@@ -321,9 +346,12 @@
 }
 
 @media (max-width: 480px) {
-  .case-study-meta {
-    grid-template-columns: 1fr;
-    gap: 1.2rem;
+  .case-study-meta-timeframe {
+    flex-basis: 100%;
+  }
+
+  .case-study-meta-divider {
+    display: none;
   }
 
   .case-study-return {

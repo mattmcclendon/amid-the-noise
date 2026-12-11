@@ -1,5 +1,6 @@
 ---
 import Layout from './Layout.astro';
+import CaseStudyImageViewer from '../components/CaseStudyImageViewer.astro';
 import '../styles/case-study.css';
 
 interface RelatedContent {
@@ -40,9 +41,9 @@ let caseStudyBody = renderedBody.replace(
     return figure.replace(/<img\b([^>]*\bsrc="([^"]+)"[^>]*)>/, (image, attributes, src) => {
       if (!src.startsWith('/') || src.startsWith('//')) return image;
       const alt = attributes.match(/\balt="([^"]*)"/)?.[1];
-      const label = alt ? `View full-size image: ${alt}` : 'View full-size image';
+      const label = alt ? `Enlarge image: ${alt}` : 'Enlarge image';
 
-      return `<a class="case-study-image-link" href="${src}" aria-label="${label}">${image}<span class="case-study-image-action" aria-hidden="true" data-pagefind-ignore>View full-size image</span></a>`;
+      return `<a class="case-study-image-link" href="${src}" aria-label="${label}">${image}<span class="case-study-image-action" aria-hidden="true" data-pagefind-ignore>Enlarge image</span></a>`;
     });
   }
 );
@@ -108,24 +109,24 @@ caseStudyBody = caseStudyBody.replace(
       <p class="case-study-description">{frontmatter.description}</p>
 
       <dl class="case-study-meta" aria-label="Case study details">
-        <div>
+        <div class="case-study-meta-organization">
           <dt>Organization</dt>
           <dd data-pagefind-meta="organization">{frontmatter.company}</dd>
         </div>
-        <div>
+        <div class="case-study-meta-timeframe">
+          <dt>Timeframe</dt>
+          <dd><span class="case-study-meta-divider" aria-hidden="true">·</span><span data-pagefind-meta="timeframe">{frontmatter.timeframe}</span></dd>
+        </div>
+        <div class="case-study-meta-role">
           <dt>Role</dt>
           <dd data-pagefind-meta="role">{frontmatter.role}</dd>
         </div>
-        <div>
-          <dt>Timeframe</dt>
-          <dd data-pagefind-meta="timeframe">{frontmatter.timeframe}</dd>
-        </div>
         {tags.length > 0 && (
-          <div>
+          <div class="case-study-meta-focus">
             <dt>Focus</dt>
             <dd>
               <ul class="case-study-focus">
-                {tags.map((tag) => <li>{tag}</li>)}
+                {tags.map((tag, index) => <li>{tag}{index < tags.length - 1 && <span aria-hidden="true"> · </span>}</li>)}
               </ul>
             </dd>
           </div>
@@ -156,4 +157,5 @@ caseStudyBody = caseStudyBody.replace(
       <a href="/work/case-studies/">All case studies →</a>
     </nav>
   </article>
+  <CaseStudyImageViewer />
 </Layout>

@@ -31,5 +31,10 @@ The three closing philosophy links now lead to the existing AtN paper
 `/writing/papers/designing-the-collaborative-surface/`. Related reading
 connects each imported study to existing AtN material.
 
+Case-study details use a compact editorial byline. Figure links open the
+accessible `CaseStudyImageViewer.astro` dialog, with zoom, a persistent close
+control, and restoration of the reading position. Original image URLs remain
+available when JavaScript is disabled or a link is opened in another tab.
+
 The redesigned Work page uses three featured case studies, a linked career
 history with LinkedIn access, and a How I Work reading selection.

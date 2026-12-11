@@ -1,0 +1,329 @@
+<dialog
+  id="case-image-viewer"
+  class="case-image-viewer"
+  aria-labelledby="case-image-viewer-title"
+  data-pagefind-ignore="all"
+>
+  <div class="case-image-viewer-shell">
+    <div class="case-image-viewer-toolbar">
+      <h2 id="case-image-viewer-title">Image detail</h2>
+      <div class="case-image-viewer-controls">
+        <button type="button" data-image-zoom aria-controls="case-image-viewer-stage" aria-pressed="false">
+          Zoom in
+        </button>
+        <button type="button" data-image-close aria-label="Close image and return to case study" autofocus>
+          <svg viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true">
+            <path d="m5 5 10 10M15 5 5 15" stroke="currentColor" stroke-width="1.5" />
+          </svg>
+          Close
+        </button>
+      </div>
+    </div>
+    <div
+      id="case-image-viewer-stage"
+      class="case-image-viewer-stage"
+      role="region"
+      aria-label="Enlarged image. Use the arrow keys to scroll when zoomed."
+      tabindex="0"
+    >
+      <img class="case-image-viewer-image" alt="" decoding="async" />
+    </div>
+    <p id="case-image-viewer-caption" class="case-image-viewer-caption" hidden></p>
+  </div>
+</dialog>
+
+<script>
+  function setupCaseStudyImages() {
+    const dialog = document.querySelector<HTMLDialogElement>('#case-image-viewer');
+    if (!dialog || typeof dialog.showModal !== 'function') return;
+
+    const image = dialog.querySelector<HTMLImageElement>('.case-image-viewer-image');
+    const stage = dialog.querySelector<HTMLDivElement>('.case-image-viewer-stage');
+    const caption = dialog.querySelector<HTMLParagraphElement>('.case-image-viewer-caption');
+    const closeButton = dialog.querySelector<HTMLButtonElement>('[data-image-close]');
+    const zoomButton = dialog.querySelector<HTMLButtonElement>('[data-image-zoom]');
+    if (!image || !stage || !caption || !closeButton || !zoomButton) return;
+
+    let opener: HTMLAnchorElement | null = null;
+    let unlockPage: (() => void) | null = null;
+    let zoomed = false;
+    let backdropPointerDown = false;
+
+    function lockPage() {
+      const body = document.body;
+      const root = document.documentElement;
+      const scrollX = window.scrollX;
+      const scrollY = window.scrollY;
+      const bodyStyle = body.getAttribute('style');
+      const rootOverflow = root.style.overflow;
+      const scrollbarWidth = window.innerWidth - root.clientWidth;
+      const paddingRight = parseFloat(getComputedStyle(body).paddingRight) || 0;
+
+      // A fixed body also holds the reading position on mobile Safari.
+      Object.assign(body.style, {
+        position: 'fixed',
+        top: `-${scrollY}px`,
+        left: `-${scrollX}px`,
+        width: '100%',
+        overflow: 'hidden',
+        boxSizing: 'border-box',
+        paddingRight: `${paddingRight + scrollbarWidth}px`,
+      });
+      root.style.overflow = 'hidden';
+
+      return () => {
+        if (bodyStyle === null) body.removeAttribute('style');
+        else body.setAttribute('style', bodyStyle);
+        root.style.overflow = rootOverflow;
+        window.scrollTo({ left: scrollX, top: scrollY, behavior: 'instant' });
+      };
+    }
+
+    function fitImage() {
+      zoomed = false;
+      dialog!.classList.remove('is-zoomed');
+      image!.style.removeProperty('width');
+      zoomButton!.textContent = 'Zoom in';
+      zoomButton!.setAttribute('aria-pressed', 'false');
+      stage!.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+    }
+
+    zoomButton.addEventListener('click', () => {
+      if (zoomed) {
+        fitImage();
+        return;
+      }
+
+      // Enlarge from the displayed size so SVGs grow as reliably as PNGs.
+      const fittedWidth = image.getBoundingClientRect().width;
+      if (!fittedWidth) return;
+      image.style.width = `${Math.max(fittedWidth * 2, image.naturalWidth)}px`;
+      zoomed = true;
+      dialog.classList.add('is-zoomed');
+      zoomButton.textContent = 'Fit image';
+      zoomButton.setAttribute('aria-pressed', 'true');
+    });
+
+    closeButton.addEventListener('click', () => dialog.close());
+
+    // Require the gesture to begin and end outside the panel, so panning an
+    // image cannot accidentally dismiss it. Escape uses the native dialog path.
+    dialog.addEventListener('pointerdown', (event) => {
+      backdropPointerDown = event.target === dialog;
+    });
+    dialog.addEventListener('click', (event) => {
+      if (backdropPointerDown && event.target === dialog) dialog.close();
+      backdropPointerDown = false;
+    });
+
+    dialog.addEventListener('close', () => {
+      unlockPage?.();
+      unlockPage = null;
+      fitImage();
+      image.removeAttribute('src');
+      image.alt = '';
+      opener?.focus({ preventScroll: true });
+      opener = null;
+    });
+
+    for (const link of document.querySelectorAll<HTMLAnchorElement>('.case-study-image-link')) {
+      const thumbnail = link.querySelector<HTMLImageElement>('img');
+      if (!thumbnail) continue;
+
+      link.setAttribute('role', 'button');
+      link.setAttribute('aria-haspopup', 'dialog');
+      link.setAttribute('aria-controls', dialog.id);
+      link.addEventListener('keydown', (event) => {
+        if (event.key !== ' ') return;
+        event.preventDefault();
+        link.click();
+      });
+      link.addEventListener('click', (event) => {
+        if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        if (dialog.open) return;
+
+        opener = link;
+        fitImage();
+        image.src = link.href;
+        image.alt = thumbnail.alt;
+        const captionText = link.closest('figure')?.querySelector('figcaption')?.textContent?.trim() ?? '';
+        caption.textContent = captionText;
+        caption.hidden = !captionText;
+        if (captionText) dialog.setAttribute('aria-describedby', caption.id);
+        else dialog.removeAttribute('aria-describedby');
+
+        unlockPage = lockPage();
+        try {
+          dialog.showModal();
+        } catch {
+          unlockPage();
+          unlockPage = null;
+          opener = null;
+          return; // The original image link remains a working fallback.
+        }
+        event.preventDefault();
+        closeButton.focus({ preventScroll: true });
+      });
+    }
+  }
+
+  setupCaseStudyImages();
+</script>
+
+<style>
+  .case-image-viewer {
+    position: fixed;
+    inset: 0;
+    width: calc(100% - 2rem);
+    height: calc(100vh - 2rem);
+    height: calc(100dvh - 2rem);
+    max-width: 100rem;
+    max-height: none;
+    box-sizing: border-box;
+    margin: auto;
+    padding: 0;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-ui);
+    box-shadow: 0 1rem 4rem rgb(0 0 0 / 24%);
+    overflow: hidden;
+  }
+
+  .case-image-viewer::backdrop {
+    background: rgb(15 23 42 / 72%);
+  }
+
+  .case-image-viewer-shell {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 0;
+  }
+
+  .case-image-viewer-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.6rem 1rem;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .case-image-viewer-toolbar h2 {
+    margin: 0;
+    font-family: var(--font-ui);
+    font-size: var(--type-meta);
+    font-weight: 500;
+    line-height: 1.4;
+    letter-spacing: 0;
+    text-transform: none;
+  }
+
+  .case-image-viewer-controls {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 0.5rem;
+    margin-left: auto;
+  }
+
+  .case-image-viewer-controls button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0.5rem 0.7rem;
+    border: 1px solid var(--line);
+    border-radius: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: inherit;
+    font-size: var(--type-meta);
+    line-height: 1.25;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+
+  .case-image-viewer-controls button:hover {
+    border-color: var(--accent);
+  }
+
+  .case-image-viewer-controls button:focus-visible,
+  .case-image-viewer-stage:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: -3px;
+  }
+
+  .case-image-viewer-stage {
+    display: flex;
+    flex: 1 1 auto;
+    min-height: 0;
+    min-width: 0;
+    padding: 1rem;
+    overflow: auto;
+    overscroll-behavior: contain;
+  }
+
+  .case-image-viewer-image {
+    display: block;
+    flex: 0 0 auto;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    margin: auto;
+    object-fit: contain;
+  }
+
+  .is-zoomed .case-image-viewer-image {
+    height: auto;
+    max-width: none;
+    max-height: none;
+    align-self: flex-start;
+    margin: 0 auto;
+  }
+
+  .case-image-viewer-caption {
+    flex: 0 0 auto;
+    max-height: 22%;
+    margin: 0;
+    padding: 0.75rem 1rem;
+    border-top: 1px solid var(--line);
+    font-size: var(--type-caption);
+    line-height: 1.5;
+    color: var(--secondary);
+    overflow: auto;
+  }
+
+  @media (max-width: 600px) {
+    .case-image-viewer {
+      width: 100%;
+      height: 100vh;
+      height: 100dvh;
+      border: none;
+    }
+
+    .case-image-viewer-toolbar {
+      padding: max(0.5rem, env(safe-area-inset-top)) max(0.5rem, env(safe-area-inset-right)) 0.5rem max(0.5rem, env(safe-area-inset-left));
+    }
+
+    .case-image-viewer-stage {
+      padding: 0.5rem;
+    }
+
+    .case-image-viewer-caption {
+      padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+    }
+  }
+
+  @media print {
+    .case-image-viewer {
+      display: none;
+    }
+  }
+</style>
