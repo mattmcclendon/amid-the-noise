@@ -43,9 +43,31 @@ const description = "Matthew McClendon is a Bay Area designer, systems architect
 
     <p>My work centers on making complex software understandable and giving people the information and controls they need to act confidently. I've applied that approach across consumer platforms, enterprise infrastructure, and AI-assisted workflows, often by learning an unfamiliar domain deeply enough to identify where the existing system makes people's work harder than it needs to be.</p>
     <p>At Automation Anywhere, for example, an operator could compare an uncertain invoice field against the source document and correct it before releasing the record. A harder question concerned the invoice the software had accepted with confidence. If that value was wrong, who would have reason to inspect it later? Designing the administrator’s side of that workflow meant thinking about the person who would have to reconstruct what happened after the fact.</p>
-    <p>Questions about human judgment and automated systems also informed my independent development of <a href="/work/harmonic-framework/"><strong>H.A.R.M.O.N.I.C.</strong></a> through <em>Amid the Noise</em>. Grounded in Augmentative Intelligence, H.A.R.M.O.N.I.C. is a proposed middleware architecture for AI-assisted writing and spoken intake. It specifies how people retain authority over their intended meaning, approve structured records, and set limits on memory and reuse. The work has produced a family of architectural specifications and nine U.S. provisional patent applications beginning in October 2025.</p>
+    <p>Questions about human judgment and automated systems also informed my independent development of <a href="/work/harmonic-framework/"><strong>H.A.R.M.O.N.I.C.</strong></a> through <em>Amid the Noise</em>. Grounded in Augmentative Intelligence, H.A.R.M.O.N.I.C. is a proposed middleware architecture for AI-assisted writing and spoken intake. It specifies how people retain authority over their intended meaning, approve structured records, and set limits on memory and reuse.</p>
     <p>My career history and selected projects are documented on the Work page.</p>
     <p><a href="/work/">Work</a> · <a href="/work/case-studies/">Case Studies</a></p>
+  </section>
+
+  <section class="section patents" id="patents" aria-labelledby="patents-heading">
+    <div class="section-heading">
+      <h2 id="patents-heading">Patents</h2>
+    </div>
+
+    <p>On December 12, 2026, I filed two U.S. provisional patent applications for <a href="/work/harmonic-framework/">H.A.R.M.O.N.I.C.</a> as the named inventor. In both, I’m interested in the moment when someone gets to review what a system has made of their words.</p>
+
+    <article id="harmonic-core">
+      <h3>H.A.R.M.O.N.I.C. Core</h3>
+      <p class="filing">U.S. provisional application 64/218,418 · Patent pending</p>
+      <p><em>System and Method for Recursive Voice Alignment, Contextual State Modeling, Behavioral Reflection, and Bounded Memory Stewardship in Generative Models</em></p>
+      <p>If I write “I could have it ready by Friday” and a writing assistant changes “could” to “will,” the sentence still sounds like me. A reader could take it as a promise I never made. Core addresses how a writing assistant can follow an author’s voice across revisions while leaving changes in meaning for the author to approve. The design also lets authors limit which details from one draft the system may carry into the next.</p>
+    </article>
+
+    <article id="harmonic-listener">
+      <h3>H.A.R.M.O.N.I.C. Listener</h3>
+      <p class="filing">U.S. provisional application 64/218,420 · Patent pending</p>
+      <p><em>System and Method for Cryptographic Voiceprint Consent, Triadic Conversational Diarization, and Dual-Purpose Record Governance</em></p>
+      <p>In an intake conversation, a family member might answer a question on someone else’s behalf. By the time that answer reaches a form, it can be hard to tell who said it. Listener proposes a way to verify consent using a cryptographic voiceprint and distinguish speakers in a three-way conversation. Participants could correct the record before approving it and separately decide whether the system may learn from their corrections.</p>
+    </article>
   </section>
 
   <section class="section" data-pagefind-ignore>
@@ -136,6 +158,20 @@ const description = "Matthew McClendon is a Bay Area designer, systems architect
 </Layout>
 
 <style>
+  .patents article {
+    margin-top: 2rem;
+  }
+
+  .patents h3 {
+    margin: 0 0 0.35rem;
+  }
+
+  .patents .filing {
+    color: var(--secondary);
+    font-size: 0.95rem;
+    margin-bottom: 0.85rem;
+  }
+
   .project-links a {
     white-space: nowrap;
   }
