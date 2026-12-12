@@ -48,7 +48,8 @@ const resumeEntries = [
     years: '2022–Present',
     role: 'Founder & Chief Architect',
     company: 'Amid the Noise',
-    description: 'Lead a design and research practice focused on AI-assisted decisions, human oversight, and the responsibilities that remain when people work with automated systems.',
+    description: 'Lead an independent design and research practice focused on human oversight of AI-assisted decisions. Created H.A.R.M.O.N.I.C., a middleware framework for authorship, consent, and context in AI-assisted writing and conversation.',
+    patent: 'Named inventor on two U.S. provisional patent applications filed in December 2026 (64/218,418 and 64/218,420) covering human-in-the-loop AI governance, bounded memory stewardship, and cryptographic voiceprint consent.',
     links: [
       { kind: 'Framework', href: '/work/harmonic-framework/' },
     ],
@@ -204,6 +205,9 @@ const howIWork = [
                   <h4>{entry.company}</h4>
                   <p class="resume-role">{entry.role}</p>
                   <p class="resume-description">{entry.description}</p>
+                  {entry.patent && (
+                    <p class="resume-description"><strong>Patent pending</strong> — {entry.patent}</p>
+                  )}
                   <ul class="resume-links" aria-label={`${entry.company} work and reflections`}>
                     {entry.links.map((link) => (
                       <li>

@@ -77,7 +77,12 @@ I included context and retention within the same design inquiry because they aff
 
 ## WHAT THE WORK PRODUCED
 
-I conceived HARMONIC and developed its architecture independently through Amid the Noise. The work led to nine U.S. provisional patent applications, beginning in October 2025.
+I conceived HARMONIC and developed its architecture independently through Amid the Noise. Beginning in October 2025, I filed nine U.S. provisional patent applications for this work.
+
+**Patent pending** — On December 12, 2026, I filed two additional U.S. provisional patent applications as the named inventor. Each addresses a different part of human-in-the-loop AI governance.
+
+- **HARMONIC Core (64/218,418)** addresses how a generative model follows an author’s voice, interprets context, and limits what it remembers through bounded memory stewardship.
+- **HARMONIC Listener (64/218,420)** addresses cryptographic voiceprint consent, how a system distinguishes speakers in a three-way conversation, and how people govern the use of the resulting record.
 
 The project remains at the architecture and specification stage, with a reference implementation and evaluation still ahead. The specifications document intended behavior; their effectiveness remains to be tested.
 
