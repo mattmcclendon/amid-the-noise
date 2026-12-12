@@ -206,6 +206,10 @@
   max-width: 27.5rem;
 }
 
+.case-study-body .case-study-figure--workbook {
+  max-width: 27.5rem;
+}
+
 .case-study-body img {
   display: block;
   box-sizing: border-box;

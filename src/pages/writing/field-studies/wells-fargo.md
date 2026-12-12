@@ -261,3 +261,9 @@ These references provide conceptual context for the design approach. They do not
 
 - Star, Susan Leigh, and James R. Griesemer. (1989). [“Institutional Ecology, 'Translations' and Boundary Objects: Amateurs and Professionals in Berkeley's Museum of Vertebrate Zoology, 1907–39.”](https://doi.org/10.1177/030631289019003001) *Social Studies of Science*, 19(3), 387–420.
 - Lee, John D., and Katrina A. See. (2004). [“Trust in Automation: Designing for Appropriate Reliance.”](https://doi.org/10.1518/hfes.46.1.50_30392) *Human Factors*, 46(1), 50–80.
+
+---
+
+## Related Work
+
+- **Case study:** [The AI Sprint Kit](/work/wells-fargo/) follows the contract engagement, the playbook, and the initiatives that progressed into pilots.

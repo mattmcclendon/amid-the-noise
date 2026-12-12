@@ -24,7 +24,7 @@ The canonical manuscripts live in `src/pages/work/`. Matthew is also revising th
 
 - [x] **CS-07: Keep Automation Anywhere’s oversight paths distinct.** Matthew locked [Auditing Confident Mistakes](../src/pages/work/automation-anywhere.md), preserving the distinction between operators reviewing uncertain or rule-failing records and administrators investigating accepted records through later discrepancies or sampled source audits. Raising the review threshold sends more records to validation; it does not establish that accepted records are correct. The two illustrations are conceptual reconstructions, with an illustrative 80-percent threshold rather than a claimed historical operating setting. Preserve “could” for the recurring failure mode, avoid inventing a particular witnessed invoice incident, and do not imply automatic drift detection or immediate retraining after each correction.
 
-- [ ] **CS-08: Qualify Wells Fargo’s organizational and outcome claims.** The 17-business-unit figure describes the organizational span; adoption varied by initiative. Do not imply that every unit ran the same customer-escalation pilot. During the [case refactor](../src/pages/work/wells-fargo.md), verify the basis and scope of its current “4 previously stalled AI initiatives” and “3 months” outcome statements, alongside the [Field Study](../src/pages/writing/field-studies/wells-fargo.md). This is an evidence review, not a finding that the figures are false.
+- [x] **CS-08: Qualify Wells Fargo’s organizational and outcome claims.** Matthew locked [The AI Sprint Kit](../src/pages/work/wells-fargo.md) and confirmed that Wells Fargo brought him in as a contractor specifically for his design thinking background. He presented to all 17 business units and had exposure to the Office of the CEO; neither statement establishes adoption by every unit, a direct CEO presentation, or executive sponsorship. The four previously stalled initiatives reaching pilots within three months remain his firsthand practitioner account. The case describes participating teams and keeps workflow testing distinct from model evaluation or pilot approval. One conceptual workbook illustration explains the five areas of work without reproducing proprietary bank materials.
 
 - [ ] **CS-09: Audit outcomes, ownership, and related reading across all eleven pieces.** Distinguish Matthew’s decisions from team contributions, measured outcomes from intended benefits, and shipped software from proposals or independent frameworks. Give numeric claims a measurement basis where one is available. Keep full product arcs in Case Studies, specific observed artifacts or workflow moments in Field Study blurbs, and broader syntheses in Essay descriptions. Do not manufacture a scene to make a piece fit its label. Link to named companion pieces and explain what each adds.
 
@@ -71,9 +71,9 @@ The case-study collection reads the canonical title from frontmatter. The case l
 
 The following require a separate check:
 
-- `src/pages/work.astro` has manual résumé link labels. Current shorter labels include *Early Lessons in Platform Design*, *Decision Governance in Regulated AI*, and *Precomposing Velocity*. Their routes work. Decide whether each remains an intentional short label or should follow the revised title. The Automation Anywhere link now uses *Auditing Confident Mistakes*.
+- `src/pages/work.astro` has manual résumé link labels. Current shorter labels include *Early Lessons in Platform Design* and *Precomposing Velocity*. Their routes work. Decide whether each remains an intentional short label or should follow the revised title. The Automation Anywhere and Wells Fargo links now use *Auditing Confident Mistakes* and *The AI Sprint Kit*.
 - `src/pages/work/case-studies.astro` has a separate `caseStudyDescriptions` map. Editing a manuscript’s description does not update that collection blurb.
-- The Dremio, CA, and Automation Anywhere Field Studies contain manually written companion-case titles. `src/pages/writing/designing-under-constraint-autodesk.md` also names the Autodesk case directly.
+- The Dremio, CA, Automation Anywhere, and Wells Fargo Field Studies contain manually written companion-case titles. `src/pages/writing/designing-under-constraint-autodesk.md` also names the Autodesk case directly.
 - `relatedContent` labels, image lettering, captions, alt text, and existing PDF references need checking when their titles change. Preserve meaningful distinctions between an illustration, a reconstruction, and a shipped screen.
 - All eleven manuscripts have `shortTitle`, but the current AtN case layout and collection do not consume it. Changing it alone will not change those displays.
 
@@ -81,7 +81,7 @@ Keep three or four useful tags, explicit 60-percent hairlines above H2s, and the
 
 ## Manuscript queue
 
-Titles below are a snapshot for identification. Stable routes identify the work as titles evolve. The Autodesk, both Dremio, CA Technologies, and Automation Anywhere body refactors are complete; body refactoring remains pending for the other six entries.
+Titles below are a snapshot for identification. Stable routes identify the work as titles evolve. The Autodesk, both Dremio, CA Technologies, Automation Anywhere, and Wells Fargo body refactors are complete; body refactoring remains pending for the other five entries.
 
 | Current title | Stable route |
 | --- | --- |
@@ -91,7 +91,7 @@ Titles below are a snapshot for identification. Stable routes identify the work 
 | Precomposing Velocity at CA Technologies | `/work/ca-technologies/` |
 | Inspecting Data Before the Query | `/work/dremio/` |
 | Auditing Confident Mistakes | `/work/automation-anywhere/` |
-| Designing Decision Governance in Regulated AI Systems | `/work/wells-fargo/` |
+| The AI Sprint Kit | `/work/wells-fargo/` |
 | HARMONIC: Designing Trust Under Uncertainty | `/work/harmonic-framework/` |
 | Designing Access in Civic Decision Systems | `/work/santa-clara-county-registrar-of-voters/` |
 | Designing Decision Systems Under Uncertainty | `/work/designing-decision-systems-under-uncertainty/` |
@@ -108,6 +108,8 @@ Titles below are a snapshot for identification. Stable routes identify the work 
 - [x] **Dremio: Inspecting Data Before the Query.** Matthew locked the revised title, full case, directory blurb, and two conceptual illustrations after the final citation cleanup and two phrasing edits. Preserve the stable `/work/dremio/` route, Principal UX Designer role, 2021–2022 timeframe, and four tags. The case explains how practitioners inspect dataset meaning, structure, documentation, and permitted dependencies. Related reading links to both *Before the Query Runs* and *Moving the Edge at Dremio*. The earlier onboarding and broad performance claims are not repeated here.
 
 - [x] **Automation Anywhere: Auditing Confident Mistakes.** Matthew locked the full revision, directory blurb, and two conceptual illustrations, then authorized production publication. Preserve the stable `/work/automation-anywhere/` route, Principal UX Designer role, January 2020–September 2021 timeframe, and four tags. His firsthand account establishes sole IQ Bot UX ownership, the shipped operator validation queue and administrator cockpit, and IBM Watson certification while in the role. The case keeps record-level validation separate from investigations of accepted errors. Related reading remains *When the Bot Is Almost Sure*. The old Career case-study route redirects to the canonical Work route, and its listings and companion links use the revised title.
+
+- [x] **Wells Fargo: The AI Sprint Kit.** Matthew locked the full revision and directory blurb, clarified the contract status and presentation reach, and approved publication with one illustration. Preserve the stable `/work/wells-fargo/` route, Lead Design Thinker role, July–November 2019 timeframe, and four tags. The single workbook diagram is a conceptual reconstruction of five areas of work. The shared-framing section remains prose because a second diagram repeated its explanation. The legacy Career route redirects to the canonical case; listings, résumé link, and companion Field Study now use the new title.
 
 ## Work-page changes completed in this pass
 
