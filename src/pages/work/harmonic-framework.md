@@ -87,3 +87,11 @@ I conceived HARMONIC and developed its architecture independently through Amid t
 HARMONIC is still at the specification stage. In a first proof of concept, I’d test whether writers notice when an assistant changes “may” to “will” and can restore the original wording without losing the other edits they want to keep.
 
 *This case describes the design intent and proposed human controls. Internal methods, scoring models, and implementation specifications are omitted.*
+
+---
+
+## COLLABORATION
+
+Have you ever caught a writing assistant changing what you meant, or read a summary that misrepresented what someone said? I’d like to know what tipped you off.
+
+If you’d like to help build or test the first H.A.R.M.O.N.I.C. prototype, write to me at [matthew@amidthenoise.com](mailto:matthew@amidthenoise.com).
