@@ -6,6 +6,33 @@ import LinkedInIcon from '../components/icons/linkedin.astro';
 
 const description = 'Case studies, career history, and field studies from Matthew McClendon’s work in product design and leadership.';
 
+interface StudyModule {
+  frontmatter: {
+    title: string;
+    description: string;
+    listingDescription?: string;
+    company?: string;
+    draft?: boolean;
+  };
+  url: string;
+}
+
+const studyModules = import.meta.glob<StudyModule>(
+  ['./work/*.md', './writing/field-studies/*.md'],
+  { eager: true }
+);
+const studyByHref = new Map(
+  Object.values(studyModules)
+    .filter((study) => !study.frontmatter.draft)
+    .map((study) => [study.url.replace(/\/$/, ''), study.frontmatter])
+);
+
+const getStudy = (href: string) => {
+  const study = studyByHref.get(href.replace(/\/$/, ''));
+  if (!study) throw new Error(`Work links to an unavailable study: ${href}`);
+  return study;
+};
+
 const resumeEntries = [
   {
     years: '2026–Present',
@@ -13,8 +40,8 @@ const resumeEntries = [
     company: 'Punchcut · Audible',
     description: 'Design contract workflows for Audible, clarifying which version governs, when terms apply, and what Deal Operations needs to review.',
     links: [
-      { kind: 'Case study', title: 'Which contract terms apply?', href: '/work/which-contract-terms-apply/' },
-      { kind: 'Field study', title: 'After the Contract Is Signed', href: '/writing/field-studies/audible/' },
+      { kind: 'Case study', href: '/work/which-contract-terms-apply/' },
+      { kind: 'Field study', href: '/writing/field-studies/audible/' },
     ],
   },
   {
@@ -23,17 +50,17 @@ const resumeEntries = [
     company: 'Amid the Noise',
     description: 'Lead a design and research practice focused on AI-assisted decisions, human oversight, and the responsibilities that remain when people work with automated systems.',
     links: [
-      { kind: 'Framework', title: 'HARMONIC', href: '/work/harmonic-framework/' },
+      { kind: 'Framework', href: '/work/harmonic-framework/' },
     ],
   },
   {
     years: '2021–2022',
     role: 'Principal UX Designer',
     company: 'Dremio',
-    description: 'Led UX strategy and a three-person design team for a data analytics platform. Designed collaborative SQL workflows and reduced AWS onboarding time by 75 percent.',
+    description: 'Led UX strategy and a three-person design team for a data analytics platform. Designed collaborative SQL workflows and cut the time from signup to a usable workspace by 75 percent.',
     links: [
-      { kind: 'Case study', title: 'Moving the Edge at Dremio', href: '/work/dremio-enterprise-systems/' },
-      { kind: 'Field study', title: 'Before the Query Runs', href: '/writing/field-studies/dremio/' },
+      { kind: 'Case study', href: '/work/dremio-enterprise-systems/' },
+      { kind: 'Field study', href: '/writing/field-studies/dremio/' },
     ],
   },
   {
@@ -42,8 +69,8 @@ const resumeEntries = [
     company: 'Automation Anywhere',
     description: 'Managed a three-person UX team and designed human review workflows, exception handling, and operational controls for intelligent automation.',
     links: [
-      { kind: 'Case study', title: 'Auditing Confident Mistakes', href: '/work/automation-anywhere/' },
-      { kind: 'Field study', title: 'When the Bot Is Almost Sure', href: '/writing/field-studies/automation-anywhere/' },
+      { kind: 'Case study', href: '/work/automation-anywhere/' },
+      { kind: 'Field study', href: '/writing/field-studies/automation-anywhere/' },
     ],
   },
   {
@@ -52,8 +79,8 @@ const resumeEntries = [
     company: 'Wells Fargo',
     description: 'Created the AI Sprint Kit to help product, data science, legal, and compliance teams frame machine-learning proposals. Four stalled initiatives reached pilots within three months.',
     links: [
-      { kind: 'Case study', title: 'The AI Sprint Kit', href: '/work/wells-fargo/' },
-      { kind: 'Field study', title: 'Who Owns the Decision?', href: '/writing/field-studies/wells-fargo/' },
+      { kind: 'Case study', href: '/work/wells-fargo/' },
+      { kind: 'Field study', href: '/writing/field-studies/wells-fargo/' },
     ],
   },
   {
@@ -62,8 +89,8 @@ const resumeEntries = [
     company: 'CA Technologies',
     description: 'Managed a five-person multidisciplinary design team supporting 12 early ventures, working with founders from problem discovery through validation and development.',
     links: [
-      { kind: 'Case study', title: 'Precomposing Velocity', href: '/work/ca-technologies/' },
-      { kind: 'Field study', title: 'The Accelerator as a Listening System', href: '/writing/field-studies/ca-technologies/' },
+      { kind: 'Case study', href: '/work/ca-technologies/' },
+      { kind: 'Field study', href: '/writing/field-studies/ca-technologies/' },
     ],
   },
   {
@@ -72,12 +99,15 @@ const resumeEntries = [
     company: 'Netscape · Friendster · Yahoo! · Autodesk · Evernote',
     description: 'Designed consumer and enterprise software across personalization, social platforms, mobile products, software licensing, and professional tools.',
     links: [
-      { kind: 'Case study', title: 'Composing the Transition at Autodesk', href: '/work/autodesk-composing-the-transition/' },
-      { kind: 'Case study', title: 'Before We Called Them Design Systems', href: '/work/designing-systems-before-they-were-called-systems/' },
-      { kind: 'Field study', title: 'Every Square Had an Owner', href: '/writing/field-studies/stanford-improv/' },
+      { kind: 'Case study', href: '/work/autodesk-composing-the-transition/' },
+      { kind: 'Case study', href: '/work/designing-systems-before-they-were-called-systems/' },
+      { kind: 'Field study', href: '/writing/field-studies/stanford-improv/' },
     ],
   },
-];
+].map((entry) => ({
+  ...entry,
+  links: entry.links.map((link) => ({ ...link, title: getStudy(link.href).title })),
+}));
 
 const managementDisciplines = [
   'Product Designers',
@@ -106,22 +136,18 @@ const skills: { label: string; href: string }[] = [
 ];
 
 const howIWork = [
-  {
-    title: 'Before the Query Runs',
-    href: '/writing/field-studies/dremio/',
-    meta: 'Dremio · Field study',
-    readLabel: 'Read field study',
-    accent: 'var(--accent-field-studies)',
-    description: 'Dremio’s setup screen asked data practitioners for AWS credentials they often did not have. I redesigned the handoff to preserve the pending project while a cloud administrator completed configuration, letting the practitioner return to a workspace ready for queries.',
-  },
-  {
-    title: 'When the Bot Is Almost Sure',
-    href: '/writing/field-studies/automation-anywhere/',
-    meta: 'Automation Anywhere · Field study',
-    readLabel: 'Read field study',
-    accent: 'var(--accent-field-studies)',
-    description: 'An invoice field could clear IQ Bot’s confidence threshold with the wrong value. I needed administrators to follow a later reconciliation alert back to repeated field failures, extending human oversight beyond the records that reached the operator’s verification queue.',
-  },
+  ...['dremio', 'automation-anywhere'].map((slug) => {
+    const href = `/writing/field-studies/${slug}/`;
+    const study = getStudy(href);
+    return {
+      href,
+      title: study.title,
+      meta: `${study.company} · Field study`,
+      readLabel: 'Read field study',
+      accent: 'var(--accent-field-studies)',
+      description: study.listingDescription ?? study.description,
+    };
+  }),
   {
     title: 'Designing Invisible Systems',
     href: '/writing/designing-invisible-systems/',
@@ -135,7 +161,7 @@ const howIWork = [
 
 <Layout title="Matthew McClendon · Work" description={description}>
   <div class="work-page" data-pagefind-body>
-    <SectionPage section="career" title="WORK">
+    <SectionPage section="career" title="Work">
       <Fragment slot="intro">
         I design complex software and lead the teams that build it. My work spans data platforms, semiconductor tools, AI automation, and financial systems.
       </Fragment>
@@ -160,7 +186,7 @@ const howIWork = [
         </div>
 
         <div class="resume-summary">
-          <p>I’m a principal product designer working across enterprise software, data platforms, and AI. At <a href="/work/dremio-enterprise-systems/">Dremio</a>, I learned the domain while redesigning AWS onboarding with the founder, cutting setup time by 75 percent. The IQ Bot operator queue and administrator cockpit I designed at <a href="/work/automation-anywhere/">Automation Anywhere</a>{' '}helped people review uncertain outputs and investigate confident mistakes.</p>
+          <p>I’m a principal product designer working across enterprise software, data platforms, and AI. At <a href="/work/dremio-enterprise-systems/">Dremio</a>, I learned the domain while redesigning onboarding with the founder, cutting the time from signup to a usable workspace by 75 percent. The IQ Bot operator queue and administrator cockpit I designed at <a href="/work/automation-anywhere/">Automation Anywhere</a>{' '}helped people review uncertain outputs and investigate confident mistakes.</p>
           <p>I’ve managed teams of three to thirty-plus people alongside my own product work, including teams distributed across U.S. and international offices. At the <a href="/work/ca-technologies/">CA Accelerator</a>, I led five designers supporting 12 early ventures, helping founders test ideas and decide what to build.</p>
         </div>
 

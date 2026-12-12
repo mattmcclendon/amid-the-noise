@@ -44,6 +44,7 @@ export function getStaticPaths() {
         frontmatter?: {
           title?: string;
           description?: string;
+          listingDescription?: string;
           pubDate?: Date | string;
           date?: Date | string;
           tags?: string[];
@@ -63,7 +64,7 @@ export function getStaticPaths() {
       return {
         href,
         title: frontmatter.title ?? slug,
-        description: frontmatter.description ?? '',
+        description: frontmatter.listingDescription ?? frontmatter.description ?? '',
         pubDate: frontmatter.pubDate ?? frontmatter.date ?? null,
         tags: frontmatter.tags ?? [],
         draft: frontmatter.draft ?? false,

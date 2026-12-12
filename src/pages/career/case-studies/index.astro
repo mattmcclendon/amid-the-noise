@@ -4,6 +4,7 @@ import SectionPage from '../../../components/SectionPage.astro';
 import ContentRow from '../../../components/ContentRow.astro';
 import SectionMoreLink from '../../../components/SectionMoreLink.astro';
 import * as dremioCase from '../../work/dremio.md';
+import * as caTechnologiesCase from '../../work/ca-technologies.md';
 import * as automationAnywhereCase from '../../work/automation-anywhere.md';
 import * as wellsFargoCase from '../../work/wells-fargo.md';
 import * as harmonicCase from '../../work/harmonic-framework.md';
@@ -17,6 +18,7 @@ const sectionIntro = 'Evidence in practice. Selected projects illustrating decis
 const studyModules = {
   ...import.meta.glob('./content/*.md', { eager: true }),
   './content/dremio.md': dremioCase,
+  './content/ca-technologies.md': caTechnologiesCase,
   './content/automation-anywhere.md': automationAnywhereCase,
   './content/wells-fargo.md': wellsFargoCase,
   './content/harmonic-framework.md': harmonicCase,
@@ -26,6 +28,7 @@ const studyModules = {
 
 const canonicalRoutes: Record<string, string> = {
   dremio: '/work/dremio/',
+  'ca-technologies': '/work/ca-technologies/',
   'automation-anywhere': '/work/automation-anywhere/',
   'wells-fargo': '/work/wells-fargo/',
   'harmonic-framework': '/work/harmonic-framework/',
@@ -54,7 +57,7 @@ const studies = Object.entries(studyModules)
       title: frontmatter.title ?? slug,
       href: canonicalRoutes[slug] ?? `/career/case-studies/content/${slug}`,
       meta,
-      description: frontmatter.description ?? '',
+      description: frontmatter.listingDescription ?? frontmatter.description ?? '',
       draft: frontmatter.draft ?? false,
     };
   })
