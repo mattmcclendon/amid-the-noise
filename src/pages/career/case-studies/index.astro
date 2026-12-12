@@ -5,6 +5,7 @@ import ContentRow from '../../../components/ContentRow.astro';
 import SectionMoreLink from '../../../components/SectionMoreLink.astro';
 import * as dremioCase from '../../work/dremio.md';
 import * as automationAnywhereCase from '../../work/automation-anywhere.md';
+import * as wellsFargoCase from '../../work/wells-fargo.md';
 
 const title = 'Case Studies | Career | Amid the Noise';
 const description = 'Case studies from Matthew McClendon’s career across enterprise software, AI, civic systems, and consumer internet.';
@@ -14,11 +15,13 @@ const studyModules = {
   ...import.meta.glob('./content/*.md', { eager: true }),
   './content/dremio.md': dremioCase,
   './content/automation-anywhere.md': automationAnywhereCase,
+  './content/wells-fargo.md': wellsFargoCase,
 };
 
 const canonicalRoutes: Record<string, string> = {
   dremio: '/work/dremio/',
   'automation-anywhere': '/work/automation-anywhere/',
+  'wells-fargo': '/work/wells-fargo/',
 };
 
 const studies = Object.entries(studyModules)
