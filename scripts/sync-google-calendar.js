@@ -80,7 +80,7 @@ function getAccessToken(oAuth2Client) {
 
         oAuth2Client.setCredentials(token);
 
-        fs.writeFileSync(TOKEN_PATH, JSON.stringify(token));
+        fs.writeFileSync(TOKEN_PATH, JSON.stringify(token), { mode: 0o600 });
 
         console.log("\nToken stored to", TOKEN_PATH);
 
@@ -190,7 +190,7 @@ async function syncAllPosts(auth, posts) {
 
 async function main() {
   // Optional file arguments limit a publication update to the selected posts.
-  const requestedFiles = new Set(process.argv.slice(2).map((file) => path.normalize(file)));
+  const requestedFiles = new Set(process.argv.slice(2).filter((arg) => arg !== "--check").map((file) => path.normalize(file)));
   const allPosts = await loadPosts();
   const posts = requestedFiles.size
     ? allPosts.filter((post) => requestedFiles.has(path.normalize(post.file)))
@@ -202,7 +202,19 @@ async function main() {
 
   const auth = await authorize();
 
+  if (process.argv.includes("--check")) {
+    const calendar = google.calendar({ version: "v3", auth });
+    const dated = posts.filter((post) => post.pubDate);
+    for (const post of dated) buildEvent(post);
+    const { data } = await calendar.events.list({ calendarId: CALENDAR_ID, maxResults: 1 });
+    console.log(`Calendar accessible (${data.accessRole}). Prepared ${dated.length} events. No changes made.`);
+    return;
+  }
+
   await syncAllPosts(auth, posts);
 }
 
-main().catch(console.error);
+main().catch((error) => {
+  console.error("Sync failed:", error.message);
+  process.exitCode = 1;
+});

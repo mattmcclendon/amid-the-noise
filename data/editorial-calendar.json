@@ -1,44 +1,44 @@
 [
   {
-    "pubDate": "2000-02-10",
-    "title": "idealab!",
-    "subtitle": "Field Study",
+    "pubDate": "2000-06-15",
+    "title": "Who Gets to Drive the Rover?",
+    "subtitle": "Designing the first few months of a startup at idealab!",
     "slug": "idealab",
-    "description": "A field study on startup incubation, early internet culture, and the years when the web seemed capable of absorbing every part of daily life.",
+    "description": "In 1999, I sat in an idealab! meeting about letting website visitors drive a lunar rover. I already streamed a webcam on my fish tank; the real question was who got the controls. As Designer-in-Residence across startups like CarsDirect and eLease, I shaped early workflows before scoping and hiring design teams.",
     "tags": [
-      "idealab!",
-      "Field Study",
-      "Internet History"
+      "Field Studies",
+      "Venture Design",
+      "Early Web"
     ],
     "tier": "tier-1",
     "heroImage": "/images/writing/field-study-idealab.png",
-    "heroAlt": "A glowing saltwater aquarium beside an early webcam setup surrounded by fragmented startup diagrams and orbital sketches.",
-    "url": "https://amidthenoise.com/writing/idealab",
+    "heroAlt": "Idealab Field Study wordmark beside four colored squares, curved lines, two blocks, and a blue cylinder.",
+    "url": "https://amidthenoise.com/writing/field-studies/idealab",
     "status": "Published"
   },
   {
     "pubDate": "2001-06-15",
-    "title": "Netscape & America Online",
-    "subtitle": "Field Study",
+    "title": "The First Comfortable Internet",
+    "subtitle": "Orientation, complexity, and trust from early portals to AI",
     "slug": "netscape",
-    "description": "A field study on personalization, messaging convergence, and the systems that helped ordinary people trust the early internet.",
+    "description": "A retrospective reflection on My Netscape, AOL, messaging convergence, and the work of making unfamiliar systems navigable and trustworthy.",
     "tags": [
       "Netscape",
-      "Field Study",
+      "Retrospective Reflection",
       "Internet History"
     ],
     "tier": "tier-1",
     "heroImage": "/images/writing/field-study-netscape.png",
     "heroAlt": "Abstract browser windows, messaging signals, and connected interface geometry surrounding the Netscape logo on a soft off-white background.",
-    "url": "https://amidthenoise.com/writing/netscape",
+    "url": "https://amidthenoise.com/writing/field-studies/netscape",
     "status": "Published"
   },
   {
     "pubDate": "2004-09-20",
-    "title": "Friendster",
-    "subtitle": "Field Study",
+    "title": "The Network Couldn't Hold",
+    "subtitle": "Designing identity, expression, and social infrastructure before the rules existed",
     "slug": "friendster",
-    "description": "A field study on the emergence of social networking, behavioral identity online, infrastructure collapse under viral growth, and the moment the internet became social by default.",
+    "description": "A field study from Friendster's first designer on social identity, user expression, inconsistent relationship state, and the limits of organizational understanding.",
     "tags": [
       "Friendster",
       "Field Study",
@@ -47,24 +47,41 @@
     "tier": "tier-1",
     "heroImage": "/images/writing/field-study-friendster.png",
     "heroAlt": "Abstract concentric social graph connections surrounding the Friendster smiley logo on a soft off-white background.",
-    "url": "https://amidthenoise.com/writing/friendster",
+    "url": "https://amidthenoise.com/writing/field-studies/friendster",
+    "status": "Published"
+  },
+  {
+    "pubDate": "2006-09-15",
+    "title": "Every Square Had an Owner",
+    "subtitle": "Redesigning the Yahoo! homepage and My Yahoo! inside Yahoo Front Doors",
+    "slug": "stanford-improv",
+    "description": "In 2006, my team at Yahoo Front Doors redesigned a homepage where nearly every 50-by-50-pixel square had its own product manager. On Yahoo’s main page, we set the hierarchy; on My Yahoo!, users arranged it themselves. I took my team to Stanford improv to practice extending a sketch before traffic critiques began.",
+    "tags": [
+      "Field Studies",
+      "Systems Design",
+      "Organizational Dynamics"
+    ],
+    "tier": "",
+    "heroImage": "/images/writing/field-study-yahoo.webp",
+    "heroAlt": "Purple Yahoo! Field Study wordmark beside an illustration of the purple-and-gold Yahoo! freeway billboard in San Francisco.",
+    "url": "https://amidthenoise.com/writing/field-studies/stanford-improv",
     "status": "Published"
   },
   {
     "pubDate": "2009-10-12",
-    "title": "LEVEL Studios",
-    "subtitle": "Field Study",
+    "title": "Portable Trust",
+    "subtitle": "What mobile strategy at Fidelity taught me about attention, financial guidance, and the limits of personalization",
     "slug": "level-studios",
-    "description": "A field study on agency life, behavioral systems, mobile strategy, and the transition from desktop-era interaction to continuous digital presence.",
+    "description": "At LEVEL Studios, I worked across accounts including Fidelity, NetApp, Cisco, Saba, and VMware. The Fidelity work raised a question that stayed with me: if an investor understood a stock alert and put the iPhone away, had the app done its job? Behavioral research for Fidelity and Walmart made me think harder about whose interests shape what an interface encourages someone to do next.",
     "tags": [
-      "LEVEL Studios",
-      "Field Study",
-      "Mobile Strategy"
+      "Field Studies",
+      "Mobile Strategy",
+      "Behavioral Systems"
     ],
     "tier": "tier-1",
     "heroImage": "/images/writing/field-study-level-studios.png",
     "heroAlt": "Abstract mobile interface geometry and connected behavioral patterns surrounding the LEVEL Studios logo on a soft off-white background.",
-    "url": "https://amidthenoise.com/writing/level-studios",
+    "url": "https://amidthenoise.com/writing/field-studies/level-studios",
     "status": "Published"
   },
   {
@@ -81,7 +98,7 @@
     "tier": "",
     "heroImage": "",
     "heroAlt": "",
-    "url": "https://amidthenoise.com/writing/evernote-research",
+    "url": "https://amidthenoise.com/writing/field-studies/evernote-research",
     "status": "Published"
   },
   {
@@ -93,12 +110,13 @@
     "tags": [
       "Field Studies",
       "Complex Systems",
-      "Enterprise Tooling"
+      "Enterprise Tooling",
+      "Design Systems"
     ],
     "tier": "",
     "heroImage": "/images/writing/field-study-cadence.png",
     "heroAlt": "Abstract semiconductor visualization with layered circuit structures and spatial design systems",
-    "url": "https://amidthenoise.com/writing/cadence",
+    "url": "https://amidthenoise.com/writing/field-studies/cadence",
     "status": "Published"
   },
   {
@@ -110,29 +128,13 @@
     "tags": [
       "Field Studies",
       "Organizational Design",
-      "Emerging Technology"
+      "Emerging Technology",
+      "0→1 Product Design"
     ],
     "tier": "tier-1",
     "heroImage": "/images/writing/field-study-ca-technologies.png",
     "heroAlt": "Abstract visualization of interconnected emerging technology systems and operational signal flows",
-    "url": "https://amidthenoise.com/writing/ca-technologies",
-    "status": "Published"
-  },
-  {
-    "pubDate": "2018-09-15",
-    "title": "Who Owns the Decision?",
-    "subtitle": "Field Study",
-    "slug": "wells-fargo",
-    "description": "A field study on designing trustworthy AI systems inside a regulated financial institution, focusing on governance, human oversight, operational alignment, and scalable experimentation.",
-    "tags": [
-      "AI Governance",
-      "Decision Systems",
-      "Enterprise AI"
-    ],
-    "tier": "tier-1",
-    "heroImage": "/images/writing/field-study-wells-fargo.png",
-    "heroAlt": "Abstract visualization of layered decision systems and governed AI workflows",
-    "url": "https://amidthenoise.com/writing/wells-fargo",
+    "url": "https://amidthenoise.com/writing/field-studies/ca-technologies",
     "status": "Published"
   },
   {
@@ -153,6 +155,24 @@
     "status": "Published"
   },
   {
+    "pubDate": "2019-09-15",
+    "title": "Who Owns the Decision?",
+    "subtitle": "How Wells Fargo operationalized AI experimentation, trust, and decision governance across 17 business units",
+    "slug": "wells-fargo",
+    "description": "A practitioner field study on the AI Sprint Kit, cross-functional decision boundaries, and human oversight in regulated enterprise AI.",
+    "tags": [
+      "AI Governance",
+      "Decision Systems",
+      "Enterprise AI",
+      "Workshop Facilitation"
+    ],
+    "tier": "tier-1",
+    "heroImage": "/images/writing/field-study-wells-fargo.png",
+    "heroAlt": "Abstract visualization of layered decision systems and governed AI workflows",
+    "url": "https://amidthenoise.com/writing/field-studies/wells-fargo",
+    "status": "Published"
+  },
+  {
     "pubDate": "2020-10-15",
     "title": "When the Bot Is Almost Sure",
     "subtitle": "Designing and shipping human oversight at Automation Anywhere",
@@ -161,12 +181,13 @@
     "tags": [
       "Field Studies",
       "AI Systems",
-      "Enterprise Automation"
+      "Enterprise Automation",
+      "Human-in-the-Loop"
     ],
     "tier": "tier-1",
     "heroImage": "/images/writing/field-study-automation-anywhere.png",
     "heroAlt": "Abstract automation workflows intersecting with human oversight and adaptive systems",
-    "url": "https://amidthenoise.com/writing/automation-anywhere",
+    "url": "https://amidthenoise.com/writing/field-studies/automation-anywhere",
     "status": "Published"
   },
   {
@@ -183,7 +204,7 @@
     "tier": "tier-1",
     "heroImage": "/images/writing/field-study-dremio.png",
     "heroAlt": "Abstract semantic data structures resolving into navigable pathways",
-    "url": "https://amidthenoise.com/writing/dremio",
+    "url": "https://amidthenoise.com/writing/field-studies/dremio",
     "status": "Published"
   },
   {
@@ -1723,23 +1744,6 @@
     "status": "Published"
   },
   {
-    "pubDate": "2026-01-02",
-    "title": "Yahoo!",
-    "subtitle": "Field Study",
-    "slug": "stanford-improv",
-    "description": "What improvisation revealed about collaboration, articulation, and how teams think together under pressure.",
-    "tags": [
-      "Design",
-      "Collaboration",
-      "Systems"
-    ],
-    "tier": "",
-    "heroImage": "",
-    "heroAlt": "",
-    "url": "https://amidthenoise.com/writing/stanford-improv",
-    "status": "Published"
-  },
-  {
     "pubDate": "2026-01-06",
     "title": "The Quiet Collapse of the War Threshold",
     "subtitle": "When escalation becomes ambient",
@@ -2352,7 +2356,7 @@
     "title": "Rebuilding California’s Homelessness Systems from First Principles",
     "subtitle": "Dignity as system behavior",
     "slug": "designing-dignity",
-    "description": "Homelessness persists not because people fail systems, but because systems fail people in consistent, measurable ways. This paper reframes public infrastructure around agency, continuity, and trust.",
+    "description": "A proposed California pilot would test whether clearer intake, safer handoffs, and visible case status help people stay connected to homelessness services.",
     "tags": [
       "Civic Systems",
       "Systems Thinking",
@@ -2591,7 +2595,8 @@
     "tags": [
       "Systems Design",
       "Infrastructure",
-      "AI Systems"
+      "AI Systems",
+      "Information Architecture"
     ],
     "tier": "tier-1",
     "heroImage": "/images/writing/designing-invisible-systems.png",
@@ -2871,7 +2876,7 @@
     "tier": "tier-1",
     "heroImage": "/images/writing/the-infrastructure-of-belonging.png",
     "heroAlt": "Abstract civic infrastructure map showing connected pathways between public services and people.",
-    "url": "https://amidthenoise.com/writing/the-infrastructure-of-belonging",
+    "url": "https://amidthenoise.com/writing/papers/the-infrastructure-of-belonging",
     "status": "Published"
   },
   {
@@ -3161,7 +3166,7 @@
     ],
     "tier": "tier-1",
     "heroImage": "/images/writing/the-poll-site-is-a-decision-system.png",
-    "heroAlt": "Abstract loop of paper forms circulating through a closed system on a soft off-white background",
+    "heroAlt": "Paper forms connected by circular arrows around five labeled steps: voter, check, ballot, count, and audit.",
     "url": "https://amidthenoise.com/writing/the-poll-site-is-a-decision-system",
     "status": "Published"
   },
@@ -3240,14 +3245,15 @@
     "slug": "designing-the-collaborative-surface",
     "description": "A design philosophy for composing distinct capabilities, shared vernacular, governance, and facilitation into collaborative surfaces that produce stronger decisions and better products.",
     "tags": [
-      "Design",
+      "Design Management",
       "Leadership",
-      "Systems Thinking"
+      "Systems Thinking",
+      "Workshop Facilitation"
     ],
     "tier": "tier-1",
     "heroImage": "/images/writing/designing-the-collaborative-surface.png",
     "heroAlt": "Distinct technical, behavioral, visual, and organizational systems converging on an architectural working surface beneath the title Designing the Collaborative Surface.",
-    "url": "https://amidthenoise.com/writing/designing-the-collaborative-surface",
+    "url": "https://amidthenoise.com/writing/papers/designing-the-collaborative-surface",
     "status": "Published"
   },
   {
@@ -3368,7 +3374,7 @@
     "heroImage": "/images/writing/amityville-architecture-of-missing-information.png",
     "heroAlt": "A waterfront house at dusk on a narrow lot, with its backyard falling directly into the water, suggesting an abrupt and unresolved boundary",
     "url": "https://amidthenoise.com/writing/amityville-architecture-of-missing-information",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-07-30",
@@ -3385,7 +3391,7 @@
     "heroImage": "/images/writing/las-vegas-living-experiment.png",
     "heroAlt": "A casino floor glowing with slot machines and patterned carpet, stretching into the distance under artificial light",
     "url": "https://amidthenoise.com/writing/las-vegas-living-experiment",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-08-02",
@@ -3402,7 +3408,7 @@
     "heroImage": "/images/writing/avenue-q-four-times.png",
     "heroAlt": "A minimalist sequence of theater interiors shifting from large and ornate to small and intimate, rendered in a soft neutral palette",
     "url": "https://amidthenoise.com/writing/avenue-q-four-times",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-08-04",
@@ -3419,7 +3425,7 @@
     "heroImage": "/images/writing/vernacular-built-under-pressure.png",
     "heroAlt": "A restrained composition of clustered words arranged in subtle groupings, suggesting structure and repetition emerging from a quiet field",
     "url": "https://amidthenoise.com/writing/vernacular-built-under-pressure",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-08-06",
@@ -3436,7 +3442,7 @@
     "heroImage": "/images/writing/exit-wounds.png",
     "heroAlt": "A minimal light-toned composition with a faint trailing line cutting across the frame, suggesting movement away from impact",
     "url": "https://amidthenoise.com/writing/exit-wounds",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-08-09",
@@ -3454,7 +3460,7 @@
     "heroImage": "",
     "heroAlt": "",
     "url": "https://amidthenoise.com/writing/the-systems-we-live-inside",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-08-11",
@@ -3471,7 +3477,7 @@
     "heroImage": "/images/writing/working.png",
     "heroAlt": "Abstract highway lines dissolving into soft signal waves, suggesting a commute turning into narrative flow",
     "url": "https://amidthenoise.com/writing/working",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-08-13",
@@ -3488,7 +3494,7 @@
     "heroImage": "/images/writing/double-daddies.png",
     "heroAlt": "Abstract illustration of a simple living room scene with two adult silhouettes and a child, rendered in a soft, minimal palette with subtle television glow",
     "url": "https://amidthenoise.com/writing/double-daddies",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-08-16",
@@ -3505,7 +3511,7 @@
     "heroImage": "/images/writing/the-system-doesnt-resolve.png",
     "heroAlt": "A hospital corridor fading into darkness with faint lines tracing paths that continue beyond view",
     "url": "https://amidthenoise.com/writing/the-system-doesnt-resolve",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-08-18",
@@ -3522,7 +3528,7 @@
     "heroImage": "/images/writing/the-layer-sap-just-bought.png",
     "heroAlt": "Abstract diagram of data flowing through a system with lineage paths and decision points highlighted",
     "url": "https://amidthenoise.com/writing/the-layer-sap-just-bought",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-08-20",
@@ -3539,7 +3545,7 @@
     "heroImage": "/images/writing/the-cost-of-being-legible.png",
     "heroAlt": "abstract forms resolving into structured lines on a soft neutral background",
     "url": "https://amidthenoise.com/writing/the-cost-of-being-legible",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-08-23",
@@ -3556,7 +3562,7 @@
     "heroImage": "/images/writing/elysium-wasnt-broken.png",
     "heroAlt": "A pristine orbital habitat suspended above a dense, deteriorating city below",
     "url": "https://amidthenoise.com/writing/elysium-wasnt-broken",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-08-25",
@@ -3573,7 +3579,7 @@
     "heroImage": "/images/writing/who-gets-reclassified.png",
     "heroAlt": "Orbital telemetry arcs surrounding Earth, with some paths fading or breaking off",
     "url": "https://amidthenoise.com/writing/who-gets-reclassified",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-08-27",
@@ -3590,7 +3596,24 @@
     "heroImage": "/images/writing/the-museum-effect.png",
     "heroAlt": "An atmospheric, carefully curated public environment with controlled lighting and architectural continuity.",
     "url": "https://amidthenoise.com/writing/the-museum-effect",
-    "status": "Scheduled"
+    "status": "Published"
+  },
+  {
+    "pubDate": "2026-08-28",
+    "title": "Does It Make Life Better?",
+    "subtitle": "What writing Queen’s Triad taught me about stories, systems, and the kind of mystery I want to write.",
+    "slug": "does-it-make-life-better",
+    "description": "Writing Queen’s Triad revealed how competent people, incomplete understanding, and one persistent question became the storytelling engine I had been looking for.",
+    "tags": [
+      "Signal",
+      "Systems Thinking",
+      "Writing"
+    ],
+    "tier": "tier-1",
+    "heroImage": "/images/writing/does-it-make-life-better.png",
+    "heroAlt": "Three Starfleet officers examine handheld instruments on an alien landscape beneath a green beam and an orange sky.",
+    "url": "https://amidthenoise.com/writing/does-it-make-life-better",
+    "status": "Published"
   },
   {
     "pubDate": "2026-08-30",
@@ -3607,7 +3630,7 @@
     "heroImage": "/images/writing/betty-white-and-i.png",
     "heroAlt": "Sea otters floating in calm kelp forest water beneath shafts of Pacific light",
     "url": "https://amidthenoise.com/writing/betty-white-and-i",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-09-01",
@@ -3624,7 +3647,7 @@
     "heroImage": "/images/writing/history-prefers-clean-narratives.png",
     "heroAlt": "Fragmented black and white portraits dissolving into geometric shapes",
     "url": "https://amidthenoise.com/writing/history-prefers-clean-narratives",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-09-03",
@@ -3641,7 +3664,7 @@
     "heroImage": "/images/writing/copy-paste-and-the-myth-of-the-inventor.png",
     "heroAlt": "Fragmented monochrome interface elements layered over archival-style portraits and geometric forms",
     "url": "https://amidthenoise.com/writing/copy-paste-and-the-myth-of-the-inventor",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-09-06",
@@ -3658,7 +3681,7 @@
     "heroImage": "/images/writing/the-party-that-never-started.png",
     "heroAlt": "An immaculate dining room waiting in silence",
     "url": "https://amidthenoise.com/writing/the-party-that-never-started",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-09-08",
@@ -3675,7 +3698,7 @@
     "heroImage": "/images/writing/the-first-calm-room.png",
     "heroAlt": "A quiet, minimally furnished room lit by soft morning light.",
     "url": "https://amidthenoise.com/writing/the-first-calm-room",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-09-10",
@@ -3692,7 +3715,7 @@
     "heroImage": "/images/writing/when-the-system-is-legible.png",
     "heroAlt": "A softly lit Tokyo residential street at night fading into a light background, with subtle signage, overhead wires, and balcony clotheslines",
     "url": "https://amidthenoise.com/writing/when-the-system-is-legible",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-09-13",
@@ -3709,7 +3732,7 @@
     "heroImage": "/images/writing/conflicting-clarity.png",
     "heroAlt": "A wall covered in colorful sticky notes arranged into collaborative affinity diagrams",
     "url": "https://amidthenoise.com/writing/conflicting-clarity",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-09-15",
@@ -3726,7 +3749,7 @@
     "heroImage": "/images/writing/designing-trust-inside-modern-data-infrastructure.png",
     "heroAlt": "Abstract layered data structures resolving into clear pathways",
     "url": "https://amidthenoise.com/writing/designing-trust-inside-modern-data-infrastructure",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-09-17",
@@ -3743,7 +3766,7 @@
     "heroImage": "/images/writing/the-hotel-and-the-hard-reset.png",
     "heroAlt": "A quiet hotel corridor overlooking a distant winter Moscow skyline",
     "url": "https://amidthenoise.com/writing/the-hotel-and-the-hard-reset",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-09-20",
@@ -3760,7 +3783,7 @@
     "heroImage": "/images/writing/paper-or-plastic.png",
     "heroAlt": "An aging grocery store fading into modern corporate office buildings",
     "url": "https://amidthenoise.com/writing/paper-or-plastic",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-09-22",
@@ -3777,7 +3800,7 @@
     "heroImage": "/images/writing/the-order-that-shouldnt-have-been-his.png",
     "heroAlt": "A portrait of Jean-Luc Picard beside the silhouette of the Stargazer in an abstract editorial composition",
     "url": "https://amidthenoise.com/writing/the-order-that-shouldnt-have-been-his",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-09-24",
@@ -3794,7 +3817,7 @@
     "heroImage": "/images/writing/the-lighting-felt-familiar.png",
     "heroAlt": "Abstract concert lighting dissolving into layered geometric patterns",
     "url": "https://amidthenoise.com/writing/the-lighting-felt-familiar",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-09-27",
@@ -3811,7 +3834,7 @@
     "heroImage": "/images/writing/the-archive-started-talking-back.png",
     "heroAlt": "A dimly lit workspace with layered pages, notes, and soft evening light.",
     "url": "https://amidthenoise.com/writing/the-archive-started-talking-back",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-09-29",
@@ -3828,7 +3851,7 @@
     "heroImage": "/images/writing/late-september-red.png",
     "heroAlt": "Red spider lilies in bloom against a soft neutral background",
     "url": "https://amidthenoise.com/writing/late-september-red",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-10-01",
@@ -3845,7 +3868,7 @@
     "heroImage": "/images/writing/we-call-it-haunted-when-nobody-repairs-it.png",
     "heroAlt": "An aging industrial corridor with fractured geometry and soft atmospheric lighting against an ivory-toned background",
     "url": "https://amidthenoise.com/writing/we-call-it-haunted-when-nobody-repairs-it",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-10-04",
@@ -3862,7 +3885,7 @@
     "heroImage": "/images/writing/these-are-the-voyages.png",
     "heroAlt": "A Sagan-class Federation starship drifts through a pale stellar cartography field while subtle architectural overlays evoke systems diagrams and exploration routes.",
     "url": "https://amidthenoise.com/writing/these-are-the-voyages",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-10-06",
@@ -3879,7 +3902,7 @@
     "heroImage": "/images/writing/what-the-abstract-remembered.png",
     "heroAlt": "An aged territorial land abstract layered over a faded Oklahoma street grid and distant grain elevators beneath a storm-dark sky.",
     "url": "https://amidthenoise.com/writing/what-the-abstract-remembered",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-10-08",
@@ -3896,7 +3919,7 @@
     "heroImage": "/images/writing/orientation.png",
     "heroAlt": "A minimal Zia sun symbol rendered over textured desert tones and soft geometric field lines.",
     "url": "https://amidthenoise.com/writing/orientation",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-10-10",
@@ -3930,7 +3953,7 @@
     "heroImage": "/images/writing/red-or-green.png",
     "heroAlt": "Adobe patios, chile ristras, pottery, and high desert light beneath deep blue New Mexico skies.",
     "url": "https://amidthenoise.com/writing/red-or-green",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-10-13",
@@ -3947,7 +3970,7 @@
     "heroImage": "/images/writing/the-version-that-stayed.png",
     "heroAlt": "An abstract autumn corridor fading into warm light with long architectural shadows.",
     "url": "https://amidthenoise.com/writing/the-version-that-stayed",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-10-15",
@@ -3964,7 +3987,7 @@
     "heroImage": "/images/writing/the-electricity-of-campus-at-night.png",
     "heroAlt": "A university campus at dusk with illuminated library windows and students crossing between buildings.",
     "url": "https://amidthenoise.com/writing/the-electricity-of-campus-at-night",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-10-18",
@@ -3981,7 +4004,7 @@
     "heroImage": "/images/writing/the-last-crossing-before-territory.png",
     "heroAlt": "Abstract western landscape with a river crossing, faint cattle trail lines, and weathered infrastructure forms fading into dust-toned geometry.",
     "url": "https://amidthenoise.com/writing/the-last-crossing-before-territory",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-10-20",
@@ -3998,7 +4021,7 @@
     "heroImage": "/images/writing/operationally-dead.png",
     "heroAlt": "An empty rail platform with dim lighting, faded signage, and tracks disappearing into darkness.",
     "url": "https://amidthenoise.com/writing/operationally-dead",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-10-22",
@@ -4015,7 +4038,7 @@
     "heroImage": "/images/writing/who-keeps-the-lights-on.png",
     "heroAlt": "An illuminated bus stop at dusk with empty benches beneath warm street lighting in a quiet urban setting.",
     "url": "https://amidthenoise.com/writing/who-keeps-the-lights-on",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-10-25",
@@ -4032,7 +4055,7 @@
     "heroImage": "/images/writing/the-nautilus.png",
     "heroAlt": "An abstract nautilus shell rendered in soft geometric lines against a pale background.",
     "url": "https://amidthenoise.com/writing/the-nautilus",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-10-27",
@@ -4049,7 +4072,7 @@
     "heroImage": "/images/writing/when-manufacturing-became-software.png",
     "heroAlt": "Abstract industrial geometry dissolving into computational wireframes.",
     "url": "https://amidthenoise.com/writing/when-manufacturing-became-software",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-10-29",
@@ -4066,7 +4089,7 @@
     "heroImage": "/images/writing/the-costume-that-ate-the-person.png",
     "heroAlt": "An abandoned retail storefront glowing under fluorescent lights at night",
     "url": "https://amidthenoise.com/writing/the-costume-that-ate-the-person",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-11-01",
@@ -4083,7 +4106,7 @@
     "heroImage": "/images/writing/the-future-had-rounded-corners.png",
     "heroAlt": "Abstract LCARS-inspired interface panels in soft tones against a warm minimalist background.",
     "url": "https://amidthenoise.com/writing/the-future-had-rounded-corners",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-11-03",
@@ -4100,7 +4123,7 @@
     "heroImage": "/images/writing/before-the-tool-exists.png",
     "heroAlt": "Abstract paint gestures spreading across a minimal surface without visible interface controls.",
     "url": "https://amidthenoise.com/writing/before-the-tool-exists",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-11-05",
@@ -4117,7 +4140,7 @@
     "heroImage": "/images/writing/the-org-chart-cannot-see-the-future.png",
     "heroAlt": "Abstract organizational chart dissolving into interconnected lines beyond predefined boxes.",
     "url": "https://amidthenoise.com/writing/the-org-chart-cannot-see-the-future",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-11-08",
@@ -4134,7 +4157,7 @@
     "heroImage": "/images/writing/outside-looking-in.png",
     "heroAlt": "Abstract residential windows and soft evening light suggesting distance, longing, and quiet observation.",
     "url": "https://amidthenoise.com/writing/outside-looking-in",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-11-10",
@@ -4151,7 +4174,7 @@
     "heroImage": "/images/writing/the-weight-bearing-test.png",
     "heroAlt": "Abstract structural forms under tension against a pale background.",
     "url": "https://amidthenoise.com/writing/the-weight-bearing-test",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-11-12",
@@ -4168,24 +4191,7 @@
     "heroImage": "/images/writing/the-future-still-needs-real-tomatoes.png",
     "heroAlt": "An abstract futuristic still life featuring a single tomato against a minimalist Federation-inspired backdrop.",
     "url": "https://amidthenoise.com/writing/the-future-still-needs-real-tomatoes",
-    "status": "Scheduled"
-  },
-  {
-    "pubDate": "2026-11-14",
-    "title": "When Intake Becomes the Barrier",
-    "subtitle": "What a confirmation notice, a referral, and a repeated question reveal about public services",
-    "slug": "civic-systems",
-    "description": "A reference number tells someone their application arrived. It may leave them guessing who has it, what happens next, or whether they’ll have to tell their story again. This study looks at how public services can carry progress across offices while giving residents a say in how their personal histories are shared.",
-    "tags": [
-      "Field Studies",
-      "Civic Systems",
-      "Service Architecture"
-    ],
-    "tier": "tier-1",
-    "heroImage": "/images/writing/field-study-civic-systems.png",
-    "heroAlt": "Abstract civic infrastructure and human pathways intersecting across a public system",
-    "url": "https://amidthenoise.com/writing/civic-systems",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-11-14",
@@ -4205,6 +4211,23 @@
     "status": "Published"
   },
   {
+    "pubDate": "2026-11-14",
+    "title": "When Intake Becomes the Barrier",
+    "subtitle": "What a confirmation notice, a referral, and a repeated question reveal about public services",
+    "slug": "civic-systems",
+    "description": "A reference number tells someone their application arrived. It may leave them guessing who has it, what happens next, or whether they’ll have to tell their story again. This study looks at how public services can carry progress across offices while giving residents a say in how their personal histories are shared.",
+    "tags": [
+      "Field Studies",
+      "Civic Systems",
+      "Service Architecture"
+    ],
+    "tier": "tier-1",
+    "heroImage": "/images/writing/field-study-civic-systems.png",
+    "heroAlt": "Abstract civic infrastructure and human pathways intersecting across a public system",
+    "url": "https://amidthenoise.com/writing/field-studies/civic-systems",
+    "status": "Published"
+  },
+  {
     "pubDate": "2026-11-15",
     "title": "The Luggage Never Left",
     "subtitle": "I spent twenty years preparing for a life that addiction quietly interrupted.",
@@ -4219,7 +4242,7 @@
     "heroImage": "/images/writing/the-luggage-never-left.png",
     "heroAlt": "Minimal stainless steel luggage sitting motionless in soft light against a pale background.",
     "url": "https://amidthenoise.com/writing/the-luggage-never-left",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-11-17",
@@ -4236,7 +4259,7 @@
     "heroImage": "/images/writing/exposure-rewrites-normal.png",
     "heroAlt": "Abstract international transit board and layered time systems in a minimalist editorial composition.",
     "url": "https://amidthenoise.com/writing/exposure-rewrites-normal",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-11-19",
@@ -4253,7 +4276,7 @@
     "heroImage": "/images/writing/when-the-world-starts-thinking-back.png",
     "heroAlt": "An illuminated globe-like network suspended in darkness with layered data lines and atmospheric textures suggesting planetary-scale feedback systems.",
     "url": "https://amidthenoise.com/writing/when-the-world-starts-thinking-back",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-11-22",
@@ -4270,7 +4293,7 @@
     "heroImage": "/images/writing/the-aesthetics-of-inevitability.png",
     "heroAlt": "An abstract editorial composition of fragmented laboratory systems and staged corporate symbolism",
     "url": "https://amidthenoise.com/writing/the-aesthetics-of-inevitability",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-11-26",
@@ -4287,7 +4310,7 @@
     "heroImage": "/images/writing/the-eye-of-the-storm.png",
     "heroAlt": "An abstract storm system with a calm center emerging through layered signal patterns",
     "url": "https://amidthenoise.com/writing/the-eye-of-the-storm",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-11-29",
@@ -4304,24 +4327,7 @@
     "heroImage": "/images/writing/the-cupboard-under-the-stairs-was-the-better-story.png",
     "heroAlt": "A narrow cupboard beneath a staircase illuminated by soft light from a partially opened door.",
     "url": "https://amidthenoise.com/writing/the-cupboard-under-the-stairs-was-the-better-story",
-    "status": "Scheduled"
-  },
-  {
-    "pubDate": "2026-12-01",
-    "title": "We Scare Because We Care",
-    "subtitle": "New York kept trying to look normal while the city learned how to breathe again.",
-    "slug": "we-scare-because-we-care",
-    "description": "A reflection on Monsters, Inc., post-9/11 New York, and the strange persistence of ordinary life after historical rupture.",
-    "tags": [
-      "Memory",
-      "Culture",
-      "Signal"
-    ],
-    "tier": "tier-1",
-    "heroImage": "/images/writing/we-scare-because-we-care.png",
-    "heroAlt": "Bright movie advertisements glowing above a subdued Manhattan street during winter 2001.",
-    "url": "https://amidthenoise.com/writing/we-scare-because-we-care",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-12-01",
@@ -4341,6 +4347,23 @@
     "status": "Published"
   },
   {
+    "pubDate": "2026-12-01",
+    "title": "We Scare Because We Care",
+    "subtitle": "New York kept trying to look normal while the city learned how to breathe again.",
+    "slug": "we-scare-because-we-care",
+    "description": "A reflection on Monsters, Inc., post-9/11 New York, and the strange persistence of ordinary life after historical rupture.",
+    "tags": [
+      "Memory",
+      "Culture",
+      "Signal"
+    ],
+    "tier": "tier-1",
+    "heroImage": "/images/writing/we-scare-because-we-care.png",
+    "heroAlt": "Bright movie advertisements glowing above a subdued Manhattan street during winter 2001.",
+    "url": "https://amidthenoise.com/writing/we-scare-because-we-care",
+    "status": "Published"
+  },
+  {
     "pubDate": "2026-12-03",
     "title": "The Emotional Architecture of Waiting",
     "subtitle": "Pumpkin spice is not really about flavor.",
@@ -4355,7 +4378,55 @@
     "heroImage": "/images/writing/the-emotional-architecture-of-waiting.png",
     "heroAlt": "A softly lit European market transitioning from autumn into winter beneath muted seasonal colors.",
     "url": "https://amidthenoise.com/writing/the-emotional-architecture-of-waiting",
-    "status": "Scheduled"
+    "status": "Published"
+  },
+  {
+    "pubDate": "2026-12-03",
+    "title": "After the Contract Is Signed",
+    "subtitle": "What services contracts ask of a system built to record agreements.",
+    "slug": "audible",
+    "description": "A field study on Audible’s services contracts discovery and how procurement, finance, and contract systems can share the work after signing.",
+    "tags": [
+      "Field Study",
+      "Systems Thinking",
+      "Workflows"
+    ],
+    "tier": "tier-1",
+    "heroImage": "/images/writing/field-study-audible.png",
+    "heroAlt": "Audible Field Study cover with a small Punchcut logo and amber geometric forms on an ivory background.",
+    "url": "https://amidthenoise.com/writing/field-studies/audible",
+    "status": "Published"
+  },
+  {
+    "pubDate": "2026-12-03",
+    "title": "The Reciprocal Intelligence Doctrine",
+    "subtitle": "Cognitive Delegation, Human Judgment, and Institutional Responsibility",
+    "slug": "the-reciprocal-intelligence-doctrine",
+    "description": "A paper on cognitive delegation, revisable interpretation, and the human and institutional responsibilities that remain when AI contributes to judgment.",
+    "tags": [],
+    "tier": "",
+    "heroImage": "/images/papers/reciprocal-intelligence-doctrine/reciprocal-intelligence-doctrine-hero-v2.png",
+    "heroAlt": "The Reciprocal Intelligence Doctrine: Cognitive Delegation, Human Judgment, and Institutional Responsibility. Translucent analytical sheets converge over a solid drafting surface.",
+    "url": "https://amidthenoise.com/writing/papers/the-reciprocal-intelligence-doctrine",
+    "status": "Published"
+  },
+  {
+    "pubDate": "2026-12-04",
+    "title": "One State, Many Californias",
+    "subtitle": "Rushes, Infrastructure, and the Work of Stewardship",
+    "slug": "one-state-many-californias",
+    "description": "California's defining achievements were built in response to successive rushes. Their future depends on treating infrastructure as a living system of shared responsibility.",
+    "tags": [
+      "California",
+      "Governance",
+      "Infrastructure",
+      "Systems Thinking"
+    ],
+    "tier": "tier-1",
+    "heroImage": "/images/writing/one-state-many-californias-hero-v8.png",
+    "heroAlt": "The title and subtitle beside a pale terrain model with a blue water channel, forest contours, and a high-speed train crossing a straight viaduct.",
+    "url": "https://amidthenoise.com/writing/papers/one-state-many-californias",
+    "status": "Published"
   },
   {
     "pubDate": "2026-12-06",
@@ -4372,7 +4443,7 @@
     "heroImage": "/images/writing/i-did-not-know-how-to-leave-gently.png",
     "heroAlt": "A quiet apartment interior at dusk with winter light fading beyond the windows.",
     "url": "https://amidthenoise.com/writing/i-did-not-know-how-to-leave-gently",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-12-08",
@@ -4389,7 +4460,20 @@
     "heroImage": "/images/writing/the-quiet-builders-of-los-angeles.png",
     "heroAlt": "A Los Angeles Metro train moving beneath layered freeway infrastructure at dusk.",
     "url": "https://amidthenoise.com/writing/the-quiet-builders-of-los-angeles",
-    "status": "Scheduled"
+    "status": "Published"
+  },
+  {
+    "pubDate": "2026-12-09",
+    "title": "From Prompt Engineering to Hermeneutic Prompting",
+    "subtitle": "How an open question survives revision and review",
+    "slug": "from-prompt-engineering-to-hermeneutic-prompting",
+    "description": "How an AI response can prompt someone to reconsider a request, and how an unresolved question can survive edits and reach the person approving the work.",
+    "tags": [],
+    "tier": "",
+    "heroImage": "/images/papers/hermeneutic-prompting/hero.png",
+    "heroAlt": "From Prompt Engineering to Hermeneutic Prompting. How an open question survives revision and review. A person pauses at a fork in a path through misty hills.",
+    "url": "https://amidthenoise.com/writing/papers/from-prompt-engineering-to-hermeneutic-prompting",
+    "status": "Published"
   },
   {
     "pubDate": "2026-12-10",
@@ -4406,12 +4490,12 @@
     "heroImage": "/images/writing/the-world-through-my-eyes.png",
     "heroAlt": "Blurred produce and soft status lights against a neutral background.",
     "url": "https://amidthenoise.com/writing/the-world-through-my-eyes",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-12-13",
     "title": "The City Was Still Awake",
-    "subtitle": "A city at night, briefly softer than usual",
+    "subtitle": "How many more Christmases?",
     "slug": "the-city-was-still-awake",
     "description": "A late-night drive home becomes a reflection on recovery, endurance, and the quiet warmth cities sometimes reveal in winter.",
     "tags": [
@@ -4457,6 +4541,23 @@
     "heroImage": "/images/writing/when-the-armor-started-feeling-normal.png",
     "heroAlt": "An armored police vehicle moving through an ordinary civic corridor beside hospitals and transit infrastructure.",
     "url": "https://amidthenoise.com/writing/when-the-armor-started-feeling-normal",
+    "status": "Scheduled"
+  },
+  {
+    "pubDate": "2026-12-18",
+    "title": "Designing for Domain Competence",
+    "subtitle": "What a deadline needs to know.",
+    "slug": "designing-for-domain-competence",
+    "description": "A disputed deadline shows why designers need to understand the evidence and judgment behind a contract rule.",
+    "tags": [
+      "Systems Thinking",
+      "Decision Making",
+      "Workflows"
+    ],
+    "tier": "tier-1",
+    "heroImage": "/images/writing/designing-for-domain-competence.png?v=2",
+    "heroAlt": "Overlapping amber and graphite planes on a warm paper background, beside the essay title and subtitle.",
+    "url": "https://amidthenoise.com/writing/designing-for-domain-competence",
     "status": "Scheduled"
   },
   {

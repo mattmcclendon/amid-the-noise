@@ -89,7 +89,7 @@ function getAccessToken(oAuth2Client) {
         if (err) return reject(err);
 
         oAuth2Client.setCredentials(token);
-        fs.writeFileSync(TOKEN_PATH, JSON.stringify(token));
+        fs.writeFileSync(TOKEN_PATH, JSON.stringify(token), { mode: 0o600 });
         console.log("\nToken stored to", TOKEN_PATH);
 
         resolve(oAuth2Client);
@@ -163,7 +163,20 @@ async function main() {
   const posts = loadPosts();
   const auth = await authorize();
 
+  if (process.argv.includes("--check")) {
+    const sheets = google.sheets({ version: "v4", auth });
+    await sheets.spreadsheets.values.get({
+      spreadsheetId: SHEET_ID,
+      range: "Sheet1!A1:O1",
+    });
+    console.log(`Sheet accessible. Loaded ${posts.length} posts. No changes made.`);
+    return;
+  }
+
   await syncSheet(auth, posts);
 }
 
-main().catch(console.error);
+main().catch((error) => {
+  console.error("Sync failed:", error.message);
+  process.exitCode = 1;
+});

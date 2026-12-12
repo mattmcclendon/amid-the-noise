@@ -61,7 +61,8 @@ function exportCalendar(posts) {
 
 function main() {
   const posts = loadPosts();
-  const sortedPosts = sortPosts(posts);
+  // Match the Google syncs and leave undated studies off the schedule.
+  const sortedPosts = sortPosts(posts.filter((post) => post.pubDate));
 
   exportCalendar(sortedPosts);
 }

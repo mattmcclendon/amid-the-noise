@@ -1,6 +1,7 @@
 ---
 layout: "../../../layouts/PublicationLayout.astro"
 title: "After the Contract Is Signed"
+pubDate: "2026-12-03"
 subtitle: "What services contracts ask of a system built to record agreements."
 description: "A field study on Audible’s services contracts discovery and how procurement, finance, and contract systems can share the work after signing."
 listingDescription: "A signed services contract records what a provider agreed to deliver. How does the person approving payment know the work arrived? At Audible, I explored how procurement, finance, and contract systems could carry that evidence from one team to the next."
