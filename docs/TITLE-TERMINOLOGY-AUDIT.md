@@ -100,6 +100,14 @@ Matthew approved **Observable Trust on the Vote Center Floor** at the stable `/w
 
 The directory adopts the new title and locked blurb, while the older Career case redirects to the canonical Work route. The four approved tags are Civic Systems, Accessibility, Operational Leadership, and Public Trust.
 
+### Early-career case revision, December 11, 2026
+
+Matthew approved **Before We Called Them Design Systems** at the stable `/work/designing-systems-before-they-were-called-systems/` route. It replaces **Designing Systems Before They Were Called Systems** with an archival account of selected work at Netscape, AOL, Friendster, Yahoo!, and Evernote. The locked scope is **1997–2012 · Selected work**, with **1997–2012** in the directory. The personal title refers to Matthew's practice of defining shared rules in specifications and sketches; it does not establish when design systems or component libraries first existed.
+
+The four figure groups use twelve original archival images to document module replacement, identity and relationship cues, personalized page behavior, and capture workflows. Matthew confirmed **My World** as the internal name for the My Yahoo! work. Keep the 2006 Stock Portfolio specification distinct from later portal captures, and identify the Food sketches as concepts rather than shipped interfaces. The title and descriptions should preserve this concrete scope without turning the archive into a claim of historical priority or measured product success.
+
+The companion Field Studies have narrower subjects: **Every Square Had an Owner** examines design reviews and homepage ownership at Yahoo!; **The Network Couldn't Hold** examines social meaning and inconsistent relationship state at Friendster; **Palette as Exploration** follows research and interaction questions in Skitch. Their titles remain unchanged. The case's directory and résumé links use the locked title, and the legacy Career page redirects to the canonical Work route with its listing reading canonical metadata.
+
 ### Review questions
 
 Before adopting a new title or named concept, answer:

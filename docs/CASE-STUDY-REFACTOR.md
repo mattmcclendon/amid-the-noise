@@ -71,7 +71,7 @@ The case-study collection reads the canonical title from frontmatter. The case l
 
 The following require a separate check:
 
-- `src/pages/work.astro` has manual résumé link labels. Current shorter labels include *Early Lessons in Platform Design* and *Precomposing Velocity*. Their routes work. Decide whether each remains an intentional short label or should follow the revised title. The Automation Anywhere and Wells Fargo links now use *Auditing Confident Mistakes* and *The AI Sprint Kit*.
+- `src/pages/work.astro` has manual résumé link labels. The shorter label *Precomposing Velocity* resolves correctly; decide whether it should follow the full revised title. The Automation Anywhere, Wells Fargo, and early-career links now use *Auditing Confident Mistakes*, *The AI Sprint Kit*, and *Before We Called Them Design Systems*.
 - `src/pages/work/case-studies.astro` has a separate `caseStudyDescriptions` map. Editing a manuscript’s description does not update that collection blurb.
 - The Dremio, CA, Automation Anywhere, and Wells Fargo Field Studies contain manually written companion-case titles. `src/pages/writing/designing-under-constraint-autodesk.md` also names the Autodesk case directly.
 - `relatedContent` labels, image lettering, captions, alt text, and existing PDF references need checking when their titles change. Preserve meaningful distinctions between an illustration, a reconstruction, and a shipped screen.
@@ -81,7 +81,7 @@ Keep three or four useful tags, explicit 60-percent hairlines above H2s, and the
 
 ## Manuscript queue
 
-Titles below are a snapshot for identification. Stable routes identify the work as titles evolve. The Autodesk, both Dremio, CA Technologies, Automation Anywhere, Wells Fargo, HARMONIC, and Santa Clara County body refactors are complete; body refactoring remains pending for the other two active entries.
+Titles below are a snapshot for identification. Stable routes identify the work as titles evolve. The Autodesk, both Dremio, CA Technologies, Automation Anywhere, Wells Fargo, HARMONIC, Santa Clara County, and early-career body refactors are complete; Audible remains in the body-refactor queue.
 
 | Current title | Stable route |
 | --- | --- |
@@ -94,7 +94,7 @@ Titles below are a snapshot for identification. Stable routes identify the work 
 | The AI Sprint Kit | `/work/wells-fargo/` |
 | H.A.R.M.O.N.I.C.: Middleware for Authorship, Consent, and Context | `/work/harmonic-framework/` |
 | Observable Trust on the Vote Center Floor | `/work/santa-clara-county-registrar-of-voters/` |
-| Designing Systems Before They Were Called Systems | `/work/designing-systems-before-they-were-called-systems/` |
+| Before We Called Them Design Systems | `/work/designing-systems-before-they-were-called-systems/` |
 
 ## Case-study refactors completed
 
@@ -113,6 +113,8 @@ Titles below are a snapshot for identification. Stable routes identify the work 
 - [x] **HARMONIC: Middleware for Authorship, Consent, and Context.** Matthew locked the reduced-disclosure public case, directory blurb, full acronym expansion, and accurate historical provisional-application wording, then authorized production publication. Preserve the stable `/work/harmonic-framework/` route, independent Amid the Noise organization, Inventor & Principal Systems Architect role, 2025–2026 timeframe, and four approved tags. The public case describes architectural specifications and proposed human controls, with reference implementation and evaluation still ahead. One conceptual illustration explains people’s choices, the proposed middleware’s responsibilities, and model services. Keep the public description at that level. Related writing remains *The Reciprocal Intelligence Doctrine*. The legacy Career route redirects to the canonical Work case and its listing imports canonical metadata.
 
 - [x] **Santa Clara County: Observable Trust on the Vote Center Floor.** Matthew locked the full revision, directory blurb, and one conceptual check-in illustration, then authorized production publication. Preserve the stable `/work/santa-clara-county-registrar-of-voters/` route, Vote Center Lead role, 2026 timeframe, and four approved tags. The case attributes the procedures and equipment to the county and the operational leadership, coordination, and assistance to Matthew and his team. One unhoused voter supplied information that located an existing voter record; other visitors were offered registration assistance or provisional voting as procedures allowed. Casting a provisional ballot does not establish that it has completed eligibility review or been counted. The voter’s description of being treated with dignity and the observers’ reactions are firsthand accounts. Keep the visitors identified as election observers, with no unconfirmed organizational affiliation or formal ranking. The shared assistance band in the illustration applies across both check-in paths; the two responsive assets are desktop and mobile versions of one figure. Related writing links to *The Poll Site Is a Decision System* and *Anecdotal Evidence*. The legacy Career case redirects to the canonical Work case.
+
+- [x] **Early career: Before We Called Them Design Systems.** Matthew locked the full revision and directory blurb, then authorized production publication with twelve original archival images arranged in four figure groups. Preserve the stable `/work/designing-systems-before-they-were-called-systems/` route, Netscape · AOL · Friendster · Yahoo! · Evernote organization line, Product & Interaction Designer role, and four approved tags: Systems Design, Information Architecture, Product Ecosystems, and Interaction Design. The locked timeframe is **1997–2012 · Selected work**, with **1997–2012** in listings; the broader résumé period remains unchanged. Matthew confirmed that **My World** was the internal name for his My Yahoo! work. Distinguish the 2006 Stock Portfolio specification from later portal captures. The Evernote Food sheets are early concepts, while Hello was his end-to-end design work. Do not restore unverified Places launch claims, unmeasured engagement outcomes, or claims that formal component libraries did not yet exist. Related writing links to *Every Square Had an Owner*, *The Network Couldn't Hold*, and *Palette as Exploration*. The résumé and directory adopt the locked title and blurb; the legacy Career case redirects to the canonical route, and its listing imports canonical metadata.
 
 ### County case source checks
 
