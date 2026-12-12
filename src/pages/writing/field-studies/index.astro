@@ -8,93 +8,13 @@ const description = 'Field studies from Matthew McClendon on enterprise systems,
 
 const fieldStudyModules = import.meta.glob('./*.md', { eager: true });
 
-const fieldStudyMetadata: Record<string, { title: string; meta: string; description: string }> = {
-  'audible': {
-    meta: 'Audible via Punchcut',
-    title: 'After the Contract Is Signed',
-    description:
-      'A signed services contract records what a provider agreed to deliver. How does the person approving payment know the work arrived? At Audible, I explored how procurement, finance, and contract systems could carry that evidence from one team to the next.',
-  },
-  'dremio': {
-    meta: 'Dremio',
-    title: 'Before the Query Runs',
-    description:
-      'At Dremio, the person who wanted to query the data rarely held the permissions to connect it. Designing for that handoff shaped how we approached branches, SQL authoring, and changes to live tables.',
-  },
-  'automation-anywhere': {
-    meta: 'Automation Anywhere',
-    title: 'When the Bot Is Almost Sure',
-    description:
-      'When IQ Bot moved invoice extraction from fixed templates to probabilistic models, high-confidence errors became harder to catch than outright failures. I designed both sides of the oversight architecture: an operator queue that held unverified records out of downstream systems, and an administrator cockpit connected to Control Center alerts that surfaced recurring field failures for model tuning.',
-  },
-  'wells-fargo': {
-    meta: 'Wells Fargo',
-    title: 'Who Owns the Decision?',
-    description:
-      'At Wells Fargo, teams across 17 business units were exploring how machine learning could inform decisions, including when to escalate a customer concern. I designed the AI Sprint Kit to help product, data science, and compliance teams agree on who could act on a model’s signal, when human review was required, and how to test those decisions in a pilot.',
-  },
-  'ca-technologies': {
-    meta: 'CA Technologies',
-    title: 'The Accelerator as a Listening System',
-    description:
-      "Inside the CA Accelerator, I worked with founders and engineers across a portfolio of early ventures. One incubation, WhoZoo, brought us into conversations with HR and M&A leaders who wanted a better way to find expertise inside their companies. What they ruled out changed what we were prepared to build.",
-  },
-  'cadence': {
-    meta: 'Cadence Design Systems',
-    title: 'Modernizing Without Breaking Muscle Memory',
-    description:
-      'Engineers using Cadence Virtuoso could work from memory until a constraint check sent them away from the layout and into a separate form. I helped define interaction standards across the Virtuoso tools and explored how to bring diagnostic information back to the circuit element an engineer was inspecting.',
-  },
-  'civic-systems': {
-    meta: 'Civic Systems',
-    title: "When Intake Becomes the Barrier",
-    description:
-      "A reference number tells someone their application arrived. It may leave them guessing who has it, what happens next, or whether they’ll have to tell their story again. This study looks at how public services can carry progress across offices while giving residents a say in how their personal histories are shared.",
-  },
-  'evernote-research': {
-    meta: 'Evernote',
-    title: 'Palette as Exploration',
-    description:
-      "When our Skitch design reviews kept returning to swatch grids, I suggested we watch preschoolers fingerpaint. Seeing how one mark informed the next changed the question we brought back to Evernote: what did someone need to see on the image before choosing how to emphasize it?",
-  },
-  'level-studios': {
-    meta: 'LEVEL Studios',
-    title: 'Portable Trust',
-    description:
-      "At LEVEL Studios, I worked across accounts including Fidelity, NetApp, Cisco, Saba, and VMware. The Fidelity work raised a question that stayed with me: if an investor understood a stock alert and put the iPhone away, had the app done its job? Behavioral research for Fidelity and Walmart made me think harder about whose interests shape what an interface encourages someone to do next.",
-  },
-  'stanford-improv': {
-    meta: 'Yahoo!',
-    title: 'Every Square Had an Owner',
-    description:
-      'In 2006, my team at Yahoo Front Doors redesigned a homepage where nearly every 50-by-50-pixel square had its own product manager. On Yahoo’s main page, we set the hierarchy; on My Yahoo!, users arranged it themselves. I took my team to Stanford improv to practice extending a sketch before traffic critiques began.',
-  },
-  'friendster': {
-    meta: 'Friendster',
-    title: "The Network Couldn't Hold",
-    description:
-      'People were finding new uses for Friendster while its infrastructure struggled to keep up. When two people saw different versions of the same relationship, a technical failure became a social question: what had the other person actually done?',
-  },
-  'netscape': {
-    meta: 'Netscape / AOL',
-    title: 'The First Comfortable Internet',
-    description:
-      'My Netscape let people arrange their homepage around what they wanted to see when they came online. Across personalization, messaging, and onboarding at Netscape and AOL, we worked on how someone finding their way onto the internet could make it feel familiar.',
-  },
-  'idealab': {
-    meta: 'idealab!',
-    title: 'Who Gets to Drive the Rover?',
-    description:
-      'In 1999, I sat in an idealab! meeting about letting website visitors drive a lunar rover. I already streamed a webcam on my fish tank; the real question was who got the controls. As Designer-in-Residence across startups like CarsDirect and eLease, I shaped early workflows before scoping and hiring design teams.',
-  },
-};
-
 const fieldStudies = Object.entries(fieldStudyModules)
   .map(([path, module]) => {
     const mod = module as {
       frontmatter?: {
         title?: string;
         description?: string;
+        listingDescription?: string;
         company?: string;
         organization?: string;
         client?: string;
@@ -106,9 +26,7 @@ const fieldStudies = Object.entries(fieldStudyModules)
 
     const frontmatter = mod.frontmatter ?? {};
     const slug = path.replace('./', '').replace('.md', '');
-    const metadata = fieldStudyMetadata[slug];
     const meta =
-      metadata?.meta ??
       frontmatter.company ??
       frontmatter.organization ??
       frontmatter.client ??
@@ -118,10 +36,10 @@ const fieldStudies = Object.entries(fieldStudyModules)
 
     return {
       slug,
-      title: metadata?.title ?? frontmatter.title ?? slug,
+      title: frontmatter.title ?? slug,
       href: `/writing/field-studies/${slug}`,
       meta,
-      description: metadata?.description ?? frontmatter.description ?? '',
+      description: frontmatter.listingDescription ?? frontmatter.description ?? '',
       draft: frontmatter.draft ?? false,
     };
   })

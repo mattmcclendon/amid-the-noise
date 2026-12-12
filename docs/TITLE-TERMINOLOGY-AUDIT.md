@@ -108,6 +108,12 @@ The four figure groups use twelve original archival images to document module re
 
 The companion Field Studies have narrower subjects: **Every Square Had an Owner** examines design reviews and homepage ownership at Yahoo!; **The Network Couldn't Hold** examines social meaning and inconsistent relationship state at Friendster; **Palette as Exploration** follows research and interaction questions in Skitch. Their titles remain unchanged. The case's directory and résumé links use the locked title, and the legacy Career page redirects to the canonical Work route with its listing reading canonical metadata.
 
+### Listing consistency, December 11, 2026
+
+Home, Work, the Field Study and Case Study directories, topic pages, and the legacy Career case list now read study titles from canonical manuscript frontmatter. Approved directory blurbs live in `listingDescription` when they differ from the article's `description`; listing components use `listingDescription ?? description`. Preserve the article deck and the approved listing blurb as separate fields rather than copying titles or blurbs into page templates. Résumé study links also resolve the full canonical title from their destination.
+
+This pass preserves all thirteen Field Study directory blurbs and all ten published Case Study directory blurbs. It aligns the two Work reading samples with those blurbs, uses title case for the Work heading, and describes Dremio's 75 percent improvement as the full path from signup to a usable workspace. The older CA Technologies Career route now redirects to its canonical Work case. The mattm.cc migration remains a separate decision.
+
 ### Review questions
 
 Before adopting a new title or named concept, answer:

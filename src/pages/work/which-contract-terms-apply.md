@@ -3,6 +3,7 @@ layout: "../../layouts/CaseStudyLayout.astro"
 title: "Which contract terms apply?"
 shortTitle: Contract Management
 description: "An expired agreement could appear active. I redesigned Audible’s contract workflows to show which version governed and when its terms applied."
+listingDescription: "An expired agreement could still appear active in Audible’s contract system. I redesigned the list and detail views to distinguish the current record from the agreement in effect. The proposed workflows let Deal Operations inspect which terms applied and exposed a royalty question Product still needed to resolve: which date should govern the calculation?"
 company: Audible via Punchcut
 role: Senior Interaction Designer (Punchcut) / Principal UX Designer (Audible)
 timeframe: July–December 2026

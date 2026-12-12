@@ -13,29 +13,23 @@ const selectedSlugs = [
   'designing-invisible-systems',
 ];
 
-const selectedLearning = [
-  {
-    kicker: 'Automation Anywhere',
-    title: 'When the Bot Is Almost Sure',
-    href: '/writing/field-studies/automation-anywhere',
-    description:
-      'When IQ Bot moved invoice extraction from fixed templates to probabilistic models, high-confidence errors became harder to catch than outright failures. I designed both sides of the oversight architecture: an operator queue that held unverified records out of downstream systems, and an administrator cockpit connected to Control Center alerts that surfaced recurring field failures for model tuning.',
-  },
-  {
-    kicker: 'Cadence Design Systems',
-    title: 'Modernizing Without Breaking Muscle Memory',
-    href: '/writing/field-studies/cadence',
-    description:
-      'Engineers using Cadence Virtuoso could work from memory until a constraint check sent them away from the layout and into a separate form. I helped define interaction standards across the Virtuoso tools and explored how to bring diagnostic information back to the circuit element an engineer was inspecting.',
-  },
-  {
-    kicker: 'Yahoo!',
-    title: 'Every Square Had an Owner',
-    href: '/writing/field-studies/stanford-improv',
-    description:
-      'In 2006, my team at Yahoo Front Doors redesigned a homepage where nearly every 50-by-50-pixel square had its own product manager. On Yahoo’s main page, we set the hierarchy; on My Yahoo!, users arranged it themselves. I took my team to Stanford improv to practice extending a sketch before traffic critiques began.',
-  },
+const selectedFieldStudySlugs = [
+  'automation-anywhere',
+  'cadence',
+  'stanford-improv',
 ];
+
+const fieldStudyModules = import.meta.glob('./writing/field-studies/*.md', { eager: true });
+const selectedLearning = selectedFieldStudySlugs
+  .map((slug) => fieldStudyModules[`./writing/field-studies/${slug}.md`])
+  .filter(Boolean)
+  .filter((study) => !study.frontmatter.draft)
+  .map((study) => ({
+    kicker: study.frontmatter.company ?? study.frontmatter.context ?? 'Field Study',
+    title: study.frontmatter.title,
+    href: study.url,
+    description: study.frontmatter.listingDescription ?? study.frontmatter.description,
+  }));
 
 const selectedPaperSlugs = [
   'from-prompt-engineering-to-hermeneutic-prompting',

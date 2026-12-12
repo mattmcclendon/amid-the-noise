@@ -7,6 +7,7 @@ interface CaseStudyModule {
   frontmatter: {
     title: string;
     description: string;
+    listingDescription?: string;
     company: string;
     timeframe: string;
     listingTimeframe?: string;
@@ -17,39 +18,13 @@ interface CaseStudyModule {
   url: string;
 }
 
-// Collection blurbs follow the Field Studies reading-list treatment.
-// Article headers retain their own concise frontmatter descriptions.
-const caseStudyDescriptions: Record<string, string> = {
-  'which-contract-terms-apply':
-    'An expired agreement could still appear active in Audible’s contract system. I redesigned the list and detail views to distinguish the current record from the agreement in effect. The proposed workflows let Deal Operations inspect which terms applied and exposed a royalty question Product still needed to resolve: which date should govern the calculation?',
-  'autodesk-composing-the-transition':
-    'Autodesk’s move into cloud services required an account portal that preserved existing licenses. I led a 10-person team, conducted customer research, and shifted delivery to four incremental releases. The portal brought licenses, user access, and credits together, cutting benchmark license provisioning time from 5.5 hours to 33 minutes.',
-  'dremio-enterprise-systems':
-    'Working with Dremio’s founder, I redesigned onboarding and reduced the time from signup to a usable workspace by 75 percent. Our three-person design team built on that work to ship SQL authoring, versioned data, and merge workflows within roughly six months.',
-  'ca-technologies':
-    'At the CA Accelerator, I led five designers supporting 12 early ventures. I worked with founders and engineers to frame customer problems, estimate first releases, and identify staffing needs, assigning designers to individual incubations and moving them as ventures advanced, changed direction, or paused.',
-  'dremio':
-    'At Dremio, finding a table did not explain what its rows represented or whether it suited an analyst’s question. I led UX strategy across dataset previews, documentation, permissions, and lineage, helping practitioners inspect meaning, structure, and dependencies before building analysis on top of the data.',
-  'automation-anywhere':
-    'At Automation Anywhere, I led UX for IQ Bot, designing the operator validation queue and administrator cockpit we shipped. Operators needed to verify uncertain fields and line items against source documents, while administrators needed to investigate wrong values the bot had already accepted with confidence.',
-  'wells-fargo':
-    'Wells Fargo brought me in on contract for my design thinking background. I created the AI Sprint Kit, a digital and physical playbook that helped product, data science, legal, and compliance teams frame machine-learning proposals. Four stalled initiatives reached pilots within three months.',
-  'harmonic-framework':
-    'HARMONIC is my independent research into authorship, consent, and memory in AI-assisted work. I developed architectural specifications for writing and spoken intake, defining where people should review an interpretation, approve a record, and decide whether information can be retained or reused.',
-  'santa-clara-county-registrar-of-voters':
-    "As a Vote Center Lead in Santa Clara County, I managed check-in and exception triage. Our team used language assistance, accessibility resources, and patient explanations to help voters understand and complete the appropriate steps, while following county procedures for verification, ballot handling, and further review.",
-  'designing-systems-before-they-were-called-systems':
-    "From AOL's modular portals to Evernote's mobile concepts, I defined how interfaces behaved as content and context changed. Archival specifications, screens, and sketches show the decisions behind reusable layouts, profile states, personalization, and capture workflows, including where consistency depended on the larger product.",
-};
-
 const modules = import.meta.glob('./*.md', { eager: true });
-const caseStudies = Object.entries(modules)
-  .map(([path, module]) => {
+const caseStudies = Object.values(modules)
+  .map((module) => {
     const study = module as CaseStudyModule;
-    const slug = path.replace('./', '').replace(/\.md$/, '');
     return {
       ...study,
-      description: caseStudyDescriptions[slug] ?? study.frontmatter.description,
+      description: study.frontmatter.listingDescription ?? study.frontmatter.description,
     };
   })
   .filter((module) => !module.frontmatter.draft)
