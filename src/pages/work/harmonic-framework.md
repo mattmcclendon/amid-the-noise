@@ -77,15 +77,13 @@ I included context and retention within the same design inquiry because they aff
 
 ## WHAT THE WORK PRODUCED
 
-I conceived HARMONIC and developed its architecture independently through Amid the Noise. Beginning in October 2025, I filed nine U.S. provisional patent applications for this work.
+I conceived HARMONIC and developed its architecture independently through Amid the Noise.
 
-**Patent pending** — On December 12, 2026, I filed two additional U.S. provisional patent applications as the named inventor. Each addresses a different part of human-in-the-loop AI governance.
+**Patent pending** — On December 12, 2026, I filed two U.S. provisional patent applications as the named inventor. Each addresses a different part of human-in-the-loop AI governance.
 
 - **HARMONIC Core (64/218,418)** addresses how a generative model follows an author’s voice, interprets context, and limits what it remembers through bounded memory stewardship.
 - **HARMONIC Listener (64/218,420)** addresses cryptographic voiceprint consent, how a system distinguishes speakers in a three-way conversation, and how people govern the use of the resulting record.
 
-The project remains at the architecture and specification stage, with a reference implementation and evaluation still ahead. The specifications document intended behavior; their effectiveness remains to be tested.
-
-The next stage needs to establish whether people can recognize changes to their meaning, understand what they are approving, and exercise meaningful control over what persists after an interaction.
+HARMONIC is still at the specification stage. In a first proof of concept, I’d test whether writers notice when an assistant changes “may” to “will” and can restore the original wording without losing the other edits they want to keep.
 
 *This case describes the design intent and proposed human controls. Internal methods, scoring models, and implementation specifications are omitted.*
