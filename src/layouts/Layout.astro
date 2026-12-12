@@ -11,6 +11,7 @@ const {
   ogImage = defaultOgImage,
   ogImageWidth = 1200,
   ogImageHeight = 630,
+  ogType = "website",
 } = Astro.props;
 
 const siteTitle = 'Amid the Noise';
@@ -70,7 +71,7 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
     <meta name="description" content={description} />
     <link rel="canonical" href={canonicalUrl} />
 
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content={siteTitle} />
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />
