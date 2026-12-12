@@ -3,7 +3,7 @@ import { ACTION_QUERY_PARAMS } from "astro:actions";
 import Layout from "../layouts/Layout.astro";
 
 const title = "About";
-const description = "A short profile of Matthew McClendon and the work behind Amid the Noise.";
+const description = "Matthew McClendon is a Bay Area designer, systems architect, and writer working across product design, AI governance, civic infrastructure, and independent research.";
 ---
 
 <Layout title={title} description={description}>
@@ -11,9 +11,9 @@ const description = "A short profile of Matthew McClendon and the work behind Am
     <h1>About</h1>
     <div class="about-grid">
       <div class="about-text">
-        <p>I’m Matthew McClendon, a Bay Area designer, technologist, writer, and father.</p>
-        <p>For three decades, I’ve designed software and led the teams that build it. One question has followed me from data platforms and semiconductor tools into financial systems and AI: how much of the underlying system does someone need to see to make the decision in front of them?</p>
-        <p>I publish <em>Amid the Noise</em> from Hayward. It’s where I write about what I’ve learned doing that work, what I’m still trying to understand, and what catches my attention elsewhere in my life.</p>
+        <p>I’m Matthew McClendon, a Bay Area designer, systems architect, writer, and father.</p>
+        <p>For nearly three decades, I’ve designed software and led multidisciplinary teams building consumer platforms, enterprise tools, and AI-assisted workflows. One question has followed me from early web portals and semiconductor tools into cloud data platforms, financial systems, and civic infrastructure: how much of the underlying system does someone need to see to trust and act on the decision in front of them?</p>
+        <p>I publish <em>Amid the Noise</em> from the San Francisco Bay Area. It brings together observations from my work in product design and systems architecture, independent research, and questions that continue beyond any single project.</p>
       </div>
 
       <div class="about-image-wrap">
@@ -30,33 +30,40 @@ const description = "A short profile of Matthew McClendon and the work behind Am
     <div class="section-heading">
       <h2>What Amid the Noise is for</h2>
     </div>
+
     <p>Sometimes a field study begins with an hour spent watching someone work. At a Cadence office in Raleigh, I watched an engineer lay out a power loop by hand. He did it several times a week and told us he liked doing it. Knowing how long it took gave me one impression. Hearing what he valued about the work changed where I looked for something to improve.</p>
-    <p>I started keeping accounts like that because the detail that changes a design decision can be easy to lose once the product ships. The field studies give those details a place to live. The essays give me room to follow a question beyond the company or project where I first encountered it. <a href="/writing/field-studies/">Field Studies</a> · <a href="/writing/">Writing</a></p>
+    <p>I started keeping accounts like that because the detail that changes a design decision is easy to lose once a product ships. Across more than two hundred essays, eighteen papers, and thirteen field studies, <em>Amid the Noise</em> gives those operational details a permanent place to live and lets me follow a structural question beyond the company where I first encountered it.</p>
+    <p><a href="/writing/">Writing</a> · <a href="/writing/field-studies/">Field Studies</a> · <a href="/writing/papers/">Papers</a></p>
   </section>
 
   <section class="section" data-pagefind-ignore>
     <div class="section-heading">
       <h2>How I work</h2>
     </div>
-    <p>At Automation Anywhere, an operator could compare an uncertain invoice field with the source document and correct it before releasing the record. A harder question concerned the invoice the software had accepted with confidence. If the value was wrong, who would have reason to look at it again? Designing the administrator’s side of that system meant thinking about the person who would have to reconstruct what happened later.</p>
-    <p>Questions like that, across many products, led me to develop the HARMONIC Framework. I use it to work through where uncertainty shows up, who has the authority to intervene, and what context that person will need if a decision changes hands.</p>
-    <p>My <a href="/work/">Work page</a> brings together my résumé, case studies, and field studies.</p>
+
+    <p>My work centers on making complex software understandable and giving people the information and controls they need to act confidently. I've applied that approach across consumer platforms, enterprise infrastructure, and AI-assisted workflows, often by learning an unfamiliar domain deeply enough to identify where the existing system makes people's work harder than it needs to be.</p>
+    <p>At Automation Anywhere, for example, an operator could compare an uncertain invoice field against the source document and correct it before releasing the record. A harder question concerned the invoice the software had accepted with confidence. If that value was wrong, who would have reason to inspect it later? Designing the administrator’s side of that workflow meant thinking about the person who would have to reconstruct what happened after the fact.</p>
+    <p>Questions about human judgment and automated systems also informed my independent development of <a href="/work/harmonic-framework/"><strong>H.A.R.M.O.N.I.C.</strong></a> through <em>Amid the Noise</em>. Grounded in Augmentative Intelligence, H.A.R.M.O.N.I.C. is a proposed middleware architecture for AI-assisted writing and spoken intake. It specifies how people retain authority over their intended meaning, approve structured records, and set limits on memory and reuse. The work has produced a family of architectural specifications and nine U.S. provisional patent applications beginning in October 2025.</p>
+    <p>My career history and selected projects are documented on the Work page.</p>
+    <p><a href="/work/">Work</a> · <a href="/work/case-studies/">Case Studies</a></p>
   </section>
 
   <section class="section" data-pagefind-ignore>
     <div class="section-heading">
       <h2>Civic life in the Bay Area</h2>
     </div>
-    <p>I serve in election operations for the Santa Clara County Registrar of Voters and work as a <a href="/notary-services/">commissioned California Notary Public</a>. I’m also involved in my son’s school community and mentor early-stage builders.</p>
-    <p>Election work has given me a particular appreciation for the person who has to explain a procedure while someone waits. A rule can read clearly on paper. A poll worker still has to recognize when it applies, find the right next step, and explain what the voter can expect. I think about that exchange when I write about public trust.</p>
+
+    <p>Outside of commercial software, I serve as a Vote Center Lead for the Santa Clara County Registrar of Voters and work as a <a href="/notary-services/">commissioned California Notary Public</a>. I’m also active in my son’s school community and mentor early-stage builders.</p>
+    <p>Working on the Vote Center floor has given me a lasting appreciation for the person who has to explain a procedure while someone waits. A rule can read clearly on paper. Frontline staff still have to recognize when it applies, navigate exceptions with patience and dignity, and explain what happens next. That same standard shapes how I evaluate public and enterprise systems.</p>
   </section>
 
   <section class="section" data-pagefind-ignore>
     <div class="section-heading">
       <h2>Writing and other places I spend time</h2>
     </div>
+
     <p>Writing is often how I find out what I think. In <a href="/writing/books/"><em>Exit Wounds</em></a>, I write about recovery, memory, attachment, and survival. Some experiences have been easier for me to approach with poetry.</p>
-    <p class="project-links">I also maintain <em>USS Kepler</em> and its companion project, <em>Aurelia Reach</em>. Both grew out of Star Trek-inspired worldbuilding. Imagining a society beyond scarcity still leaves ordinary questions to answer. How would a school work? What would a public institution remember after the people who built it were gone? Some of those questions eventually find their way into essays here.<br />
+    <p class="project-links">I also maintain <em>USS Kepler</em> and its companion project, <em>Aurelia Reach</em>. Both grew out of Star Trek-inspired worldbuilding. Imagining a society beyond scarcity still leaves practical institutional questions to answer. How would a school work? What would a public institution remember after the people who built it were gone? Some of those questions eventually find their way into essays here.<br />
       <a href="https://usskepler.org/" target="_blank" rel="noopener">USS Kepler ↗</a> · <a href="https://aureliareach.org/" target="_blank" rel="noopener">Aurelia Reach ↗</a></p>
     <p>Away from screens, I like an early start on a California coast or mountain road. A good morning leaves time to catch the sunrise, stop for coffee in a small town, and ask whoever is behind the counter where they recommend eating.</p>
   </section>
@@ -78,7 +85,7 @@ const description = "A short profile of Matthew McClendon and the work behind Am
 
     <p><strong>Civic, policy & community</strong></p>
     <ul>
-      <li>Election Operations, <a href="https://www.sccvote.org" target="_blank" rel="noopener">Santa Clara County Registrar of Voters</a></li>
+      <li>Vote Center Lead, <a href="https://www.sccvote.org" target="_blank" rel="noopener">Santa Clara County Registrar of Voters</a></li>
       <li>Notary Public, State of California</li>
       <li>Advisor, <a href="https://www.wacsv.org" target="_blank" rel="noopener">World Affairs Council of Silicon Valley</a></li>
       <li>Member, <a href="https://baymec.org" target="_blank" rel="noopener">BAYMEC</a> (Bay Area Municipal Elections Committee)</li>
@@ -100,7 +107,7 @@ const description = "A short profile of Matthew McClendon and the work behind Am
     <div class="section-heading">
       <h2>Contact</h2>
     </div>
-    <p>I welcome conversations about product design, AI governance, decision systems, civic infrastructure, and design leadership. For collaborations, consulting, or speaking inquiries, email <a href="mailto:info@amidthenoise.com">info@amidthenoise.com</a>.</p>
+    <p>I welcome conversations about product design, AI governance, decision systems, civic infrastructure, and design leadership. For roles, collaborations, advisory work, or speaking inquiries, email <a href="mailto:info@amidthenoise.com">info@amidthenoise.com</a>.</p>
   </section>
 
   <section class="section about-archive-plate" data-pagefind-ignore>
