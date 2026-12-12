@@ -4,7 +4,7 @@ Updated December 11, 2026, Pacific time.
 
 ## Scope
 
-This is the working queue for refactoring the eleven AtN case studies. It records findings encountered during the Work-page review and identifies what still needs examination. It is not a completed audit of every manuscript, and an open evidence question does not mean a published claim is false.
+This is the working queue for refactoring the ten active AtN case studies. It began with eleven; Matthew withdrew the general advisory case from public discovery while preserving its manuscript. The queue records findings encountered during the Work-page review and identifies what still needs examination. It is not a completed audit of every manuscript, and an open evidence question does not mean a published claim is false.
 
 The canonical manuscripts live in `src/pages/work/`. Matthew is also revising their titles, so read the current version before editing. Preserve existing URLs and leave mattm.cc unchanged. See [the import record](CASE-STUDY-IMPORT.md) for provenance and [the title and terminology audit](TITLE-TERMINOLOGY-AUDIT.md) for related naming questions.
 
@@ -81,7 +81,7 @@ Keep three or four useful tags, explicit 60-percent hairlines above H2s, and the
 
 ## Manuscript queue
 
-Titles below are a snapshot for identification. Stable routes identify the work as titles evolve. The Autodesk, both Dremio, CA Technologies, Automation Anywhere, Wells Fargo, and HARMONIC body refactors are complete; body refactoring remains pending for the other four entries.
+Titles below are a snapshot for identification. Stable routes identify the work as titles evolve. The Autodesk, both Dremio, CA Technologies, Automation Anywhere, Wells Fargo, HARMONIC, and Santa Clara County body refactors are complete; body refactoring remains pending for the other two active entries.
 
 | Current title | Stable route |
 | --- | --- |
@@ -93,8 +93,7 @@ Titles below are a snapshot for identification. Stable routes identify the work 
 | Auditing Confident Mistakes | `/work/automation-anywhere/` |
 | The AI Sprint Kit | `/work/wells-fargo/` |
 | H.A.R.M.O.N.I.C.: Middleware for Authorship, Consent, and Context | `/work/harmonic-framework/` |
-| Designing Access in Civic Decision Systems | `/work/santa-clara-county-registrar-of-voters/` |
-| Designing Decision Systems Under Uncertainty | `/work/designing-decision-systems-under-uncertainty/` |
+| Observable Trust on the Vote Center Floor | `/work/santa-clara-county-registrar-of-voters/` |
 | Designing Systems Before They Were Called Systems | `/work/designing-systems-before-they-were-called-systems/` |
 
 ## Case-study refactors completed
@@ -112,6 +111,23 @@ Titles below are a snapshot for identification. Stable routes identify the work 
 - [x] **Wells Fargo: The AI Sprint Kit.** Matthew locked the full revision and directory blurb, clarified the contract status and presentation reach, and approved publication with one illustration. Preserve the stable `/work/wells-fargo/` route, Lead Design Thinker role, July–November 2019 timeframe, and four tags. The single workbook diagram is a conceptual reconstruction of five areas of work. The shared-framing section remains prose because a second diagram repeated its explanation. The legacy Career route redirects to the canonical case; listings, résumé link, and companion Field Study now use the new title.
 
 - [x] **HARMONIC: Middleware for Authorship, Consent, and Context.** Matthew locked the reduced-disclosure public case, directory blurb, full acronym expansion, and accurate historical provisional-application wording, then authorized production publication. Preserve the stable `/work/harmonic-framework/` route, independent Amid the Noise organization, Inventor & Principal Systems Architect role, 2025–2026 timeframe, and four approved tags. The public case describes architectural specifications and proposed human controls, with reference implementation and evaluation still ahead. One conceptual illustration explains people’s choices, the proposed middleware’s responsibilities, and model services. Keep the public description at that level. Related writing remains *The Reciprocal Intelligence Doctrine*. The legacy Career route redirects to the canonical Work case and its listing imports canonical metadata.
+
+- [x] **Santa Clara County: Observable Trust on the Vote Center Floor.** Matthew locked the full revision, directory blurb, and one conceptual check-in illustration, then authorized production publication. Preserve the stable `/work/santa-clara-county-registrar-of-voters/` route, Vote Center Lead role, 2026 timeframe, and four approved tags. The case attributes the procedures and equipment to the county and the operational leadership, coordination, and assistance to Matthew and his team. One unhoused voter supplied information that located an existing voter record; other visitors were offered registration assistance or provisional voting as procedures allowed. Casting a provisional ballot does not establish that it has completed eligibility review or been counted. The voter’s description of being treated with dignity and the observers’ reactions are firsthand accounts. Keep the visitors identified as election observers, with no unconfirmed organizational affiliation or formal ranking. The shared assistance band in the illustration applies across both check-in paths; the two responsive assets are desktop and mobile versions of one figure. Related writing links to *The Poll Site Is a Decision System* and *Anecdotal Evidence*. The legacy Career case redirects to the canonical Work case.
+
+### County case source checks
+
+The locked prose is Matthew’s practitioner account. The following official sources informed the review of general procedure and terminology:
+
+- [California Secretary of State: Same Day Voter Registration](https://www.sos.ca.gov/elections/voter-registration/same-day-reg/).
+- [California Secretary of State: Provisional Voting](https://www.sos.ca.gov/elections/voter-registration/nvra/laws-standards/nvra-manual/chap-5), including eligibility review and separation from identifying envelopes.
+- [California Secretary of State: Poll Worker Training Standards, Section 4](https://www.sos.ca.gov/elections/voting-resources/voting-california/help-strengthen-our-democracy/poll-worker-training-standards/section-four), including the limited identification requirements and nonprovisional instant-CVR option.
+- [California Secretary of State: Election Observation Rights and Responsibilities](https://www.sos.ca.gov/administration/regulations/current-regulations/elections/election-observations-rights-and-responsibilities).
+
+Do not restore the earlier blanket equipment-authentication claim, language counts, unrestricted-observation wording, or the withdrawn claim that nobody would be turned away. The diagram represents the encounters described, not every possible county voting procedure.
+
+## Withdrawn case preserved for later use
+
+Matthew withdrew **Designing Decision Systems Under Uncertainty** from the public portfolio on December 11, 2026. Preserve both the canonical Work manuscript and legacy Career manuscript with `draft: true`; their body content remains unchanged. Remove the résumé link and directory blurb, exclude the canonical route from the XML sitemap, and rely on the existing draft filters and noindex handling to keep both pages out of collection listings, tag pages, and site search. This is a reversible withdrawal, not authorization to delete the source or rewrite it. The public collection now contains ten active cases.
 
 ## Work-page changes completed in this pass
 
