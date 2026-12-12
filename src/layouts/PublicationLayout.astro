@@ -98,6 +98,7 @@ const modifiedTime = frontmatter.revisionDate ? new Date(frontmatter.revisionDat
   ogImageWidth={frontmatter.heroWidth}
   ogImageHeight={frontmatter.heroHeight}
   ogImageAlt={frontmatter.heroAlt || frontmatter.title}
+  ogType="article"
 >
   <Fragment slot="head">
     {isDraft && <meta name="robots" content="noindex" />}
