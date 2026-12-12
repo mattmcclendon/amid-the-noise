@@ -1,14 +1,14 @@
 ---
 layout: "../../layouts/CaseStudyLayout.astro"
-title: "HARMONIC: Designing Trust Under Uncertainty"
+title: "H.A.R.M.O.N.I.C.: Middleware for Authorship, Consent, and Context"
 shortTitle: "HARMONIC"
-description: "An applied framework for translating probabilistic AI outputs into structured signals that support human judgment, escalation, and trust."
-company: "HARMONIC Framework · Amid the Noise"
-role: "Author"
+description: "I developed HARMONIC as an independent middleware architecture for AI-assisted writing and conversation. Its specifications address how people retain authority over their meaning, approve records created from dialogue, and decide what information a system may retain or reuse."
+company: "Amid the Noise"
+role: "Inventor & Principal Systems Architect"
 timeframe: "2025–2026"
 group: "systems-frameworks"
 order: 10
-tags: ["AI Systems", "Decision Design", "Trust & Safety", "Governance"]
+tags: ["Augmentative Intelligence", "AI Architecture", "Consent & Governance", "Systems Design"]
 relatedContent:
 - title: The Reciprocal Intelligence Doctrine
   href: /writing/papers/the-reciprocal-intelligence-doctrine/
@@ -17,92 +17,69 @@ relatedContent:
 
 ---
 
-## Framing
+## WHEN ASSISTANCE CHANGES THE WORK
 
-AI systems fail in ways that are probabilistic, not binary. Most product surfaces still present outputs as if they are deterministic. This creates a trust gap at the moment of decision.
+A generated draft can read more smoothly while saying something its author did not intend. Changing “may” to “will,” for example, turns a qualified possibility into a commitment. The sentence can sound convincing while the author’s position has changed.
 
-A system can be technically correct and still produce a bad outcome when uncertainty is hidden or misinterpreted.
+My work in enterprise automation and regulated systems had already made human oversight a recurring design concern. With HARMONIC, I extended that inquiry into writing and conversation: what should remain under a person’s control when software helps interpret, express, or remember what they mean?
 
----
-
-## The Problem
-
-An AI system produces a recommendation with 78% confidence.
-
-The interface presents a single answer.
-
-The user is left to interpret certainty that was never actually there.
-
-This gap is where trust breaks.
+I developed the work independently through Amid the Noise. I use *Augmentative Intelligence* to describe the relationship I wanted to support: software that expands a person’s capabilities while preserving their authority over the work. Making that useful required specifying where people could review an interpretation, approve its use, or limit what happened next.
 
 ---
 
-## The Insight
+## WHERE THE RESPONSIBILITY SITS
 
-Trust is not a property of the model.
+HARMONIC stands for **Human-Aligned Recursive Method for Ontological Narrative Integrity and Coherence**. I specified it as middleware between foundation-model services and the applications people use. That architectural choice placed questions about authorship, consent, context, and retention within the application’s responsibilities.
 
-It is a function of how uncertainty is expressed at the point of use.
+The model would supply language or speech capabilities. The surrounding system would need to establish the purpose of an interaction, what required review, and which uses of the resulting information were permitted.
 
----
+This gave the work a consistent design question: **what must the person understand and control before the system proceeds?**
 
-## The System
-
-HARMONIC defines a structured layer between model output and human decision-making.
-
-*Human-Aligned Recursive Method for Ontological Narrative Integrity and Coherence.*
-
-- **Signal** — what the system knows
-- **Confidence** — how well it knows it
-- **Context** — what it does not know
-- **Escalation** — when human intervention is required
-
-This layer translates probabilistic outputs into operational inputs.
+<figure class="case-study-figure case-study-figure--workbook">
+  <img src="/images/work/case-studies/harmonic-framework/human-control.svg" alt="Conceptual view of the proposed HARMONIC architecture: people define purpose, authorship, review, and permission; HARMONIC middleware carries the application’s responsibility for respecting those choices; foundation-model services supply language and speech capabilities." width="440" height="456" loading="lazy" decoding="async">
+  <figcaption>Figure 1. Conceptual scope of the proposed HARMONIC architecture. Human-defined purposes, review decisions, and retention choices guide how an application uses foundation-model capabilities.</figcaption>
+</figure>
 
 ---
 
-## Application
+## PRESERVING THE AUTHOR’S INTENT
 
-### AI-Assisted Underwriting
+For writing, I treated an author’s intended meaning and voice as requirements that should survive assistance. Technical critique, civic writing, and creative work place different demands on language. An intervention that helps one kind of work can weaken another.
 
-A model produces a risk classification.
+The specifications distinguish the purpose of the writing from the system’s tendency to produce a plausible continuation. They address how assistance should remain accountable to the author’s choices as a draft develops.
 
-The HARMONIC layer surfaces:
-
-- Confidence bands instead of single-point certainty
-- Comparable case patterns for grounding
-- Anomaly flags for outlier detection
-
-Escalation is triggered when:
-
-- Confidence falls below a defined threshold
-- Anomalies are detected
-
-Human decisions are captured as signal refinement, improving future system behavior.
+Familiar style alone cannot establish that a passage is accurate or expresses the author’s judgment. That distinction matters to the design: evaluating language and authorizing its use are separate responsibilities.
 
 ---
 
-## Artifact Layer
+## APPROVING A RECORD AND PERMITTING REUSE
 
-The framework supports concrete system artifacts:
+HARMONIC Listener extends the inquiry into spoken intake, where a conversation must eventually become a structured record.
 
-- Decision flow structures linking model output to human action
-- Confidence-aware interface patterns
-- Escalation logic tied to measurable thresholds
+People rarely describe their circumstances in the order a form expects. The proposed interaction model gives participants an opportunity to inspect, correct, or omit information before approving the resulting record.
 
-These artifacts convert abstract model behavior into governable systems.
+The design also needs to distinguish three decisions: permission to capture the conversation, approval of the completed record, and permission to reuse corrections for future system learning. Each has a different consequence.
 
----
-
-## Outcome
-
-HARMONIC defines a repeatable pattern for aligning probabilistic systems with human judgment.
-
-It is intended for high-stakes environments where correctness alone is insufficient without trust.
+A person should be able to approve an accurate record while declining that additional reuse. Keeping those decisions separate makes the scope of approval understandable at the point where it matters.
 
 ---
 
-## Why It Matters
+## CONTEXT AND MEMORY NEED LIMITS
 
-As AI systems move from tools to decision partners, the interface between model output and human judgment becomes the system.
+Interpretation depends on context, including the purpose of an exchange and the circumstances in which it occurs. The architecture treats that context as information that may be incomplete or require clarification.
 
-HARMONIC defines that interface.
+Memory introduces a related problem. Carrying information forward can help someone continue their work, but continued usefulness does not establish permission to retain everything.
+
+I included context and retention within the same design inquiry because they affect what a system can reasonably infer and carry into a later interaction. The specifications address the responsibilities around that continuity, including the need for limits people can understand.
+
+---
+
+## WHAT THE WORK PRODUCED
+
+I conceived HARMONIC and developed its architecture independently through Amid the Noise. The work led to nine U.S. provisional patent applications, beginning in October 2025.
+
+The project remains at the architecture and specification stage, with a reference implementation and evaluation still ahead. The specifications document intended behavior; their effectiveness remains to be tested.
+
+The next stage needs to establish whether people can recognize changes to their meaning, understand what they are approving, and exercise meaningful control over what persists after an interaction.
+
+*This case describes the design intent and proposed human controls. Internal methods, scoring models, and implementation specifications are omitted.*

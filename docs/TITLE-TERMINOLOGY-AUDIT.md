@@ -86,6 +86,12 @@ The shared query language connects distinct parts of the work. Keep the new case
 
 The older AtN route `/career/case-studies/content/dremio/` redirects to the canonical case using the site's existing static Astro redirect pattern. The legacy Career overview links directly to the new title and route, and its case list imports the canonical manuscript metadata instead of keeping an older copy. mattm.cc is unchanged.
 
+### HARMONIC case revision, December 11, 2026
+
+Matthew approved **H.A.R.M.O.N.I.C.: Middleware for Authorship, Consent, and Context** at the stable `/work/harmonic-framework/` route. This supersedes the case’s earlier confidence-and-escalation framing recorded above. The revised case presents his independent architectural specifications for AI-assisted writing and spoken intake, including human review, consent, context, and retention responsibilities. It spells out **Human-Aligned Recursive Method for Ontological Narrative Integrity and Coherence** once in the body and distinguishes the current specification stage from future implementation and evaluation.
+
+The nearest related paper, **The Reciprocal Intelligence Doctrine**, develops the broader argument about cognitive delegation and accountability. The case documents the proposed architecture and its human controls. Keep that distinction in descriptions and related links, and preserve the approved reduced-disclosure scope. The directory uses the revised title and blurb; the older Career case redirects to the canonical route.
+
 ### Review questions
 
 Before adopting a new title or named concept, answer:
