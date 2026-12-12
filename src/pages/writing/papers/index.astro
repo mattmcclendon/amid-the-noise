@@ -5,9 +5,22 @@ import ContentRow from '../../../components/ContentRow.astro';
 
 const title = 'Papers | Writing | Amid the Noise';
 const description = 'Research papers, frameworks, operating models, and web papers by Matthew McClendon.';
-const sectionIntro = 'Formal contributions advancing arguments about system behavior, governance, and artificial intelligence.';
+const sectionIntro = 'Longer arguments developed out of field observations, enterprise architecture, and civic operations. These papers examine how decisions hold up under pressure, where human authority belongs when software assists with judgment, and what makes public infrastructure usable in practice.';
 
 const webPaperModules = import.meta.glob('./*.md', { eager: true });
+
+const webPaperBlurbs: Record<string, string> = {
+  'from-prompt-engineering-to-hermeneutic-prompting':
+    'When an AI response challenges the framing of a request, it can help someone rethink what they actually meant to ask. This paper traces how that friction works in practice and how an unresolved question can survive iterative edits to reach the person approving the final work.',
+  'one-state-many-californias':
+    'California built its defining water, transit, and civic systems in response to successive economic rushes. Sustaining them requires treating public infrastructure not as a finished monument, but as a living system that depends on shared maintenance and accountability.',
+  'the-reciprocal-intelligence-doctrine':
+    'Delegating analysis to software does not transfer accountability for the outcome. When AI contributes to judgment, people and institutions still need ways to inspect assumptions, revise interpretations, and keep final authority where responsibility actually sits.',
+  'designing-the-collaborative-surface':
+    'Complex decisions rarely happen inside a single tool or prompt. Composing distinct capabilities, shared language, clear governance, and active facilitation into a single collaborative surface helps teams surface disagreement early and make more defensible product decisions.',
+  'the-infrastructure-of-belonging':
+    'A public service only works if the people it was built for can reach it, understand its rules, and move through its steps without guesswork. Distance, translation, and legible procedures form the quiet infrastructure that makes civic institutions genuinely usable.',
+};
 
 const webPapers = Object.entries(webPaperModules)
   .map(([path, module]) => {
@@ -30,12 +43,12 @@ const webPapers = Object.entries(webPaperModules)
       href: `/writing/papers/${slug}`,
       pubDate: frontmatter.pubDate ?? frontmatter.date ?? null,
       meta: frontmatter.pubDate || frontmatter.date
-        ? `Web Paper • ${new Intl.DateTimeFormat('en-US', {
+        ? `Web Paper · ${new Intl.DateTimeFormat('en-US', {
             month: 'long',
             year: 'numeric',
-          }).format(new Date(frontmatter.pubDate ?? frontmatter.date ?? ''))}${frontmatter.revisionDate ? ' • Revised' : ''}`
+          }).format(new Date(frontmatter.pubDate ?? frontmatter.date ?? ''))}${frontmatter.revisionDate ? ' · Revised' : ''}`
         : 'Web Paper',
-      description: frontmatter.description ?? '',
+      description: webPaperBlurbs[slug] ?? frontmatter.description ?? '',
       draft: frontmatter.draft ?? false,
     };
   })
@@ -54,79 +67,58 @@ const pdfPapers = [
   {
     title: 'Existential Dread in Silicon Valley',
     href: '/papers/McClendon-Existential-Dread-in-Silicon-Valley.pdf',
-    meta: 'PDF • 26 pages • June 2026',
+    meta: 'PDF · 26 pages · June 2026',
     description:
-      'A systems-level examination of how technology companies evolved from products into behavioral infrastructure while remaining culturally optimized for startup-era experimentation, resulting in recurring cycles of institutional instability, strategic drift, and governance incoherence.',
+      'Many technology companies now operate as everyday behavioral infrastructure while still running on startup-era habits built for rapid, low-consequence experimentation. That mismatch produces recurring cycles of strategic drift, institutional instability, and governance failure once the stakes outgrow the culture.',
   },
   {
     title: 'Graceful Degradation',
     href: '/papers/McClendon_Graceful-Degradation_2027.pdf',
-    meta: 'PDF • 13 pages • May 2026',
+    meta: 'PDF · 13 pages · May 2026',
     description:
-      'A white paper arguing that the infrastructural logic emerging from space habitation may offer a model for resilient terrestrial systems built around redundancy, compartmentalization, and recoverability under stress.',
+      'Space habitation systems assume components will fail and design around isolation, redundancy, and recovery rather than uninterrupted perfection. Applying that same discipline to terrestrial software and public infrastructure keeps local failures from cascading into systemic collapse.',
   },
   {
     title: 'From Passive Monitoring to Self-Stabilizing Infrastructure',
     href: 'https://www.amidthenoise.com/papers/from-passive-monitoring-to-self-stabilizing-infrastructure.pdf',
-    meta: 'PDF • 26 pages • May 2026',
+    meta: 'PDF · 26 pages · May 2026',
     description:
-      'An exploration of reaction latency, machine-speed response, and the emergence of infrastructure capable of preserving operational continuity before coherent human intervention occurs.',
+      'When operational failures unfold faster than a human operator can diagnose them, dashboards and alerts arrive too late. Infrastructure built for machine-speed stabilization must contain the immediate disruption while preserving clear visibility and handoff controls for the people who step in next.',
   },
   {
     title: 'Toward a Human-Governed Intelligence Infrastructure',
     href: '/papers/Toward-a-Human-Governed-Intelligence-Infrastructure.pdf',
-    meta: 'PDF • 15 pages • August 2025',
+    meta: 'PDF · 15 pages · August 2025',
     description:
-      'A systems-level argument for intelligence architectures that preserve accountability, escalation transparency, and human authority as AI becomes embedded inside operational decision environments.',
+      'As AI moves deeper into operational decision workflows, speed and automation can quietly erase who made a call and why. Intelligence architectures need explicit escalation paths, legible reasoning, and clear human authority built into the system from the start.',
   },
   {
     title: 'The Reciprocity Principle of Emerging Intelligence',
     href: '/papers/The-Reciprocity-Principle-of-Emerging-Intelligence.pdf',
-    meta: 'PDF • 19 pages • August 2025',
+    meta: 'PDF · 19 pages · August 2025',
     description:
-      'A philosophical and operational examination of how human behavior toward artificial intelligence may reinforce broader norms surrounding empathy, dignity, and social conduct.',
+      'The habits people practice when interacting with responsive machines do not stay confined to software interfaces. Treating conversational systems with indifference or contempt risks eroding the patience, dignity, and social norms we bring to human institutions.',
   },
   {
     title: 'Operational Empathy as Intelligence Capability',
     href: '/papers/Operational-Empathy-as-Intelligence-Capability.pdf',
-    meta: 'PDF • 19 pages • August 2025',
+    meta: 'PDF · 19 pages · August 2025',
     description:
-      'An argument that emotionally legible systems may become essential to institutional trust, particularly in environments where intelligence systems increasingly mediate human outcomes.',
+      "When automated systems mediate high-stakes decisions in finance, healthcare, or public services, cold or opaque outputs undermine institutional trust. Making system responses legible to a person's situation and stakes is a core operational capability, not cosmetic polish.",
   },
   {
     title: 'Designed to Fail, Excused by Scarcity',
     href: '/papers/Designed-to-Fail-Excused-by-Scarcity.pdf',
-    meta: 'PDF • 10 pages • August 2025',
+    meta: 'PDF · 10 pages · August 2025',
     description:
-      'A critique of modern institutions that normalize exhaustion, procedural friction, and systemic degradation by treating scarcity as an inevitability rather than a design decision.',
+      'Modern institutions routinely treat long waits, confusing forms, and staff exhaustion as unavoidable facts of limited budgets. In practice, much of that friction is the result of deliberate structural choices that shift operational costs onto the public.',
   },
   {
     title: 'Designing Dignity',
     href: '/papers/Designing-Dignity.pdf',
-    meta: 'PDF • 11 pages • July 2025',
+    meta: 'PDF · 11 pages · July 2025',
     description:
-      'A civic systems paper examining how public infrastructure often fails the people closest to instability, and what becomes possible when dignity is treated as a design requirement.',
-  },
-];
-
-const inProgressPapers = [
-  {
-    title: 'Graceful Governance',
-    meta: 'Web Paper • August 2026 (Forthcoming)',
-    description:
-      'Coming soon. A study of governance architectures that preserve adaptability, accountability, and public legitimacy during periods of disruption.',
-  },
-  {
-    title: 'Habitation',
-    meta: 'Web Paper • July 2026 (Forthcoming)',
-    description:
-      'Coming soon. A systems framework arguing that the ultimate purpose of governance, infrastructure, and institutions is not optimization, but sustaining human habitation across changing conditions.',
-  },
-  {
-    title: 'Trust, Fairness, and the Space Between',
-    meta: 'Web Paper • July 2026 (Forthcoming)',
-    description:
-      'Coming soon. An examination of how measurable outcomes, public perception, and emotional experience combine to shape trust in civic and organizational systems.',
+      'Public systems often fail hardest for the people navigating housing instability, language barriers, or tight margins. Treating dignity as a concrete operational requirement changes how intake, exceptions, and frontline assistance work on the ground.',
   },
 ];
 
@@ -156,20 +148,6 @@ const publishedPapers = [...webPapers, ...pdfPapers];
         ))}
       </div>
     </section>
-
-    <section class="papers-section" aria-labelledby="in-progress-title">
-      <h2 id="in-progress-title">In Progress</h2>
-
-      <div class="preview-list" aria-label="Papers in progress">
-        {inProgressPapers.map((paper) => (
-          <article class="preview-row">
-            <h3>{paper.title}</h3>
-            <div class="preview-meta">{paper.meta}</div>
-            <p>{paper.description}</p>
-          </article>
-        ))}
-      </div>
-    </section>
   </SectionPage>
 </Layout>
 
@@ -189,41 +167,13 @@ const publishedPapers = [...webPapers, ...pdfPapers];
     color: var(--secondary);
   }
 
-  .content-list,
-  .preview-list {
+  .papers-section :global(.content-meta) {
+    font-style: italic;
+  }
+
+  .content-list {
     display: grid;
     gap: 0;
     margin-top: 1rem;
-  }
-
-  .preview-row + .preview-row {
-    border-top: 1px solid rgba(31, 31, 31, 0.14);
-  }
-
-  .preview-row {
-    padding: 1.65rem 0 1.75rem;
-  }
-
-  .preview-row h3 {
-    margin: 0 0 0.35rem;
-    font-size: clamp(1.08rem, 1.7vw, 1.28rem);
-    line-height: 1.18;
-    letter-spacing: -0.014em;
-    font-weight: 700;
-  }
-
-  .preview-meta {
-    display: block;
-    margin: 0 0 0.65rem;
-    font-size: 0.88rem;
-    color: var(--secondary);
-  }
-
-  .preview-row p {
-    margin: 0;
-    font-family: var(--font-ui);
-    font-size: 0.92rem;
-    line-height: 1.5;
-    color: var(--secondary);
   }
 </style>
