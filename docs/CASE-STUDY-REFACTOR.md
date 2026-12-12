@@ -81,7 +81,7 @@ Keep three or four useful tags, explicit 60-percent hairlines above H2s, and the
 
 ## Manuscript queue
 
-Titles below are a snapshot for identification. Stable routes identify the work as titles evolve. The Autodesk, both Dremio, CA Technologies, Automation Anywhere, and Wells Fargo body refactors are complete; body refactoring remains pending for the other five entries.
+Titles below are a snapshot for identification. Stable routes identify the work as titles evolve. The Autodesk, both Dremio, CA Technologies, Automation Anywhere, Wells Fargo, and HARMONIC body refactors are complete; body refactoring remains pending for the other four entries.
 
 | Current title | Stable route |
 | --- | --- |
@@ -92,7 +92,7 @@ Titles below are a snapshot for identification. Stable routes identify the work 
 | Inspecting Data Before the Query | `/work/dremio/` |
 | Auditing Confident Mistakes | `/work/automation-anywhere/` |
 | The AI Sprint Kit | `/work/wells-fargo/` |
-| HARMONIC: Designing Trust Under Uncertainty | `/work/harmonic-framework/` |
+| H.A.R.M.O.N.I.C.: Middleware for Authorship, Consent, and Context | `/work/harmonic-framework/` |
 | Designing Access in Civic Decision Systems | `/work/santa-clara-county-registrar-of-voters/` |
 | Designing Decision Systems Under Uncertainty | `/work/designing-decision-systems-under-uncertainty/` |
 | Designing Systems Before They Were Called Systems | `/work/designing-systems-before-they-were-called-systems/` |
@@ -110,6 +110,8 @@ Titles below are a snapshot for identification. Stable routes identify the work 
 - [x] **Automation Anywhere: Auditing Confident Mistakes.** Matthew locked the full revision, directory blurb, and two conceptual illustrations, then authorized production publication. Preserve the stable `/work/automation-anywhere/` route, Principal UX Designer role, January 2020–September 2021 timeframe, and four tags. His firsthand account establishes sole IQ Bot UX ownership, the shipped operator validation queue and administrator cockpit, and IBM Watson certification while in the role. The case keeps record-level validation separate from investigations of accepted errors. Related reading remains *When the Bot Is Almost Sure*. The old Career case-study route redirects to the canonical Work route, and its listings and companion links use the revised title.
 
 - [x] **Wells Fargo: The AI Sprint Kit.** Matthew locked the full revision and directory blurb, clarified the contract status and presentation reach, and approved publication with one illustration. Preserve the stable `/work/wells-fargo/` route, Lead Design Thinker role, July–November 2019 timeframe, and four tags. The single workbook diagram is a conceptual reconstruction of five areas of work. The shared-framing section remains prose because a second diagram repeated its explanation. The legacy Career route redirects to the canonical case; listings, résumé link, and companion Field Study now use the new title.
+
+- [x] **HARMONIC: Middleware for Authorship, Consent, and Context.** Matthew locked the reduced-disclosure public case, directory blurb, full acronym expansion, and accurate historical provisional-application wording, then authorized production publication. Preserve the stable `/work/harmonic-framework/` route, independent Amid the Noise organization, Inventor & Principal Systems Architect role, 2025–2026 timeframe, and four approved tags. The public case describes architectural specifications and proposed human controls, with reference implementation and evaluation still ahead. One conceptual illustration explains people’s choices, the proposed middleware’s responsibilities, and model services. Keep the public description at that level. Related writing remains *The Reciprocal Intelligence Doctrine*. The legacy Career route redirects to the canonical Work case and its listing imports canonical metadata.
 
 ## Work-page changes completed in this pass
 

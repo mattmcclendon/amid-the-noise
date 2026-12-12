@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="456" viewBox="0 0 440 456" role="img" aria-labelledby="harmonic-title harmonic-description">
+  <title id="harmonic-title">Human control across AI-assisted work</title>
+  <desc id="harmonic-description">Conceptual scope of the proposed HARMONIC architecture, shown as three areas. People define purpose, authorship, review, and permission. HARMONIC is proposed middleware for the application's responsibility to respect those choices. Foundation-model services supply language and speech capabilities. The figure shows responsibilities, not an implementation sequence.</desc>
+
+  <rect width="440" height="456" fill="#f8f7f4"/>
+
+  <g font-family="Arial, Helvetica, sans-serif" fill="#0b1220">
+    <text x="24" y="29" font-size="12" letter-spacing="1.2" fill="#53606b">CONCEPTUAL SCOPE</text>
+
+    <rect x="24" y="48" width="392" height="100" rx="3" fill="#fffdf9" stroke="#92989d" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="44" y="81" font-size="19" font-weight="600">People and their work</text>
+    <text x="44" y="112" font-size="16">Purpose · authorship · review · permission</text>
+
+    <rect x="24" y="174" width="392" height="136" rx="3" fill="#edf0f2" stroke="#263548" stroke-opacity="0.6" stroke-width="1"/>
+    <path d="M24 192V292" fill="none" stroke="#263548" stroke-width="3"/>
+    <text x="44" y="207" font-size="19" font-weight="600" fill="#263548">HARMONIC</text>
+    <text x="44" y="231" font-size="15" fill="#53606b">Proposed middleware</text>
+    <text x="44" y="261" font-size="17">The application’s responsibility</text>
+    <text x="44" y="285" font-size="17">for respecting people’s choices</text>
+
+    <rect x="24" y="336" width="392" height="92" rx="3" fill="#fffdf9" stroke="#92989d" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="44" y="369" font-size="19" font-weight="600">Foundation-model services</text>
+    <text x="44" y="400" font-size="17">Language and speech capabilities</text>
+  </g>
+</svg>
