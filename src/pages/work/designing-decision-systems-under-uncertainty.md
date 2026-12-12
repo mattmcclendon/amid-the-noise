@@ -8,6 +8,7 @@ role: "Advisory & System Design"
 timeframe: "2024–Present"
 group: "systems-frameworks"
 order: 30
+draft: true
 tags: ["Decision Design", "Systems Thinking", "Advisory"]
 relatedContent:
 - title: Designing the Collaborative Surface

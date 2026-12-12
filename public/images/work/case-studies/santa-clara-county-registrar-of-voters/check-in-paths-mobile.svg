@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="750" viewBox="0 0 360 750" role="img" aria-labelledby="check-in-mobile-title check-in-mobile-description">
+  <title id="check-in-mobile-title">Assistance across the check-in paths</title>
+  <desc id="check-in-mobile-description">Conceptual view of two alternative check-in situations. A shared check-in connects independently to Path A and Path B through a branch line on the left. Path A has registration located and required checks completed, followed by the voter casting a ballot. Path B needs additional registration resolution and leads to registration assistance or provisional voting, as applicable. Any provisional ballot submitted goes to the county for eligibility review before counting. Language assistance, seating, enlarged text, and patient explanation are available throughout both paths. The paths are alternatives, not successive steps, and this is not a complete procedural map.</desc>
+
+  <defs>
+    <marker id="check-in-mobile-arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1L5.5 3.5L1 6" fill="none" stroke="#92989d" stroke-width="1.2"/>
+    </marker>
+  </defs>
+
+  <rect width="360" height="750" fill="#f8f7f4"/>
+
+  <g fill="none" stroke="#92989d" stroke-width="1.2">
+    <path d="M180 156V172H12V403"/>
+    <path d="M12 233H36" marker-end="url(#check-in-mobile-arrow)"/>
+    <path d="M12 403H36" marker-end="url(#check-in-mobile-arrow)"/>
+    <path d="M186 264V284" marker-end="url(#check-in-mobile-arrow)"/>
+    <path d="M186 434V454" marker-end="url(#check-in-mobile-arrow)"/>
+  </g>
+
+  <g fill="#fffdf9" stroke="#92989d" stroke-opacity="0.6" stroke-width="1">
+    <rect x="24" y="48" width="312" height="108" rx="3"/>
+    <rect x="36" y="202" width="300" height="62" rx="3"/>
+    <rect x="36" y="284" width="300" height="48" rx="3"/>
+    <rect x="36" y="372" width="300" height="62" rx="3"/>
+    <rect x="36" y="454" width="300" height="70" rx="3"/>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif" fill="#0b1220">
+    <text x="24" y="27" font-size="12" letter-spacing="1.2" fill="#53606b">CONCEPTUAL VIEW</text>
+    <text x="44" y="77" font-size="18" font-weight="600">Check-in</text>
+    <g font-size="15.5">
+      <text x="44" y="101">Review the voter’s information</text>
+      <text x="44" y="123">and determine the appropriate</text>
+      <text x="44" y="145">next step.</text>
+    </g>
+
+    <g font-size="12" letter-spacing="1.1" fill="#53606b">
+      <text x="36" y="190">PATH A</text>
+      <text x="36" y="360">PATH B</text>
+    </g>
+
+    <g font-size="15.5">
+      <text x="52" y="227">Registration located;</text>
+      <text x="52" y="249">required checks completed</text>
+      <text x="52" y="397">Registration needs</text>
+      <text x="52" y="419">additional resolution</text>
+
+      <g font-weight="600">
+        <text x="52" y="313">Voter casts ballot</text>
+        <text x="52" y="481">Registration assistance or</text>
+        <text x="52" y="503">provisional voting, as applicable</text>
+      </g>
+    </g>
+
+    <g font-size="14.5" fill="#53606b">
+      <text x="52" y="552">Any provisional ballot submitted</text>
+      <text x="52" y="573">goes to the county for eligibility</text>
+      <text x="52" y="594">review before counting.</text>
+    </g>
+
+    <rect x="24" y="624" width="312" height="102" rx="3" fill="#edf0f2" stroke="#263548" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="44" y="652" font-size="16" font-weight="600" fill="#263548">Available throughout:</text>
+    <text x="44" y="678" font-size="15.5">Language assistance · Seating</text>
+    <text x="44" y="702" font-size="15.5">Enlarged text · Patient explanation</text>
+  </g>
+</svg>

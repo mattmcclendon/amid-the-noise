@@ -149,7 +149,8 @@
 
         opener = link;
         fitImage();
-        image.src = link.href;
+        // Keep a responsive figure’s selected source when opening the viewer.
+        image.src = thumbnail.currentSrc || link.href;
         image.alt = thumbnail.alt;
         const captionText = link.closest('figure')?.querySelector('figcaption')?.textContent?.trim() ?? '';
         caption.textContent = captionText;

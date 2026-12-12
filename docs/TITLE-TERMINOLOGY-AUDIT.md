@@ -92,6 +92,14 @@ Matthew approved **H.A.R.M.O.N.I.C.: Middleware for Authorship, Consent, and Con
 
 The nearest related paper, **The Reciprocal Intelligence Doctrine**, develops the broader argument about cognitive delegation and accountability. The case documents the proposed architecture and its human controls. Keep that distinction in descriptions and related links, and preserve the approved reduced-disclosure scope. The directory uses the revised title and blurb; the older Career case redirects to the canonical route.
 
+### Santa Clara County case revision, December 11, 2026
+
+Matthew approved **Observable Trust on the Vote Center Floor** at the stable `/work/santa-clara-county-registrar-of-voters/` route. The case describes his work as a Vote Center Lead applying county procedures, coordinating language assistance, putting accessibility resources into use, and explaining the next step to voters. Operational transparency and a helpful approach are grounded in specific encounters rather than presented as a general security guarantee.
+
+**The Poll Site Is a Decision System** examines how election procedures handle uncertainty. **Anecdotal Evidence** develops the reflection prompted by the observer visit and the stories from the floor. The case documents Matthew and the team’s operational decisions across those encounters. Keep the related pieces distinct, preserve their titles, and link to both from the case. **Trust Is a System Property** remains part of the broader overlap review above; this publication does not resolve or rename that essay.
+
+The directory adopts the new title and locked blurb, while the older Career case redirects to the canonical Work route. The four approved tags are Civic Systems, Accessibility, Operational Leadership, and Public Trust.
+
 ### Review questions
 
 Before adopting a new title or named concept, answer:

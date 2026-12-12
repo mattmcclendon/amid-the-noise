@@ -1,185 +1,116 @@
 ---
 layout: "../../layouts/CaseStudyLayout.astro"
-title: "Designing Access in Civic Decision Systems"
-shortTitle: "Civic Access"
-description: "Examining how large-scale voting systems establish access, trust, and defensibility through language, staffing, and observable design."
+title: "Observable Trust on the Vote Center Floor"
+shortTitle: "Observable Trust"
+description: "As a Vote Center Lead for the Santa Clara County Registrar of Voters, I managed check-in and exception triage, coordinated language assistance, and helped voters use the center’s accessibility resources. The work required following county procedures while making the process understandable and responding to the person in front of us."
 company: "Santa Clara County Registrar of Voters"
-role: "Vote Center Operations"
+role: "Vote Center Lead"
 timeframe: "2026"
 group: "systems-frameworks"
 order: 20
-tags: ["Civic Systems", "Accessibility", "Operational Design"]
+tags: ["Civic Systems", "Accessibility", "Operational Leadership", "Public Trust"]
 relatedContent:
 - title: The Poll Site Is a Decision System
   href: /writing/the-poll-site-is-a-decision-system/
+  type: Essay
+- title: Anecdotal Evidence
+  href: /writing/anecdotal-evidence/
   type: Essay
 ---
 
 ---
 
-## Context
+## THE WORK ON THE FLOOR
 
-The Santa Clara County Registrar of Voters operates a large-scale civic system designed to serve a diverse population across language, mobility, and access needs.
+Santa Clara County’s Vote Center model gives voters flexibility in where and how they participate. Registered voters receive a ballot by mail and can choose to vote in person at any vote center in the county during its operating period. Centers provide paper ballots, accessible voting equipment, and assistance with registration and voting questions.
 
-The system must support:
-- millions of residents  
-- dozens of languages  
-- varying levels of literacy, familiarity, and physical ability  
+That flexibility brings different circumstances to the same check-in desk. Someone might arrive ready to vote, need to update an address, bring a mail ballot they wanted to replace, or require help finding their registration record. Others needed assistance reading the screen, understanding the process, or asking questions in a language they spoke comfortably.
 
-At the same time, it must deliver outcomes that are:
-- accurate  
-- verifiable  
-- observable to the public  
+My responsibility was to recognize which procedure applied, coordinate the appropriate assistance, and help the voter understand the next step.
 
-This creates a dual requirement:
-
-> equal access to participation and defensible system integrity at scale
+During our first team huddle, we agreed to approach the work with patience and dignity. The county provided the procedures, equipment, training, and accessibility resources. We needed to know how to use them and make that help available on the floor.
 
 ---
 
-## The Problem
+## FINDING THE APPROPRIATE PATH AT CHECK-IN
 
-Public perception often reduces voting systems to a single question:
+Check-in required attention to both the voter’s information and the situation they described. A record that could not immediately be located, a recent address change, and a question about a previously issued mail ballot could require different actions.
 
-> “Is it secure?”
+One unhoused voter provided the information we needed to locate their record in the Registrar of Voters’ database. We worked with them through the required check-in steps so they could cast their ballot. They told us that people often would not even look them in the eye, and that we had treated them with dignity. They left the Vote Center fist-pumping and crying.
 
-The actual design challenge is more complex:
+A few other unhoused visitors had registration questions we could not resolve during the initial check-in. We offered registration assistance and explained provisional voting where the county’s procedures allowed it. A provisional ballot remained subject to eligibility review before it could be counted.
 
-> how do you ensure that every eligible voter can participate while maintaining a system that is transparent, auditable, and resistant to error?
+Those encounters required us to distinguish what we could establish at the desk from what needed further review. My role was to apply the appropriate procedure and explain what the voter could do next.
 
-Teams operate within real constraints:
-
-- language diversity across communities  
-- uneven distribution of multilingual staff  
-- time-bound operations across multiple locations  
-- human variability and potential for error  
-- strict legal and procedural requirements  
-
-The system must assume:
-- not all voters speak the same language  
-- not all voters require the same level of assistance  
-- not all conditions will be ideal  
+<figure class="case-study-figure">
+  <a class="case-study-image-link" href="/images/work/case-studies/santa-clara-county-registrar-of-voters/check-in-paths.svg" aria-label="Enlarge diagram: Assistance Across the Check-In Paths" title="Enlarge image">
+    <picture>
+      <source media="(max-width: 600px)" srcset="/images/work/case-studies/santa-clara-county-registrar-of-voters/check-in-paths-mobile.svg" width="360" height="750">
+      <img src="/images/work/case-studies/santa-clara-county-registrar-of-voters/check-in-paths.svg" alt="Conceptual check-in paths: a located registration and completed checks lead to casting a ballot; unresolved registration leads to registration assistance or provisional voting as applicable, with any provisional ballot submitted going to county review. Language assistance, seating, enlarged text, and patient explanations are available across both paths." width="720" height="524" loading="lazy" decoding="async">
+    </picture>
+    <span class="case-study-image-action" aria-hidden="true" data-pagefind-ignore><svg viewBox="0 0 24 24" width="18" height="18" fill="none" focusable="false"><path d="M8 3H3v5m13-5h5v5m0 8v5h-5m-8 0H3v-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" /></svg></span>
+  </a>
+  <figcaption>Figure 1. A conceptual view of the check-in situations described here. Language assistance, seating, readable text, and patient explanations supported both paths. Ballots submitted provisionally remained subject to county review before counting.</figcaption>
+</figure>
 
 ---
 
-## Intervention
+## PUTTING ACCESSIBILITY RESOURCES TO USE
 
-The system is designed not as a single workflow, but as a set of distributed mechanisms that together create access and defensibility.
+Some voters needed to sit while using a touchscreen ballot-marking device. We brought chairs to the stations so they could work through their ballots comfortably. Others had difficulty reading the screen, and we enlarged the text.
 
-### **Language as infrastructure**
+These were practical adjustments using resources already available at the center. Making them useful required staff to know the options, recognize when someone might benefit from assistance, and offer it.
 
-Ballots and voting materials are provided in **17 languages**, reflecting the linguistic diversity of Santa Clara County.
+Time mattered too. An unfamiliar screen or voting procedure could take longer to understand, especially when someone was concerned about making a mistake. We took time to answer questions and work through the steps.
 
-Language support is not static. It is mapped to voter behavior and historical participation patterns to determine where resources are most needed.
-
-This ensures that:
-- language access is **distributed**, not centralized  
-- support aligns with real-world demand, not assumptions  
-
-
-### **Distributed human system**
-
-Access is delivered through a combination of:
-- trained staff  
-- multilingual workers  
-- volunteers bridging language gaps  
-
-Language capability is intentionally distributed across vote centers.
-
-Where gaps exist, the system relies on:
-- escalation to available multilingual staff  
-- coordination across personnel  
-
-This creates a flexible system that adapts in real time.
-
-
-### **Redundancy and separation**
-
-The system is structured so that:
-- no single individual controls the full process  
-- responsibilities are distributed across roles  
-- verification is built into multiple steps  
-
-This reduces the likelihood that errors or inconsistencies can propagate without detection.
-
-
-### **Observability**
-
-The system is designed to be visible:
-
-- voters can see the process as it unfolds  
-- observers can monitor activity at vote centers  
-- interactions between staff and voters are not hidden  
-
-Trust is not communicated through messaging.
-
-It is built through what can be **seen, experienced, and verified**.
-
-
-### **Failure handling**
-
-The system assumes variability:
-
-- language mismatches  
-- unexpected demand  
-- human error  
-
-Design focuses on:
-- detection  
-- escalation  
-- resolution  
-
-rather than assuming perfect execution.
+The equipment was one part of the experience. Staff also had to help people get situated, understand the available controls, and proceed at a pace that let them use those controls.
 
 ---
 
-## Constraints
+## MAKING LANGUAGE ASSISTANCE PART OF THE WORKFLOW
 
-The system operates under continuous tension:
+Bilingual Election Aides, translated election materials, and facsimile reference ballots gave us several ways to support voters. Knowing which colleagues could help, and how to bring them into an interaction, was part of running the center.
 
-- access vs consistency  
-- speed vs accuracy  
-- staffing availability vs demand variability  
-- simplicity vs completeness  
+During one shift, a Vietnamese woman arrived expressing distrust of the election process. I paired her with a Vietnamese-speaking Election Aide, who took time to answer her questions and walk her through check-in, her ballot options, and the voting process in Vietnamese.
 
-Language support illustrates this directly:
+By the time she finished voting, she was smiling and excited about participating.
 
-Providing materials in 17 languages introduces complexity, but is required to ensure equitable access.
-
-Similarly, distributing multilingual staff improves access, but requires coordination under time constraints.
-
-The system must balance:
-
-> adaptability with reliability
+The language assistance gave her a way to ask questions and receive explanations she could understand. My contribution was recognizing the need and connecting her with a colleague who could help her work through it.
 
 ---
 
-## Outcome
+## KEEPING THE PROCESS ACCOUNTABLE
 
-The system enables participation across a wide range of conditions:
+Helping voters participate also meant maintaining the records and controls required by county procedures.
 
-- voters can complete the process regardless of primary language  
-- staff can provide assistance without ambiguity  
-- language barriers are reduced through both materials and human support  
+We followed the prescribed steps for registration questions, ballot issuance, and exception handling. Those records documented what had been checked and what still required review. Where identifying envelopes were used for provisional ballots, eligibility verification preceded separation of the accepted ballot from its envelope for counting, preserving the secrecy of the voter’s selections.
 
-Critically, access is not uniform.
+At closing, we followed the county’s procedures for securing ballot containers, recording numbered seals, and completing the required two-person custody checks and handoffs. The work continued after the last voter left.
 
-It is **intentionally distributed** to ensure equal ability to participate.
+Public observation provided another form of accountability. Observers could check in, watch procedures, and ask questions within rules that protected voter privacy and kept voting uninterrupted.
+
+For voters, operational transparency often began with an explanation at the desk: what we were checking, why a step was necessary, and what would happen next. For observers, it meant being able to watch staff carry out the process and ask how it worked.
 
 ---
 
-## Result
+## WHAT THE OBSERVERS ASKED
 
-The system does not assert that it is trustworthy.
+Two election observers visited our center and asked about the people using it. Which accessibility resources had we used? How were voters interacting with the equipment? What challenges had we encountered?
 
-It is designed to make trust **observable**.
+I told them about the chairs at the touchscreen stations, the larger text, the Vietnamese-speaking aide, and the unhoused voters we had helped. The conversation became emotional, and the observers were tearful as I described those encounters.
 
-The system shifts from:
+One observer described our stories as the strongest anecdotal evidence they had heard during their visits. The phrase stayed with me and became the starting point for later writing about what individual encounters can reveal about a system.
 
-> “Is this system trustworthy?”
+The stories made our operating choices concrete. A chair, a language handoff, or an explanation of a registration step showed how the county’s resources became useful to a particular person.
 
-To:
+---
 
-> “What in this system allows trust to be verified?”
+## WHAT I CARRIED FORWARD
 
-This reframes civic infrastructure from a question of belief to one of design.
+This is what I mean by observable trust: people could see the process being followed, ask questions about it, and receive practical help using it.
+
+The work brought operational transparency and a helpful approach together. We understood the rules, explained the available steps, and used the resources at hand to support people through them.
+
+As a lead, I had to stay close to both the procedure and the person. A registration question needed accurate handling. A voter who could not comfortably stand needed a chair. Someone uncertain about the process needed an explanation they could understand.
+
+The experience reinforced a responsibility I carry into systems work: make the required steps clear, make assistance usable, and give people enough context to understand what happens next.
