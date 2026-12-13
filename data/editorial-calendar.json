@@ -4507,7 +4507,7 @@
     "heroImage": "/images/writing/the-city-was-still-awake.png",
     "heroAlt": "Nighttime California cityscape with distant Christmas lights and winter haze",
     "url": "https://amidthenoise.com/writing/the-city-was-still-awake",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-12-15",
@@ -4660,6 +4660,23 @@
     "heroImage": "/images/writing/the-things-we-agreed-not-to-touch.png",
     "heroAlt": "A stark abstract rendering of the Chernobyl containment structure beneath a pale overcast sky, with power lines fading into the distance.",
     "url": "https://amidthenoise.com/writing/the-things-we-agreed-not-to-touch",
+    "status": "Scheduled"
+  },
+  {
+    "pubDate": "2027-01-03",
+    "title": "The Radical Kindness of Baking",
+    "subtitle": "On craftsmanship, generosity, and the quiet joy of rooting for one another.",
+    "slug": "the-radical-kindness-of-baking",
+    "description": "Returning to The Great British Bake Off after years away, I found myself rooting for every baker and wishing I could carry some of that generosity into my own life.",
+    "tags": [
+      "Reflection",
+      "Television",
+      "Craftsmanship"
+    ],
+    "tier": "tier-1",
+    "heroImage": "/images/writing/the-radical-kindness-of-baking.png",
+    "heroAlt": "A slice cut from a golden hand-raised pie reveals a checkerboard filling beneath a pastry rose and leaves.",
+    "url": "https://amidthenoise.com/writing/the-radical-kindness-of-baking",
     "status": "Scheduled"
   },
   {
