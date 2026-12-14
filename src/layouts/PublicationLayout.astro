@@ -82,7 +82,11 @@ const currentIndex = allArticles.findIndex(
   (article) => article.url.replace(/\/$/, '') === currentPath
 );
 
-const nextArticle = currentIndex >= 0 && currentIndex < allArticles.length - 1 ? allArticles[currentIndex + 1] : null;
+const nextExperiment = frontmatter.nextExperiment
+  ? allArticles.find((article) => article.url.replace(/\/$/, '') === `/writing/${frontmatter.nextExperiment}`)
+  : null;
+const nextArticle = nextExperiment ?? (currentIndex >= 0 ? allArticles[currentIndex + 1] : null);
+const nextLabel = nextExperiment ? 'Next in Aurelia Reach' : 'Next article';
 
 const originalPubDate = frontmatter.originalPubDate || frontmatter.pubDate;
 const publishedTime = originalPubDate ? new Date(originalPubDate).toISOString() : null;
@@ -179,9 +183,9 @@ const modifiedTime = frontmatter.revisionDate ? new Date(frontmatter.revisionDat
     </div>
 
     {nextArticle && (
-      <nav class="publication-pagination section" aria-label="Next article">
+      <nav class="publication-pagination section" aria-label={nextLabel}>
         <div class="publication-pagination-next">
-          <span class="publication-pagination-label">Next article →</span>
+          <span class="publication-pagination-label">{nextLabel} →</span>
           <a href={nextArticle.url} class="publication-pagination-title">
             {nextArticle.navTitle}
           </a>
