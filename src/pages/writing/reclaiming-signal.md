@@ -2,106 +2,35 @@
 layout: "../../layouts/PublicationLayout.astro"
 title: "Reclaiming Signal"
 subtitle: "Holding uncertainty past the point of comfort"
-description: "You don’t escape the system. You learn how to move within it without surrendering your judgment, even when clarity arrives too easily."
+description: "The hardest distinction to maintain in practice is the difference between having enough information to take the next step and having enough information to settle the question."
 pubDate: "2026-06-28"
+revised: true
 heroImage: "/images/writing/reclaiming-signal.png"
 heroAlt: "A narrow maritime channel with several ships aligned in formation while one vessel subtly diverges from the path, suggesting quiet deviation within constraint."
 tags: ["Signal", "Systems Thinking", "Decision Design"]
 tier: "tier-1"
 ---
 
-Most people reach a point where something no longer feels right, even if they cannot immediately explain why.
+Not long ago, I read an automated summary of a meeting I had just attended. The participants were correctly identified, the subjects were familiar, and the action items looked reasonable enough. Somewhere in the middle of the recap, however, a discussion I remembered as completely unresolved had been flattened into an agreement. I went back through the transcript looking for the moment everyone had actually signed off, and I could not find it. What made the discrepancy difficult to recognize was how much of the summary was accurate. The discussion had taken place. The proposed direction was familiar. What I could not account for was the apparent resolution—the sense that the whole thing had finished too soon.
 
-It does not arrive as a clean break. There is no moment where the system fails in an obvious way or where reality clearly separates from what is being presented. Everything continues to function. Information moves, conclusions form, and decisions still feel possible.
+What complicates moments like that for me is how much I genuinely appreciate a good synthesis. I have spent a large part of my career as a designer trying to make complicated systems and dense information easier for people to navigate. I know how much judgment goes into deciding what belongs in an executive summary, what can stay in supporting documentation, and what can safely be left out. I also know how easily the qualifications disappear while the conclusion survives.
 
-The difference is quieter than that.
+Recognizing how those decisions are made has done remarkably little to make me immune to their effects. I still appreciate a concise briefing. I still want the executive summary. And when a complicated situation is presented with unusual clarity, I am as susceptible as anyone to the relief of thinking I understand it. That relief is part of what makes clean summaries persuasive: ambiguity is tiring to carry, while a tidy conclusion feels like progress.
 
-You begin to notice the edges. A phrase resolves a little too quickly. A conclusion arrives before the complexity behind it has had time to surface. The path from question to answer feels shorter than it should be, efficient in a way that no longer feels entirely earned.
+Reclaiming signal starts with noticing that pull and holding a confident briefing at a slight distance before adopting its framing as my own. Instead of asking only what the takeaway says, I have started asking what had to be smoothed over or dropped out for the takeaway to look this clean. Often, the missing details—the dissenting caveat, the conditional timeline, the unresolved dependency—are doing just as much work as the points that made the cut.
 
-Nothing is visibly wrong.
+The hardest distinction to maintain in practice is the difference between having enough information to take the next step and having enough information to settle the question.
 
-It just feels finished too soon.
+In real work, waiting for complete certainty would often be irresponsible. I can pause a deployment without knowing precisely what failed, or authorize a limited pilot without committing to a permanent implementation. Both preserve the possibility of revision, and neither pretends that the decision to proceed has resolved the underlying uncertainty.
 
----
+Somewhere in the movement from discussion to documentation to execution, however, that distinction tends to evaporate. Once a tentative step gets written down as a decision, the surrounding caveats quietly fall away. A provisional test starts reading like a confirmed direction, and a working hypothesis hardens into institutional fact simply because it survived the transition into a status update.
 
-This is usually the point where people try to correct the problem by looking outward. They search for better sources, more reliable signals, stronger verification, as if the issue is simply a lack of information or a failure to be thorough enough.
+Six months later, someone who was never in the original meeting may encounter that status report while trying to understand why the organization pursued a particular direction. The document has survived. The conversation that qualified it has not. Organizations inherit these compressed accounts, and over time they can begin making new decisions based on a level of historical confidence that never existed.
 
-Sometimes that helps.
+For a long time, I assumed the antidote was simply to slow everything down and wait for clearer evidence. I am increasingly uncomfortable with that assumption. There are plenty of circumstances in which delaying a decision carries far more risk than making one with incomplete information, and extra deliberation can easily become an excuse to avoid responsibility. Holding uncertainty past the point of comfort does not always mean postponing action. Sometimes it means proceeding with a decision while remaining quite explicit about what we still do not know.
 
-Often, it does not.
+In practice, that changes what I look for before I sign off on a summary or move a project forward. It matters less whether a document looks complete than whether it stays honest about its edges—separating verified facts from working assumptions, and noting what would cause us to reverse course. I become more comfortable revising a decision when the evidence changes.
 
-Because the issue is not only what you are seeing.
+That brings me back to the automated meeting summary. I can leave a conversation with enough clarity to begin the work, even while several important questions remain unanswered, and I want the record of that meeting to preserve both conditions. When I return to it three months later, I need to be able to distinguish what we actually knew, what we assumed, and what we agreed to try while we were still uncertain.
 
-It is how you are seeing it.
-
----
-
-The system does not step aside when you become more attentive. It continues to shape what becomes visible, how it is ordered, and what feels complete, even as you begin to question it. You are still moving through the same structures, still encountering the same constraints, even when you are aware of them.
-
-There is no clean exit from that.
-
-There is only a change in how you move within it.
-
----
-
-Reclaiming signal does not begin with rejecting the system or trying to step outside of it altogether. It begins with a quieter shift, one that is easy to overlook but difficult to reverse once it takes hold.
-
-You stop treating what you are given as final.
-
-A headline becomes an entry point rather than a conclusion. A summary becomes a compression rather than a substitute. A confident statement becomes something you hold at a slight distance, long enough to understand how that confidence was constructed before you accept it as your own.
-
-That shift slows everything down.
-
-Deliberately.
-
----
-
-As that pace changes, you begin to notice where the path narrows. You see the moments where multiple interpretations collapse into one, where language carries more certainty than the underlying conditions support, and where absence shapes the frame just as much as presence.
-
-The questions change along with it.
-
-You stop asking what the answer is and start asking what had to be removed for that answer to feel so clean.
-
----
-
-None of this makes decisions easier.
-
-If anything, it does the opposite.
-
-You are no longer selecting from a set of presented options. You are reconstructing the conditions under which those options were formed, and that requires holding uncertainty longer than most systems are designed to allow. Clarity arrives more slowly. Confidence becomes conditional. Resolution, when it comes, feels earned rather than delivered.
-
-There is a cost to that.
-
----
-
-Most systems are built to avoid that experience. They resolve ambiguity early because ambiguity slows action, and slow action is often treated as failure. In many contexts, that trade is reasonable.
-
-In others, it introduces risk.
-
-The more consequential the decision, the more dangerous it becomes to accept clarity that arrives too easily.
-
----
-
-Reclaiming signal is not about seeing everything.
-
-It is about recognizing that you are not.
-
-It is the difference between trusting the path and understanding that the path was chosen, often before you ever encountered it.
-
----
-
-Over time, something steadies.
-
-You begin to feel the difference between information that is complete and information that is simply complete enough to act on. You recognize when a conclusion is stable and when it is only the most recent version available. You stop expecting alignment across time and allow for revision without treating it as failure.
-
-That shift does not simplify the world.
-
-It clarifies your position within it.
-
----
-
-The system still decides first.
-
-That does not change.
-
-What changes is what happens next.
+Otherwise, I risk inheriting a certainty that none of us possessed when we made the decision.
