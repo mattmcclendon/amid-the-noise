@@ -1,0 +1,87 @@
+---
+import Layout from '../layouts/Layout.astro';
+import SectionPage from '../components/SectionPage.astro';
+
+const description = 'Matthew McClendon’s undergraduate studies at Oklahoma State, continuing education at Stanford and MIT, and plans to return to mathematics and statistics.';
+---
+
+<Layout title="Matthew McClendon · Education" description={description}>
+  <div data-pagefind-body>
+    <SectionPage section="career" title="Education">
+      <Fragment slot="intro">
+        My formal education spans more than three decades and four institutions. Early in my career, practical experience dictated what I needed to study. Later, sustained academic study began reshaping how I approached my work.
+      </Fragment>
+
+      <section aria-labelledby="oklahoma-state">
+        <h2 id="oklahoma-state">Oklahoma State University</h2>
+        <p class="details">1992–1994 · Undergraduate studies</p>
+        <p>I arrived at Oklahoma State with the mixed blessing of having been told I was smart for most of my childhood, and very little understanding of how to actually study. I started in physics, switched to civil engineering, and eventually declared myself undecided before leaving without a degree.</p>
+        <p>It took years of real-world work to learn the difference between being capable of grasping a subject and having the habits required to see it through.</p>
+      </section>
+
+      <section aria-labelledby="stanford">
+        <h2 id="stanford">Stanford University</h2>
+        <p class="details">2004–2018 · Continuing education</p>
+        <p>For years, Stanford represented an intellectual community I wanted to be part of, and I won’t pretend the name had nothing to do with the draw. What surprised me was how much I genuinely enjoyed being a student again once the pressure of a traditional degree path was off the table.</p>
+        <p>Some of the most consequential coursework I took there had nothing to do with software. Studying improvisational theater changed how I listened, collaborated, and led creative teams. I eventually brought my design team at Yahoo! to campus to go through it together.</p>
+        <p>Later, courses through the Institute for Computational and Mathematical Engineering (ICME) rekindled an early interest in mathematics and introduced me to data science. Somewhere along the way, the appeal of <em>being at Stanford</em> gave way to a genuine absorption in the material itself.</p>
+        <a href="/writing/field-studies/stanford-improv/">Read the Yahoo! field study <span aria-hidden="true">→</span></a>
+      </section>
+
+      <section aria-labelledby="mit">
+        <h2 id="mit">Massachusetts Institute of Technology</h2>
+        <p class="details">2017–2026 · Online and executive education</p>
+        <p>By the time I began studying at MIT, I had spent more than twenty years designing software, leading teams, and working inside complex organizations. I had built up strong working intuition about how technical systems fail, why institutions stall on decisions, and where automation creates problems its designers never anticipated. I often lacked the formal vocabulary and mathematical grounding to name what I was seeing.</p>
+        <p>What started as a targeted effort to fill those gaps turned into nine years of continuous study. I discovered that the patterns I had been wrestling with in industry belonged to established disciplines with decades of rigorous research behind them. There were formal frameworks for these problems, and I spent nearly a decade learning how to use them.</p>
+
+        <h3>Coursework and credentials</h3>
+        <p class="details">40 courses · 20+ executive certificates</p>
+        <p>Through MIT’s online and executive programs, I completed coursework in six areas.</p>
+        <ul>
+          <li>Artificial intelligence and machine learning</li>
+          <li>Data science and analytics</li>
+          <li>Systems thinking and organizational complexity</li>
+          <li>Business strategy and innovation</li>
+          <li>Leadership and organizational behavior</li>
+          <li>Digital transformation and technology management</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="east-bay">
+        <h2 id="east-bay">California State University, East Bay</h2>
+        <p class="details">Planned undergraduate studies · Mathematics and Statistics</p>
+        <p>For years, whenever someone asked what I would study if I could start college over at eighteen, my answer never changed. Statistics and probability. Eventually, it occurred to me that being eighteen wasn’t actually a prerequisite.</p>
+        <p>After three decades in technology, my work in AI governance and human oversight centers on how organizations quantify uncertainty, weigh incomplete evidence, and make high-stakes decisions.</p>
+        <p>Returning to complete the undergraduate degree I started in 1992 is both a practical step toward a deeper mathematical foundation and a way to close an old loop.</p>
+      </section>
+
+      <a href="/work/#education"><span aria-hidden="true">←</span> Back to Work</a>
+    </SectionPage>
+  </div>
+</Layout>
+
+<style>
+  section {
+    max-width: 42rem;
+    border-top: 1px solid var(--line);
+    padding-top: 1.75rem;
+  }
+
+  h2, h3 {
+    margin: 0 0 0.35rem;
+    text-wrap: balance;
+  }
+
+  h3 { margin-top: 1.75rem; }
+
+  .details {
+    font-family: var(--font-ui);
+    color: var(--secondary);
+    font-size: var(--type-support);
+    margin: 0 0 1rem;
+  }
+
+  ul { padding-left: 1.25rem; }
+  li + li { margin-top: 0.25rem; }
+  section > :last-child { margin-bottom: 0; }
+</style>
