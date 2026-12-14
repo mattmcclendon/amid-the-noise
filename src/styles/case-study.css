@@ -429,3 +429,30 @@
     align-items: flex-start;
   }
 }
+
+/* Keep the enlarge control clear of dates and version links on narrow screens. */
+@media (max-width: 640px) {
+  .case-study-body .audible-detail .case-study-image-action {
+    position: static;
+    margin: 0.25rem 0 0 auto;
+    width: 28px;
+    height: 28px;
+    box-shadow: none;
+  }
+}
+
+.case-study-body .audible-gallery .case-study-archive-supporting .case-study-image-action {
+  top: auto;
+  bottom: 0;
+  right: 0;
+  width: 28px;
+  height: 28px;
+  box-shadow: none;
+}
+
+.case-study-body .audible-gallery .case-study-archive-label {
+  padding-right: 36px;
+  min-height: 28px;
+  display: flex;
+  align-items: center;
+}
