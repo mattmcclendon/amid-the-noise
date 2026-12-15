@@ -468,7 +468,7 @@ One of the earliest indications that you belong somewhere may be discovering tha
 ### Service Design and Public Administration
 
 <ul class="ib-refs">
-<li id="source-299"><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=COM%3A2016%3A179%3AFIN">European Commission. EU eGovernment Action Plan 2016–2020: Accelerating the Digital Transformation of Government. COM(2016) 179 final. Brussels: [European Commission, 2016](#source-299).</a></li>
+<li id="source-299"><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=COM%3A2016%3A179%3AFIN">European Commission. EU eGovernment Action Plan 2016–2020: Accelerating the Digital Transformation of Government. COM(2016) 179 final. Brussels: European Commission, 2016.</a></li>
 <li id="source-300"><a href="https://us.macmillan.com/books/9781429943451/scarcity/">Mullainathan, Sendhil, and Eldar Shafir. Scarcity: Why Having Too Little Means So Much. New York: Times Books, 2013.</a></li>
 </ul>
 
@@ -490,7 +490,7 @@ One of the earliest indications that you belong somewhere may be discovering tha
 <li id="source-310"><a href="https://vote.santaclaracounty.gov/elections/june-2-2026-statewide-direct-primary-election">County of Santa Clara Registrar of Voters. June 2, 2026 Statewide Direct Primary Election. Vote center locations and early voting information, 2026.</a></li>
 <li id="source-311"><a href="https://scvmc.scvh.org/sites/g/files/exjcpb911/files/documents/VHHP%20Flyer_English%20051921.pdf">Santa Clara Valley Healthcare. Valley Homeless Healthcare Program (VHHP). Program overview. Accessed December 14, 2026 (2026a).</a></li>
 <li id="source-312"><a href="https://scvmc.scvh.org/healthcare-services/pace-clinic">Santa Clara Valley Healthcare. PACE Clinic, Valley Health Center Moorpark. Accessed December 14, 2026 (2026b).</a></li>
-<li id="source-313"><a href="https://www.telecarecorp.com/muriel-wright-suds">Telecare Corporation. Muriel Wright Recovery Center Substance Use Treatment Services (SUDS), n.d.</a></li>
+<li id="source-313"><a href="https://www.telecarecorp.com/muriel-wright-suds">Telecare Corporation. Muriel Wright Recovery Center Substance Use Treatment Services (SUTS), n.d.</a></li>
 </ul>
 
 [↑ Contents](#contents)
