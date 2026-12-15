@@ -6,13 +6,12 @@ description: "Drawing on election work, recovery and public transit in Santa Cla
 pubDate: "2026-12-14"
 revisionDate: "2026-12-14"
 originalPubDate: "2026-06-06"
+showRevisionHistory: false
 heroImage: "/images/writing/the-infrastructure-of-belonging.png"
 heroAlt: "Abstract civic infrastructure map showing connected pathways between public services and people."
 tags: ["Civic Systems", "Public Services", "Design"]
 tier: "tier-1"
 ---
-
-<aside class="ib-note"><strong>Third edition</strong> · I wrote the first draft of this paper in June 2025 while I was at Muriel Wright Recovery Center. The paper first appeared on June 6, 2026, following the statewide primary. This December 14, 2026 revision adds later observations, expands the research and methodology, uses pseudonyms, and introduces diagrams and practical measures of access.</aside>
 
 <nav id="contents" class="ib-contents" aria-label="Paper contents">
 <strong>Contents</strong>
@@ -514,7 +513,7 @@ One of the earliest indications that you belong somewhere may be discovering tha
 [↑ Contents](#contents)
 
 <style>
-.ib-note, .ib-contents, .ib-figure, .ib-table {
+.ib-contents, .ib-figure, .ib-table {
   --ink: var(--accent-posts);
   --wash: color-mix(in srgb, var(--accent-blue-gray) 8%, white);
   font: var(--type-support)/1.53 var(--font-ui);
@@ -522,7 +521,6 @@ One of the earliest indications that you belong somewhere may be discovering tha
   overflow-wrap: anywhere;
   margin: 2rem 0;
 }
-.ib-note { border-left: 3px solid var(--ink); padding: .25rem 0 .25rem 1.2rem; }
 .ib-contents { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%,18rem),1fr)); gap: .35rem 1rem; }
 .ib-contents strong { grid-column: 1/-1; font-size: 1.1rem; }
 .ib-contents a { padding: .32rem 0; border-bottom: 1px solid var(--line); }

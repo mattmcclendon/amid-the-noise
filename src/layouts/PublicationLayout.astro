@@ -88,6 +88,7 @@ const nextExperiment = frontmatter.nextExperiment
 const nextArticle = nextExperiment ?? (currentIndex >= 0 ? allArticles[currentIndex + 1] : null);
 const nextLabel = nextExperiment ? 'Next in Aurelia Reach' : 'Next article';
 
+const showRevisionHistory = frontmatter.showRevisionHistory !== false;
 const originalPubDate = frontmatter.originalPubDate || frontmatter.pubDate;
 const publishedTime = originalPubDate ? new Date(originalPubDate).toISOString() : null;
 const modifiedTime = frontmatter.revisionDate ? new Date(frontmatter.revisionDate).toISOString() : null;
@@ -150,11 +151,11 @@ const modifiedTime = frontmatter.revisionDate ? new Date(frontmatter.revisionDat
             month: 'long',
             day: 'numeric',
             timeZone: 'UTC',
-          })}{frontmatter.revised ? ' (revised)' : frontmatter.revisionDate && ' · Revised'} · {readingTime} min read
+          })}{showRevisionHistory && (frontmatter.revised ? ' (revised)' : frontmatter.revisionDate && ' · Revised')} · {readingTime} min read
         </p>
       )}
 
-      {frontmatter.originalPubDate && (
+      {showRevisionHistory && frontmatter.originalPubDate && (
         <p class="publication-original-date">
           Originally published {new Date(frontmatter.originalPubDate).toLocaleDateString('en-US', {
             year: 'numeric',
