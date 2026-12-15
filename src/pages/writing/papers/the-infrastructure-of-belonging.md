@@ -521,9 +521,8 @@ One of the earliest indications that you belong somewhere may be discovering tha
   overflow-wrap: anywhere;
   margin: 2rem 0;
 }
-.ib-contents { column-width: 18rem; column-count: 2; column-gap: 1.5rem; }
-.ib-contents strong { display: block; column-span: all; margin-bottom: .35rem; font-size: 1.1rem; }
-.ib-contents a { display: block; break-inside: avoid; padding: .5rem 0; border-bottom: 1px solid var(--line); }
+.ib-contents strong { display: block; margin-bottom: .35rem; font-size: 1.1rem; }
+.ib-contents a { display: block; padding: .5rem 0; border-bottom: 1px solid var(--line); }
 .publication-body:has(.ib-contents) :is(h2,#contents,.ib-refs li) { scroll-margin-top: 5rem; }
 .publication-body a[href="#contents"] { font: 500 var(--type-caption)/1.4 var(--font-ui); }
 .ib-table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: var(--type-caption); }
