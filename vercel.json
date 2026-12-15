@@ -1,5 +1,12 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/papers/McClendon-The-Infrastructure-of-Belonging.pdf",
+      "destination": "/writing/papers/the-infrastructure-of-belonging",
+      "permanent": true
+    }
+  ],
   "crons": [{ "path": "/api/cron/refresh-publications", "schedule": "0 9 * * *" }],
   "functions": { "api/cron/refresh-publications.js": { "maxDuration": 30 } }
 }
