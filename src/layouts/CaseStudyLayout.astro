@@ -18,6 +18,7 @@ interface Props {
     company: string;
     role: string;
     timeframe: string;
+    pubDate?: string;
     tags?: string[];
     draft?: boolean;
     unlisted?: boolean;
@@ -100,6 +101,7 @@ caseStudyBody = caseStudyBody.replace(
 
 <Layout title={frontmatter.title} description={frontmatter.description}>
   <Fragment slot="head">
+    {frontmatter.pubDate && <meta property="article:published_time" content={frontmatter.pubDate} />}
     {hideFromSearch && <meta name="robots" content="noindex" />}
     <meta data-pagefind-meta="title[content]" content={frontmatter.title} />
     <meta data-pagefind-meta="description[content]" content={frontmatter.description} />
@@ -128,6 +130,12 @@ caseStudyBody = caseStudyBody.replace(
           <dt>Role</dt>
           <dd data-pagefind-meta="role">{frontmatter.role}</dd>
         </div>
+        {frontmatter.pubDate && (
+          <div>
+            <dt>Publication date</dt>
+            <dd>Published <time datetime={frontmatter.pubDate}>{new Date(frontmatter.pubDate).toLocaleDateString('en-US', { dateStyle: 'long', timeZone: 'UTC' })}</time></dd>
+          </div>
+        )}
       </dl>
 
       {tags.length > 0 && (

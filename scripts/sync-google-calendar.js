@@ -5,7 +5,7 @@ import fg from "fast-glob";
 import matter from "gray-matter";
 import { google } from "googleapis";
 
-const POSTS_PATH = "src/pages/writing";
+const POSTS_PATH = "src/pages";
 const SCOPES = [
   "https://www.googleapis.com/auth/calendar",
   "https://www.googleapis.com/auth/spreadsheets",
@@ -15,7 +15,7 @@ const CREDENTIALS_PATH = "scripts/credentials.json";
 const CALENDAR_ID = "c_a5c775115125bf99ed18a8fadceace50b704fe9948b6900d53e95c409cb9fd22@group.calendar.google.com";
 
 async function loadPosts() {
-  const files = await fg(`${POSTS_PATH}/**/*.md`);
+  const files = await fg(`${POSTS_PATH}/{writing,work}/**/*.md`);
 
   return files.map((file) => {
     const raw = fs.readFileSync(file, "utf-8");
@@ -98,7 +98,7 @@ function addDays(dateString, days) {
 
 function buildEvent(post) {
   const route = path.relative(POSTS_PATH, post.file).split(path.sep).join("/").replace(/\.md$/, "");
-  const url = `https://www.amidthenoise.com/writing/${route}/`;
+  const url = `https://www.amidthenoise.com/${route}/`;
 
   return {
     summary: `Publish: ${post.title}`,
@@ -197,7 +197,7 @@ async function main() {
     : allPosts;
 
   if (requestedFiles.size && posts.length !== requestedFiles.size) {
-    throw new Error("Every requested file must match a Markdown post under src/pages/writing.");
+    throw new Error("Every requested file must match a Markdown post under src/pages/writing or src/pages/work.");
   }
 
   const auth = await authorize();
