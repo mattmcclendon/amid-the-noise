@@ -29,6 +29,7 @@ void showHeader;
   <header class="section-page__header">
     <div class="section-page__title-block">
       <h1>{title}</h1>
+      <slot name="statement" />
       {(intro || hasIntroSlot) && (
         <p>
           {hasIntroSlot ? (

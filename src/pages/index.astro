@@ -1,4 +1,5 @@
 ---
+import HeroQuote from '../components/HeroQuote.astro';
 import Layout from '../layouts/Layout.astro';
 import SectionMoreLink from '../components/SectionMoreLink.astro';
 import ContentRow from '../components/ContentRow.astro';
@@ -90,7 +91,7 @@ const formatDate = (date) => new Intl.DateTimeFormat('en-US', {
 
 <Layout title="Amid the Noise">
   <section class="section hero">
-    <p class="hero-quote">I study the systems people live inside.</p>
+    <HeroQuote>I study the systems people live inside.</HeroQuote>
     <p class="intro intro-lead">Software, institutions, and cities quietly decide what people can see, trust, and choose. Most of the time, the rules doing the real work are hidden from the people living with the results.</p>
     <p class="intro"><em>Amid the Noise</em> is where I pull those systems apart through design, research, and writing, looking for ways to make them clearer and more accountable.</p>
     <p class="intro">Thanks for taking a look.</p>
@@ -180,18 +181,6 @@ const formatDate = (date) => new Intl.DateTimeFormat('en-US', {
   .hero {
     position: relative;
     padding-bottom: 80px;
-  }
-
-  .hero-quote {
-    max-width: 40rem;
-    margin: 12px 0 20px;
-    padding: 4px 0 12px 16px;
-    border-left: 2px solid var(--line);
-    font-size: 1.28rem;
-    line-height: 1.5;
-    font-weight: 500;
-    font-style: italic;
-    color: var(--title);
   }
 
   .eyebrow {

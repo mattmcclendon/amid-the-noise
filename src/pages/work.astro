@@ -1,4 +1,5 @@
 ---
+import HeroQuote from '../components/HeroQuote.astro';
 import Layout from '../layouts/Layout.astro';
 import SectionPage from '../components/SectionPage.astro';
 import ContentRow from '../components/ContentRow.astro';
@@ -163,9 +164,7 @@ const howIWork = [
 <Layout title="Matthew McClendon · Work" description={description}>
   <div class="work-page" data-pagefind-body>
     <SectionPage section="career" title="Work">
-      <Fragment slot="intro">
-        I design complex software and lead the teams that build it. My work spans data platforms, semiconductor tools, AI automation, and financial systems.
-      </Fragment>
+      <HeroQuote slot="statement">I turn complex, high-stakes systems into experiences people can trust.</HeroQuote>
 
       <section class="work-section" aria-labelledby="resume">
         <h2 id="resume">Résumé</h2>
