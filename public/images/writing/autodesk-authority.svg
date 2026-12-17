@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img" aria-labelledby="title desc">
+<title id="title">Who Could Change What</title>
+<desc id="desc">A technical owner maintains the record. A product team can authorize a change. Another team may still rely on the old service and need time to move.</desc>
+<defs>
+  <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" orient="auto" markerWidth="6" markerHeight="6"><path d="M0 0L8 4 0 8Z" fill="#21675e"/></marker>
+</defs>
+<style>
+text{font:17px Menlo,monospace;fill:#233636}
+.head{font:bold 20px Arial,sans-serif}.label{font:bold 18px Arial,sans-serif}
+.small{font-size:15px}.hint{fill:#80520a}
+.trace{fill:#cee3df;stroke:#21675e;stroke-width:1.5}
+.box{fill:#fffefa;stroke:#9baca6;stroke-width:1.5}
+.rule{stroke:#9baca6;fill:none}.link{stroke:#21675e;stroke-width:1.8;fill:none;marker-end:url(#arrow)}
+.gap{fill:#faeacd;stroke:#976210;stroke-width:1.5;stroke-dasharray:5 4}
+</style>
+<rect width="800" height="420" fill="#f7f6f2"/>
+<text x="24" y="40" class="head">A proposed change to an existing license service</text>
+<path class="rule" d="M24 60H776 M24 151H776 M24 242H776 M24 333H776"/>
+<rect x="24" y="76" width="247" height="59" class="trace"/>
+<text x="36" y="100" class="label">Technical ownership</text>
+<text x="36" y="122" class="small">Service team</text>
+<path class="link" d="M271 105h37"/>
+<text x="324" y="99" class="label">Who maintains the record?</text>
+<text x="324" y="123" class="small">Can update the licensing system.</text>
+<rect x="24" y="167" width="247" height="59" class="trace"/>
+<text x="36" y="191" class="label">Decision authority</text>
+<text x="36" y="213" class="small">Product team</text>
+<path class="link" d="M271 196h37"/>
+<text x="324" y="190" class="label">Who can approve a change?</text>
+<text x="324" y="214" class="small">Sets the terms for license access.</text>
+<rect x="24" y="258" width="247" height="59" class="gap"/>
+<text x="36" y="282" class="label">Operational dependency</text>
+<text x="36" y="304" class="small">Downstream team</text>
+<path class="link" d="M271 287h37"/>
+<text x="324" y="281" class="label">Who still needs the old service?</text>
+<text x="324" y="305" class="small">May need a replacement before cutover.</text>
+<text x="24" y="380" class="head">Approval can come before the last dependent team is ready.</text>
+</svg>

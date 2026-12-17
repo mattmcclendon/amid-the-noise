@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="444" viewBox="0 0 800 444" role="img" aria-labelledby="title desc">
+<title id="title">Preserving Continuity Through Transition</title>
+<desc id="desc">One account portal spans the transition. Unused services can retire early. Services supporting existing licenses continue until the replacement takes over. Cloud services run alongside them.</desc>
+<defs>
+  <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" orient="auto" markerWidth="6" markerHeight="6"><path d="M0 0L8 4 0 8Z" fill="#21675e"/></marker>
+</defs>
+<style>
+text{font:17px Menlo,monospace;fill:#233636}
+.head{font:bold 20px Arial,sans-serif}.label{font:bold 18px Arial,sans-serif}
+.small{font-size:15px}.hint{fill:#80520a}
+.trace{fill:#cee3df;stroke:#21675e;stroke-width:1.5}
+.box{fill:#fffefa;stroke:#9baca6;stroke-width:1.5}
+.rule{stroke:#9baca6;fill:none}.link{stroke:#21675e;stroke-width:1.8;fill:none;marker-end:url(#arrow)}
+.gap{fill:#faeacd;stroke:#976210;stroke-width:1.5;stroke-dasharray:5 4}
+</style>
+<rect width="800" height="444" fill="#f7f6f2"/>
+<text x="24" y="37" class="head">Customer access</text>
+<rect x="24" y="54" width="752" height="50" class="trace"/>
+<text x="400" y="86" class="label" text-anchor="middle">One portal for licenses, users and credits</text>
+<text x="24" y="148" class="label">Behind the portal</text>
+<text x="326" y="148" class="label" text-anchor="middle">Early</text>
+<text x="506" y="148" class="label" text-anchor="middle">During migration</text>
+<text x="686" y="148" class="label" text-anchor="middle">Later</text>
+<path class="rule" d="M24 165H776 M236 165V366 M416 165V366 M596 165V366"/>
+<text x="24" y="210" class="">Unused service</text>
+<text x="24" y="280" class="">Existing licenses</text>
+<text x="24" y="350" class="">Cloud services</text>
+<rect x="248" y="182" width="156" height="44" class="box"/>
+<text x="326" y="210" class="" text-anchor="middle">Retire</text>
+<rect x="248" y="252" width="156" height="44" class="gap"/>
+<text x="326" y="280" class="hint" text-anchor="middle">Keep running</text>
+<rect x="428" y="252" width="156" height="44" class="gap"/>
+<text x="506" y="280" class="hint" text-anchor="middle">Transfer work</text>
+<rect x="608" y="252" width="156" height="44" class="trace"/>
+<text x="686" y="280" class="" text-anchor="middle">New service</text>
+<rect x="428" y="322" width="336" height="44" class="trace"/>
+<text x="596" y="350" class="" text-anchor="middle">Subscriptions and credits</text>
+<path class="rule" d="M24 385H776"/>
+<text x="24" y="420" class="head">The customer keeps access while responsibility moves.</text>
+</svg>

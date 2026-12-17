@@ -4,7 +4,7 @@ title: "Transformation Without Amnesia"
 company: "Autodesk"
 contentType: "Field Study"
 subtitle: "Modernizing inherited systems without pretending their history can be erased"
-description: "What Autodesk taught me about collective legibility, institutional memory, and changing complex systems without making customers absorb the violence of the transition."
+description: "What Autodesk taught me about collective legibility, institutional memory, and changing complex systems without asking customers to absorb the costs of the transition."
 pubDate: "2026-07-23"
 heroImage: "/images/writing/field-study-autodesk.png"
 heroAlt: "Autodesk's origami-era identity beside fine architectural lines resolving from a tangled legacy system into an ordered cloud platform"
@@ -12,21 +12,19 @@ tags: ["Systems Thinking", "Legacy Systems", "Organizational Design"]
 tier: "tier-1"
 ---
 
-Organizations often describe modernization as though the old system were an unfortunate object sitting in the way of the new one.
+Organizations often talk about modernization as though the old system were just an obstacle sitting in the way of the new one. Platforms get retired, applications get sunset, technical debt gets cleared, and users get migrated. In planning diagrams, the future sits on one side, the past on the other, and a clean arrow connects them, usually drawn by someone who won’t be awake when the cutover fails.
 
-The language is revealing. We retire platforms. We sunset applications. We eliminate technical debt. We migrate users. The future waits on one side of a diagram, the past occupies the other, and between them sits an arrow so clean that it could only have been drawn by someone who will not be awake when the cutover fails.
+Real systems are harder to separate from their history. The platforms an organization inherits carry decisions, workarounds, customer promises, and internal compromises that accumulated over years. Some of those choices still matter. Others survived simply because no one remembers why they were made. Usually you cannot tell which is which until someone tries to remove one.
 
-Real systems are less obliging.
+At Autodesk, some of that institutional memory was sitting underneath one of my designers’ desks. Early in the project, we unplugged an old desktop computer tower. A few days later, a customer reported that a feature of the licensing portal had stopped working. As it turned out, the computer was running a production service that roughly three customers still depended on.
 
-The systems an organization inherits contain far more than aging technology. They preserve decisions, accommodations, promises, workarounds, political settlements, and customer expectations. Some choices remain valuable. Others survive because nobody remembers why they were made. Most resist classification until someone tries to remove them.
+We had discovered a dependency by interrupting it.
 
-That was the situation I encountered at Autodesk in 2012 as the company moved from desktop software purchased episodically toward an ongoing service relationship built around identity, entitlement, cloud access, subscriptions, and consumable services.
+That was the environment I walked into in 2012, as the company moved from selling desktop software one release at a time toward ongoing services built around identity, entitlement, cloud access, subscriptions, and consumable credits.
 
-The existing licensing portal was widely disliked, and with good reason. Customers experienced different products through inconsistent interfaces and incompatible models of ownership. Internally, teams worked through a collection of systems that each carried part of the truth. Licensing decisions moved across organizational boundaries, and the authority to resolve them was often distributed among people who understood only one portion of the path.
+The existing licensing portal was widely disliked, and with good reason. Customers hit different interfaces and incompatible models of ownership depending on the product. Internally, teams worked across systems that each held part of the truth, and licensing decisions moved across organizational boundaries where the people involved could only see their own piece of the path.
 
-It would have been easy to call this a portal redesign.
-
-That description would also have been wrong.
+Calling the project a portal redesign would have missed the real problem.
 
 ---
 
@@ -34,67 +32,72 @@ That description would also have been wrong.
 
 Inconsistent interfaces are often treated as evidence of inadequate design governance. Sometimes they are. They can also be remarkably accurate portraits of the organizations that produced them.
 
-Autodesk’s portal was fragmented because the underlying system was fragmented. Different product histories had generated different licensing rules. Teams had developed local solutions around their own responsibilities. Legacy services had acquired dependencies that extended well beyond their visible purpose. A record might live in one system, the authority to alter it in another, and the customer escalation that finally forced a decision somewhere else entirely.
+Different product histories had produced different licensing rules, and teams had built local fixes around their own responsibilities. Legacy services had picked up dependencies that reached well beyond their original purpose. A record might live in one system, the authority to change it in another, and the customer escalation that finally forced a decision somewhere else entirely.
 
 The interface did not invent that disorder. It disclosed it.
 
-A visual redesign could have concealed some of the symptoms, at least temporarily. It could not have established coherent ownership, reconciled incompatible definitions, or determined which dependency had to move before another could safely change. A clean surface laid over a fragmented decision system would have given customers a more attractive way to encounter the same uncertainty.
+<figure class="field-study-figure">
+  <img src="/images/writing/autodesk-portal.svg" width="800" height="420" loading="lazy" decoding="async" alt="Assigning a license draws on product records, the team directory, and licensing rules. Support reconciles conflicts." />
+  <figcaption><strong>Figure 1. The Lived System Behind a Single Portal.</strong> Conceptual reconstruction. One customer request could cross several systems and organizational boundaries before someone had the authority to resolve it.</figcaption>
+</figure>
 
-The work therefore began with legibility.
+A visual redesign could have masked some of those symptoms temporarily, but it would not have resolved who owned what, reconciled incompatible definitions, or told us which dependency had to move before another could safely change.
 
-Who owned each system? Who could change it? Who could block a change without formally owning the decision? Where did licensing authority actually reside, and where was it merely recorded after the fact? Which support practices compensated for failures in the product? Which technical dependencies were unavoidable, and which had become permanent only because the organization had learned to route around them?
+We started by mapping who owned each system, who could change it, and who could block a change without formally owning the decision.
 
-The investigation was architectural and organizational. Formal diagrams showed how services connected; the lived system revealed how work moved through people, history, and influence.
+We looked at where licensing authority actually lived and where it was merely recorded after the fact. We investigated which support practices were compensating for gaps in the product and which technical dependencies had become permanent simply because teams had learned to work around them.
 
-Both were real.
+Formal diagrams showed how services connected. Talking through the lived system showed how work actually moved through people and history.
+
+<figure class="field-study-figure">
+  <img src="/images/writing/autodesk-authority.svg" width="800" height="420" loading="lazy" decoding="async" alt="A service team maintains a record, a product team authorizes changes, and a downstream team still needs the service." />
+  <figcaption><strong>Figure 2. Who Could Change What.</strong> Conceptual reconstruction. A team that depended on a service could delay its retirement without owning the system or approving the change.</figcaption>
+</figure>
 
 ---
 
 ## No One Could See the Whole System
 
-Complexity creates an uncomfortable asymmetry: the more consequential the system, the less likely it is that any participant can perceive it whole.
+One of the difficulties we encountered at Autodesk was that everyone we spoke with understood something about the system that someone else needed to know. Very few people understood how those individual pieces of knowledge fit together.
 
-At Autodesk, architects could see dependencies whose effects were invisible at the interface. Visual designers could recognize common interaction patterns beneath experiences that appeared unrelated. Product and business leaders understood how cloud licensing and subscriptions were changing the company’s commercial relationship with customers. Support teams knew which forms of complexity users could navigate and which had simply become normalized internally.
+Architects saw dependencies whose effects never surfaced in the interface. Visual designers spotted shared interaction patterns underneath workflows that looked unrelated. Product and business leaders understood how subscriptions and cloud licensing were changing the commercial relationship with customers. Support teams knew which kinds of complexity customers could handle and which ones had just become normalized inside the company.
 
-Each view was accurate. None was complete.
+Finding the most senior person in the room and asking for a ruling would have solved only part of the problem. Authority can settle an argument, but it cannot supply the missing perspective.
 
-The appropriate response was not to locate the most senior person and ask for the answer. Authority could resolve a dispute, but it could not manufacture the missing perception. We needed enough of the system to become intelligible to enough of the right people that their different ways of seeing could revise one another.
+Even getting everyone into the same room was only a start. What mattered was whether something one person knew could change a decision someone else was about to make.
 
-That required more than attendance. A room can contain every relevant discipline and still produce a narrow decision if hierarchy, vocabulary, or facilitation prevents one perspective from changing another. The work became possible when technical constraint, customer experience, commercial direction, and interaction pattern entered consequential contact.
-
-An architectural dependency might alter the migration sequence. The new sequence could require a different interaction model. That model might reveal that several apparently unique workflows were variations of one recurrent pattern. The shared pattern could reduce enough complexity to make a legacy service containable, and perhaps eventually removable.
-
-The answer emerged through movement among perspectives. Nobody brought it into the room intact.
+One of our visual designers recognized a common filtering pattern across several product workflows. Once we could see those workflows together, we could ask which differences reflected actual licensing rules and which ones came down to how separate teams had designed their screens. That gave us a way to simplify the experience without losing distinctions that mattered to customers.
 
 ---
 
 ## Modernization Is a Sequencing Problem
 
-Clean-sheet redesign is seductive because it permits the future to be considered without the inconvenience of the present. The new model appears internally coherent. The architecture is rational. The interface behaves as though everyone arrived on the same day with no history and no work already underway.
+Clean-sheet redesigns are appealing because they let you design the future without dealing with the present. On paper, the new model is coherent and every user starts on the same day with no history and no work already in progress.
 
-Customers do not live inside clean sheets.
+Customers do not get to start on a clean sheet. They had bought licenses under older models, and internal teams still relied on services that could not disappear just because a new portal was ready. Subscriptions had to run alongside legacy structures. Cloud credits and consumable services needed to make sense without destabilizing the products and entitlements already carrying the business.
 
-They had purchased licenses under older models. Internal teams still depended upon services that could not disappear on schedule merely because the new experience was ready. Subscription models needed to operate alongside legacy structures. Cloud credits and consumable services had to become understandable without destabilizing the products and entitlements already carrying the business.
+We designed the new licensing portal to give customers and internal teams one place to manage access, licenses, subscriptions, and credits. Behind it, some legacy services kept running while the new platform gradually absorbed their work.
 
-We designed a modern licensing portal as a convergence layer. It gave customers and internal teams a coherent place to manage access, licenses, subscriptions, and credits while the underlying ecosystem transitioned at a pace its dependencies could tolerate.
+We shipped in four releases over roughly 14 months. The first gave customers better navigation while we worked through the dependencies behind their accounts. For each service we wanted to retire, we needed to know who still relied on it and what had to be in place before we could turn it off.
 
-Some legacy systems remained on life support while the new platform progressively absorbed their responsibilities. Dependencies that could be retired were separated from those requiring containment. The difficult decisions concerned sequence: what could move immediately, what needed an intermediary, and what had to remain operational long enough to protect customers from the consequences of our change.
+We had already tried unplugging it.
 
-The interface was the visible artifact. The deeper design was the migration of coherence.
+<figure class="field-study-figure">
+  <img src="/images/writing/autodesk-continuity.svg" width="800" height="444" loading="lazy" decoding="async" alt="The portal stays available while unused services retire, existing licenses transfer, and subscriptions and credits come online." />
+  <figcaption><strong>Figure 3. Preserving Continuity Through Transition.</strong> Conceptual reconstruction. The portal could support new subscriptions while older services continued to honor existing licenses.</figcaption>
+</figure>
 
 ---
 
 ## The Ethics of Transition
 
-Legacy modernization is usually discussed as an economic and technical problem, although its consequences make it an ethical one as well.
+Organizations create the conditions that make their systems hard to change. Customers rarely do. When a transition goes poorly, a user loses access, a support agent has to improvise an explanation, or an administrator reconstructs entitlements by hand. Sometimes we ask customers to understand the difference between two internal systems the company itself never reconciled.
 
-Organizations create the conditions that make their systems difficult to change. Customers rarely do. Yet poorly managed transitions routinely transfer the cost of accumulated organizational complexity onto the people least able to influence it. A user loses access, a support team improvises an explanation, an administrator reconstructs entitlements by hand, or a customer is asked to understand the internal distinction between two systems that the company itself has failed to reconcile.
+There is something fundamentally unfair about asking customers to absorb the consequences of decisions they had no part in making.
 
-There is a quiet violence in making customers absorb an institution’s transition.
+Keeping an old service running while its responsibilities move elsewhere can look untidy from inside a transformation program. For the customer, it can mean opening the software on Monday morning and getting back to work.
 
-Responsible modernization acknowledges that the old system may need to remain alive while its responsibilities are being transferred. This can look inelegant from inside a transformation program. For the customer, it can be the difference between a strategic migration and an arbitrary disruption.
-
-Preserving continuity does not mean preserving every inherited decision. It means changing the system with enough understanding that we can distinguish what deserves to survive from what has merely survived until now.
+Preserving continuity means understanding a system well enough to tell what deserves to survive from what has merely survived until now.
 
 That is transformation without amnesia.
 
@@ -102,20 +105,23 @@ That is transformation without amnesia.
 
 ## Collective Legibility
 
-The resulting platform was, honestly, a quantum leap from the experience it replaced. Customers gained a more comprehensible way to manage licensing and access. Internal teams gained a shared operational view. Support friction declined because fewer issues required translation across incompatible systems and ownership boundaries. The company could support new commercial models without requiring its legacy architecture to vanish in a ceremonial switch-flip.
+Customers could manage licenses and access in one place. Internally, product, engineering, and support teams could see the same account information when a customer called. Autodesk could introduce new commercial models while continuing to honor the terms under which people had already purchased their software.
 
-I was named one of Autodesk’s top three leaders to watch in 2013. I appreciated the recognition, but the more durable achievement was less individual: a system no one fully understood became coherent enough for many people to change together.
+What stayed with me was how a system no one fully understood became clear enough for a large group of people to change together.
 
 I think of that condition as collective legibility.
 
-Legibility is usually discussed as a property of an interface. In complex organizations, it is also a property of the work itself. People need to see how a local decision affects the larger system, where authority actually resides, which history a constraint carries, and what another discipline is protecting when it resists an apparently obvious solution.
+We usually talk about legibility as a property of an interface, but in complex organizations it is just as much a property of the work itself. People need to see how a local decision affects the wider system, where authority actually sits, what history a constraint carries, and what another discipline is trying to protect when it pushes back on a seemingly obvious fix.
 
-Without that visibility, transformation becomes a contest among partial truths. With it, disagreement can become useful because the participants are finally arguing about the same system.
+Without that visibility, change turns into a contest between partial views. With it, disagreement becomes useful because everyone is finally looking at the same system.
 
-This experience became one reason I build collaborative surfaces. Distinct capabilities cannot improve one another while the object connecting them remains illegible. Once the system becomes visible, architecture, design, product, support, and customer knowledge can operate as more than adjacent functions and begin composing an answer.
+That experience is a big part of why I focus on collaborative surfaces. At Autodesk, a map of the services alone would have told us very little about the three customers who still depended on the computer under the desk. Someone had to be able to connect what was running on that machine to what those customers were doing.
 
-Legibility cannot eliminate conflict, confer authority, or make every dependency negotiable. Its value is more practical: the organization gains a chance to understand what it is changing before asking customers to live with the result.
+Legibility cannot eliminate conflict, confer authority, or make every dependency negotiable. Its value is more practical. The organization gains a chance to understand what it is changing before asking customers to live with the result.
 
 ---
 
-This article is supporting content for [Designing the Collaborative Surface](/writing/papers/designing-the-collaborative-surface/). For my role, process, and project outcomes, read the professional case study: [Composing the Transition at Autodesk](/work/autodesk-composing-the-transition/).
+## Related Reading
+
+- [Composing the Transition at Autodesk](/work/autodesk-composing-the-transition/) · Case study
+- [Designing the Collaborative Surface](/writing/papers/designing-the-collaborative-surface/) · Paper

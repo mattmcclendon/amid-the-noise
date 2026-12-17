@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img" aria-labelledby="title desc">
+<title id="title">The Lived System Behind a Single Portal</title>
+<desc id="desc">A request to assign a license depends on a product record, an account directory and a licensing rule. Support may need to reconcile conflicting answers.</desc>
+<defs>
+  <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" orient="auto" markerWidth="6" markerHeight="6"><path d="M0 0L8 4 0 8Z" fill="#21675e"/></marker>
+</defs>
+<style>
+text{font:17px Menlo,monospace;fill:#233636}
+.head{font:bold 20px Arial,sans-serif}.label{font:bold 18px Arial,sans-serif}
+.small{font-size:15px}.hint{fill:#80520a}
+.trace{fill:#cee3df;stroke:#21675e;stroke-width:1.5}
+.box{fill:#fffefa;stroke:#9baca6;stroke-width:1.5}
+.rule{stroke:#9baca6;fill:none}.link{stroke:#21675e;stroke-width:1.8;fill:none;marker-end:url(#arrow)}
+.gap{fill:#faeacd;stroke:#976210;stroke-width:1.5;stroke-dasharray:5 4}
+</style>
+<rect width="800" height="420" fill="#f7f6f2"/>
+<text x="24" y="37" class="head">What the administrator sees</text>
+<rect x="24" y="56" width="752" height="60" class="trace"/>
+<text x="44" y="93" class="label">Autodesk Account</text>
+<text x="268" y="93" class="">Assign a license to a team member</text>
+<path class="link" d="M400 116V157"/>
+<path class="link" d="M400 136H142V157"/>
+<path class="link" d="M400 136H658V157"/>
+<rect x="24" y="159" width="236" height="119" class="box"/>
+<text x="142" y="192" class="label" text-anchor="middle">Product records</text>
+<text x="142" y="229" class="" text-anchor="middle">Which license</text>
+<text x="142" y="253" class="" text-anchor="middle">was purchased?</text>
+<rect x="282" y="159" width="236" height="119" class="box"/>
+<text x="400" y="192" class="label" text-anchor="middle">Account directory</text>
+<text x="400" y="229" class="" text-anchor="middle">Who belongs</text>
+<text x="400" y="253" class="" text-anchor="middle">to this team?</text>
+<rect x="540" y="159" width="236" height="119" class="box"/>
+<text x="658" y="192" class="label" text-anchor="middle">Licensing rules</text>
+<text x="658" y="229" class="" text-anchor="middle">Can this seat</text>
+<text x="658" y="253" class="" text-anchor="middle">be assigned?</text>
+<path class="rule" d="M142 278V303H658V278"/>
+<path class="link" d="M400 278V327"/>
+<rect x="24" y="329" width="752" height="67" class="gap"/>
+<text x="44" y="369" class="label">Support review</text>
+<text x="245" y="369" class="hint">Resolve conflicting records or permissions</text>
+</svg>
