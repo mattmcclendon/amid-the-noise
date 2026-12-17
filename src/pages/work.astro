@@ -19,7 +19,7 @@ interface StudyModule {
 }
 
 const studyModules = import.meta.glob<StudyModule>(
-  ['./work/*.md', './writing/field-studies/*.md'],
+  ['./work/*.md', './writing/field-studies/*.md', './writing/designing-under-constraint-autodesk.md'],
   { eager: true }
 );
 const studyByHref = new Map(
@@ -112,6 +112,7 @@ const resumeEntries = [
     description: 'Led a 10-person UX team through Autodesk’s shift to cloud services, redesigning account management and licensing across four releases to cut benchmark provisioning from 5.5 hours to 33 minutes.',
     links: [
       { kind: 'Case study', href: '/work/autodesk-composing-the-transition/' },
+      { kind: 'Field study', href: '/writing/designing-under-constraint-autodesk/' },
     ],
   },
   {

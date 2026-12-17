@@ -11,6 +11,9 @@ group: "selected-work"
 order: 5
 tags: ["Design Management", "Enterprise Systems", "Legacy Modernization", "Collaborative Systems"]
 relatedContent:
+- title: Transformation Without Amnesia
+  href: /writing/designing-under-constraint-autodesk/
+  type: Field study
 - title: Designing Invisible Systems
   href: /writing/designing-invisible-systems/
   type: Essay

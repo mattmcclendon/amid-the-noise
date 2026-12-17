@@ -6,12 +6,14 @@ import ContentRow from '../../../components/ContentRow.astro';
 const title = 'Field Studies | Writing | Amid the Noise';
 const description = 'Field studies from Matthew McClendon on enterprise systems, civic systems, product design, and decision infrastructure.';
 
-const fieldStudyModules = import.meta.glob('./*.md', { eager: true });
+const fieldStudyModules = import.meta.glob(['./*.md', '../*.md'], { eager: true });
 
 const fieldStudies = Object.entries(fieldStudyModules)
   .map(([path, module]) => {
     const mod = module as {
+      url: string;
       frontmatter?: {
+        contentType?: string;
         title?: string;
         description?: string;
         listingDescription?: string;
@@ -25,7 +27,7 @@ const fieldStudies = Object.entries(fieldStudyModules)
     };
 
     const frontmatter = mod.frontmatter ?? {};
-    const slug = path.replace('./', '').replace('.md', '');
+    const slug = path.split('/').pop()!.replace(/\.md$/, '');
     const meta =
       frontmatter.company ??
       frontmatter.organization ??
@@ -37,13 +39,14 @@ const fieldStudies = Object.entries(fieldStudyModules)
     return {
       slug,
       title: frontmatter.title ?? slug,
-      href: `/writing/field-studies/${slug}`,
+      href: mod.url,
+      isFieldStudy: path.startsWith('./') || frontmatter.contentType === 'Field Study',
       meta,
       description: frontmatter.listingDescription ?? frontmatter.description ?? '',
       draft: frontmatter.draft ?? false,
     };
   })
-  .filter((study) => !study.draft)
+  .filter((study) => study.isFieldStudy && !study.draft)
   .sort((a, b) => {
     const order = [
       'audible',
@@ -52,6 +55,7 @@ const fieldStudies = Object.entries(fieldStudyModules)
       'wells-fargo',
       'ca-technologies',
       'cadence',
+      'designing-under-constraint-autodesk',
       'civic-systems',
       'civic-systems-copy',
       'evernote-research',

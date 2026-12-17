@@ -1,6 +1,8 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "Transformation Without Amnesia"
+company: "Autodesk"
+contentType: "Field Study"
 subtitle: "Modernizing inherited systems without pretending their history can be erased"
 description: "What Autodesk taught me about collective legibility, institutional memory, and changing complex systems without making customers absorb the violence of the transition."
 pubDate: "2026-07-23"
