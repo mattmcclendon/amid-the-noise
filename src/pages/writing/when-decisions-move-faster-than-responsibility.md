@@ -1,8 +1,8 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "When Decisions Move Faster Than Responsibility"
-subtitle: "AI, blockchain, and the part of the system that won’t disappear"
-description: "AI is compressing decision-making. Blockchain is compressing settlement. What remains is the layer that absorbs failure when both are wrong."
+subtitle: "AI, settlement rails, and the part of the system that won’t disappear"
+description: "As AI accelerates decisions and faster settlement rails move money in seconds, who investigates mistakes and carries the loss?"
 pubDate: "2027-01-28"
 heroImage: "/images/writing/when-decisions-move-faster-than-responsibility.png"
 heroAlt: "Abstract system diagram showing two opposing forces compressing toward a narrow center point, representing decision acceleration and settlement finality"
@@ -10,129 +10,28 @@ tags: ["Decision Systems", "AI", "Finance"]
 tier: "tier-2"
 ---
 
-The clearinghouse was never about speed.
+The clearinghouse was never simply about speed. It exists because systems fail in ways that are not evenly distributed: trades cluster, risk compounds, and participants default at the same time. For decades, that division of labor held. Decisions happened upstream, settlement happened downstream, and the clearinghouse sat in the middle translating uncertainty into finality so the rest of the system could pretend it was stable.
 
-It exists because systems fail in ways that are not evenly distributed.  
-Trades cluster. Risk compounds. Participants default at the same time.  
-The clearinghouse absorbs that pressure so the rest of the system can pretend it is stable.
+I saw how consequential that middle actually is while working inside [Wells Fargo on enterprise AI governance](/work/wells-fargo/). One of the problems we encountered sounded deceptively simple on paper: correctly classifying transactions.
 
-For decades, that role held. Decisions happened upstream. Settlement happened downstream.  
-The clearinghouse sat in the middle and translated uncertainty into finality.
+At the time, Wells Fargo was operating under a Federal Reserve asset cap following its highly publicized scandals. The institution was under considerable pressure to demonstrate that it understood and could govern its own operations.
 
-That shape is breaking.
+I remember discussions about the volume of money moving between Asia and California through the clearing system. My recollection is that we could potentially have handled two or three times that volume if we could demonstrate a sufficiently reliable understanding of the transactions moving through it.
 
----
+Suddenly, a model’s accuracy stopped being a technical metric and became an institutional permission slip.
 
-### AI Is Eating the Front Half
+Consider something as ordinary as buying breakfast at an IHOP operating inside a Best Western. The customer purchased pancakes. The transaction record might tell you they purchased lodging. Both the merchant information and the transaction could be technically valid while the resulting classification was wrong. Now imagine having to resolve that ambiguity across millions of transactions.
 
-Inside institutions like Wells Fargo, decision-making is moving earlier in the lifecycle.
+That is what happens when AI moves decision-making earlier in the lifecycle. Classification, fraud detection, anomaly detection, and routing increasingly happen before a transaction reaches settlement. Models can influence whether a payment proceeds, gets delayed, requires additional verification, or is stopped altogether. The shift is less about speed than about timing. By the time a transaction reaches the next institution, consequential decisions may already have been made about it.
 
-Classification. Fraud detection. anomaly detection. routing.  
-Work that once required human review is now handled by models that operate before a transaction reaches settlement.
+At the same time, the back half of the system is flattening. Payment networks like RTP and FedNow can move money between financial institutions in seconds. Once settlement occurs, the original payment is final. Recovering money sent in error may require a separate transaction, cooperation between institutions, and an investigation into what happened.
 
-The shift is not just speed. It is timing.
+The payment can be finished long before the problem is.
 
-The system is no longer waiting to decide.  
-It arrives pre-judged.
+When both forces act at once, the middle doesn't disappear—it gets squeezed into a thinner, more volatile role. The responsibilities historically distributed among clearinghouses, financial institutions, payment networks, and operational teams do not vanish simply because a transaction happens faster. Someone still has to investigate exceptions, establish what happened, determine who has authority to intervene, and decide who ultimately carries the loss.
 
-Risk becomes predictive instead of reactive.  
-Margin becomes dynamic instead of fixed.  
-Intervention happens before the clearinghouse ever sees the trade.
+We have become extraordinarily good at compressing the time required to execute a decision. We have been considerably less successful at compressing the time required to understand its consequences.
 
-This compresses the front half of the system.
+AI accelerates decisions. Faster settlement accelerates consequences.
 
-It removes delay, but it also removes a layer of deliberation that used to exist between intent and execution.
-
----
-
-### Blockchain Is Flattening the Back Half
-
-At the same time, settlement is changing.
-
-Distributed ledgers reduce reconciliation.  
-Shared state replaces parallel books.  
-Finality moves closer to transaction time.
-
-In traditional systems, settlement required trust in an institution to maintain the record.  
-With blockchain, the record is maintained through agreement across participants.
-
-The record no longer needs an owner.  
-It needs consensus.
-
-This compresses the back half of the system.
-
-It removes friction, but it also removes the space where errors could be corrected before they became permanent.
-
----
-
-### The Compression Problem
-
-When both forces act at once, the system narrows.
-
-AI pushes decisions forward.  
-Blockchain pulls settlement backward.
-
-The clearinghouse does not disappear.  
-It gets compressed into a thinner, more volatile role.
-
-It becomes responsible for the moments where the system is wrong.
-
-Not slow.  
-Not inefficient.  
-Wrong.
-
-A model misclassifies a transaction.  
-A risk signal fails under correlated stress.  
-A valid transaction produces an invalid outcome.
-
-These are not edge cases. They are the moments that define whether the system can be trusted.
-
----
-
-### Wells Fargo Is Not Replacing the Clearinghouse
-
-Wells Fargo and similar institutions are not removing this layer.  
-They are recomposing it.
-
-AI reduces manual decision layers.  
-Multiple settlement rails coexist. RTP. FedNow. internal ledgers. blockchain experiments.
-
-No single system replaces the clearinghouse.  
-The institution becomes the orchestrator across systems that operate at different speeds and levels of finality.
-
-They do not choose a rail.  
-They manage the conditions under which each rail is trusted.
-
-That is a different job than bookkeeping.
-
-It is closer to governance.
-
----
-
-### The Part No One Solves
-
-AI can be wrong.  
-Blockchain can be irreversible.  
-Markets can break in ways that models and rules do not anticipate.
-
-When those conditions align, the system produces outcomes that are internally consistent and externally unacceptable.
-
-That is where the clearinghouse still lives.
-
-Not as infrastructure.  
-As responsibility.
-
-Someone has to decide what happens when a correct system produces the wrong result.  
-Someone has to absorb loss, unwind state, or intervene against the logic of the system itself.
-
-That function does not compress.  
-It becomes more exposed.
-
----
-
-AI accelerates decisions.  
-Blockchain accelerates consequences.  
-
-The clearinghouse remains because neither can absorb failure.
-
-The system still needs a place where responsibility lives.
+Responsibility still needs somewhere to live.
