@@ -10,83 +10,46 @@ tags: ["SYSTEMS", "CIVIC-INFRASTRUCTURE", "SCIENCE-FICTION"]
 tier: "tier-1"
 ---
 
-One of the strangest things about the Enterprise-D is that somewhere during red alert, a child was probably trying to sleep through it.
+Somewhere aboard the *Enterprise-D* during red alert, a child was probably trying to sleep through it.
 
-Not on the bridge.
-Not in engineering.
-Not staring down a viewscreen while sirens echoed through the ship.
+I sometimes imagine that child beneath a blanket while, several decks away, the adults argued about spatial anomalies, hostile intent, or whether the shields would hold another impact.
 
-Just asleep beneath a blanket while somewhere nearby the adults argued about spatial anomalies, hostile intent, or whether the shields would hold another impact.
+I spent a considerable amount of time thinking about this while writing [*Queen’s Triad*](/writing/does-it-make-life-better/), a six-hundred-page *Star Trek* manuscript.
 
-That detail changes the entire emotional geometry of Star Trek.
+In the version of the ship I built, the klaxon didn’t sound inside the classrooms during red alert. Only the red bands beside the doors illuminated, because instructions are easier to hear when fear isn’t amplified for children.
 
-The Enterprise was never simply a warship. Starfleet could have built one of those easily enough. Narrow corridors. Minimal comforts. Tactical efficiency over everything else. Instead, the Galaxy-class carried schools, families, botanists, teachers, musicians, civilians, diplomats, and children wandering carpeted corridors with the casual confidence of kids raised to believe the future was fundamentally survivable.
+Within thirty-eight seconds, a civilian-support officer wearing a blue emergency band arrived to clear Classroom Seven. The children moved through an ordinary-looking doorway into an inner suite buffered deeper inside the saucer, with independent air, power, water, and pressure walls. A lifeboat designed to stay inside the ship.
 
-Even now, decades later, people still debate whether families belonged aboard a ship like that.
+Parents on duty didn’t have to abandon their posts to find their children. A confirmation appeared across their displays:
 
-Honestly, it is a fair question.
+**CHILD ACCOUNTED FOR — CLASSROOM SEVEN**
 
-The Enterprise spent an alarming amount of time sticking its hand directly into the cosmic ant bed of the universe. Temporal distortions. Romulans. Borg cubes. Spaceborne plagues. Sentient crystals. Entire civilizations one misunderstanding away from catastrophe. From a purely operational standpoint, bringing children into that environment feels almost absurd.
+Four minutes and twelve seconds after the order, the bridge received its own confirmation:
 
-Yet Star Trek kept insisting on it anyway.
+**CIVILIAN COMPLEMENT ACCOUNTED FOR**
 
-That insistence is interesting.
+Inside the shelter, someone asked if they got the square crackers.
 
-Because the moment children exist aboard the ship, the Enterprise stops being merely strategic infrastructure. It becomes a society.
+“After the count.”
 
-The classrooms matter.
-The arboretums matter.
-Ten Forward matters.
-The sound of laughter in the corridor matters.
+That detail changes the entire emotional geometry of *Star Trek*. The *Enterprise* was never simply a warship. Starfleet could have built one of those easily enough—narrow corridors, minimal comforts, tactical efficiency over everything else. Instead, the Galaxy-class carried schools, families, botanists, teachers, musicians, civilians, diplomats, and children wandering carpeted corridors with the casual confidence of kids raised to believe the future was fundamentally survivable.
 
-Those things are not decorative worldbuilding details. They are philosophical declarations. Starfleet was not merely exploring space. It was attempting to preserve the continuity of civilization while doing so.
+Even now, decades later, people still debate whether families belonged aboard a ship like that. Honestly, it is a fair question. The *Enterprise* spent an alarming amount of time sticking its hand directly into the cosmic ant bed of the universe—temporal distortions, Romulans, Borg cubes, spaceborne plagues, sentient crystals, entire civilizations one misunderstanding away from catastrophe. From a purely operational standpoint, bringing children into that environment feels almost absurd.
 
-That changes the ethics of command entirely.
+Yet *Star Trek* kept insisting on it anyway, and that insistence is interesting. The moment children exist aboard the ship, the *Enterprise* stops being merely strategic infrastructure. It becomes a society. The classrooms, the arboretums, Ten Forward, and the sound of laughter in the corridor aren't decorative worldbuilding details; they are philosophical declarations. Starfleet was not merely exploring space. It was attempting to preserve the continuity of civilization while doing so.
 
-A captain responsible only for tactical outcomes can make colder decisions than one responsible for families. The presence of civilians alters the moral weight of every confrontation because the stakes are no longer abstract. Somewhere below deck, there are violin lessons, unfinished homework assignments, couples arguing over dinner reservations, and children who have not yet learned enough about the universe to be afraid of it.
+That changes the ethics of command entirely. The officers aboard the *Enterprise* had chosen Starfleet. The children aboard it had inherited the consequences of that decision. Somewhere below deck, there are violin lessons, unfinished homework assignments, couples arguing over dinner reservations, and children who have not yet learned enough about the universe to be afraid of it. The ship has to remain livable.
 
-The ship has to remain livable.
+Even the engineering of the *Enterprise* reflected that priority. The saucer section could separate from the rest of the ship, allowing the civilian population to move away from danger while the remaining crew responded to it.
 
-That may be why the saucer separation always felt symbolically important even beyond its engineering logic. The Enterprise was literally designed so the civilian city could detach from the combat vessel if necessary. Even structurally, Starfleet seemed to understand that preserving ordinary life mattered as much as winning the fight itself.
+What interested me while writing those scenes was how much additional work the adults had to undertake for the children to experience something approaching normalcy. Someone had to design the shelter, establish the procedures, train the staff, maintain the equipment, and make sure a parent standing watch in engineering knew their child was safe without having to leave their post. During crisis, the burden shifted toward the capable—security officers moving toward danger, engineers keeping systems alive, medical staff absorbing trauma, leadership coordinating impossible decisions—while children still had classrooms.
 
-The older I get, the more fascinating that feels.
+Ordinary life during extraordinary circumstances is an engineering accomplishment.
 
-Most systems under pressure begin sacrificing humanity first.
+We question the wisdom of bringing children aboard a starship while routinely asking them to navigate housing insecurity, underfunded schools, deteriorating infrastructure, and digital environments designed around the capture of their attention. We have become remarkably comfortable with certain kinds of danger simply because they are familiar.
 
-Public spaces shrink.
-Institutions harden.
-Efficiency replaces care.
-Vulnerability becomes treated like operational drag rather than collective responsibility.
+What made the *Enterprise* so interesting to me was the refusal to let danger become the organizing principle of ordinary life aboard the ship. Even at the edge of the unknown, there were still concerts, classrooms, families, and children asleep somewhere beneath the stars while the adults tried to keep the ship together.
 
-The Enterprise moved in the opposite direction. During crisis, the burden shifted toward the capable.
+I spent an extraordinary amount of time working out how to evacuate Classroom Seven.
 
-Security officers moved toward danger.
-Engineers kept systems alive.
-Medical staff absorbed trauma.
-Leadership coordinated impossible decisions.
-
-Meanwhile, children still had classrooms.
-
-That is not weakness.
-That is a civilization deciding what must remain intact even during instability.
-
-Modern audiences often question the realism of families aboard the Enterprise while living inside societies that routinely expose children to instability every day.
-
-Underfunded schools.
-Failing infrastructure.
-Housing insecurity.
-Environmental collapse.
-Digital systems optimized for extraction rather than wellbeing.
-
-We place children inside fragile systems constantly. We simply stopped framing those conditions as emergencies because they became ambient.
-
-Star Trek, strangely enough, understood something many real institutions still struggle to grasp:
-
-A society reveals itself by what it chooses to protect when conditions become dangerous.
-
-The Enterprise-D was not naïve about danger. The ship encountered it constantly. What made the vision radical was the refusal to let danger become the organizing principle of life aboard the vessel.
-
-Even at the edge of the unknown, there were still concerts.
-Still classrooms.
-Still families.
-Still children asleep somewhere beneath the stars while the adults tried to keep the ship together.
+What I remember most clearly is the kid asking about the crackers.
