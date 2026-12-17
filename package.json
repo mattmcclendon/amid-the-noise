@@ -14,7 +14,8 @@
     "sync:sheet": "node scripts/sync-google-sheet.js",
     "audit:chunks": "node scripts/audit-editorial-chunks.js",
     "audit:dates": "node scripts/audit-editorial-dates.js",
-    "export:calendar": "node scripts/export-editorial-calendar.js"
+    "export:calendar": "node scripts/export-editorial-calendar.js",
+    "audit:voice": "node scripts/audit-editorial-voice.js"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.18",

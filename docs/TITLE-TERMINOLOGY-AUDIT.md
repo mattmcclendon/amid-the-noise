@@ -72,6 +72,10 @@ This is useful thematic recurrence when each term retains a concrete referent. T
 
 **Source files:** The correspondingly named Markdown files under `src/pages/writing/`.
 
+## Toy Story and Toy Stories
+
+Reviewed December 17, 2026. *Toy Story* (December 29, 2026) examines how the other toys help preserve Woody’s status as Andy’s favorite. *Toy Stories* (June 17, 2027) follows how viewers learn to recognize motives as they grow older. The subtitles distinguish the two essays. Keep both titles and URLs, and include the subtitles when listing them together.
+
 ## Ongoing editorial test
 
 ### Case-study title pass, December 11, 2026

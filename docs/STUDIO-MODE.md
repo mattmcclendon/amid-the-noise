@@ -53,17 +53,17 @@ Do not begin prose until the inquiry is clear enough to sustain genuine explorat
 
 - **What Matthew noticed.** This is the seed crystal for the piece, not merely a prompt.
 - Why the observation mattered or refused to go away.
-- The provisional thesis, while allowing it to change during writing.
-- The hidden structure or larger systems question beneath the obvious topic.
+- The memory, question, or provisional claim worth following. A memory can stand on its own.
+- How far the observation reaches. Follow a larger systems question only if the material raises one.
 - The human artifact: the concrete moment, phrase, exchange, decision, object, or experience that gives the idea a human point of entry.
 - The assumption being questioned.
-- The strongest counterargument or alternative explanation.
+- The strongest counterargument or alternative explanation when the piece makes a claim.
 - The evidence that would change the current thinking.
 - What is fact, inference, opinion, and still uncertain.
 
 Prefer a specific observation over a topic label. “Write about AI and memory” is a subject. “Linda used the word *memory*, and I realized I was no longer sure I had been using it correctly” is the beginning of an inquiry.
 
-Collect the questions created by the observation. Explore why they matter before deciding what the piece must prove.
+Collect the questions created by the observation. Leave room for what Matthew still cannot explain.
 
 ### Phase 2: Structure
 
@@ -129,9 +129,9 @@ Revision protects the cognitive path while removing anything false, performative
 
 Before a draft is finished:
 
-- verify that the piece begins with what Matthew noticed and exposes the larger question beneath the obvious topic;
+- verify that the piece begins with what Matthew noticed and apply the voice, scale, and endings gate below;
 - confirm that conclusions emerge from observation and reasoning;
-- represent the strongest counterargument fairly;
+- where the essay makes an argument, represent the strongest counterargument fairly;
 - distinguish fact, inference, memory, opinion, and uncertainty;
 - verify factual claims that require verification;
 - preserve nested thoughts that resolve real dependencies and return;
@@ -140,7 +140,19 @@ Before a draft is finished:
 - read for whether Matthew could plausibly say the piece aloud;
 - apply the full McClendon strict pass for keystone work and whenever it is explicitly requested.
 
-The draft succeeds when it feels like the transcript of an intelligent conversation rather than the manuscript of a prepared speech. The reader should not merely receive a conclusion; the reader should experience an observation becoming a more precise model of the world.
+The draft succeeds when the reader can follow the experience or the reasoning in Matthew’s own voice. A vividly remembered scene can be complete even when its meaning remains open.
+
+### Voice, scale, and endings
+
+Run this review before recommending a lock, including during BUFFER refactors. Compare the proposed draft with the three essays on either side of its publication date, where available. For an unscheduled piece, use its intended neighbors or the most recent published essays. During a batch, compare the revisions with one another too.
+
+1. **Voice.** Read the openings, turns, and endings together. Watch for “The older I get,” “That may be why,” and “The strange thing about,” along with different words doing the same job. Read the passage without the phrase. Keep it if it contributes something specific, such as a real change of mind with age or honest uncertainty. If it only announces a turn, let the next sentence carry it. Swapping in a synonym can leave the habit intact.
+2. **Scale.** Where does the essay move from “I” to “we,” or from a place to a claim about civilization? Identify what the wider claim explains and what supports it. If the passage could close several unrelated essays unchanged, try returning to the particular person, place, or object. Let a memory remain a memory when it already carries the point.
+3. **Ending.** Read once without the final explanation. What does the reader lose? Keep a conclusion that changes how we understand the scene. If it only explains an image that already landed, consider stopping there. Preserve real uncertainty without adding a moral or a rhetorical question. In “When Systems Still Had Accents,” the soda leaving Altus with a little of the town inside it already did the work.
+
+Use `npm run audit:voice -- <essay-path>` for a read-only comparison with nearby dated essays. Pass multiple paths for a batch or omit paths to scan the dated archive, including scheduled pieces. For a pasted revision, check the new text directly against the neighboring results. The file on disk may still be the earlier version.
+
+The review is required. A rewrite is optional. A match alone never fails a draft, and a clean scan cannot establish that the ending works. For a concern that affects the piece, quote the passage, explain the effect, and recommend keeping, narrowing, or cutting it. Avoid reporting routine passes or adding review notes to the essay.
 
 ## Editorial purpose
 
@@ -153,9 +165,9 @@ A Studio Mode piece should do at least one of the following:
 - show how design, policy, infrastructure, or memory distributes consequence;
 - name a pattern that becomes difficult to ignore once seen;
 - carry an existing idea into a more consequential domain;
-- preserve an experience whose meaning arrived later.
+- preserve an experience, including one whose meaning remains unresolved.
 
-The objective is not content volume. Each piece should add a durable idea, a useful distinction, or a sentence capable of carrying future work.
+An image, an unanswered question, or a useful distinction can each give a piece lasting value.
 
 ## Editorial posture
 
@@ -177,10 +189,11 @@ The author notices structure, but people remain the reason the structure matters
 
 ## The governing idea
 
-Every piece needs one governing idea that can be stated plainly.
+Identify what holds the piece together. For a memory, this can be an image, a feeling, or an unanswered question. For an argument, state the governing idea plainly.
 
 Examples from the current standard:
 
+- The city stamped on a soda bottle mattered to the child who turned it over, even if the adult cannot say why the soda tasted different.
 - Modernization fails when institutions erase the history embedded in inherited systems.
 - Trust emerges from a system’s capacity to absorb imperfect inputs without losing integrity.
 - Discovery is shaped by what a system makes easier to find.
@@ -324,7 +337,7 @@ Use evidence when the reader needs more than the author’s observation.
 
 - Link the primary source or strongest available source at the sentence it supports.
 - State what the evidence establishes and what it does not.
-- Distinguish reporting, inference, memory, and opinion.
+- Distinguish reporting, inference, memory, and opinion. Check dates, scope, and attribution. Preserve a remembered impression while qualifying an unverified cause. Never invent a first-person memory for Matthew.
 - Prefer one consequential fact over several decorative statistics.
 - Do not add citations to claims that are plainly personal or interpretive.
 - Do not collect sources at the end unless the format specifically requires references.
@@ -346,6 +359,7 @@ Do not summarize the article.
 The ending should perform one final piece of work:
 
 - return to the opening with changed meaning;
+- leave the reader inside a specific memory without interpreting it further;
 - name the responsibility created by the argument;
 - expose the cost of leaving the pattern unexamined;
 - preserve an unresolved but properly framed question;
@@ -355,9 +369,9 @@ The final line should feel earned by the preceding paragraphs. It should not beh
 
 ## McClendon strict
 
-“McClendon strict” is the mandatory final editorial pass for keystone work and whenever explicitly requested.
+Apply McClendon strict to keystone drafts, whenever explicitly requested, and before publishing or scheduling any essay. A completed review of unchanged text still counts.
 
-Apply every test below.
+Apply every test below, including the voice, scale, and endings gate in Phase 6. Revisit it if the draft changed after review.
 
 ### Authenticity
 
@@ -368,7 +382,7 @@ Apply every test below.
 
 ### Structural integrity
 
-- Can the governing idea be stated in one sentence?
+- Can you name the observation, memory, question, or idea holding the piece together?
 - Does every section materially advance it?
 - Is any section present only because the topic seems to require coverage?
 - Does the article turn, or does it merely accumulate adjacent points?
@@ -391,13 +405,13 @@ Apply every test below.
 
 - Replace abstract praise or condemnation with the mechanism producing the outcome.
 - Remove adjectives that tell the reader how consequential something is.
-- Remove throat-clearing, scene-setting, and duplicated conclusions.
+- Remove throat-clearing and duplicated conclusions. Keep scene-setting that gives the reader a place, a perspective, or evidence.
 - Replace vague collectives such as “society,” “people today,” and “we all” unless the claim truly applies.
 - Keep technical vocabulary only when a less precise phrase would lose meaning.
 
 ### AI-tell removal
 
-Reject or rewrite:
+Review these patterns in context. Revise where they obscure the thought or make the voice sound rehearsed.
 
 - “In today’s rapidly changing world” and equivalent era-setting openings;
 - “At its core,” “at the heart of,” “in many ways,” and “it is important to note”;
@@ -458,6 +472,8 @@ Record meaningful collisions in `docs/TITLE-TERMINOLOGY-AUDIT.md`. Do not silent
 
 Drafting, editing, and local preview do not authorize publication.
 
+Stop proposing edits when the remaining choices are matters of taste. Once Matthew approves a version, preserve its wording, paragraph breaks, and existing metadata unless a change was requested. Check for formatting lost in pasted text and placeholder links. Restore agreed formatting and verified destinations. Flag any new issue that would materially change the approved meaning before changing the prose.
+
 Before publishing or scheduling:
 
 1. Complete the McClendon strict pass.
@@ -466,10 +482,11 @@ Before publishing or scheduling:
 4. Run `npm run sync:sheet`.
 5. Run `npm run sync:calendar`.
 6. Commit and push only when publication or scheduling has been explicitly approved.
+7. After deployment, verify the live text, links, artwork, displayed date, and calculated reading time. Distinguish a working direct link from inclusion in a scheduled listing.
 
 ## Final test
 
-A finished Studio Mode piece should leave the reader with a sharper way to see something that was already shaping their life.
+A finished Studio Mode piece can leave the reader with a sharper understanding, a vivid memory, or a question worth living with.
 
 A finished research webpaper should also survive a skeptical reading: its sources should support the claims assigned to them, its qualifications should remain visible, and its synthesis should be more valuable than the collection of facts beneath it.
 
