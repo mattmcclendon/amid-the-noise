@@ -50,7 +50,7 @@ In 2012, I stood in front of more than seven thousand people at the Mandalay Bay
 
 What I remember most fondly about that period was how frequently I ran into something that expanded my understanding of what software could accomplish.
 
-I was in my forties, had spent much of my adult life working in technology, and was regularly discovering entire disciplines I knew almost nothing about.
+I was in my late thirties, had spent much of my adult life working in technology, and was regularly discovering entire disciplines I knew almost nothing about.
 
 One of the advantages of developing a reputation as someone who could get shit done was that I was given a fair amount of latitude to explore things that had very little to do with my immediate responsibilities.
 
