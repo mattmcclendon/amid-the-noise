@@ -122,12 +122,15 @@ const resumeEntries = [
     description: 'Designed consumer software across personalized portals, social networks, and mobile applications, developing interaction standards and reusable design patterns across emerging digital platforms.',
     links: [
       { kind: 'Case study', href: '/work/designing-systems-before-they-were-called-systems/' },
-      { kind: 'Field study', href: '/writing/field-studies/stanford-improv/' },
+      { kind: 'Field study', href: '/writing/field-studies/stanford-improv/', showCompany: true },
     ],
   },
 ].map((entry) => ({
   ...entry,
-  links: entry.links.map((link) => ({ ...link, title: getStudy(link.href).title })),
+  links: entry.links.map((link) => {
+    const { title, company } = getStudy(link.href);
+    return { ...link, title, attribution: 'showCompany' in link && link.showCompany ? company : undefined };
+  }),
 }));
 
 const managementDisciplines = [
@@ -230,6 +233,7 @@ const howIWork = [
                     {entry.links.map((link) => (
                       <li>
                         <a href={link.href}><span class="resume-link-kind">{link.kind}:</span> {link.title}</a>
+                        {link.attribution && <span class="resume-link-company"> ({link.attribution})</span>}
                       </li>
                     ))}
                   </ul>
@@ -581,6 +585,10 @@ const howIWork = [
 
   .resume-link-kind {
     font-weight: 600;
+  }
+
+  .resume-link-company {
+    color: var(--secondary);
   }
 
   @media (max-width: 600px) {
