@@ -12,7 +12,7 @@ tier: "tier-1"
 
 I was in eighth grade when the *Enterprise* arrived at Starbase 74.
 
-That is not quite the same thing as saying I remember the episode, although I do. What I remember most clearly is the ship itself: the enormous doors of the starbase opening, the *Enterprise* moving inside, the umbilicals attaching to the hull, the personnel bridge reaching toward the neck of the ship. Suddenly this thing I had been watching every week was not simply a stage on which stories happened. It was an object. It had to dock somewhere. It had to connect to other things. People had to maintain it, walk aboard it, refuel whatever needed refueling, service systems, move equipment, inspect components.
+What I remember most clearly is the ship itself: the enormous doors of the starbase opening, the *Enterprise* moving inside, the umbilicals attaching to the hull, the personnel bridge reaching toward the neck of the ship. Suddenly this thing I had been watching every week was not simply a stage on which stories happened. It was an object. It had to dock somewhere. It had to connect to other things. People had to maintain it, walk aboard it, refuel whatever needed refueling, service systems, move equipment, inspect components.
 
 The future had infrastructure.
 
@@ -42,7 +42,7 @@ More unexpectedly, I realized that may be the kind of story I most enjoy telling
 
 ---
 
-## The problem does not have to get larger
+## The Problem Does Not Have to Get Larger
 
 The first clue probably should have been that I did not want very much to break.
 
@@ -64,7 +64,7 @@ That turns out to be a very productive place to write from. It is also, perhaps 
 
 Most difficult problems are not difficult because nobody knows anything. They are difficult because many people know different things, often correctly, and those forms of knowledge do not automatically resolve into a responsible decision.
 
-The engineer understands the machine. The physician understands the body. The lawyer understands the authority. The operator understands what actually happens at three in the morning when the elegant process diagram collides with reality. The executive understands the constraint nobody else can see. The person living inside the system understands the cost everyone else has converted into a number.
+The engineer understands the machine, the physician understands the body, and the lawyer understands the authority. The operator understands what actually happens at three in the morning when the elegant process diagram collides with reality. The executive understands the constraint nobody else can see, and the person living inside the system understands the cost everyone else has converted into a number.
 
 Everyone may be right, and the decision can still be wrong.
 
@@ -82,7 +82,7 @@ Once I saw that, I could imagine taking the same kind of story almost anywhere.
 
 Science fiction makes all of that possible. Yet I could write the same kind of story as a western.
 
-I could place it in the nineteenth century and let a town change because the railroad arrives, not because someone has decided to rob the bank but because the railroad changes land, movement, authority, commerce, time, communication, opportunity and who gets left behind. I could set a story aboard an ocean liner, or inside an archaeological expedition, or in a government office, or in a hospital before antibiotics, or somewhere in Europe a century or two ago where a perfectly rational institution begins encountering evidence that its understanding of the problem is incomplete.
+I could place it in the nineteenth century and let a town change because the railroad arrives—not because someone has decided to rob the bank, but because the railroad changes land, movement, authority, commerce, time, communication, opportunity, and who gets left behind. I could set a story aboard an ocean liner, or inside an archaeological expedition, or in a government office, or in a hospital before antibiotics, or somewhere in Europe a century or two ago where a perfectly rational institution begins encountering evidence that its understanding of the problem is incomplete.
 
 The furniture changes. The thing I am interested in does not.
 
@@ -92,11 +92,11 @@ Apparently I can spend a very long time with those questions.
 
 ---
 
-## The characters had not changed
+## The Characters Had Not Changed
 
 There was another discovery inside the book that took longer to notice because it felt, at first, like nostalgia.
 
-Writing *Queen’s Triad* meant spending months with characters I had first met when I was thirteen or fourteen years old. That is a strange privilege. Jean-Luc Picard, Beverly Crusher, Data, Tasha Yar, Geordi La Forge, Deanna Troi and William Riker are not simply fictional characters to me in the ordinary sense. They are people I have been watching at different points in my own life for almost four decades.
+Writing *Queen’s Triad* meant spending months with characters I had first met when I was thirteen or fourteen years old. That is a strange privilege. Jean-Luc Picard, Beverly Crusher, Data, Tasha Yar, Geordi La Forge, Deanna Troi, and William Riker are not simply fictional characters to me in the ordinary sense. They are people I have been watching at different points in my own life for almost four decades.
 
 The temptation, when returning to something from childhood, is to assume the pleasure comes from finding the thing unchanged. What interested me was almost the opposite.
 
@@ -134,7 +134,7 @@ I think that is where *Queen’s Triad* stopped being an exercise in filling a c
 
 ---
 
-## A question that refuses to close the argument
+## A Question That Refuses to Close the Argument
 
 Eventually the story found the question that organized almost everything else.
 
@@ -160,7 +160,7 @@ Stories let consequences breathe.
 
 ---
 
-## The smallest event in the book
+## The Smallest Event in the Book
 
 The manuscript became much longer than I expected. The world became larger, and the mystery became more complicated. There are first-contact protocols, transporter theory, planetary ecology, computer architecture, orbital mechanics, command authority, families aboard starships, and a civilization that learned to separate knowledge from permission.
 
@@ -172,7 +172,7 @@ The Author’s Note calls it perhaps the smallest event in the book. Then I wrot
 
 I did not plan that ending when I began, and I certainly did not begin with the intention of identifying my preferred narrative form. I found that by following the problems.
 
-That may be what I enjoyed most about writing *Queen’s Triad*. I did not have to manufacture catastrophe to keep moving. I could let people notice things, let them be wrong without making them foolish, and let another person see something different without turning disagreement into conflict. An answer could solve one problem and create another question. Competence could be interesting. Uncertainty could remain uncertain long enough to become useful.
+What I enjoyed most about writing *Queen’s Triad* was discovering how much room that left for people to remain intelligent, disagree honestly, and change their minds. Competence could be interesting. Uncertainty could remain uncertain long enough to become useful.
 
 Maybe that is what slow-burn mystery means to me: not a body on the library floor or the identity of the killer, but a question held open long enough for the world around it to become visible.
 
