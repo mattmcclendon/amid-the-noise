@@ -9,6 +9,9 @@ const sectionIntro = 'Longer arguments developed out of field observations, ente
 
 const webPaperModules = import.meta.glob('./*.md', { eager: true });
 
+// Earlier PDF editions can be acknowledged in the index independently of the web paper header.
+const revisedEditions = new Set(['graceful-degradation']);
+
 const webPaperBlurbs: Record<string, string> = {
   'graceful-degradation':
     'A system can degrade gracefully at the interconnection scale while the people depending on it experience total failure at home. Comparing terrestrial grid outages with off-world infrastructure, this paper argues that engineering keeps a system standing, while governance must decide what survives, for whom, and for how long.',
@@ -40,6 +43,8 @@ const webPapers = Object.entries(webPaperModules)
 
     const frontmatter = mod.frontmatter ?? {};
     const slug = path.replace('./', '').replace('.md', '');
+    const revised = revisedEditions.has(slug) ||
+      (frontmatter.showRevisionHistory !== false && frontmatter.revisionDate);
 
     return {
       title: frontmatter.title ?? slug,
@@ -49,7 +54,7 @@ const webPapers = Object.entries(webPaperModules)
         ? `Web Paper · ${new Intl.DateTimeFormat('en-US', {
             month: 'long',
             year: 'numeric',
-          }).format(new Date(frontmatter.pubDate ?? frontmatter.date ?? ''))}${frontmatter.showRevisionHistory !== false && frontmatter.revisionDate ? ' · Revised' : ''}`
+          }).format(new Date(frontmatter.pubDate ?? frontmatter.date ?? ''))}${revised ? ' · Revised' : ''}`
         : 'Web Paper',
       description: webPaperBlurbs[slug] ?? frontmatter.description ?? '',
       draft: frontmatter.draft ?? false,
