@@ -1,80 +1,68 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "Half-Presence"
-subtitle: "Some absences arrive slowly"
+subtitle: "Some absences arrive slowly."
 description: "A reflection on addiction, professional absence, and the delayed realization that instability rarely harms only the person carrying it."
 pubDate: "2027-04-08"
 heroImage: "/images/writing/half-presence.png"
-heroAlt: "An empty office hallway at dusk with light still glowing from distant rooms"
+heroAlt: "A figure seen from behind fades into an empty office overlooking a city at sunset."
 tags: ["Recovery", "Continuity", "Systems Thinking"]
 tier: "tier-1"
 ---
 
-A former teammate passed away unexpectedly.
+A former teammate passed away unexpectedly. I found out almost two weeks later through LinkedIn. By the time the posts surfaced in my feed, dozens of people had already shared stories and photographs. The entire team seemed to reappear at once, gathered around the memory of someone they had loved working beside.
 
-I found out almost two weeks later through LinkedIn.
-
-By the time the posts surfaced in my feed, dozens of people had already shared stories and photos. I recognized nearly every name in the comments immediately. The entire team seemed to reappear at once, gathered around the memory of someone they had loved working beside.
+I recognized nearly every name in the comments.
 
 Mine was missing.
 
-At first, I felt the distance in that.
+At first I felt the distance in that. Then I understood it.
 
-Then I understood it.
+He and I had started our working relationship under somewhat difficult circumstances. Eventually, we worked remarkably well together. Years later, after we had both moved on professionally, we exchanged a few messages about getting together for lunch. He was supportive of the possibility of my joining the company where he was working.
 
-Years earlier, I had walked away from that team during one of the worst periods of my life. Not cleanly. Not honestly. I disappeared in stages. Messages stopped getting answered. Meetings were missed. Work that once came naturally started arriving late or incomplete, when it arrived at all.
+We never did get around to lunch.
+
+Years earlier, I had walked away from that team during one of the worst periods of my life, neither cleanly nor honestly. I disappeared in stages. I stopped answering messages. I missed meetings. Work that once came naturally started arriving late or incomplete, when it arrived at all.
 
 I was using heavily by then.
 
-At the time, I understood the damage mostly in terms of what it was doing to me.
-
-I could see my own collapse clearly enough. The jobs disappearing. The instability. The growing inability to stay connected to my own life consistently for more than a few weeks at a time. I knew trust was thinning out around me, even if I did not fully understand what people around me were carrying because of it.
+At the time, I understood the damage mostly in terms of what it was doing to me. I could see my own collapse clearly enough. The jobs disappearing, the financial instability, the growing inability to stay connected to my own life consistently for more than a few weeks at a time. I knew trust was thinning out around me, even if I did not fully understand what other people were carrying because of it.
 
 What I did not understand was the wider radius.
 
-The motel room someone checked into after me that still smelled like smoke.
+The motel room someone checked into after me that still smelled like smoke. The unfinished work quietly redistributed to people already carrying enough. The commitments someone else eventually had to explain, renegotiate, or fulfill.
 
-The unfinished work quietly redistributed to people already carrying enough.
+Eventually, I realized that depending on me required contingency planning.
 
-The realization, eventually, that depending on me required contingency planning.
+Most of the damage was remarkably ordinary. It came from inconsistency, from becoming someone other people had to plan around. I could be present enough to participate in a conversation, offer an idea, make a commitment, and leave someone reasonably confident that I would follow through.
 
-Most of the damage wasn't dramatic.
+Sometimes I did.
 
-It came from inconsistency.
+I suspect that made it considerably more difficult to know when I wouldn't.
 
-From becoming someone other people had to plan around.
+For years afterward, I still thought about that company as though I had simply left during a difficult season. In my head, the connection remained more intact than it really was. After I got sober the first time, I applied for positions there on several occasions. Looking back, I think I assumed sobriety fixed more than it actually did. Some part of me believed I could return to the interrupted version of my life that had existed before everything fell apart.
 
-During active addiction, I thought almost entirely about the harm I was doing to myself. Recovery has forced me to look at the rest of it too. Other people quietly absorbing the instability while I moved through life in fragments.
+It was not waiting.
 
-For years afterward, I still thought about that company as though I had simply left during a difficult season. In my head, the connection remained more intact than it really was.
-
-After I got sober the first time, I applied back a few times.
-
-Looking back, I think I assumed sobriety fixed more than it actually did. Some part of me believed I could return to the interrupted version of my life that had existed before everything fell apart.
-
-It wasn't waiting.
-
-The team had already adapted to my absence long before I accepted it myself.
-
-That realization hurt in a different way than losing the job.
+The team had already adapted to my absence long before I accepted it myself. That realization hurt in a different way than losing the job.
 
 Recovery restores awareness faster than it restores continuity.
 
-Sometimes the awareness arrives years later.
+I have thought about those messages with my former teammate several times since learning of his death. He had firsthand experience working with me when I was capable, engaged, and dependable. He also had firsthand experience working with me when I wasn't.
 
-Sometimes it arrives through something as ordinary as noticing your name missing from a list of people remembering someone who mattered.
+I think he may have been open to second chances. I will never know exactly how he felt about the first one.
 
-None of this makes the people who moved on cruel. Workplaces are living systems. They adapt around instability because they have to. Projects still move forward. Deadlines still arrive. The work continues carrying the people who remain dependable enough to carry it.
+The possibility that someone was willing to give me another chance does not erase the cost of the first one.
 
-I understand that now with more clarity than I once did.
+That is something I understand with considerably more clarity today.
 
 Not as shame exactly.
 
 More as accounting.
 
-For a long time, addiction felt like a story about self-destruction. Lately it feels more like a story about disrupted continuity. About all the ways other people quietly compensate while someone is disappearing in slow motion.
+For a long time, addiction felt like a story about self-destruction. Recovery has forced me to consider all the ways other people quietly compensated while I was disappearing in slow motion. They had their own lives, their own responsibilities, and their own reasons to be exhausted. Somewhere along the way, they had learned how to get through a working day without expecting me to be part of it.
 
-Sometimes the absence arrives long before the person understands they are already gone.
+Sometimes an absence arrives long before the person understands they are already gone.
 
 That team moved forward without me.
 
