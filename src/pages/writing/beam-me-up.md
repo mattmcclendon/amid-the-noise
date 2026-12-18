@@ -1,7 +1,7 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "Beam Me Up"
-subtitle: "Why adults still need places where imagination is allowed to breathe"
+subtitle: "Why adults still need places where imagination is allowed to breathe."
 description: "A reflection on cosplay, world-building, imagination, and the quiet human need to keep playing make-believe as adults."
 pubDate: "2027-03-04"
 heroImage: "/images/writing/beam-me-up.png"
@@ -10,68 +10,56 @@ tags: ["IMAGINATION", "CULTURE", "MEMORY"]
 tier: "tier-1"
 ---
 
-I used to genuinely love cosplaying Star Trek characters.
+I own roughly a dozen Starfleet uniforms.
 
-Not ironically. Not as a joke. Not as “camp” or nostalgia or internet content. I loved the process of stepping into another world for a little while.
+They span the various eras of *The Next Generation*, from a red captain’s tunic to engineering gold with lieutenant commander pips.
 
-The uniforms. The conventions. The conversations with strangers who instantly understood the reference points. The strange joy of walking into a hotel lobby and briefly existing inside a shared act of imagination.
+I used to genuinely love cosplaying in them. Never ironically, and never as a joke. I loved the process of stepping into another world for an afternoon, walking into an ordinary hotel lobby, and watching strangers light up because they instantly understood the reference points.
 
-I do not think enough people recognize how important that impulse actually is.
+It is surprisingly hard to find rooms like that once you grow up. Children are handed costumes and told to go build worlds. Adults are handed calendars and told to optimize the one already in front of them. Somewhere along the way, imagination gets quietly downgraded unless it can be monetized, professionalized, or turned into a five-year plan. You are welcome to imagine a business model or a product roadmap. Pure wonder starts to look suspicious.
 
-Children are encouraged to imagine worlds.
+Yet the impulse never really goes away. You see it in tabletop campaigns that have survived fifteen years of job changes and divorces, in Halloween displays that swallow entire garages, and in middle-aged software engineers painting miniature starships at 02h00 because for a few hours they get to inhabit another universe instead of merely managing this one. People do not stop needing imagination when they age. They just lose permission to express it in public without apologizing first.
 
-Adults are encouraged to optimize within the existing one.
+That is part of why *Star Trek* mattered so much to me. The uniforms were fun, sure, though the real pull was the [civilization](/writing/the-families-aboard-the-enterprise/) underneath them. A future built around curiosity instead of cynicism, where rooms full of adults tried to solve hard problems with science, diplomacy, and patience before reaching for a weapon. Putting on a uniform let you stand inside that future for a few hours, right next to the hotel bar and the conference carpet.
 
-Somewhere along the way, imagination becomes treated like an embarrassing resource unless it can be monetized, professionalized, or converted into prestige. Adults are allowed to imagine businesses, investment strategies, product roadmaps, and five-year plans. We become strangely suspicious of imagination that exists purely for wonder, play, curiosity, or emotional expansion.
+<style>
+  .publication-body figure.beam-me-up-portrait {
+    width: min(78%, 15rem);
+    margin: 0 auto 1.5em;
+  }
+  .publication-body figure.beam-me-up-portrait img {
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: center bottom;
+  }
+  @media (min-width: 44rem) {
+    .publication-body figure.beam-me-up-portrait {
+      float: right;
+      width: min(34%, 15rem);
+      margin: 0.4rem 0 1rem 1.6rem;
+    }
+  }
+</style>
 
-Yet people clearly still need it.
+<figure class="publication-figure beam-me-up-portrait">
+  <img src="/images/writing/beam-me-up-engineering-gold.webp" width="756" height="1008" loading="lazy" alt="Matthew smiling at home in a gold and black Starfleet uniform." />
+  <figcaption>Engineering gold. Working from home during COVID lockdown.</figcaption>
+</figure>
 
-You can see it everywhere once you start paying attention. Cosplay conventions. Tabletop campaigns that have lasted fifteen years. Adults building elaborate fantasy maps on YouTube. Renaissance fairs. Halloween displays that consume entire garages. Middle-aged software engineers painting miniature starships at 02h00 because for a few hours they get to inhabit another universe instead of merely surviving this one.
+I even wore the uniform to a Zoom meeting at Automation Anywhere. I was working on the plumbing of our data models at the time and joked that I was a grease jockey in the guts of the machine.
 
-There is something profoundly human underneath all of it.
+There is real relief in discovering that you are still capable of playing. Somewhere between mortgage payments, aging parents, work obligations, and remembering which morning the recycling goes out, you can forget how much you used to enjoy it. For a few hours, you get to become larger than your daily routine without turning the experience into content, hustle, or a side project.
 
-People do not stop needing imagination because they age.
+Modern adulthood can be aggressively self-serious. Conventions quietly refuse that arrangement. Beneath the costumes and the trivia sits something disarmingly human. Thousands of adults standing in a hotel lobby, giving each other temporary permission to imagine again.
 
-They stop receiving permission to express it openly.
+I recently found my Starfleet uniforms in a friend’s storage unit. Alongside them were my phasers, tricorders, combadges, rank pips, and assorted pieces of technology from a civilization that doesn’t exist yet.
 
-That is part of why I loved Star Trek specifically.
+More than $10,000 worth of *Star Trek* memorabilia.
 
-The appeal was never just the uniforms. It was the underlying civilization being imagined. A future organized around curiosity instead of cynicism. Exploration instead of extraction. Intelligence as something aspirational rather than threatening. Entire crews attempting to solve problems through diplomacy, science, ethics, and collaboration before violence.
+My first thought was, of all the things I could have found, why this?
 
-For a few hours, cosplay allowed people to step inside that future emotionally.
-
-That matters more than outsiders sometimes realize.
-
-I think adults are often carrying far more invisible exhaustion than they admit. Bills. Careers. Grief. Aging parents. Mortgage payments. Political anxiety. Questions about purpose and relevance and whether the life they built still fits the person they became.
-
-Imagination interrupts that weight for a moment.
-
-Not through denial.
-
-Through expansion.
-
-There is relief in temporarily becoming larger than your daily routines. Relief in participating in a shared fiction that allows wonder back into the room. Relief in putting on a uniform and realizing you are still capable of play without immediately apologizing for it.
-
-That last part feels important to me.
-
-Modern adulthood can become aggressively self-serious. Everything must justify itself. Every hobby must become productive. Every interest must become content. Every skill must become monetizable.
-
-Cosplay quietly refuses that framework.
-
-Sometimes people are simply trying to experience joy.
-
-Sometimes they are trying to reconnect with the imaginative parts of themselves that adulthood slowly trained them to suppress.
-
-I do not think that is childish.
-
-Honestly, I think the loss of imagination may be one of the saddest things that happens to adults over time.
-
-Not because imagination disappears entirely.
-
-Because people become embarrassed to be seen participating in it openly.
-
-That is part of why conventions always felt strangely hopeful to me. Beneath the costumes and fandom references was something much more human: thousands of adults giving each other temporary permission to imagine again.
+I’m still thinking about that.
 
 Not everything meaningful has to be practical.
 
-Sometimes a person just wants to step into a starship for an afternoon and remember that wonder is still available to them.
+I still have the uniforms.
