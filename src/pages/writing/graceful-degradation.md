@@ -5,7 +5,7 @@ subtitle: "What an Oklahoma ice storm taught me about keeping a house warm."
 description: "An ice storm left my parents without electricity for ten days. I keep coming back to the question Apollo 13’s crew faced. When we cannot keep everything running, what do we refuse to let stop?"
 pubDate: "2027-03-23"
 heroImage: "/images/writing/ten-days-in-altus.webp"
-heroAlt: "An illustration of an unlit brick house beneath ice-coated power lines on a quiet Oklahoma street at dusk."
+heroAlt: "Ten Days in Altus, beside a brick house, bare tree and power lines coated in ice."
 tags: ["Infrastructure", "Resilience", "Systems Design"]
 tier: "tier-1"
 ---
