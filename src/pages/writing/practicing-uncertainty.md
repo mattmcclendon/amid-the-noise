@@ -10,107 +10,52 @@ tags: ["WRITING", "REFLECTION", "PROCESS"]
 tier: "tier-2"
 ---
 
-I have spent most of my life trying to understand the world analytically.
-
-That instinct has served me well.
-
-It helped me navigate systems.
-Recognize patterns.
-Anticipate failure.
-Read rooms.
-Understand incentives.
-Build arguments.
-Protect myself.
+I have spent most of my life trying to understand the world analytically, and that instinct has served me well. It helped me navigate systems, recognize patterns, anticipate failure, read rooms, understand incentives, build arguments, and protect myself.
 
 Protection, if I am being honest, is probably closer to the center of it than I used to admit.
 
-Recently I noticed something uncomfortable about the way I process emotion.
+Recently I noticed something uncomfortable about the way I process emotion. My first instinct is often defense rather than reflection, curiosity, or patience. The analytical part of my brain arrives almost immediately afterward to build a framework around the feeling. Evidence appears, logic follows, pattern recognition activates, and I become very good at explaining why the emotion makes sense. Sometimes the analysis is even correct.
 
-My first instinct is often defense.
+I think there is a difference between understanding a feeling and prosecuting a case for it. For a very long time, I did not separate those two things.
 
-Not reflection.
-Not curiosity.
-Not patience.
+I move toward intellectual stabilization remarkably quickly. Even writing that sentence amuses me a little. Apparently, I cannot describe my discomfort with uncertainty without making it sound like an engineering requirement.
 
-Defense.
+What I mean is that I get uncomfortable when I don't know what something means, particularly when it hurts.
 
-Then the analytical part of my brain arrives almost immediately afterward to construct a framework around the feeling. Evidence appears. Logic appears. Pattern recognition activates. I become very good at explaining why the emotion makes sense.
+That habit didn't come from nowhere. People who spend enough time navigating unstable systems learn to predict reactions early, construct explanations quickly, and brace for impact before impact fully arrives. It can quietly narrow perception, because not every emotional experience needs to become a verdict immediately.
 
-Sometimes the analysis is even correct.
+I have already written a six-hundred-page *Star Trek* manuscript, which makes announcing that I want to experiment with fiction sound slightly ridiculous. Yet much of [*Queen’s Triad*](/writing/does-it-make-life-better/) began somewhere familiar to me: a continuity problem, an unexplained week, an engineering question, a series of increasingly complicated systems to understand.
 
-That does not necessarily make it healthy.
+What interests me now is whether I can begin with a person and resist the temptation to turn them into a problem to solve.
 
-I think there is a difference between understanding a feeling and prosecuting a case for it.
+Fiction seems to demand something different: observation without immediate judgment, characters without verdicts, motivations that remain partially unresolved, contradictions allowed to coexist without immediate correction.
 
-For a very long time, I did not separate those two things.
+Essays let me defend ideas. Stories may force me to witness people instead.
 
-The older I get, the more I realize how quickly I move toward intellectual stabilization. Ambiguity bothers me. Emotional uncertainty bothers me. I want coherence rapidly. I want the shape of the situation to resolve into something understandable and defensible.
+Even inventing a simple scene exposes how quickly I reach for explanation.
 
-I do not think this came from nowhere.
+A woman stands at a counter trying to correct an error on a form. The person behind the desk clicks twice inside a field that will not accept an edit.
 
-People who spend enough time navigating unstable systems often become highly adaptive interpreters of behavior. You learn to predict reactions early. You learn to construct explanations quickly. You learn to emotionally brace for impact before impact fully arrives.
+“I’m sorry,” he says.
 
-That instinct can become deeply ingrained.
+She folds the paper in half.
 
-It can also quietly narrow perception.
+Neither of them says anything for a few seconds.
 
-Because not every emotional experience needs to become a verdict immediately.
+My instinct is to explain that the employee wants to help, that the software has restricted his authority, that neither person is incompetent, and that somewhere a poorly designed workflow has transferred an institutional burden onto a human being.
 
-That realization is part of why I want to experiment with fiction.
+I have already written an entire explanation for two people I invented thirty seconds ago.
 
-Not because I secretly wanted to become a novelist.
-Not because I am abandoning essays or systems thinking.
-Not because I suddenly think analysis lacks value.
+I have no idea why she folded the paper.
 
-Quite the opposite.
+Some experiences need atmosphere before explanation. Some truths arrive sideways, becoming visible only after the instinct to defend loosens slightly.
 
-Analysis remains one of the ways I make sense of the world.
-
-Still, I have started wondering whether analysis has become my only approved method of perception.
-
-Fiction seems to demand something different.
-
-Observation without immediate judgment.
-Characters without verdicts.
-Motivations that remain partially unresolved.
-Contradictions that are allowed to coexist without immediate correction.
-
-Essays let me defend ideas.
-
-Stories may force me to witness people instead.
-
-That difference feels important.
-
-I suspect fiction requires a kind of emotional spaciousness that does not come naturally to me yet. You cannot fully control people once they become characters. They behave inconsistently. They contradict themselves. They reveal motives gradually. They surprise the author.
-
-At least good characters do.
-
-That uncertainty may actually be the point.
-
-I have spent years writing arguments, systems essays, observations about governance, trust, infrastructure, institutions, signal, and technology. Much of that work emerged from a genuine desire to understand the world honestly.
-
-Still, I am beginning to suspect there are forms of truth that become inaccessible once the analytical mind grips too tightly.
-
-Some experiences need atmosphere before explanation.
-Some truths arrive sideways.
-Some things become visible only after the instinct to defend loosens slightly.
-
-I think that may be why fiction interests me now.
-
-Not as escape.
-
-As practice.
-
-Practice sitting with uncertainty long enough to observe it before resolving it into meaning.
-
-Practice allowing emotional truth to exist before building architecture around it.
-
-Practice seeing people as environments instead of arguments.
-
-I do not know yet whether I will be good at fiction.
-
-Honestly, that uncertainty is part of why I want to try.
+That is why fiction interests me now, not as escape, but as practice. Practice sitting with uncertainty long enough to observe it before resolving it into meaning. Practice allowing a feeling to exist before deciding what it means. Practice letting people remain people.
 
 For most of my life, I have trusted analysis to help me survive.
 
 I am beginning to wonder what observation might help me become.
+
+I keep thinking about the woman at the counter.
+
+I wonder why she folded the paper.
