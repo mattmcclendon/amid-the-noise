@@ -43,6 +43,8 @@ It didn’t look like decoration. It looked like evidence.
   <figcaption><strong>The Muriel Wright Wall · June 21, 2025</strong><br />Poems from <em>Exit Wounds</em> taped beside my bed during voluntary residential treatment at Muriel Wright Recovery Center, formerly a Santa Clara County juvenile probation ranch for boys and girls.</figcaption>
 </figure>
 
+What you see here is maybe a third of the poems that eventually went up on that wall. I don’t have a photograph from when they were all up there.
+
 That was the moment the book surfaced. It was already in motion before I had a plan for it. Rehab gave me a boundary without giving me distance. I was not past it. I was contained just enough to look at it without being pulled all the way back in. The conditions that allowed everything to happen were still nearby and still familiar. You can feel that in the book. Some passages are clear while others are still reaching, and I left that intact because it was honest to where I was.
 
 Something else happened during that time. I started reading differently. Or maybe I started noticing things I had never given much attention to before.
