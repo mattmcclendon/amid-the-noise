@@ -10,74 +10,57 @@ tags: ["IDENTITY", "SYSTEMS", "CULTURE"]
 tier: "tier-1"
 ---
 
-I have a habit whenever I begin imagining myself in a new city.
-
-I buy something local.
+I have a habit whenever I begin imagining myself in a new city or returning to a place that holds a piece of my history. I buy something local.
 
 Usually a hat.
 
-Not as cosplay. Not as performance. More as a way of lightly entering the atmosphere of a place without pretending I was born there. A small signal of participation. The civic equivalent of learning which streets hold heat after sunset or how the air changes before rain.
+I have a Harvard cap because I spent an enormous amount of time wandering around the Harvard and MIT campuses when I was working with Fidelity in Boston. I have a Hook ’em Horns cap because, growing up in Oklahoma, Texas has always felt comfortably close to home.
 
-Lately, I have been eyeing a blackout Los Angeles Dodgers cap from ’47 Brand. Triple black. Quiet. No oversized logos. No bright royal blue demanding attention from across the room.
+I remember watching George W. Bush’s second inaugural parade in January 2005. As the University of Texas marching band passed the presidential reviewing stand, George and Laura Bush responded with the familiar Hook ’em Horns gesture.
 
-Just enough signal for someone to recognize it if they know what they are looking at.
+For some reason, that moment affected me more than I would have expected.
 
-The hat itself is almost irrelevant.
+<figure class="publication-figure" style="max-width: 514px; margin-inline: auto;">
+  <img src="/images/writing/single-point-of-failure-parade.jpg" width="514" height="337" loading="lazy" alt="President George W. Bush making the Hook ’em Horns gesture during the 2005 inaugural parade." />
+  <figcaption>January 20, 2005. <a href="https://georgewbush-whitehouse.archives.gov/news/releases/2005/01/images/20050120-1_p44294-227-515h.html">White House photograph by Paul Morse.</a></figcaption>
+</figure>
 
-What interests me is why people do this at all.
+There was the president of the United States, surrounded by all the ceremony and machinery of federal government, momentarily communicating with a group of college students through a regional hand gesture that required absolutely no explanation to anyone who grew up around it.
 
-Human beings seem wired to absorb fragments of local identity. Sports teams. Transit systems. Regional foods. Area codes. Favorite intersections. We collect these things because they help orient us socially. They create forms of belonging that do not require total assimilation.
+I love that sort of thing about this planet.
 
-At least, ideally.
+The little gestures, regional expressions, peculiar loyalties, and shared reference points that allow complete strangers to recognize something of home in one another. Humanity has developed thousands of these small, wonderfully inefficient ways of belonging.
 
-I have known people who disappeared entirely into institutions.
+Lately, I have been eyeing a blackout Los Angeles Dodgers cap from ’47 Brand. Triple black, quiet, with no bright royal blue demanding attention from across the room. Just enough signal for someone to recognize it if they know what they are looking at.
 
-Former executives who could no longer introduce themselves without mentioning the company they worked for fifteen years ago. Politicians who stayed in office long after they appeared physically exhausted by the role itself. Founders who treated retirement like a form of death. Couples who dissolved so completely into “we” that neither person seemed to exist independently anymore.
+Apparently, I collect little pieces of geography.
 
-The pattern always fascinates me because it feels less like ambition and more like structural dependency.
+What interests me is how easily something that contributes to our identity can eventually consume it. I have known former executives who still introduce themselves through companies they worked for fifteen years ago. Founders who struggle to imagine what retirement would leave them. Couples whose individual identities gradually become difficult to distinguish from the relationship itself.
 
-The title becomes the person.
+In systems engineering, a *single point of failure* is a component whose failure can bring down an entire system. You can build extraordinary amounts of redundancy elsewhere and still remain vulnerable to that one dependency.
 
-Senator. Founder. Director. Pastor. Influencer. Husband. Addict.
+I have occasionally wondered how much redundancy I actually built into my own life.
 
-Remove the role and the architecture collapses.
+For years, I distributed my professional identity across companies, industries, disciplines, and responsibilities. I could move from enterprise software to consumer products, from artificial intelligence to civic infrastructure, from individual contributor to management, and reasonably conclude that I had become remarkably diversified.
 
-In systems design, we have a phrase for this: *single point of failure.*
+Nearly all of those identities, however, depended on the same thing.
 
-A system becomes fragile when too much responsibility, authority, or meaning concentrates in one location. If that node fails, the entire structure destabilizes.
+[Being useful](/writing/the-architecture-had-already-failed/).
 
-Humans are not immune to this.
+I spent decades developing different ways of being useful without giving nearly as much consideration to who I would be if nobody particularly needed me for a while.
 
-People who centralize identity too heavily around one domain often become psychologically brittle. Layoffs become existential crises. Retirement becomes erasure. Divorce becomes annihilation. Public irrelevance begins to feel indistinguishable from personal disappearance.
+That is a different kind of design problem.
 
-I suspect this is part of why some public figures never leave office willingly. Eventually the institution stops being a career and starts becoming ontology. The role no longer explains what they do. It explains what they *are.*
+I have come to appreciate the parts of my life that exist independently of one another. I am a father. I write poetry. I bake. I collect [Starfleet uniforms](/writing/beam-me-up/) and have strong opinions about [abandoned bridges](/writing/the-roads-we-built-to-bypass-ourselves/), commercial aviation, and the proper color temperature of Christmas lights. I care deeply about recovery, design, and the strange future emerging between humans and machines.
 
-That strikes me as profoundly dangerous.
+Some of those interests have absolutely nothing to contribute to my professional development. I have grown particularly fond of those.
 
-Not because titles are bad. Titles matter. Careers matter. Relationships matter. Communities matter too. There is nothing wrong with wearing a Dodgers cap because you are beginning to emotionally map yourself into Los Angeles.
+In systems design, we distribute load.
 
-The danger begins when one identity consumes all the others.
+I wonder whether there is something to be said for distributing meaning, too.
 
-Healthy systems distribute load.
+The Harvard cap reminds me of a period in my life. The Texas cap carries a little of where I grew up. The Dodgers cap represents somewhere I am beginning to imagine a future.
 
-Healthy people distribute meaning.
+I’m probably going to buy it.
 
-The writer should also have friendships outside writing. The executive should know who they are without a boardroom. The recovering addict should become more than recovery alone. The politician should remain recognizable after the motorcade disappears.
-
-No single role should possess enough power to erase the rest of the self.
-
-This may be why I resist over-identifying with any one category, even the flattering ones.
-
-I care deeply about design, systems thinking, civic infrastructure, and the strange future emerging between humans and machines. Those things matter to me enormously.
-
-They are not the entirety of me.
-
-Neither are the cities I love.
-
-Los Angeles will not become my personality any more than San Francisco did. A blackout Dodgers cap does not mean surrendering identity. If anything, it represents the opposite. A small local signal integrated into a much larger architecture of self.
-
-Participation without disappearance.
-
-Belonging without erasure.
-
-That feels healthier to me than becoming only one thing.
+There’s room for it next to the others.
