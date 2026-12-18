@@ -1,7 +1,7 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "Ten Days in Altus"
-subtitle: "What an Oklahoma ice storm revealed about the fragility of infrastructure."
+subtitle: "The fragility of everyday infrastructure."
 description: "An ice storm left my parents without electricity for ten days. I keep coming back to the question Apollo 13’s crew faced. When we cannot keep everything running, what do we refuse to let stop?"
 pubDate: "2027-03-23"
 heroImage: "/images/writing/ten-days-in-altus.webp"
