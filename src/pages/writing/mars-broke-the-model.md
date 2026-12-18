@@ -10,111 +10,40 @@ tags: ["AI", "GOVERNANCE", "SYSTEMS"]
 tier: "tier-1"
 ---
 
-Johannes Kepler inherited a beautiful theory.
+Johannes Kepler had a problem with [eight arcminutes](https://faculty.fiu.edu/~simpsonc/universe10e_lecture_chap4_jan2015.pdf#page=18).
 
-The planets, according to centuries of accepted wisdom, moved in perfect circles. Circular motion reflected divine harmony. The model was elegant, symmetrical, and intellectually satisfying in the way institutional assumptions often are.
+Eight sixtieths of a degree. Roughly a quarter of the apparent diameter of the full moon. Working with extraordinarily precise astronomical observations collected by Tycho Brahe, Kepler had developed a mathematical model of Mars that came remarkably close to explaining what astronomers observed in the sky.
 
-Then Mars refused to cooperate.
+Remarkably close was the problem.
 
-Its orbit drifted in ways the mathematics could not fully explain. Small inconsistencies kept appearing in the data. Tiny deviations. Persistent irregularities. The kind organizations are often tempted to smooth over in order to preserve confidence in the larger system.
+Eight arcminutes separated the model’s predictions from the observed position of Mars. The discrepancy was small enough to rationalize, yet larger than the observational uncertainty Kepler was prepared to accept.
 
-Kepler did something extraordinarily difficult.
+Kepler was hardly an impartial observer of this particular problem. He had spent years trying to understand the universe through geometric harmony, even attempting to explain planetary arrangements through [nested Platonic solids](https://plato.stanford.edu/entries/kepler/). He had theological, philosophical, and mathematical reasons to want the heavens to behave beautifully.
 
-He allowed observation to overrule elegance.
+Mars was under no obligation to accommodate him.
 
-That decision changed human history.
+Instead of forcing the observations to fit inherited theory, Kepler reshaped the theory until it matched observed behavior honestly. After years of calculations, Kepler arrived at an elliptical orbit for Mars, mathematically elegant in its own right. He hadn’t abandoned elegance altogether. He had abandoned his assumptions about what elegance was supposed to look like.
 
-Instead of forcing reality to fit inherited theory, Kepler reshaped the theory until it matched observed behavior honestly. The result was not perfection but ellipses: a model stranger, less symmetrical, and far more accurate than the one it replaced.
+I keep coming back to that discipline because modern AI governance runs into the exact same temptation: the desire to preserve beautiful models even after reality begins exposing their weaknesses. Organizations love circles. Clean diagrams, neat ethical frameworks, simple oversight models, predictable taxonomies, confident positioning language.
 
-The older I get, the more I suspect this discipline matters far beyond astronomy.
+I encountered a version of this problem while designing intelligent document processing workflows at Automation Anywhere, which I wrote about in [*Auditing Confident Mistakes*](/work/automation-anywhere/). An AI model could extract a value from an invoice, assign it a high confidence score, and send it downstream without requiring human intervention. If the supplier had changed the layout of the invoice, however, the model could confidently extract the wrong value.
 
-Especially in artificial intelligence.
+The more interesting governance problem was how anyone would discover the mistake. The documents most likely to receive human attention were the ones the system already knew it was uncertain about. The confident mistakes could pass through without anyone looking at them.
 
-Modern AI governance often suffers from the same temptation that confronted Kepler centuries ago: the desire to preserve beautiful models even after reality begins exposing their weaknesses.
+If the model’s own confidence determines which results receive human scrutiny, how do you discover the mistakes it makes with confidence?
 
-Organizations love circles.
+That was part of the reason I designed a separate administrative view alongside the operator validation queue. Administrators needed to investigate records that had already passed the system’s checks, compare extracted values against the original documents, and determine whether a discrepancy represented an isolated mistake or a recurring problem across an entire supplier’s invoices.
 
-Clean diagrams.
-Neat ethical frameworks.
-Simple oversight models.
-Predictable taxonomies.
-Confident positioning language.
+The distinction was important. Straight-through processing told us how much work the system completed without human intervention. It didn't tell us how much of that work was correct.
 
-Reality behaves elliptically.
+At first, institutions tend to treat these moments as anomalies: temporary deviations, implementation failures, public relations problems, outliers. Kepler understood something much more uncomfortable. Anomalies are sometimes evidence that the model itself is incomplete.
 
-Human beings do not interact with systems consistently. Incentives distort behavior. Users adapt faster than policy evolves. Edge cases become central cases without warning. Deployment environments produce emergent consequences that looked invisible during conceptual design.
+That mindset takes humility, especially because elegant systems create emotional attachment. People build careers around them, companies build valuations around them, and governments build policies around them. Once enough institutional momentum accumulates, correcting the model starts to feel psychologically threatening, even when the evidence is undeniable.
 
-Then the orbit starts drifting.
+AI governance sits squarely inside that tension. There is enormous pressure to build stable narratives around systems that remain probabilistic, adaptive, and only partially understood. Companies want reassurance, regulators want definitional clarity, investors want predictability, and users want confidence.
 
-A moderation system behaves unpredictably at scale.
-An AI assistant amplifies confidence without accuracy.
-Users discover adversarial prompting techniques.
-Governance frameworks collapse under operational pressure.
-A “human in the loop” exists only performatively because the human lacks authority or context.
+That doesn't make governance impossible; it means governance has to stay observational rather than ideological. Someone has to examine the transactions the model considers successful. Someone has to compare the output against an independent source of evidence. Someone has to possess both the authority and the institutional protection to say that an apparently healthy system is producing unacceptable results.
 
-At first, institutions often treat these moments as anomalies.
+I spend considerably less time these days wondering whether an AI system is capable of making mistakes.
 
-Temporary deviations.
-Implementation failures.
-Public relations problems.
-Outliers.
-
-Kepler understood something dangerous: anomalies are sometimes evidence that the model itself is incomplete.
-
-That mindset requires enormous humility.
-
-Especially because elegant systems create emotional attachment. People build careers around them. Companies build valuations around them. Governments build policies around them. Once enough institutional momentum accumulates, correcting the model can feel psychologically threatening even when the evidence becomes undeniable.
-
-This is not unique to AI.
-
-Civilizations do this constantly.
-
-Financial systems ignore warning signals because markets “should” self-correct.
-Infrastructure systems assume stability until collapse exposes neglected complexity.
-Political systems preserve narratives long after citizens stop believing them.
-Organizations mistake internal coherence for external truth.
-
-Eventually reality intervenes.
-
-The orbit refuses the theory.
-
-What makes Kepler remarkable is not merely mathematical brilliance. Many brilliant people existed during his time. His deeper contribution was methodological integrity. He remained loyal to observed behavior even when observation destabilized accepted wisdom.
-
-That is much harder than it sounds.
-
-Most institutions reward confidence more than revision.
-
-Most systems reward legibility more than uncertainty.
-
-AI governance increasingly faces this exact tension.
-
-There is enormous pressure right now to create stable narratives around systems that remain fundamentally probabilistic, adaptive, and only partially understood. Companies want reassurance. Regulators want definitional clarity. Investors want predictability. Users want confidence.
-
-Meanwhile the systems themselves continue behaving elliptically.
-
-That does not mean governance is impossible.
-
-It means governance must remain observational rather than ideological.
-
-The strongest governance structures are not the ones that assume perfection. They are the ones capable of noticing drift early and adapting honestly.
-
-That distinction matters enormously.
-
-A brittle system treats anomalies as threats to legitimacy.
-A resilient system treats anomalies as information.
-
-Kepler chose information.
-
-That choice required abandoning elegance in favor of truth.
-
-I think about that often now.
-
-Partly because artificial intelligence increasingly resembles orbital mechanics in one important way: the systems are too complex to govern through intuition alone. We need observation, iteration, correction, and humility before reality itself.
-
-Most dangerous systems do not fail because people lack intelligence.
-
-They fail because institutions become emotionally committed to incomplete models.
-
-Mars mattered because it refused to behave politely enough to preserve the illusion.
-
-Reality usually does eventually.
+I want to know who is looking for the eight arcminutes.
