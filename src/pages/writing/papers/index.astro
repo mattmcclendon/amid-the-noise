@@ -10,6 +10,8 @@ const sectionIntro = 'Longer arguments developed out of field observations, ente
 const webPaperModules = import.meta.glob('./*.md', { eager: true });
 
 const webPaperBlurbs: Record<string, string> = {
+  'graceful-degradation':
+    'A system can degrade gracefully at the interconnection scale while the people depending on it experience total failure at home. Comparing terrestrial grid outages with off-world infrastructure, this paper argues that engineering keeps a system standing, while governance must decide what survives, for whom, and for how long.',
   'from-prompt-engineering-to-hermeneutic-prompting':
     'When an AI response challenges the framing of a request, it can help someone rethink what they actually meant to ask. This paper traces how that friction works in practice and how an unresolved question can survive iterative edits to reach the person approving the final work.',
   'one-state-many-californias':
