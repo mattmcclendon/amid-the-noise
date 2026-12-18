@@ -82,6 +82,14 @@ const currentIndex = allArticles.findIndex(
   (article) => article.url.replace(/\/$/, '') === currentPath
 );
 
+const relatedEssays = (frontmatter.relatedEssays ?? []).flatMap((slug: string) =>
+  allArticles.filter((article) =>
+    article.url.replace(/\/$/, '') === `/writing/${slug}` &&
+    new Date(article.pubDate).getTime() <= Date.now() &&
+    !writingModules.some((module) => module.url === article.url && (module.frontmatter?.draft || module.frontmatter?.unlisted))
+  )
+);
+
 const nextExperiment = frontmatter.nextExperiment
   ? allArticles.find((article) => article.url.replace(/\/$/, '') === `/writing/${frontmatter.nextExperiment}`)
   : null;
@@ -177,6 +185,12 @@ const modifiedTime = frontmatter.revisionDate ? new Date(frontmatter.revisionDat
 
     <div class="publication-body section">
       <Fragment set:html={publicationBody} />
+      {relatedEssays.length > 0 && (
+        <nav aria-label="Related essays">
+          <h2>Related essays</h2>
+          <ul>{relatedEssays.map((essay) => <li><a href={essay.url}>{essay.title}</a></li>)}</ul>
+        </nav>
+      )}
     </div>
 
     <div class="publication-terminal" aria-hidden="true">

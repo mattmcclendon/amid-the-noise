@@ -2,6 +2,11 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/papers/McClendon_Graceful-Degradation_2027.pdf",
+      "destination": "/writing/papers/graceful-degradation/",
+      "permanent": true
+    },
+    {
       "source": "/papers/McClendon-The-Infrastructure-of-Belonging.pdf",
       "destination": "/writing/papers/the-infrastructure-of-belonging",
       "permanent": true

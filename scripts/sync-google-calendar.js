@@ -29,7 +29,7 @@ async function loadPosts() {
       tags: data.tags || [],
       tier: data.tier || "",
       heroImage: data.heroImage || "",
-      slug: path.basename(file, ".md"),
+      slug: data.calendarSlug || path.basename(file, ".md"),
       file,
     };
   });
