@@ -1,11 +1,11 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
-title: "Graceful Degradation"
-subtitle: "Space infrastructure may teach Earth how to survive instability without collapsing all at once."
-description: "A reflection on resilient systems, distributed infrastructure, and why the future grid may increasingly resemble a space habitat."
+title: "Ten Days in Altus"
+subtitle: "What an Oklahoma ice storm taught me about keeping a house warm."
+description: "An ice storm left my parents without electricity for ten days. I keep coming back to the question Apollo 13’s crew faced. When we cannot keep everything running, what do we refuse to let stop?"
 pubDate: "2027-03-23"
-heroImage: "/images/writing/graceful-degradation.png"
-heroAlt: "Abstract resilient infrastructure systems inspired by orbital engineering and distributed civic networks."
+heroImage: "/images/writing/ten-days-in-altus.webp"
+heroAlt: "An illustration of an unlit brick house beneath ice-coated power lines on a quiet Oklahoma street at dusk."
 tags: ["Infrastructure", "Resilience", "Systems Design"]
 tier: "tier-1"
 ---
