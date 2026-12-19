@@ -1,8 +1,8 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "When the Air Became Infrastructure"
-subtitle: "Radio changed communication from delivery into presence"
-description: "Radio turned distance into presence, making information feel ambient before television, the internet, smartphones, and AI pushed the pattern closer to the mind."
+subtitle: "Radio changed communication from delivery into presence."
+description: "Growing up in Altus, I could predict what KQ106 would play next. A century of broadcasting later, the technology is trying to predict me."
 pubDate: "2027-04-20"
 heroImage: "/images/writing/when-the-air-became-infrastructure.png"
 heroAlt: "Abstract atmospheric waveforms and transmission lines fading into a warm neutral background."
@@ -10,134 +10,70 @@ tags: ["technology", "infrastructure", "media"]
 tier: "tier-1"
 ---
 
-One hundred years ago, hearing a human voice travel hundreds of miles through open air still felt vaguely supernatural.
+Growing up in Altus, Oklahoma, my mother got much of her news from KWHW AM. Altus had radio personalities in those days. Eddie Wilcoxen, Keith Dobson, Dick Fontana. People whose voices became part of the ordinary texture of living there.
 
-Families gathered around wooden cabinets listening to distant people emerge from static. Music arrived from cities they had never visited. Election results materialized in real time. Presidents suddenly sounded like they were sitting in the living room.
+I was considerably more interested in KQ106 out of Hobart.
 
-The technological leap mattered.
+KQ106 played music, much of it through canned programming. I listened to it so frequently that I could often tell you what song was coming next without consciously thinking about it. Somewhere along the way, I had apparently memorized the programming rotation.
 
-The psychological leap mattered more.
+My mother was listening to people who knew the community.
 
-For most of human history, information moved at the speed of transportation.
+I was listening to a sequence.
 
-A horse could carry it.
-A ship could carry it.
-A train could carry it.
-Eventually a wire could carry it.
+Both came out of the same little box.
 
-Every communication system before radio depended heavily on physical infrastructure and physical routing. Roads. Railways. Telegraph offices. Telephone exchanges. Ports. Printing presses. Information traveled between locations because something tangible carried it there.
+One hundred years ago, hearing a human voice travel hundreds of miles through open air still felt vaguely supernatural. Families gathered around wooden cabinets in living rooms, watching the warm glow of the dial while distant voices emerged from static. Music arrived from cities they had never visited, election results materialized in real time, and presidents suddenly sounded as though they were sitting in the chair across the rug.
 
-Radio altered that relationship almost instantly.
+For most of human history, information moved at the speed of transportation. The telegraph had already broken that relationship by the nineteenth century, and the telephone eventually allowed people separated by extraordinary distances to hold ordinary conversations. Both depended on physical connections between locations.
 
-Information no longer merely traveled through infrastructure.
+Broadcast radio changed something considerably stranger about the relationship between people and information.
 
-Information became infrastructure.
+Nobody needed to know you were listening.
 
-That distinction changed civilization.
+A newspaper required printing presses, trucks, rail systems, and physical delivery routes. A telephone conversation required a connection between two endpoints. Radio networks still depended on substantial physical infrastructure, including towers, transmitters, studios, and telephone lines connecting distant stations. Once a signal reached the air, however, an extraordinary number of people could receive it simultaneously without establishing an individual connection to the broadcaster.
 
-The telegraph allowed point-to-point transmission. The telephone allowed synchronous conversation. Radio introduced something stranger: distributed simultaneous presence.
+The air itself had become infrastructure.
 
-For the first time in human history, millions of people could experience the same voice, the same event, the same song, at nearly the same moment regardless of geography.
+A family in rural Oklahoma could participate in the same national conversation as someone living in Boston or Chicago. Millions of people could hear the same presidential address, follow the same baseball game, or laugh at the same joke at nearly the same moment.
 
-Shared simultaneity became scalable.
+I recently wrote in [*Queer Infrastructure*](/writing/queer-infrastructure/) about spending several thousand dollars in long-distance telephone charges connecting to bulletin board systems around the country.
 
-The infrastructure burden shifted dramatically as well.
+Nobody ever sent me an itemized bill for listening to KQ106.
 
-A newspaper required printing presses, trucks, rail systems, and physical delivery routes. A telegraph required wires and staffed offices. Telephones required direct connections between endpoints.
+Radio also introduced something we barely notice anymore because we live inside its descendants. Communication could become ambient. You could cook while listening, drive while listening, work while listening, or sit on the porch doing absolutely nothing while remaining connected to events happening hundreds of miles away.
 
-Radio dissolved part of the infrastructure into the environment itself.
+The infrastructure became part of the atmosphere of everyday life.
 
-Once transmission towers existed, reception became comparatively cheap and decentralized. A family in rural Oklahoma could suddenly participate in the same informational environment as someone living in Boston or Chicago.
+---
 
-Distance lost authority.
+Early radio culture carried extraordinary optimism. Universities launched stations, educators experimented with broadcasting lectures, and communities began imagining what might happen when access to information became considerably less dependent on geography.
 
-Radio also introduced something modern audiences rarely notice because we now live inside its descendants: ambient connection.
+In 1922, a real estate company paid New York radio station WEAF [one hundred dollars for ten minutes of airtime](https://s-media.nyc.gov/agencies/lpc/lp/1831.pdf#page=21) to promote apartments in Jackson Heights, Queens.
 
-You did not have to stop your life to use radio.
+Apparently, humanity needed very little time to establish what it intended to do with the miracle.
 
-You could cook while listening.
-Drive while listening.
-Work while listening.
-Exist while connected.
+Sponsored programming expanded. Advertising matured. Audience measurement became an industry. The same infrastructure capable of distributing knowledge across an entire country could distribute commercial and political influence just as efficiently.
 
-Earlier communications systems interrupted life.
+The internet followed a remarkably familiar trajectory. Early online culture carried enormous enthusiasm for democratized knowledge, distributed expertise, and open participation. Many of those things genuinely emerged. So did an extraordinary commercial appetite for understanding what people looked at, how long they looked at it, what they purchased afterward, and what might persuade them to look a little longer.
 
-Ambient systems dissolved into life.
+Somewhere along the way, the infrastructure acquired an increasingly sophisticated understanding of its audience.
 
-The infrastructure became atmosphere instead of event.
+Artificial intelligence introduces another interesting development in that relationship. I can now sit alone in a room and have an extended conversation with a system that adjusts its vocabulary, tone, explanations, and responses to the way I think and communicate. It can help me organize an argument, reconsider an assumption, interpret an experience, or work through something I have difficulty articulating.
 
-That progression continued across the century.
+As I explored in [*Recursive*](/writing/recursive/), even the experience of thinking through a problem begins to change when the technology participating in that process has no particular reason to end the conversation.
 
-Television inherited ambient connection visually. The internet inherited it interactively. Smartphones made it persistent. Social platforms made it behavioral.
+I remain fascinated by what that makes possible. I am equally interested in who will eventually determine what those systems are encouraged to optimize.
 
-Artificial intelligence may now be making it cognitive.
+A person born in 1925 could have witnessed radio becoming household infrastructure, television entering the living room, the internet dismantling traditional barriers to publication, smartphones making connectivity permanent, and artificial intelligence becoming conversational.
 
-That may be the real trajectory underneath modern communications history. The systems keep moving closer to the interior architecture of the human mind.
+That is an extraordinary amount of change to fit inside a single human lifespan.
 
-Radio spoke to crowds.
-Television showed crowds images.
-The internet connected individuals.
-Social media modeled behavior.
-AI increasingly responds to thought patterns conversationally.
+I still find myself thinking about those two radio stations in southwestern Oklahoma. My mother could recognize the people behind the microphone. I could recognize the sequence of songs coming out of the speaker.
 
-The distance between human cognition and technological infrastructure keeps shrinking.
+Neither station knew very much about either of us individually.
 
-History suggests societies consistently underestimate the consequences of these transitions while they are occurring.
+I spent enough time listening to KQ106 that I learned to predict what it would play next.
 
-Early radio culture carried extraordinary optimism. People imagined education, cultural exchange, democratized access to information, and national connection. Universities launched stations. Public institutions experimented with educational broadcasting. Entire communities gathered around the possibility that communication itself might become more equitable.
+Today, I spend enough time listening to a streaming service that it learns to predict what I want to hear next.
 
-Commercial incentives arrived quickly afterward.
-
-Advertising matured.
-Sponsored programming expanded.
-Ratings became currency.
-Political persuasion scaled.
-Consumer identity formation accelerated.
-
-The same infrastructure that could distribute knowledge could also distribute influence.
-
-Every communications medium eventually becomes a struggle over incentives.
-
-The internet followed the same pattern.
-
-Early online culture carried utopian language about democratized knowledge, distributed expertise, and open participation. Many of those things genuinely emerged. So did surveillance capitalism, engagement extraction, algorithmic manipulation, and behavioral commodification.
-
-Artificial intelligence now sits near the beginning of a similar curve.
-
-We still describe AI primarily through possibility:
-productivity,
-education,
-scientific acceleration,
-creativity,
-accessibility.
-
-Those aspirations may prove real.
-
-History also suggests the incentives surrounding the technology will matter as much as the technology itself.
-
-A century ago, radio compressed distance.
-
-Today AI may be compressing cognition itself.
-
-Not merely delivering information faster, but participating directly in how information is interpreted, organized, remembered, and emotionally processed.
-
-That possibility should probably humble us more than it does.
-
-We are only about four generations removed from a world where hearing a distant voice through the air sounded miraculous. Now we casually debate whether machines might eventually reason, persuade, mentor, manipulate, comfort, or simulate companionship.
-
-The pace of that transformation is astonishing.
-
-A person born in 1925 could have witnessed:
-radio becoming household infrastructure,
-television becoming ambient culture,
-the internet collapsing publication barriers,
-smartphones creating persistent network identity,
-and artificial intelligence becoming conversational.
-
-That is an extraordinary amount of civilizational change inside a single human lifespan.
-
-The people experimenting with radio in 1922 could not fully imagine livestreams, parasocial influencers, algorithmic feeds, or conversational AI systems.
-
-We likely misunderstand the implications of our own technologies just as profoundly.
-
-The infrastructure always changes human beings more than we expect.
+Somewhere along the way, the radio started listening to me.
