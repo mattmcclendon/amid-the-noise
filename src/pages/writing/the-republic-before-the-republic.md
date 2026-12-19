@@ -26,7 +26,7 @@ We used to drive past the lodge just to see whose trucks were parked outside. Th
 
 <figure class="publication-figure">
   <img src="/images/writing/mangum-lodge-twilight.webp" width="2496" height="1664" loading="lazy" decoding="async" alt="Pickup trucks parked outside a brick movie theater at dusk, with the upstairs lodge windows glowing above the empty marquee." />
-  <figcaption>An imagined evening at the lodge in Mangum, Oklahoma.</figcaption>
+  <figcaption>An evening at the lodge in Mangum, Oklahoma.</figcaption>
 </figure>
 
 From the outside, the buildings rarely looked important. Some dated back to the 1930s and 1940s, with fading brick facades and narrow second-floor windows overlooking downtown streets that once carried far more life than they do now.
