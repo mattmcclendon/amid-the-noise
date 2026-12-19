@@ -1,7 +1,7 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "Capability vs. Perceived Capability"
-subtitle: "The difference between feeling strong and being strong"
+subtitle: "The difference between feeling strong and being strong."
 description: "The most dangerous failures often begin when a system loses the ability to accurately perceive itself."
 pubDate: "2027-06-20"
 heroImage: "/images/writing/capability-vs-perceived-capability.png"
@@ -10,156 +10,76 @@ tags: ["Recovery", "Reflection", "Signal"]
 tier: "tier-1"
 ---
 
-By the end of my shift at the vote center, my feet hurt.
+A year ago, near the end of a shift at a Santa Clara County vote center, I made a rather startling discovery.
 
-That should not have surprised me.
+My feet hurt.
 
-Somehow it did.
+I had spent most of my professional life working in technology. That week was probably the closest I had ever come to working retail, and I acquired considerably more respect for people who spend eight hours a day standing behind a counter.
 
-The work itself is not difficult. Most of it involves helping people register to vote, answering questions, solving small problems, and making sure things run smoothly. It is important work, but it is hardly strenuous.
+Much of the work involved helping people register to vote, answering questions, coordinating assistance, resolving discrepancies, and making sure things ran smoothly. By the time I got home, I was tired in a way I had not anticipated.
 
-Yet after a full day on my feet, I came home tired in a way I had not expected.
+The surprise lingered because I had forgotten what ordinary effort felt like.
 
-The surprise lingered.
+For years, I lived inside a distorted relationship with energy. As I wrote in [*Surviving Gravity*](/writing/surviving-gravity/), I had come to think of exhaustion as something I could negotiate with. Sleep less, push harder, recover later. Hunger, stress, grief, and fatigue became obstacles I could temporarily suppress or maneuver around.
 
-Not because I was exhausted.
+Looking back, I can see countless moments when capability and the perception of capability drifted apart. At the time, I would have insisted they were the same thing.
 
-Because I had forgotten what ordinary effort feels like.
+If I could work, I was fine. If I could stay awake, I was productive. If I could keep moving, everything must still be functioning.
 
-For years, I lived inside a distorted relationship with energy.
+I could feel extraordinarily capable while making decisions that were steadily diminishing my actual capabilities.
 
-Many people think addiction changes behavior.
+---
 
-It does.
+One of the stranger experiences of my own recovery was discovering that I could be getting better while feeling worse.
 
-What it also changes is perception.
+Measurement was returning.
 
-The body continues reporting information.
+Fatigue had become recognizable again. Hunger required attention. Sleep had consequences. Apparently, standing on a hard floor for an entire day was something my feet had opinions about.
 
-The mind stops interpreting it accurately.
+The temptation was to interpret the return of ordinary human limitations as evidence that I had become weaker. Meanwhile, I was becoming healthier, more dependable, and increasingly capable of sustaining an ordinary life.
 
-The substance is not the only thing capable of doing this.
+I had managed to misread the instruments in both directions.
 
-Stress can do it.
+I have spent much of my career designing interfaces that help people understand the condition of complex systems. Status indicators, exception queues, confidence scores, warnings, and dashboards.
 
-Burnout can do it.
+One of the things you learn when designing [systems that monitor their own performance](/work/automation-anywhere/) is that a system reporting no errors and a system incapable of detecting errors can look remarkably similar.
 
-Grief can do it.
+I had considerably less experience applying that observation to myself.
 
-Anything that creates enough noise can eventually drown out the signal.
+What I had once interpreted as extraordinary stamina was, in part, a diminished ability to recognize the cost of sustaining it. Sobriety gave me a much more accurate understanding of what I could reasonably ask of myself, when I needed to rest, and what it meant to show up again the following morning.
 
-Fatigue becomes optional.
+There is a difference between being able to finish a day and being able to sustain a life.
 
-Recovery becomes negotiable.
+---
 
-Limits become invisible.
+What I remember most clearly about coming home that evening was how good it felt to have a team again.
 
-The dashboard remains lit while warning lights quietly disappear.
+I had missed that.
 
-Looking back, I can see countless moments where capability and the perception of capability drifted apart.
+I had missed being responsible for creating an environment in which other people could do their best work. I wanted the people working alongside me to feel comfortable asking questions, raising concerns, admitting uncertainty, and knowing somebody would help them figure things out.
 
-At the time, I would have insisted they were the same thing.
+I wanted the people walking through our doors to experience some of that same reassurance.
 
-If I could work, I was fine.
+In [*Anecdotal Evidence*](/writing/anecdotal-evidence/), I wrote about the decision our team made during our first huddle to operate a dignity-first vote center. What I did not spend much time discussing was how important it was to me that the same philosophy extended behind the counter.
 
-If I could stay awake, I was productive.
+The people administering an election deserve patience, kindness, and the opportunity to succeed too.
 
-If I could keep moving, everything must still be functioning.
+For much of my professional life, I had associated leadership with increasingly complicated responsibilities, larger organizations, more sophisticated products, and decisions carrying greater financial consequences.
 
-The body was saying one thing.
+That week, I found considerable satisfaction in knowing that a room full of people felt supported enough to do something important together.
 
-The mind was hearing another.
+I had spent a considerable amount of time during recovery learning that [my worth was independent of my usefulness](/writing/the-architecture-had-already-failed/).
 
-Sobriety has a way of exposing that gap.
+I had almost forgotten how much I enjoyed being useful.
 
-One of the stranger experiences in recovery is discovering that reality often feels worse before it feels better.
+I came home physically exhausted and emotionally replenished.
 
-Not because life is deteriorating.
+For years, I had experienced almost precisely the opposite. I could stay awake for extraordinary periods of time while becoming increasingly unavailable to the people around me. That afternoon, I had spent an ordinary working day being present for other people, and by the time I got home, I was ready to sit down.
 
-Because measurement is returning.
+My feet hurt.
 
-The signals become clearer.
+I had a team.
 
-You notice the lack of sleep and the accumulated stress.
+I was tired.
 
-You notice tension that has been quietly riding in your shoulders.
-
-You notice that standing all day actually requires stamina.
-
-You notice that concentration consumes energy.
-
-You notice that work has weight.
-
-The temptation is to interpret these discoveries as weakness.
-
-I think they may represent something else.
-
-Accuracy.
-
-Every system depends on feedback.
-
-Bodies do.
-
-Relationships do.
-
-Organizations do.
-
-Governments do.
-
-The scale changes.
-
-The principle does not.
-
-When feedback becomes distorted, strange things happen.
-
-Companies convince themselves customers are happy while users quietly leave.
-
-Institutions celebrate improving metrics while trust erodes underneath them.
-
-People insist they are doing fine while important parts of their lives slowly collapse.
-
-The problem is rarely the absence of information.
-
-The information is often present.
-
-The problem is our ability to perceive it.
-
-That realization has changed the way I think about recovery.
-
-Recovery is often described as regaining strength.
-
-Sometimes it is.
-
-Sometimes it is regaining honesty.
-
-Sometimes it is regaining perspective.
-
-Sometimes it is learning to trust signals that were always there but could no longer be heard clearly.
-
-My feet hurt after work.
-
-My body was tired.
-
-For the first time in a long time, I trusted those signals.
-
-They were not evidence of failure.
-
-They were information.
-
-For a long time, I confused feeling capable with being capable.
-
-The distinction matters more than I realized.
-
-Capability is what exists.
-
-Perceived capability is what we believe exists.
-
-The distance between those two things can become surprisingly large.
-
-Wisdom begins when we learn to measure that distance honestly.
-
-The most dangerous failures often occur long before a system stops functioning.
-
-They begin when it loses the ability to accurately perceive itself.
-
-The same may be true of people.
+I was happy.
