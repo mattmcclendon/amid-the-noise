@@ -10,228 +10,98 @@ tags: ["Scarcity", "Systems Thinking", "Decision Making"]
 tier: "tier-1"
 ---
 
-Imagine standing in a grocery store and learning that an additional two hundred dollars in food assistance has been approved.
+During an earlier period of financial uncertainty, I became particularly interested in how scarcity changes our relationship with possibility. My circumstances have changed considerably since then, but the observation has stayed with me.
 
-Nothing about the shelves changes.
+Imagine standing in a grocery store and learning that an additional two hundred dollars in monthly food assistance has been approved.
 
-Milk costs what it cost ten minutes ago.
-
-Bread costs what it cost ten minutes ago.
-
-The cart contains the same items.
+Nothing about the shelves changes. Milk costs what it cost ten minutes ago. Bread costs what it cost ten minutes ago. The cart contains exactly the same items.
 
 Yet the world suddenly feels larger.
 
-There is room to breathe.
+There is room to breathe. A little less arithmetic. A little less compromise. A little more certainty that the month can be navigated without exhausting every available resource.
 
-A little less arithmetic.
+A few days later, imagine learning that the increase will not happen after all.
 
-A little less compromise.
+The shelves remain unchanged. The prices remain unchanged. Your financial circumstances are exactly what they were before you received the original news.
 
-A little more certainty that the month can be navigated without running out of runway.
+Somehow, you feel poorer.
 
-A few days later, imagine learning the increase will not happen after all.
+I find that extraordinarily interesting.
 
-The shelves remain unchanged.
-
-The prices remain unchanged.
-
-The cart remains unchanged.
-
-Yet the world feels smaller.
-
-The difference is only two hundred dollars.
-
-The emotional impact is much larger.
-
-Why?
-
----
-
-Most discussions about scarcity focus on resources.
-
-Scarcity certainly affects resources.
-
-It determines what we can buy, where we can live, how quickly we can recover from setbacks, and how many options remain available when something goes wrong.
-
-What receives less attention is the way scarcity changes perception.
-
-Under abundance, opportunities are evaluated on their merits.
-
-Under scarcity, they are amplified.
-
-They begin carrying responsibility for problems they were never designed to solve.
-
-A contract job is no longer simply a contract job.
-
-It becomes transportation.
-
-Savings.
-
-Security.
-
-Relief.
-
-A prescription is no longer a prescription.
-
-It becomes progress.
-
-A benefit increase is no longer a benefit increase.
-
-It becomes breathing room.
-
-Each opportunity begins carrying far more weight than the opportunity itself.
+Something you never possessed has acquired enough emotional significance that its disappearance feels like a loss.
 
 ---
 
 I have started thinking of this dynamic as the carrot and the collapse.
 
-The carrot is the opportunity that promises to solve everything.
+The carrot is the opportunity that appears capable of solving everything. The collapse is the setback that appears capable of destroying everything.
 
-The collapse is the setback that appears capable of destroying everything.
+Scarcity gives both a remarkable amount of authority over the imagination.
 
-Neither is usually true.
+Consider a job interview. Under comfortable circumstances, an interview is an opportunity to evaluate a potential employer as thoroughly as the employer evaluates you. You can question the compensation, examine the organizational culture, negotiate the terms, or decide that the work simply isn't interesting enough.
 
-Scarcity simply makes both feel true.
+Financial margin gives you the considerable luxury of walking away.
 
-The carrot gleams brighter than reality.
+Under different circumstances, that same interview begins carrying responsibility for things that have very little to do with the position itself. Transportation, housing stability, medical expenses, savings, independence, and the ability to make decisions beyond the immediate future.
 
-The collapse appears larger than reality.
+The hiring manager may be trying to determine whether somebody has sufficient experience leading a design organization.
 
-Both are distortions created by pressure.
+The person sitting across the table may be wondering whether their life is finally about to become considerably easier.
 
----
+Both are participating in the same conversation.
 
-Consider a job interview.
+The emotional stakes are remarkably different.
 
-Under ordinary circumstances, an interview is a conversation.
+A rejection can acquire similar significance. One employer selecting another candidate becomes evidence that progress has stalled, that circumstances are unlikely to improve, or that the future is narrowing.
 
-One opportunity among many.
+There is a difference between recognizing that a job could change your circumstances and believing that this particular job represents your last opportunity to change them.
 
-One possible path forward.
-
-Under scarcity, the same interview can quietly accumulate responsibility for a dozen unrelated problems.
-
-It becomes the car.
-
-The savings account.
-
-The overdue purchase.
-
-The emergency fund.
-
-The medical bill.
-
-The future itself.
-
-The opportunity has not changed.
-
-Its symbolic weight has.
-
-The same process occurs in reverse.
-
-A rejection is no longer a rejection.
-
-It becomes evidence.
-
-Evidence that progress has stalled.
-
-Evidence that nothing is changing.
-
-Evidence that the future is narrowing.
-
-Again, the event has not changed.
-
-Only its meaning has.
+Scarcity makes those two thoughts remarkably difficult to separate.
 
 ---
 
-This distortion is not irrational.
+In [*The Cost of Small Problems*](/writing/the-cost-of-small-problems/), I wrote about financial margin and the way ordinary inconveniences expand when the resources available to absorb them disappear.
 
-It is structural.
+There is a corresponding phenomenon on the other side of that equation.
 
-Scarcity removes more than resources.
+The fewer alternatives available to you, the more consequential each remaining alternative becomes.
 
-It removes buffers.
+Savings, reliable transportation, available credit, insurance, social support, and time all function as forms of redundancy. They allow people to experience disappointment without immediately having to reorganize their lives around it. They also allow people to approach opportunities with a degree of skepticism that becomes considerably more expensive under pressure.
 
-Savings, available credit, insurance, transportation, social support, and time all act as forms of redundancy.
+I have spent much of my professional life designing systems through which people make decisions. Applications, eligibility workflows, financial products, approval processes, and increasingly sophisticated decision-support environments.
 
-They absorb shocks before those shocks reach the center of a life.
+We spend a great deal of time considering whether people understand the choices presented to them. We evaluate comprehension, discoverability, accessibility, error rates, and the clarity of the information available at the moment of decision.
 
-When those buffers disappear, ordinary setbacks travel further than they otherwise would.
+I have become increasingly interested in a question that receives considerably less attention.
 
-A delayed paycheck becomes a crisis.
+How much freedom does the person actually have to decline?
 
-A flat tire becomes a transportation problem.
+An interface can present two perfectly legible, equally sized buttons.
 
-A denied prescription becomes a financial decision.
+**Accept.** **Decline.**
 
-The event may be the same.
+The person looking at them may have arrived with considerably fewer choices than the interface suggests.
 
-Its consequences are not.
+That distinction has implications for how we interpret consent, evaluate customer behavior, design financial services, and understand why people sometimes accept arrangements that appear unfavorable to an outside observer.
 
-When resources are plentiful, setbacks are absorbed by reserves.
-
-An unexpected expense is frustrating.
-
-A denied opportunity is disappointing.
-
-A temporary problem remains temporary.
-
-When resources are scarce, the same events strike closer to the bone.
-
-A flat tire is no longer a flat tire.
-
-A prescription is no longer a prescription.
-
-A job interview is no longer a job interview.
-
-Every event begins carrying consequences far beyond its actual size.
-
-This is why scarcity is so exhausting.
-
-It is not merely the absence of resources.
-
-It is the constant inflation of significance.
+It is remarkably easy to question somebody else's judgment when you have access to alternatives they do not.
 
 ---
 
-Recognizing the distortion does not diminish the need.
+Recognizing the emotional amplification that accompanies scarcity does not diminish the underlying need. Two hundred dollars can materially change what a household eats. A job can restore independence. Access to medication can change the trajectory of someone's life.
 
-The need is real.
+Sometimes the stakes genuinely are that high.
 
-An additional two hundred dollars helps.
+What concerns me is how easily a single opportunity can become responsible for the entire future, or a single disappointment can begin passing judgment on it.
 
-A good job can change the trajectory of a year.
+I explored some of that tension in [*Vestibule*](/writing/vestibule/), the peculiar experience of becoming so occupied with the conditions under which life might improve that the present begins disappearing inside the preparation.
 
-Access to medication matters.
+One of the things I appreciate considerably more today is the ability to encounter an opportunity without requiring it to rescue me.
 
-The point is not that scarcity is imaginary.
+To be interested without becoming dependent on the outcome. To experience disappointment without treating it as a forecast. To recognize that something can matter enormously while remaining one possibility among others.
 
-The point is that scarcity alters scale.
+We tend to measure financial security through income, assets, savings, and purchasing power.
 
-It turns ordinary developments into symbols.
+I suspect one of its least appreciated benefits is considerably quieter.
 
-Opportunities become lifelines.
-
-Setbacks become verdicts.
-
-Neither description is entirely accurate.
-
-Yet both can feel completely true in the moment.
-
----
-
-The job is not salvation.
-
-The denial is not destiny.
-
-Both deserve to be seen clearly.
-
-Scarcity makes that difficult.
-
-It paints halos around opportunities and shadows around setbacks.
-
-The work is learning to recognize the paint.
-
-Because reality usually lives somewhere between the carrot and the collapse.
+The ability to hear someone say no and still have somewhere else to go.
