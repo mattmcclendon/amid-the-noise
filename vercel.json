@@ -2,6 +2,16 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/writing/the-proper-names-for-things/",
+      "destination": "/writing/what-it-was-called-all-along/",
+      "permanent": true
+    },
+    {
+      "source": "/writing/the-proper-names-for-things",
+      "destination": "/writing/what-it-was-called-all-along/",
+      "permanent": true
+    },
+    {
       "source": "/papers/McClendon_Graceful-Degradation_2027.pdf",
       "destination": "/writing/papers/graceful-degradation/",
       "permanent": true

@@ -5326,19 +5326,19 @@
   },
   {
     "pubDate": "2027-04-15",
-    "title": "The Proper Names for Things",
-    "subtitle": "Not reinvention. Recognition.",
-    "slug": "the-proper-names-for-things",
-    "description": "A reflection on lived competence, systems thinking, and the realization that many hard-earned instincts already belong to formal disciplines with names, frameworks, and value.",
+    "title": "What It Was Called All Along",
+    "subtitle": "Knowing a thing and owning a thing are not the same.",
+    "slug": "what-it-was-called-all-along",
+    "description": "After thirty years in design and enterprise technology, I found names for skills I’d learned on the job. Those names gave me a place to start reading.",
     "tags": [
-      "systems thinking",
-      "career",
-      "learning"
+      "Learning",
+      "Craft",
+      "Systems Thinking"
     ],
     "tier": "tier-2",
-    "heroImage": "/images/writing/the-proper-names-for-things.png",
-    "heroAlt": "Abstract systems diagram fading into a warm neutral background",
-    "url": "https://amidthenoise.com/writing/the-proper-names-for-things",
+    "heroImage": "/images/writing/what-it-was-called-all-along.png",
+    "heroAlt": "An open notebook and pen beside a coffee mug resting on a stack of books about management, systems thinking, and governance.",
+    "url": "https://amidthenoise.com/writing/what-it-was-called-all-along",
     "status": "Scheduled"
   },
   {
