@@ -1,226 +1,71 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "The Signals We Ignore"
-subtitle: "What songs, poems, and everyday conversations can tell us about a nation"
+subtitle: "What songs, poems, and everyday conversations can tell us about a nation."
 description: "The most valuable signals are not always hidden. Sometimes they are simply ignored."
 pubDate: "2027-07-06"
 heroImage: "/images/writing/signals-we-ignore.png"
 heroAlt: "Abstract visualization of cultural signals emerging from everyday public life"
-tags: ["National Security", "Signal Intelligence", "Civic Systems"]
+tags: ["National Security", "Cultural Analysis", "Civic Systems"]
 tier: "tier-1"
 ---
 
-A song can reveal despair before a report identifies it.
+During residential treatment, I wrote much of what eventually became [*Exit Wounds*](/writing/exit-wounds/). I printed the poems and taped them to the wall beside my bed. Eventually, they covered much of it.
 
-A poem can reveal isolation before a survey measures it.
+Somewhere inside that facility were records documenting my progress through treatment. I have occasionally wondered what someone attempting to understand my condition would have learned from those records, and what they might have learned from spending twenty minutes reading the wall.
 
-A neighborhood conversation can expose a failing system long before the problem reaches an executive dashboard.
-
-The most valuable signals are not always hidden.
-
-Sometimes they are simply ignored.
-
-People often imagine intelligence as something secret.
-
-They think of classified reports, intercepted communications, satellite imagery, and sources operating behind closed doors.
-
-Those forms of intelligence matter.
-
-Yet some of the most important signals available to a nation are visible to anyone willing to pay attention.
-
-They appear in music.
-
-They appear in poetry.
-
-They appear in essays, journals, local newspapers, community meetings, and ordinary conversations.
-
-They appear whenever people tell the truth about their lives.
-
-Long before a trend reaches a dashboard, a briefing, or a policy report, it often emerges through culture.
-
-People tell us what they fear.
-
-They tell us what they value.
-
-They tell us what they have stopped believing.
-
-Most are not attempting to influence policymakers or shape public debate. They are simply describing the world as they experience it.
-
-The signal is already there.
-
-The challenge is learning how to listen.
+I suspect they would have encountered two remarkably different descriptions of the same person.
 
 ---
-## Learning to Listen
 
-For most of my career, I have studied complex systems and the relationship between institutions and the people they serve.
+People often imagine intelligence as something secret: classified reports, intercepted communications, satellite imagery, and sources operating behind closed doors. Those forms of intelligence matter. Yet some of the most important signals available to a nation are visible to anyone willing to pay attention. They appear in music, poetry, essays, local newspapers, community meetings, and ordinary conversations whenever people tell the truth about their lives.
 
-At first, that work centered on technology.
+Long before a trend reaches a dashboard, a briefing, or a policy report, it often emerges through culture. Most people are not attempting to influence policymakers or shape public debate; they are simply describing the world as they experience it. The signal is already there. The challenge is learning how to listen.
 
-I helped design products and services used by millions of people. My job was often to understand where systems were succeeding, where they were failing, and what users were trying to communicate through their behavior long before formal metrics explained the problem.
+In August 2025, I wrote a forty-nine-page national security policy paper titled *Street Music as Signal Intelligence: Cultural Signals as Civic Thermometers*. I was interested in whether changes in the language, emotional tone, and subject matter of American street music could reveal deteriorating civic conditions before conventional institutional measurements recognized them. I was particularly interested in what happened when the language of aspiration gradually became the language of survival.
 
-The work taught me an important lesson.
+That transition seemed worth understanding.
 
-People often tell you exactly what is wrong.
+There is an uncomfortable contradiction inside that original paper. I actually used the term *sociolinguistic surveillance* when describing one of my recommendations. Several sections later, I examined the possibility that surveillance itself was changing the language artists felt comfortable using.
 
-They just do not always tell you directly.
+I had proposed expanding a practice whose consequences I was simultaneously attempting to understand.
 
-Sometimes they abandon a workflow.
+In [*Where the Weight Belongs*](/writing/where-the-weight-belongs/), I revisited an earlier argument about the importance of choosing language carefully. Apparently, I had another word to reconsider.
 
-Sometimes they invent a workaround.
+Surveillance.
 
-Sometimes they stop using a product altogether.
-
-The signal is present long before the dashboard confirms it.
-
-Over time, I became interested in a larger version of the same question.
-
-How do institutions understand the people they exist to serve?
-
-Governments measure unemployment, inflation, migration, crime, economic activity, and hundreds of other indicators.
-
-Those measurements matter.
-
-They do not always tell us how people are feeling.
-
-They do not always reveal declining trust.
-
-They do not always capture growing frustration.
-
-They do not always explain why a community feels abandoned despite improving metrics.
-
-Culture often fills those gaps.
+The act of observing the signal can change the signal itself.
 
 ---
-## Culture as Signal
 
-A protest song can capture a generation's frustration before a survey learns how to measure it.
+That tension reflects a larger reality about measurement and governance. In product design, we routinely combine quantitative measurements with qualitative research, a balance I explored in [*Anecdotal Evidence*](/writing/anecdotal-evidence/).
 
-A comedian can expose a public anxiety before a pollster learns how to ask the question.
+Analytics might tell me that thirty percent of users abandoned a particular workflow. Sitting beside someone attempting to complete it might reveal that a single sentence made them afraid of making an irreversible mistake.
 
-A local conversation can reveal institutional failure before anyone has assigned a budget code to the problem.
+The measurement establishes scale. Observation helps establish meaning. I have spent much of my career working in the space between those two things.
 
-Culture rarely arrives as analysis.
+Governments face a similar limitation at a vastly larger scale. They measure unemployment, inflation, migration, crime, and economic activity. Those indicators matter, yet they do not always reveal declining trust, capture growing frustration, or explain why a community feels abandoned despite improving metrics.
 
-It arrives as observation.
+When you let existing measurements alone determine what deserves scrutiny, you end up with the kind of blind spot I wrote about in [*Mars Broke the Model*](/writing/mars-broke-the-model/). Culture fills some of those gaps as a form of open-source analysis, sociocultural observation, and strategic warning. It arrives before the survey learns how to ask the question.
 
-This is one reason I have spent time studying music, poetry, essays, and other forms of public expression.
+Still, observing a cultural phenomenon is not the same thing as explaining its causes. What interested me about Kendrick Lamar’s *Not Like Us* was how quickly a dispute between two recording artists became an exercise in collective participation. Thousands of people knew the words. Entire audiences sang them together, including the crowd at his [June 2024 Juneteenth performance at the Kia Forum in Inglewood](https://www.youtube.com/watch?v=s7eTe25GCvo). Something about that particular combination of accusation, humor, regional identity, and public humiliation had found an extraordinarily receptive audience.
 
-Not because they are distractions from public policy.
+I have my own theories about why.
 
-Because they are often early indicators.
+An intelligence analyst would presumably want considerably more evidence before accepting any of them.
 
-Culture functions as a kind of open-source intelligence.
+As I argued in [*The Brilliance of Elias Thorne*](/writing/the-brilliance-of-elias-thorne/), evidence invites investigation; it does not automatically prove an interpretation.
 
-Not intelligence in the traditional sense.
+That restraint matters even more when the listener is the state. There is an important distinction between listening to a population and placing it under surveillance. A government interested in understanding the people it serves should be particularly careful about preserving the conditions under which those people feel comfortable speaking freely.
 
-Human intelligence.
+When expression becomes risky, people may become quieter, more guarded, or considerably more inventive about concealing what they mean. Institutions can lose access to the very signals they hoped to understand.
 
-Social intelligence.
-
-The signals embedded in everyday life.
-
-When enough people begin expressing the same fear, frustration, aspiration, or loss, it becomes difficult to dismiss as anecdote.
-
-Something is happening.
-
-The question is whether anyone is paying attention.
+Trust is not a soft concept. It is infrastructure. When trust erodes, cooperation weakens, compliance weakens, and resilience weakens along with it.
 
 ---
-## Trust as Infrastructure
 
-This perspective is one reason I have become increasingly interested in national security policy.
+I keep thinking about those two descriptions of the same person.
 
-National security is often discussed in terms of military capability, critical infrastructure, intelligence collection, cybersecurity, and operational readiness.
+Somewhere there was a record of my recovery.
 
-Those subjects matter enormously.
-
-Yet every institution ultimately depends on public trust.
-
-Every institution depends on legitimacy.
-
-Every institution depends on understanding the people whose lives are shaped by its decisions.
-
-A nation can possess extraordinary technical capability and still struggle if its institutions lose the confidence of the people they serve.
-
-Trust is not a soft concept.
-
-Trust is infrastructure.
-
-When trust erodes, cooperation becomes harder.
-
-Compliance becomes harder.
-
-Problem-solving becomes harder.
-
-Resilience weakens.
-
-The effects appear everywhere.
-
----
-## The Blindness of the Dashboard
-
-Dashboards are powerful tools.
-
-They help leaders understand scale, allocate resources, identify risk, and measure performance.
-
-The danger is not the dashboard itself.
-
-The danger is forgetting that every metric is a proxy for a human experience.
-
-Large organizations sometimes become so focused on managing work that they lose sight of the people the work exists to serve.
-
-That observation is not a criticism of public servants.
-
-Most people working in government care deeply about their mission and carry responsibilities most citizens never see.
-
-It is instead an observation about systems.
-
-Large systems naturally optimize for process.
-
-Over time, metrics can become proxies for outcomes.
-
-Procedures can become proxies for service.
-
-Compliance can become a substitute for understanding.
-
-The challenge is not choosing between efficiency and humanity.
-
-The challenge is remembering that efficiency exists in service of human outcomes.
-
-Institutions are strongest when they remember who they are for.
-
----
-## What Interests Me
-
-Many analysts focus on what institutions measure.
-
-I am increasingly interested in what people reveal before institutions measure it.
-
-The songs.
-
-The poems.
-
-The conversations.
-
-The frustrations.
-
-The hopes.
-
-The stories people tell when they think nobody important is listening.
-
-That is where some of the earliest signals live.
-
-Not every signal matters.
-
-Not every complaint reflects a trend.
-
-Not every cultural expression reveals a systemic problem.
-
-Yet the dismissal of culture as irrelevant may be one of the most expensive blind spots an institution can develop.
-
-The signal is often present long before the measurement exists.
-
-The most valuable signals are not always hidden.
-
-Sometimes they are simply ignored.
+On the wall beside my bed was a record of what it felt like.
