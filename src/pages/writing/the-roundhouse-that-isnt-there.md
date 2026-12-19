@@ -4,6 +4,8 @@ title: "The Roundhouse That Isn't There"
 subtitle: "Most people in Altus drive past it without knowing it ever existed."
 description: "A forgotten railroad roundhouse survived for decades in family stories. Aerial photographs revealed the rest of the story."
 pubDate: "2027-07-08"
+heroImage: "/images/writing/the-roundhouse-that-isnt-there.png"
+heroAlt: "Ghost outline of the former Altus railroad roundhouse overlaid on modern aerial imagery."
 tags: ["Altus", "History", "Infrastructure"]
 tier: "tier-1"
 ---
