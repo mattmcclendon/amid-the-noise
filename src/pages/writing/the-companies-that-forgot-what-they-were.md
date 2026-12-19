@@ -94,4 +94,6 @@ Looking back, I am considerably more interested in what people had entrusted to 
 
 I wonder how often we understood the difference.
 
-I explore the institutional and governance implications of this argument in greater depth in [*Existential Dread in Silicon Valley*](/papers/McClendon-Existential-Dread-in-Silicon-Valley.pdf).
+---
+
+*I explore the institutional and governance implications of this argument in greater depth in [Existential Dread in Silicon Valley](/papers/McClendon-Existential-Dread-in-Silicon-Valley.pdf).*
