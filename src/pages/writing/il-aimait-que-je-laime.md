@@ -1,6 +1,6 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
-title: "Il aimait que je l’aime 🇫🇷"
+title: "Il aimait que je l’aime"
 subtitle: "A poem about the difference between being loved and being needed."
 description: "A poem about recognition, asymmetry, and the moment clarity becomes mercy."
 pubDate: "2027-05-13"
@@ -17,137 +17,89 @@ The French version below is an interpretation of the original English poem that 
 ## Il aimait que je l’aime
 
 <br />
-Je ne suis pas tombé sur lui par hasard.
+Ce n’est pas le hasard qui m’a mené à lui.<br />
+...<br />
+Je l’ai choisi.<br />
+Les yeux ouverts. Sans illusion.<br />
+Avec l’espoir qu’un choix sincère<br />
+voudrait dire que j’avais de l’importance.
 
-...
+Cela lui plaisait.<br />
+Être choisi.<br />
+La façon dont je le regardais.<br />
+La lumière dans laquelle je le tenais,<br />
+une lumière qu’il n’avait jamais gagnée.
 
-Je l’ai choisi.
-
-Les yeux ouverts.
-
-Sans illusion.
-
-Avec l’espoir qu’un choix sincère
-voudrait dire
-que j’avais de l’importance.
-
-Cela lui plaisait.
-
-Être choisi.
-
-La façon dont je le regardais.
-
-La lumière dans laquelle je le tenais,
-une lumière
-qu’il n’avait jamais gagnée.
-
-Il prenait l’attention
-pour de l’affection.
-
-Je prenais le silence
+Il prenait l’attention<br />
+pour de l’affection.<br />
+Je prenais le silence<br />
 pour de la profondeur.
 
-Il voulait être adoré.
+Il voulait être adoré.<br />
+...<br />
+Moi, je voulais être vu.
 
-...
-
-Moi,
-je voulais être vu.
-
-Alors nous avons dansé.
-
-Pas au même rythme.
-
-Pas pour les mêmes raisons.
-
+Alors nous avons dansé.<br />
+Pas au même rythme.<br />
+Pas pour les mêmes raisons.<br />
 Mais autour du même vide.
 
-Je me suis plié.
+Je me suis plié.<br />
+Je me suis fait plus petit.<br />
+J’ai puisé dans un puits<br />
+qu’il n’avait jamais eu l’intention de remplir.
 
-Je me suis fait plus petit.
-
-J’ai puisé dans un puits
-qu’il n’avait jamais eu l’intention
-de remplir.
-
-Il me regardait donner
-et appelait cela de l’amour.
-
-Je le regardais prendre
+Il me regardait donner<br />
+et appelait cela de l’amour.<br />
+Je le regardais prendre<br />
 et j’appelais cela de l’espoir.
 
-Ce dont j’avais besoin,
-il ne l’a jamais demandé.
-
-Ce dont il avait besoin,
+Ce dont j’avais besoin,<br />
+il ne l’a jamais demandé.<br />
+Ce dont il avait besoin,<br />
 je continuais à le donner.
 
-Jusqu’à ce que la douleur
-parle plus fort que l’illusion.
-
-Jusqu’à ce que je voie enfin :
-
-Il n’a jamais été amoureux de moi.
-
-Il était amoureux
-du fait que je l’aimais.
-
-C’est différent.
-
-...
-
-Et cette différence
+Jusqu’à ce que la douleur<br />
+parle plus fort que l’illusion.<br />
+Jusqu’à ce que je voie enfin :<br />
+Il n’a jamais été amoureux de moi.<br />
+Il était amoureux<br />
+du fait que je l’aimais.<br />
+C’est différent.<br />
+...<br />
+Et cette différence<br />
 m’a coûté des années.
 
-Mais la lucidité
-a sa propre forme de grâce.
-
-Elle ne répare pas ce qui s’est brisé.
-
-Elle lui donne un nom.
-
-Et dans ce nom,
-
+Mais la lucidité a sa propre forme de grâce.<br />
+Elle ne répare pas ce qui s’est brisé.<br />
+Elle lui donne un nom.<br />
+Et dans ce nom,<br />
 je recommence.
 
-Pas de colère.
-
-Pas de regret.
-
-Seulement le soulagement tranquille
-de quitter une pièce
-où je n’ai jamais vraiment été rencontré.
-
-Je ne poursuis plus
-ce qui ne peut pas me porter.
-
-Je ne supplie plus
+Pas de colère.<br />
+Pas de regret.<br />
+Seulement le soulagement tranquille<br />
+de quitter une pièce<br />
+où je n’ai jamais vraiment été rencontré.<br />
+Je ne poursuis plus<br />
+ce qui ne peut pas me porter.<br />
+Je ne supplie plus<br />
 d’être reflété.
 
-J’ai de l’amour.
-
+J’ai de l’amour.<br />
 Le mien.
 
-Peut-être sans retour.
-
+Peut-être sans retour.<br />
 Mais pas perdu.
 
-Parce qu’il m’a appris
-la différence entre la faim
-et la vérité.
+Parce qu’il m’a appris<br />
+la différence entre la faim et la vérité.
 
-Et maintenant,
-
-je mange à ma propre table,
-
-de mes propres mains,
-
+Et maintenant, je mange à ma propre table,<br />
+de mes propres mains,<br />
 sous mon propre nom.
 
-Et cela,
-
-enfin,
-
+Et cela, enfin,<br />
 me suffit.
 
 ---
@@ -157,8 +109,8 @@ me suffit.
 <br />
 I didn’t stumble into him.<br />
 ...<br />
-I chose him—<br />
-clear-eyed, steady,<br />
+I chose him.<br />
+Clear-eyed, steady,<br />
 hoping choice would mean<br />
 I mattered.<br />
  
@@ -176,7 +128,7 @@ He wanted to be adored.<br />
 ...<br />
 I wanted to be seen.<br />
  
-And so we danced —<br />
+And so we danced,<br />
 not in rhythm,<br />
 but in need.<br />
  
@@ -207,7 +159,7 @@ And that difference<br />
 cost me years.<br />
 
 But clarity has its own kind of mercy.<br />
-It doesn’t fix what broke—<br />
+It doesn’t fix what broke.<br />
 It names it.<br />
 And in that naming,<br />
 I begin again.<br />
