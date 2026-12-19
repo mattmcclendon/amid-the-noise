@@ -1,7 +1,7 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
-title: "The Cases We Don't Design For"
-subtitle: "What happens when a person no longer fits the model"
+title: "The Cases We Don’t Design For"
+subtitle: "What happens when a person no longer fits the model."
 description: "Modern systems excel at handling ordinary cases. The challenge begins when a person arrives carrying circumstances that do not fit neatly into a category."
 pubDate: "2027-06-03"
 heroImage: "/images/writing/the-cases-we-dont-design-for.png"
@@ -10,180 +10,116 @@ tags: ["Systems", "Governance", "Technology", "Society"]
 tier: "tier-1"
 ---
 
-I spent part of this week talking about stores that no longer exist.
+I spent part of this week talking about stores that no longer exist. Foley’s, Fresh Choice, Robinsons-May, and the old Valley Fair before the expansions, before the luxury wing, before the place became something closer to a destination than a mall.
 
-Foley's.
+At first it felt like nostalgia. I remembered my first Foley’s credit card. I remembered shopping at Cottonwood Mall in Albuquerque. I remembered the Fresh Choice that occupied a corner of Valley Fair for only a short time before closing, leaving its sign hanging on the back of the building for years afterward.
 
-Fresh Choice.
+The conversation drifted from department stores to online shopping, from online shopping to package delivery, and eventually to something I had not expected to miss about department stores.
 
-Robinsons-May.
+Judgment.
 
-The old Valley Fair before the expansions, before the luxury wing, before the place became something closer to a destination than a mall.
+The old department stores were not better because they sold better shirts. Most of them probably did not. What I occasionally miss is the existence of somebody who could look at a receipt, listen to a mildly complicated explanation, disappear into a back office for several minutes, and return having resolved something the original policy had apparently failed to anticipate.
 
-At first it felt like nostalgia. I remembered my first Foley's credit card. I remembered shopping at Cottonwood Mall in Albuquerque. I remembered the Fresh Choice that occupied a corner of Valley Fair for only a short time before closing, leaving its sign hanging on the back of the building for years afterward.
-
-The conversation drifted from department stores to online shopping, from online shopping to package delivery, and from package delivery to something else entirely.
-
-A few weeks ago a Walmart order was marked as delivered but never arrived. The driver couldn't access the building. The order disappeared somewhere between the warehouse and my front door.
-
-The amount of money involved was small.
-
-The inconvenience wasn't.
-
-When you have a car, a missing package is an annoyance. You drive to the store and replace what you need. When you don't have a car, when you're budgeting carefully, when replacing an item means rearranging the week's plans, a small problem becomes something larger.
-
-That observation led to another.
-
-We often talk about convenience as though it were an unqualified improvement. Order from your phone. Receive it tomorrow. No trip required. No waiting in line.
-
-Most of the time, that works exactly as advertised.
-
-Until it doesn't.
-
-The package disappears. The tracking information is wrong. The delivery never arrives.
-
-Every system fails occasionally. What interested me was something else. Many modern systems have become extraordinarily efficient at handling the ordinary case while becoming increasingly uncomfortable with the exception.
-
-The old department stores weren't better because they sold better shirts.
-
-Most of them probably didn't.
-
-What they offered was something harder to measure.
-
-A return that didn't quite fit the policy might still be accepted. A confusing receipt could be sorted out by someone willing to spend a few minutes understanding what happened. A problem could occasionally be solved by a person rather than a procedure.
+Somewhere in the organization, somebody had been given permission to exercise judgment.
 
 At the time, that felt ordinary.
 
-Now it feels increasingly rare.
+Modern systems have become extraordinarily efficient at handling the ordinary case. We can open bank accounts from our phones, apply for mortgages without visiting a branch, purchase insurance in minutes, and submit employment applications to companies we have never physically entered.
 
----
-
-As the conversation continued, examples began appearing everywhere. Mortgage lending. Hiring. Banking. Media. Customer service.
-
-The details changed.
-
-The pattern remained.
-
-Modern systems excel at recognizing categories.
-
-They struggle with context.
-
-That isn't a criticism. It's largely the reason these systems scale. A mortgage lender cannot manually evaluate every application. A recruiter cannot spend an hour with every resume. A bank cannot investigate every unusual transaction.
-
-The volume is too large.
-
-Rules become models.
-
-Models become automation.
-
-Automation becomes process.
-
-The trade makes sense.
-
-Most of the time.
+Most of the time, I appreciate the convenience as much as anyone else.
 
 The difficulty appears when a person no longer fits the model.
 
-A resume contains an employment gap.
+An applicant’s income arrives from unusual sources. A résumé contains an employment gap. A customer’s circumstances do not correspond to any of the available options in a dropdown menu. A file contains two pieces of apparently contradictory information, both of which happen to be accurate.
 
-An applicant's income arrives from unusual sources.
-
-A customer's circumstances don't fit the predefined options.
-
-A file contains details that resist simplification.
+That last one recently became considerably more familiar to me.
 
 ---
 
-This week I found myself on the receiving end of one of those reviews.
-
-I opened an account at a credit union I didn't particularly need. I already have a credit union. I have local branches. I have checking and savings accounts that work perfectly well.
-
-The application was driven more by curiosity than necessity.
+I opened an account at a credit union I did not particularly need. I already belonged to a credit union, had access to local branches, and maintained checking and savings accounts that worked perfectly well. The application was driven more by curiosity than necessity.
 
 The account was opened.
 
 Then it was flagged.
 
-An auditor called.
+An earlier inquiry involving my identity had raised concerns. That inquiry had been associated with an attempted fraud against me, which I had documented in a police report.
 
-We talked through police reports, account inquiries, and a chain of events that neither of us could reduce to a simple explanation.
+There was, however, a complication.
 
-She disagreed with part of my interpretation.
+The activity had originated from my own internet connection.
 
-She also wasn't willing to let an automated process make the final decision.
+The technical evidence was consistent with more than one interpretation. Establishing where a request originated was considerably easier than establishing who had made it.
 
-The account may ultimately be closed.
+An auditor called. We spent approximately thirty minutes discussing the circumstances, the documentation, and the earlier account inquiry. She had read my statement. She had seen the police report. She disagreed with portions of my interpretation, and we worked through the areas where the available evidence left room for uncertainty.
 
-The outcome remains uncertain.
+The credit union ultimately decided to close the account.
 
-What stayed with me was not the outcome.
+I can understand why an institution responsible for managing financial risk might reach that conclusion. I can also appreciate the extraordinary frustration of discovering that being the victim of attempted fraud can complicate your own access to financial services.
 
-It was the conversation.
+Both things can be true.
 
-For half an hour, I wasn't a category.
+What interested me professionally was that human intervention had occurred. Documentation existed. Additional context had been considered. The outcome remained unfavorable.
 
-I was a case.
+The institution had resolved its uncertainty by declining to assume the risk. The circumstances that produced that uncertainty remained with me.
+
+I had the luxury of examining the experience with some professional curiosity because I already had a functioning bank account.
+
+I have spent considerably more time thinking about the person who doesn't.
 
 ---
 
-The same week, more than a dozen recruiters viewed my LinkedIn profile without a single conversation.
+I have spent much of my professional life on the other side of this arrangement. I have participated in design reviews involving exception handling, escalation paths, confidence thresholds, validation queues, and the operational cost of requiring human intervention.
 
-I don't blame them.
+I understand why exceptions are expensive.
 
-Recruiters operate inside systems too. They see an employment gap. They see self-employment. They see a timeline that doesn't match expectations.
+I have occasionally been one.
 
-What they don't see is the story behind it.
+At Automation Anywhere, I worked on precisely these kinds of problems. In [*Auditing Confident Mistakes*](/work/automation-anywhere/), I wrote about designing mechanisms that allowed people to investigate decisions an automated system had already classified as successful. A document could pass every configured confidence threshold and still contain an incorrectly extracted value.
 
-The challenge isn't that anyone made a bad decision.
+Someone needed the ability to examine the original evidence, recognize the discrepancy, and do something about it.
 
-The challenge is that no decision was ever made at all.
+I explored a related problem in [*Mars Broke the Model*](/writing/mars-broke-the-model/). Sometimes the anomaly is the most useful information a system produces. It may reveal an assumption that worked beautifully until reality presented a circumstance the designers had never considered.
 
-That tension exists far beyond banking and hiring.
+There are perfectly legitimate reasons to constrain human discretion. Anyone who has encountered prejudice, favoritism, or an individual enjoying a small amount of institutional authority a little too enthusiastically understands the value of consistent rules.
 
-We see it in news feeds that optimize for engagement rather than understanding. We see it in customer service systems designed to answer common questions while struggling with unusual ones. We see it in organizations that become so focused on consistency that they lose their ability to accommodate exceptions.
+The design challenge is deciding when a rule has reached the limits of its usefulness, who has the authority to recognize that moment, and what happens next.
 
-The irony is that most of us celebrate those efficiencies right up until the moment we become the exception ourselves.
+There is another question I have become increasingly interested in.
 
-Then everything changes.
+At what point in the relationship should a human being enter the process?
 
-The package goes missing.
+---
 
-The career takes an unexpected turn.
+As it happens, the credit union’s decision worked out remarkably well for me.
 
-A medical diagnosis arrives.
+I waited a while and eventually established a relationship with a different financial institution. Opening my account involved going into a branch, sitting down with a banker, and having a conversation about my circumstances and what I wanted from a banking relationship.
 
-A bankruptcy appears.
+I went from applying for a fairly ordinary credit union account to having what feels remarkably like a private banking relationship.
 
-Life introduces circumstances that were never anticipated by the model.
+The branches I visit operate behind controlled-access doors. Someone has to buzz you into the building. Frequently, by the time I walk through the door, they already have my account pulled up.
 
-Suddenly we find ourselves hoping there is a human somewhere in the process.
+They know me.
 
-Not because humans are always right.
+I find something wonderfully peculiar about having to request permission to enter a building where I am already recognized.
 
-Not because judgment guarantees a favorable outcome.
+I have spent decades helping organizations eliminate unnecessary friction from customer experiences. Yet one of the most satisfying banking relationships I have ever established began with something the industry has spent considerable resources attempting to eliminate.
 
-Because judgment leaves room for context.
+A trip to the bank.
 
-A healthy society needs efficient systems.
+We have become extraordinarily sophisticated at personalization. We collect preferences, analyze transaction histories, model behavior, resolve identities across platforms, and develop increasingly elaborate mechanisms for anticipating what somebody might need next.
 
-Scale matters.
+At my bank, somebody looks through the glass and recognizes me.
 
-Consistency matters.
+There is a difference between authentication and recognition. Authentication establishes that I am who I claim to be. Recognition carries forward the experience of having known me before.
 
-Rules matter.
+I wonder how frequently we have mistaken the former for the latter.
 
-The question is whether we leave any room for the cases we didn't design for.
+For most of my career, exception handling was something I encountered in workflow diagrams.
 
-Most of us spend our lives benefiting from systems optimized for the ordinary.
+A decision diamond. A conditional branch. An escalation path leading to a rectangular box labeled *Manual Review*.
 
-Then something happens.
+I have drawn that box more times than I can remember.
 
-A package disappears.
+At one financial institution, I encountered the person inside that box after something went wrong.
 
-A career changes course.
-
-A life takes a shape no designer anticipated.
-
-Suddenly the exception is no longer theoretical.
-
-It's us.
+At the other, she buzzes me in.
