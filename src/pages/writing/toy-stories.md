@@ -1,115 +1,87 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "Toy Stories"
-subtitle: "A three-year-old sees characters. A six-year-old sees events. An adult sees motivations."
-description: "What Toy Story, Pizza Planet, and a six-year-old taught me about how we learn to see beyond the highlights."
+subtitle: "What we bring to the stories we think we already know."
+description: "Watching Toy Story with my seven-year-old, I found myself sympathizing with Woody in ways I never would have at twenty-two."
 pubDate: "2027-06-17"
 heroImage: "/images/writing/toy-stories.png"
-heroAlt: "A child watching familiar toys while seeing a different story with each passing year."
+heroAlt: "A cowboy hat on a wooden floor beneath a shooting star."
 tags: ["Parenting", "Storytelling", "Nuance"]
 tier: "tier-1"
 ---
 
-Watching *Toy Story* with Gino today, I found myself laughing at a line I remembered very differently as a child.
+Watching *Toy Story* with my seven-year-old recently, I found myself laughing at a line I remembered very differently when I first saw the film.
 
-> "You are a sad, strange, little man, and you have my pity."
+> “You are a sad, strange little man, and you have my pity.”
 
-When I was young, I thought Buzz was being a jerk.
+I remember thinking Buzz was being a jerk.
 
-Today, the line lands differently.
+I was twenty-two years old when *Toy Story* was released in 1995. Apparently, I had considerably more growing up to do myself.
 
-Woody spends the first part of the film unraveling. He mocks Buzz. He undermines him. He throws the Magic 8-Ball behind the dresser. Eventually, Buzz ends up out the window.
+My son first watched the movie when he was about three. Back then, the entire experience could be summarized in four enthusiastic declarations.
 
-As a kid, I barely noticed any of that.
+Woody!
 
-I noticed Woody.
+Buzz!
 
-I noticed Buzz.
+Rex!
 
-I noticed Rex.
+Pizza Planet!
 
-I definitely noticed Pizza Planet.
+He is seven now. I had assumed that by this point he would have developed a considerably more sophisticated understanding of the relationships between the characters. Perhaps he would recognize Woody’s jealousy, understand why Buzz's arrival unsettled the other toys, or begin questioning some of the decisions that eventually landed everybody in Sid’s bedroom.
 
-Gino first watched *Toy Story* when he was about three years old. Back then, the movie was not really a story in the way adults think about stories. It was a collection of things he loved.
+Woody is a cowboy.
 
-**Woody!**
+Buzz is a space ranger.
 
-**Buzz!**
+That appears to be a perfectly satisfactory explanation of the situation.
 
-**Rex!**
+Meanwhile, I have developed an increasingly elaborate interpretation of Woody’s emotional insecurity, professional displacement, and deteriorating relationship with his own sense of importance.
 
-**Pizza Planet!**
+My son may be enjoying the movie considerably more than I am.
 
-The names themselves were exciting. The characters were the experience.
+---
 
-Watching it again now, at six years old, I can see the story beginning to take shape.
+At fifty-three, I have a great deal more sympathy for Woody than I would have expected.
 
-He notices that Woody gets jealous. He notices that Buzz gets pushed out the window. He notices that Sid is scary. He notices that the toys have to find their way home.
+Imagine spending years establishing your position within a community. You understand the environment, know the personalities, manage the occasional crisis, and have become reasonably comfortable with the idea that everybody looks to you for leadership.
 
-He is assembling events now. The plot is becoming visible.
+Then somebody arrives with better technology, considerably more impressive packaging, and the ability to fly.
 
-What fascinates me is that he still is not watching the same movie I am.
+Or at least fall with style.
 
-When I watch *Toy Story* now, I spend less time thinking about Buzz's gadgets and more time thinking about Woody's motivations.
+Within a matter of days, your position has been called into question. The people who once gathered around you are fascinated by somebody else. Even the person whose affection gave your existence much of its meaning has begun rearranging the room around your replacement.
 
-I think about insecurity. About status. About what happens when someone fears being replaced.
+There is something particularly cruel about watching the cowboy wallpaper disappear.
 
-Looking back, Buzz was not really insulting Woody.
+At twenty-two, I doubt I fully appreciated how much of a person's identity can become attached to being needed. Thirty years of working inside organizations, watching industries reinvent themselves, experiencing loss, and occasionally having to reconsider my own [relationship with usefulness](/writing/single-point-of-failure/) have made certain aspects of Woody’s behavior considerably more recognizable.
 
-He was identifying something Woody could not yet see in himself.
+I still think knocking Buzz out the window was a poor decision.
 
-The movie itself has not changed.
+I understand considerably more about the circumstances leading up to it.
 
-Gino has.
+What fascinates me is how little the filmmakers had to change to accomplish that transformation in my understanding of the story.
 
-So have I.
+Absolutely nothing.
 
-For a while, I thought children simply understood stories with less vocabulary than adults. Now I am not convinced that is what happens at all.
+The additional material arrived through my own life.
 
-I think they experience a different story.
+I suspect that is one of the reasons certain stories survive us so well. We return to them carrying experiences the original audience of our younger selves could never have anticipated. A joke acquires a little sadness. A villain becomes understandable. A parent who once seemed unreasonable suddenly appears remarkably patient. Something happening in the background becomes the most important part of the scene.
 
-A three-year-old sees characters.
+I wrote recently about [*Practicing Uncertainty*](/writing/practicing-uncertainty/) and my tendency to reach for an explanation almost immediately upon encountering something emotionally interesting.
 
-A six-year-old sees events.
+Apparently, that instinct extends to animated cowboy dolls.
 
-An adult sees motivations.
+---
 
-None of those interpretations are wrong. Each reflects a different stage of understanding.
+There is also something rather lovely about sitting beside someone who feels absolutely no obligation to participate in my analysis. He has no particular interest in the succession planning failures of Andy’s bedroom. He is perfectly content watching two toys attempt to find their way home.
 
-What struck me is that we never really stop doing this.
+I wonder what he will see when he watches *Toy Story* at twenty-two.
 
-We become more sophisticated, but we still gravitate toward different layers of the same story.
+I wonder what he will see at fifty-three.
 
-Some people focus on the characters.
+I hope he remembers sitting beside me watching it when he was seven.
 
-Some focus on the events.
+I also hope that somewhere underneath whatever understanding he acquires along the way, Woody is still a cowboy.
 
-Some look for the motivations underneath.
-
-The same pattern shows up everywhere.
-
-Two people can witness the same argument. One remembers what was said. The other remembers why it was said.
-
-Two people can look at a civic failure. One sees the politician. Another sees the crisis. A third sees the incentives that made the outcome predictable long before anyone noticed.
-
-The event is easy to spot.
-
-The context takes longer.
-
-Maybe that is why nuance is so difficult. It requires us to hold multiple layers of the same story in our heads at once.
-
-The line only works because Woody eventually changes.
-
-That is the part I missed as a child.
-
-The older I get, the more I think that is true of most stories.
-
-We notice the characters first.
-
-Then the events.
-
-The motivations often take years.
-
-The movie never changed.
-
-The viewer did.
+And Buzz is still a space ranger.
