@@ -1,70 +1,66 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "Queer Infrastructure"
-subtitle: "Before discoverability became ordinary"
+subtitle: "Before discoverability became ordinary."
 description: "Queer people once built connection from symbols, phone lines, bookstores, VHS tapes, and the fragile systems that made recognition possible."
 pubDate: "2027-04-18"
 heroImage: "/images/writing/queer-infrastructure.png"
-heroAlt: "Abstract signal lines and soft geometric pathways fading into a warm neutral background."
+heroAlt: "A SILENCE=DEATH sticker with a pink triangle, two VHS tapes and a handwritten list of bulletin boards."
 tags: ["identity", "community", "technology"]
 tier: "tier-1"
 ---
 
-Coming out in 1992 meant entering a parallel civilization that operated partly in public and partly through signal.
+Coming out in 1992 meant entering a parallel civilization that operated partly in public and partly through signal. You learned to read symbols because symbols carried information about safety, and eventually you learned to transmit them yourself. I owned freedom rings, rainbow flags, pink triangle pins, SILENCE=DEATH stickers, and Queer as Fuck stickers.
 
-You learned to read symbols because symbols carried information about safety.
-
-A rainbow freedom ring. A pink triangle sticker. A photocopied flyer on a café bulletin board. A bookstore with a small LGBT section tucked somewhere near the back. A VHS copy of *Paris Is Burning* left in plain sight almost like an invitation.
+A photocopied flyer pinned to a café bulletin board. A bookstore with a small LGBT section tucked near the back, usually beside the poetry or the astrology. A VHS copy of *Paris Is Burning* left in plain sight almost like an invitation.
 
 That was infrastructure.
 
-There was no ambient internet yet. No discoverability layer. No algorithm quietly feeding you people like yourself. Connection required effort, geography, and luck.
+There was no ambient internet yet, no discoverability layer, and no algorithm quietly feeding you people like yourself. [Communication still had geography](/writing/when-messages-waited-at-home/), and finding your community required effort, money, and luck.
 
-For many of us, the first digital bridges were bulletin board systems.
+For many of us, the first digital bridges were bulletin board systems. You dialed in manually, listening to a modem scream into the darkness while text crawled line by line across a glowing monitor. Handles replaced names. Sysops moderated tiny communities running out of spare bedrooms, supported by second phone lines and considerable amounts of trust.
 
-You dialed in manually. Modems screamed into the darkness while text crawled line by line across glowing monitors. Handles replaced names. Sysops moderated tiny communities running on spare bedrooms, second phone lines, and trust.
+I dialed into DAL, Dallas Alternative Lifestyles, on a 2400-baud modem from a computer I barely remember beyond the fact that it had a 42-megabyte hard drive and ran Windows 3.0 or 3.1. I ran up several thousand dollars in long-distance charges connecting to BBSs around the country. In retrospect, I could have purchased a modest used car with the money.
 
-I ran up several thousand dollars in long-distance charges connecting to BBS systems around the country. In retrospect, I could have purchased a modest used car with the money.
+I eventually met dozens, if not hundreds, of those people in person.
 
-At the time, that did not matter.
+I would have had a difficult time making the case for the car.
 
-The possibility of finding someone like me felt more important.
+Those boards carried more than flirtation or curiosity. They carried reconnaissance. AIDS information, rumors about which bars were safe and which ones drew trouble, emotional weather reports from cities you had never seen, proof that other lives were possible. Sometimes the goal was nothing more complicated than confirming another person like you existed within fifty miles.
 
-Those systems carried more than flirtation or curiosity. They carried reconnaissance. AIDS information. Rumors about safe bars. Emotional weather reports from cities you had never seen. Proof that other lives were possible.
+The physical world required its own operational literacy. Closeted people became experts at self-editing. Even answering a question as ordinary as "What did you do this weekend?" could require a small amount of advance editing. Where had you gone? Who had been there? Which pronouns could survive the telling?
 
-Sometimes the goal was nothing more complicated than confirming another person like you existed within fifty miles.
+Entire social interactions could hinge on whether a room felt safe enough for one unguarded sentence.
 
-The physical world required its own operational literacy.
-
-Closeted people became experts at self-editing. Pronouns were rehearsed before conversations. Stories were monitored in real time. Body language became situational. Entire social interactions could hinge on whether a room felt safe enough for one unguarded sentence.
+---
 
 Then there was AIDS, hanging over everything like weather.
 
-People disappeared. Memorials accumulated. Hospital rooms could suddenly change status once biological family arrived. Partners became “friends” in the eyes of institutions that refused to recognize the lives they had built together.
+For me, it was rarely a single dramatic hospital vigil. It was the sheer weekly cadence of it. Every week brought another casual sentence you had to absorb while standing around talking.
 
-Chosen family became practical infrastructure, not symbolic language.
+*That cute cowboy guy died last week.*
 
-That pressure created unusual forms of intimacy.
+*Steve. You know, Kevin's friend. The one you met at the Halloween party. He died.*
 
-Bookstores, diners, bars, coffeehouses, apartments, and Pride events often functioned less like venues and more like continuity systems. They restored recognition where the outside world often withdrew it.
+It was that nonstop.
 
-Even camp carried different weight then.
+Hospital rooms could suddenly change status the moment biological family arrived, turning partners into "friends" in the eyes of institutions that refused to recognize the lives they had built together. Chosen family became practical infrastructure, not symbolic language.
 
-People sometimes remember early 1990s queer culture as theatrical or exaggerated. Some of it was. Some of it was resilience technology. Humor softened terror. Visibility reclaimed dignity before visibility felt safe. Glitter and grief occupied the same room with startling regularity.
+That pressure created unusual forms of intimacy. Bookstores, diners, bars, coffeehouses, apartments, and Pride events often functioned less like venues than like places that restored recognition when the outside world withdrew it.
 
-*Longtime Companion* and *Torch Song Trilogy* were not stories about normalized gay adulthood so much as stories about endurance, loss, and legitimacy. There were few examples of ordinary queer life because ordinary queer life had barely entered mainstream storytelling yet.
+Even camp carried a different weight then. People sometimes remember early 1990s queer culture as theatrical or exaggerated, and some of it was. It was also how people survived. Humor softened terror, and visibility reclaimed dignity before visibility felt safe.
+
+Glitter and grief occupied the same room with startling regularity.
+
+Movies like *Longtime Companion* and *Torch Song Trilogy* were not stories about normalized gay adulthood so much as stories about endurance, loss, and legitimacy. Ordinary queer adulthood existed everywhere. Finding recognizable examples of it in the mainstream culture available to me was another matter entirely.
 
 What I remember most clearly now is how much significance ordinary visibility carried.
 
-A teacher casually mentioning a same-sex partner.
+A teacher casually mentioning a same-sex partner. Two men holding hands in daylight. A lesbian couple eating dinner without lowering their voices.
 
-Two men holding hands in daylight.
+I encounter some of those things so routinely now that I occasionally forget what it once meant to see them at all.
 
-A lesbian couple eating dinner without lowering their voices.
-
-Tiny moments by modern standards. Life-altering ones at the time.
-
-Before the internet became ambient, queer people built a parallel infrastructure out of phone lines, bookstores, bars, flyers, VHS tapes, and bulletin board systems.
+Before the internet became ambient, queer people built a parallel infrastructure out of phone lines, bookstores, bars, flyers, VHS tapes, and bulletin boards.
 
 The systems were fragile, improvised, and expensive.
 
