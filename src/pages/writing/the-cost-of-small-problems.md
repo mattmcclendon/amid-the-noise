@@ -1,7 +1,7 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "The Cost of Small Problems"
-subtitle: "When a trivial failure becomes something larger"
+subtitle: "When a trivial failure becomes something larger."
 description: "A missing package becomes a reflection on margin, infrastructure, and why some problems grow larger than their original size."
 pubDate: "2027-06-10"
 heroImage: "/images/writing/the-cost-of-small-problems.png"
@@ -10,68 +10,92 @@ tags: ["Infrastructure", "Systems", "Economics"]
 tier: "tier-1"
 ---
 
-A package didn't arrive this week.
+During an earlier chapter of my recovery, a missing Walmart delivery made me extraordinarily angry.
 
-The details hardly matter. An app said it had been delivered. It hadn't. There was no package, no photo, and no clear explanation of what had happened. What followed was familiar to anyone who has spent time dealing with modern customer service: messages, waiting, uncertainty, and the realization that a problem which should have taken five minutes to resolve might consume considerably more time and attention.
+I have thought about that package considerably more than its contents probably warranted.
 
-What surprised me was how angry I became.
+The application indicated that the order had been delivered. It had not. There was no package, no photograph, and no particularly useful explanation of what had happened. What followed was familiar to anyone who has spent time dealing with modern customer service. Messages, waiting, uncertainty, and the growing suspicion that I was going to spend a considerable amount of time establishing the absence of something.
 
-At first, I assumed I was upset about the money. The order was around thirty dollars. A few household items. Nothing particularly remarkable. Laundry sanitizer. Stain remover. Jet-Dry.
+The order was approximately thirty dollars.
 
-The more I thought about it, the less convincing that explanation became.
+At first, I assumed I was angry about the money. The more I thought about it, the less convincing that explanation became.
 
-What I have been realizing lately is that problems do not have fixed sizes.
+There was a time in my life when I would have driven to the store, replaced the merchandise, and dealt with the refund whenever I got around to it. The problem would have remained roughly the same size as the amount printed on the receipt.
 
-A missing package is not a thirty-dollar problem. It is a thirty-dollar problem relative to everything surrounding it.
+I had ordered those items for delivery precisely because I lacked the mobility to go shopping myself.
 
-There was a time in my life when a missing order would have been an inconvenience. I would have reordered the items, driven to a store, or simply absorbed the loss while waiting for a refund. The problem would have remained roughly the same size as the amount printed on the receipt.
+At the time, I had no income, no money for gas, and no way to get to the store.
 
-Today, the math feels different.
+I never replaced the items.
 
-A missing package is one thing when you have a car, flexible finances, and multiple alternatives. It is something else entirely when replacing it requires planning, transportation, waiting for refunds, and deciding which other expenses may need to be postponed. The dollar amount remains unchanged. The margin surrounding it does not.
+Around that time, I found myself trying to explain something to a friend.
 
-I found myself explaining this to a friend recently when I said that I hate how my life exists at a different scale now.
+“I hate how my life exists at a different scale now.”
 
-For days I kept turning that sentence over in my head before realizing that scale was not quite the right word. What I was really describing was margin.
+For several days afterward, I kept turning that sentence over in my head. Something about it bothered me. Scale was close, though it wasn't quite the word I was looking for.
 
-The package had not become more expensive. The consequences of losing it had become more significant.
+Margin was.
 
-The order itself was unremarkable. Laundry sanitizer. Stain remover. Jet-Dry. The sort of household purchases that rarely attract attention when they arrive successfully.
+---
 
-The laundry sanitizer helps maintain a household that includes a six-year-old child and a partner whose work often involves cleaning public spaces. The stain remover helps extend the life of clothes I would prefer not to replace prematurely. The Jet-Dry was mostly a small gesture for someone who genuinely enjoys optimizing a dishwasher.
+The order contained laundry sanitizer, stain remover, and Jet-Dry.
 
-None of those purchases are dramatic.
+The laundry sanitizer was for a household that included a young child and a partner whose work often involved cleaning public spaces. The stain remover helped extend the life of clothes I would have preferred to keep wearing.
 
-That is precisely the point.
+The Jet-Dry was a small gesture for the youngest member of our household, who took the operation of our dishwasher considerably more seriously than most adults I know.
 
-Much of adulthood consists of small acts of maintenance. The dishes get washed. The clothes last another year. The internet works. The package arrives. The system functions.
+I enjoy encouraging that sort of enthusiasm.
 
-We rarely notice any of it because successful infrastructure disappears into the background. Its success is measured by its absence from our thoughts.
+Much of adulthood consists of small acts of maintenance. The dishes get washed. The clothes last another year. The internet works. The package arrives. We rarely notice how much of ordinary life depends on a collection of relatively inexpensive things arriving when they are supposed to.
 
-Failure is different. Failure reveals the system.
+We tend to describe home delivery as a convenience. For someone with reliable transportation, sufficient disposable income, and several nearby alternatives, that is a perfectly reasonable description.
 
-Two weeks earlier I had spent my days helping operate an election. Every chair, every touchscreen, every translation, every checklist existed to make participation possible. Most voters never noticed those systems because they worked.
+For someone without those advantages, delivery becomes transportation infrastructure.
 
-A missing package revealed something similar. The package was not the story. The story was the invisible network of transportation, logistics, software, customer service, and trust that normally allows the package to arrive without requiring a second thought.
+That distinction becomes particularly apparent when the delivery fails.
 
-Most infrastructure becomes visible only when it breaks.
+A person with sufficient financial margin can replace a missing thirty-dollar order immediately and pursue the refund at their convenience. Someone with less margin may need the refund before placing another order. Someone without transportation may still have difficulty replacing it after the money has been returned.
 
-What frustrated me most was not the missing package. It was the way a trivial problem immediately began demanding more attention than it deserved. A simple transaction transformed into a dispute. An errand became a process. A routine purchase became another problem requiring management.
+The retailer can take precisely the same amount of time to resolve all three complaints and produce three entirely different experiences.
 
-The older I get, the more convinced I become that anxiety is often less about the size of a problem than the anticipated cost of resolving it.
+An organization could meet every established service-level agreement in the process.
 
-A problem that can be fixed quickly remains small. A problem that requires phone calls, documentation, waiting periods, appeals, and uncertainty begins to expand. Not because the original issue changed, but because the effort required to navigate the solution grows larger than the problem itself.
+That is the part I keep thinking about.
 
-Perhaps that is why so many people feel exhausted despite the fact that most of the individual challenges they face seem relatively minor. We are not carrying one enormous burden. We are carrying dozens of small ones, each demanding a little more attention than it should.
+---
 
-For most of my career, I worked on systems at scale. I spent years helping organizations understand how people moved through complexity, where friction appeared, and what happened when systems failed. What I rarely considered was how differently those failures are experienced. A missing package is a rounding error when alternatives are plentiful. It becomes something else when the alternatives disappear.
+I have spent a considerable portion of my professional life helping organizations understand how people move through complex systems, where friction appears, how exceptions are handled, and what happens when something fails.
 
-That realization has been uncomfortable because it forces me to confront more than a failed delivery. Some of the margin I once relied upon no longer exists. Some of that is circumstance. Some of it is the consequence of choices I made during years when addiction narrowed my world and reduced my options.
+In [*The Cases We Don’t Design For*](/writing/the-cases-we-dont-design-for/), I wrote about what happens when a person’s circumstances fall outside the assumptions of a system. That missing package left me with a question I wish I had asked more frequently during design reviews.
 
-The package was only thirty dollars.
+When we measure how long it takes to resolve a problem, whose clock are we using?
 
-What arrived at my door instead was a reminder that problems are rarely measured by their objective size. They are measured by the resources available to absorb them.
+There is a date and a time attached to a refund. Where would you record the fact that the person who placed the order never replaced a single item?
 
-I spent years helping build and improve systems for other people. Lately, I have been learning what those same systems feel like from the outside.
+The laundry still needed to be done.
 
-That may have been the real delivery.
+I have begun to wonder how much of what we experience as anxiety comes from anticipating the cost of resolving problems. A phone call becomes three phone calls. A refund takes several business days. An appointment requires transportation. A replacement purchase means postponing something else. A relatively minor inconvenience acquires its own administrative workload.
+
+Perhaps that is why people can feel exhausted even when very little appears to be going catastrophically wrong.
+
+They are managing dozens of small problems with increasingly limited resources.
+
+Some of the margin I had lost was a matter of circumstance. Some of it was the consequence of choices I made during years when addiction narrowed my world and reduced my options.
+
+One of the things I underestimated about [recovery](/writing/surviving-gravity/) was how independently the different parts of a life recover.
+
+Clarity can return. Sleep can improve. Relationships can begin to heal. You can become dependable again, contribute to your community, take care of people you love, and begin thinking seriously about the future.
+
+Financial resilience operates on a considerably different timetable.
+
+My circumstances have changed since then. I returned to professional work. I have a car again. Some of that margin has returned.
+
+What I hope never returns is my previous inability to recognize how much of it I had.
+
+Somewhere inside a logistics system, that order represented approximately thirty dollars’ worth of household merchandise.
+
+I never replaced any of it.
+
+Today, I could.
+
+I try to remember what it felt like when I couldn't.
