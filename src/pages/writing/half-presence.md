@@ -34,13 +34,15 @@ The motel room someone checked into after me that still smelled like smoke. The 
 
 Eventually, I realized that depending on me required contingency planning.
 
-Most of the damage was remarkably ordinary. It came from inconsistency, from becoming someone other people had to plan around. I could be present enough to participate in a conversation, offer an idea, make a commitment, and leave someone reasonably confident that I would follow through.
+Most of the damage came from inconsistency. I could be present enough to participate in a conversation, offer an idea, make a commitment, and leave someone reasonably confident that I would follow through.
 
 Sometimes I did.
 
 I suspect that made it considerably more difficult to know when I wouldn't.
 
-For years afterward, I still thought about that company as though I had simply left during a difficult season. In my head, the connection remained more intact than it really was. After I got sober the first time, I applied for positions there on several occasions. Looking back, I think I assumed sobriety fixed more than it actually did. Some part of me believed I could return to the interrupted version of my life that had existed before everything fell apart.
+---
+
+For years afterward, I still thought about that company as though I had simply left during a difficult season. In my head, the connection remained more intact than it really was. After entering recovery, I applied for positions there on several occasions. Looking back, I think I assumed sobriety fixed more than it actually did. Some part of me believed I could return to the interrupted version of my life that had existed before everything fell apart.
 
 It was not waiting.
 
@@ -54,11 +56,25 @@ I think he may have been open to second chances. I will never know exactly how h
 
 The possibility that someone was willing to give me another chance does not erase the cost of the first one.
 
-That is something I understand with considerably more clarity today.
+---
 
-Not as shame exactly.
+One of the more uncomfortable things I have had to examine during recovery is how inflated my sense of self-importance had become. I was so thoroughly occupied with what was happening to me that I had very little appreciation for what my behavior was requiring of other people.
 
-More as accounting.
+There is a peculiar arrogance in believing your own distress occupies the entire room.
+
+I approach things differently now. I have difficult conversations earlier. I address problems while they are still small enough for the people involved to do something about them. I have become considerably less interested in protecting the appearance of competence and considerably more interested in being someone other people can depend on.
+
+Returning to professional work gave me the opportunity to put that understanding into practice. So did serving as a vote center lead, where an entire team depended on one another to show up, communicate, and follow through.
+
+I also think differently about something as ordinary as answering a message.
+
+There is a human being on the other end of it. Someone with responsibilities, uncertainties, deadlines, and a life they are trying to organize around the commitments other people have made to them.
+
+Their time matters as much as mine.
+
+It embarrasses me a little that something so extraordinarily simple took so much of my life to understand.
+
+I wish we had managed to have that lunch.
 
 For a long time, addiction felt like a story about self-destruction. Recovery has forced me to consider all the ways other people quietly compensated while I was disappearing in slow motion. They had their own lives, their own responsibilities, and their own reasons to be exhausted. Somewhere along the way, they had learned how to get through a working day without expecting me to be part of it.
 
