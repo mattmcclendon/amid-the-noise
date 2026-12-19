@@ -10,263 +10,88 @@ tags: ["SYSTEMS", "INFRASTRUCTURE", "TECHNOLOGY"]
 dropcap: true
 ---
 
-A grocery store used to know it was a grocery store.
+A note-taking application used to know it was a note-taking application. A social network used to think it was a website.
 
-A note-taking app used to know it was a note-taking app.
+Increasingly, the institutions we depend on most seem uncertain about what they are, even as the rest of us rely on them more heavily than ever.
 
-A social network used to think it was a website.
+The instability is subtle at first. A company changes leadership, a platform abruptly pivots, and a product starts speaking a different language about itself. Features appear disconnected from the original purpose. Slowly, the institution begins behaving like a person trying to reinvent themselves in the middle of a conversation.
 
-Increasingly, many institutions seem uncertain about what they are while the rest of us depend on them more than ever.
+Most explanations for institutional decline focus on operational failure. Bad leadership, competition, technological shifts, market pressure, scaling mistakes. Those explanations matter, yet something deeper interests me. What happens when an institution loses sight of the role it occupies in people's lives precisely as that role becomes increasingly consequential?
 
-The instability is subtle at first.
-
-A company changes leadership.
-
-A platform abruptly pivots.
-
-A product starts speaking a different language about itself.
-
-Features appear disconnected from the original purpose.
-
-The institution slowly begins behaving like a person trying to reinvent themselves in the middle of a conversation.
-
-Most explanations for institutional decline focus on operational failure:
-
-bad leadership, competition, technology shifts, market pressure, scaling mistakes.
-
-Those explanations matter.
-
-I think something deeper is happening too.
-
-Many modern institutions appear to be suffering from existential instability. They no longer fully understand what role they occupy in people’s lives even as that role becomes increasingly consequential.
+I have spent a considerable portion of my career inside companies wrestling with different versions of that question.
 
 ---
 
-The internet accelerated this problem dramatically.
+At [Friendster](/writing/field-studies/friendster/), one of our recurring technical problems involved load-balanced servers returning slightly different versions of the same information. A user could refresh a page and discover that their friend count had dropped by three. Refresh again and the missing friends might return.
 
-For a long time, the web still behaved like publishing.
+Somewhere inside a server room, we had a synchronization problem.
 
-People visited destinations.
-Retrieved information.
-Moved on.
+Somewhere else, a person was wondering who had stopped being their friend.
 
-Even early online life retained emotional distance.
+At the time, much of our attention was understandably concentrated on scaling the platform. Looking back, I find the distinction between those two experiences considerably more interesting. We had created an environment in which the reliability of a database could influence someone's understanding of a personal relationship.
 
-Then identity became networked.
+Most of us still thought we were building websites. The architecture was already outgrowing the intent.
 
-The internet stopped functioning primarily as a collection of places and started functioning as an environment.
+Friendster increasingly seemed uncertain about what it was protecting. A dating platform? A social utility? An identity system? Meanwhile, people were developing relationships with the product that extended well beyond its original assumptions.
 
-That transition happened quietly enough that many of the companies building these systems did not fully understand what they were becoming while it was happening.
+At Yahoo!, the existential question was practically a standing agenda item.
 
-At Friendster, one of the recurring technical problems involved load-balanced servers drifting slightly out of synchronization. Users would refresh pages and see different friend counts depending on which server answered the request.
+Were we a technology company or a media company?
 
-At the time, it felt like a scaling issue.
+The appointment of former Warner Bros. executive [Terry Semel](https://www.sec.gov/Archives/edgar/data/1011006/000091205701509174/a2045852zex-99_1.htm) seemed to suggest that the board had reached one conclusion. Subsequent leadership changes, eventually culminating in the appointment of Google’s [Marissa Mayer](https://engineering.stanford.edu/news/marissa-mayer-named-ceo-yahoo), suggested considerably less certainty about the answer.
 
-Looking back, it feels stranger than that.
+From inside the company, the tension was obvious. What made it particularly interesting was that millions of people had already reached their own conclusions about what Yahoo! was. It was where they checked their mail, followed their investments, read the news, participated in communities, and began their day on the internet.
 
-Users were experiencing different versions of reality depending on which server responded.
+I doubt many of them were particularly concerned about which industry we belonged to.
 
-Traditional infrastructure failures affect access.
+At Evernote, I encountered a considerably stranger expression of the same problem.
 
-Behavioral infrastructure failures affect perception.
+We hated PCs.
 
-That distinction would become increasingly important over the following decades.
+I include myself in that observation. The cultural preference for Apple products was difficult to miss, despite Windows accounting for what I remember being the lion’s share of our desktop customer base. Working on the Windows team occasionally felt like professional exile.
 
-Most of us still thought we were building websites, but the architecture was already outgrowing the intent.
+Our customers had apparently neglected to coordinate their purchasing decisions with our aesthetic preferences.
 
-Friendster eventually became unstable not simply because of technology, but because the institution itself increasingly seemed uncertain about what it was protecting.
+The mobile environment introduced another interesting contradiction. We would sometimes introduce features on Android before bringing them to iOS. Google’s distribution process was easier to work with, and Android users often provided considerably better feedback. Our experience at the time was that an unhappy Apple user might simply delete the application, leaving us with very little opportunity to understand what had gone wrong or convince them to return.
 
-A dating platform?
-A social utility?
-An identity system?
+Android users would frequently tell us exactly what they thought.
 
-The uncertainty became architectural.
+Occasionally at considerable length.
 
----
+I actually thought Windows Phone was rather elegant. The desktop Windows experience was another matter. I remember a product that could be buggy and lacked some of the sophisticated functionality experienced Windows users had come to expect from Microsoft’s own applications.
 
-I saw a different version of the same instability later at Yahoo!.
+Looking back, I find myself wondering how often our enthusiasm for particular platforms influenced our understanding of the people using them.
 
-At its height, Yahoo! occupied one of the most important positions on the internet. For millions of users, it functioned less like a product than a navigational layer for digital life itself.
+On paper, Evernote was a note-taking application. In practice, people were entrusting us with research, photographs, personal histories, professional knowledge, and years of accumulated thought. For many, we had become an extension of memory itself.
 
-Mail.
-Search.
-News.
-Finance.
-Groups.
-Identity.
-Media.
-Community.
-
-Yahoo! helped normalize online life for ordinary people.
-
-Then the center began to drift.
-
-Leadership changed.
-The company repeatedly reinterpreted itself.
-Media company.
-Technology company.
-Advertising company.
-Portal.
-Communications layer.
-
-The institution increasingly seemed uncertain about its own center of gravity while operating at infrastructure scale.
-
-Employees felt this instability before the public did.
-
-Products eventually reflected it.
+The operating system somebody happened to prefer should have been among the least interesting things about that responsibility.
 
 ---
 
-Over time, this instability escaped Silicon Valley.
+I have written before about [*One Degree of Drift*](/writing/one-degree-of-drift/), the cumulative consequences of small departures from an institution’s original direction. What interests me here is how frequently the institution and its customers arrive at entirely different understandings of what the institution has become.
 
-As more institutions became software-mediated, data-driven, optimized, financialized, and platform-oriented, the same philosophical drift began appearing far outside the technology sector.
+A company can change its strategic direction in a quarterly meeting. A customer who has spent fifteen years building a personal archive inside its software operates on a considerably different timeline.
 
-As institutions increasingly began interpreting people as users, engagement metrics, behavioral signals, or experimental cohorts rather than neighbors, citizens, or communities, the relationship itself started to change.
+That creates an uncomfortable relationship between innovation and stewardship.
 
-The systems became more optimized while often becoming less socially coherent.
+Silicon Valley often treats executive turnover as operational renewal. Increasingly, it resembles philosophical regime change. A new CEO can redefine what the institution believes itself to be, which future matters, which behaviors deserve protection, and which responsibilities are considered real. Entire product organizations can find themselves reorganized around a new interpretation of the company while millions of people continue depending on the previous one.
 
-The pattern extends beyond Silicon Valley.
+There is a peculiar arrogance in assuming that because an organization owns the software, it retains exclusive authority over the meaning that software has acquired.
 
-Safeway did not become unstable because groceries stopped mattering.
+Once systems begin shaping identity, memory, belonging, public perception, and collective attention, they acquire characteristics of infrastructure. The companies operating them inherit responsibilities that may be considerably more permanent than their business models.
 
-A grocery store is infrastructure.
+One of Silicon Valley’s recurring mistakes may be treating existential crises as though they are operational ones. Declining revenue, infrastructure instability, and competitive pressure are relatively legible problems. Understanding what human purpose an institution serves, what its customers have entrusted to it, and which obligations survive a change in leadership requires a different kind of examination.
 
-Food distribution.
-Neighborhood continuity.
-Routine stability.
-Pricing trust.
+Instead, organizations frequently reach for familiar interventions. Leadership changes, layoffs, rebrands, acquisitions, pivots, and, more recently, declarations that everything will become AI-first.
 
-But institutions sometimes begin distancing themselves from the operational dignity of their actual role in pursuit of identities that feel more ambitious, more elevated, or more culturally important.
+I occasionally wonder how many of those conversations begin with an examination of what the company has already promised people, explicitly or otherwise.
 
-The same thing happened to Jo-Ann Fabrics.
+I have worked for companies that helped people find one another, find their way around the internet, and remember things they were afraid of forgetting.
 
-The collapse of brick-and-mortar fabric retail does not necessarily mean sewing culture disappeared. People still create clothing, costumes, quilts, repairs, alterations, and textile art.
+At the time, I thought I was designing software.
 
-The deeper institutional purpose was never merely selling bolts of fabric from shelves.
+Looking back, I am considerably more interested in what people had entrusted to us.
 
-It was enabling people to participate in material creation.
+I wonder how often we understood the difference.
 
-Those are very different concepts.
-
-A philosophically coherent institution asks:
-What human need are we actually stewarding?
-
-An unstable institution asks:
-How do we preserve the current business model?
-
-The distinction determines whether adaptation feels evolutionary or existential.
-
----
-
-Evernote revealed another variation of the same problem.
-
-On paper, Evernote was a note-taking application.
-
-In practice, many people experienced it as something far more intimate:
-a memory prosthetic, a continuity system, a second brain.
-
-People were not merely storing information there.
-
-They were externalizing parts of themselves.
-
-That changes the category of responsibility whether the institution acknowledges it or not.
-
-Once systems begin shaping:
-- identity
-- memory
-- belonging
-- emotional continuity
-- public perception
-- collective attention
-
-they stop behaving like ordinary products.
-
-They become infrastructure.
-
-Not physical infrastructure.
-
-Behavioral infrastructure.
-
-Possibly emotional infrastructure too.
-
-That transition creates a dangerous mismatch.
-
-Many modern institutions still operate culturally as though they are startup-era product companies optimized for rapid iteration, disruption, experimentation, growth velocity, and engagement.
-
-Public markets and venture capital increasingly reward companies for becoming platforms, ecosystems, and identity layers rather than remaining “just” a grocery store, “just” a search engine, or “just” a note-taking application.
-
-But society increasingly depends on these same systems for trust, continuity, legitimacy, emotional regulation, and shared perception.
-
-Those are not the same responsibilities.
-
----
-
-Silicon Valley often treats executive turnover as operational renewal.
-
-Increasingly, it resembles philosophical regime change.
-
-A new CEO does not simply change execution.
-
-They frequently redefine:
-- what the institution believes itself to be
-- which future matters
-- which behaviors deserve protection
-- which responsibilities are considered real
-
-In ordinary businesses, this creates turbulence.
-
-In behavioral infrastructure, it can destabilize the social environment surrounding the institution itself.
-
----
-
-One of Silicon Valley’s recurring mistakes may be treating existential crises as though they are operational ones.
-
-Operational crises are relatively legible: scaling problems, infrastructure instability, competition, declining revenue.
-
-Existential crises are different.
-
-They emerge when institutions can no longer coherently answer:
-What are we?
-What human role do we actually serve?
-What responsibilities accompany that role?
-
-Many organizations respond to this instability through dramatic interventions:
-leadership changes, layoffs, rebrands, acquisitions, pivots, “AI-first” declarations.
-
-The interventions often resemble using a sledgehammer to fix a loose nail.
-
-The visible action creates the appearance of decisiveness while the underlying instability remains unresolved.
-
-Because the instability is philosophical.
-
-The institution is struggling to interpret itself.
-
-This becomes increasingly dangerous once society begins depending on philosophically unstable systems for behavioral continuity at scale.
-
-The internet did not merely create new companies.
-
-It created entirely new categories of institutions before society developed stable language for understanding what they were.
-
-That may be the real source of existential dread inside modern technology culture.
-
-Not fear of competition.
-
-Not fear of disruption.
-
-Fear that institutions originally designed for rapid experimentation accidentally became responsible for maintaining parts of social reality itself.
-
-And neither the institutions nor the society surrounding them fully understands what governing that responsibly requires.
-
----
-
-### Continue Reading
-
-The research continues below.
-
-If you want the operational architecture behind these ideas, read the full white paper on behavioral infrastructure and institutional instability.
-
-<a class="standalone-link" href="/papers/McClendon-Existential-Dread-in-Silicon-Valley.pdf">Read the full white paper →</a>
-
-If you want the early social-web case study that helped shape this framework, go deep into the original Friendster Field Study.
-
-<a class="standalone-link" href="/writing/field-studies/friendster">Read the Friendster Field Study →</a>
+I explore the institutional and governance implications of this argument in greater depth in [*Existential Dread in Silicon Valley*](/papers/McClendon-Existential-Dread-in-Silicon-Valley.pdf).
