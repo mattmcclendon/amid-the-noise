@@ -10,137 +10,38 @@ tags: ["User Experience", "Interface Design", "Star Trek"]
 tier: "tier-1"
 ---
 
-For most of human history, the future looked mechanical.
+For most of science fiction history, the future looked mechanical. Blinking lights, steel walls, rows of switches, industrial anxiety wrapped in chrome. Then *Star Trek: The Next Generation* arrived in the late 1980s and quietly changed the visual language of tomorrow, not through faster ships or bigger weapons, but through interface design.
 
-Blinking lights. Steel walls. Switches. Warnings. Industrial anxiety wrapped in chrome.
+The bridge of the *Enterprise-D* did not look like a war room. It looked like a place where highly trained people could think. Soft curves, muted colors, spacious layouts, and information organized instead of weaponized made the future suddenly feel calm. Much of that visual language came from Michael Okuda, who designed LCARS, the Library Computer Access and Retrieval System. [Michael and Denise Okuda](https://www.startrek.com/news/star-trek-archeology-with-the-okudas) would spend years developing and maintaining the extraordinary visual consistency of the Star Trek universe.
 
-Then *Star Trek: The Next Generation* arrived and quietly changed the visual language of tomorrow.
+Most science fiction before LCARS imagined the future as a continuation of military hardware, borrowing from submarines, missile silos, and Cold War command bunkers. The assumption underneath that design language was simple: advanced technology becomes more complicated. LCARS proposed the opposite, that advanced technology becomes more humane. Realistically, many of its controls made little ergonomic sense. Buttons floated in strange places, typography occasionally bordered on absurd, and the system prioritized cinematic readability over operational efficiency. None of that diminished its influence. What LCARS communicated exceptionally well was how it might feel to trust the machine.
 
-Not through faster ships.  
-Not through bigger weapons.  
-Through interface design.
+The interface implied that the computer was there to assist you rather than dominate you. Information density existed without visual panic, hierarchy was clear without becoming authoritarian, and even the color palette carried psychological intent. Warm peaches, muted blues, lavender tones, and restrained contrast gave the impression that the future was no longer screaming at the user. Compare the bridge of the *Enterprise-D* to contemporary enterprise software from the same era and the contrast becomes almost comical. One imagined dignity; the other looked like accounting software bolted to a bunker wall.
 
-The future suddenly looked calm.
+I remember wanting round profile pictures at [Friendster](/writing/field-studies/friendster/). I wish I could tell you there was some elaborate behavioral research behind that decision. We thought they looked better. We couldn't figure out a particularly good way to do it.
 
-Soft curves. Muted colors. Spacious layouts. Information organized instead of weaponized. Systems that appeared designed for cognition rather than intimidation. The bridge of the Enterprise-D did not feel like a war room. It felt like a place where highly trained people could think.
+At the time, getting an ordinary rectangular photograph to display reliably inside a circular frame across browsers was a considerably more troublesome proposition than it sounds today. We were already discussing lightweight tools that would let people reposition and crop their photographs inside the available space.
 
-Much of that future came from the work of Michael and Denise Okuda.
+Today, assuming the image is square, I can accomplish the circular treatment with a single CSS declaration.
 
-They did not just create fictional graphics for television. They accidentally authored one of the most influential speculative UX systems ever put on screen.
+```css
+border-radius: 50%;
+```
 
-LCARS.
+I find that disproportionately entertaining. There is a peculiar pleasure in watching technology eventually catch up with something you could already see quite clearly in your head.
 
-The Library Computer Access and Retrieval System.
+I cannot tell you how many contemporary designers were directly influenced by LCARS. I can tell you that I was. Long before I had the technical ability to produce some of the things I was imagining, I had seen a reasonably convincing representation of what it might feel like to use them.
 
-A fake interface with very real consequences.
+What fascinates me most is that LCARS was not really predicting technology. It was predicting relationships. Every interface communicates a philosophy about the people using it. Some assume users are incompetent and need to be guarded from themselves, others assume users are revenue streams, and plenty assume users are interruptions to the machine. LCARS assumed users were capable. The bridge crew did not fight the computer; they collaborated with it. The system surfaced information without theatrics and respected operator focus.
 
----
+Nearly forty years later, it is difficult not to notice how many modern products feel less emotionally evolved than a fictional operating system from syndicated television. We built devices with extraordinary computational power and filled them with notification badges, engagement traps, dark patterns, subscription funnels, and algorithmic anxiety loops.
 
-Most science fiction before LCARS imagined the future as a continuation of military hardware. Interfaces looked like submarines, missile silos, or Cold War command bunkers. The assumption underneath the design was simple: advanced technology becomes more complicated.
+The computer aboard the Enterprise had very little apparent interest in keeping anyone engaged with the computer.
 
-LCARS proposed the opposite.
+People often misremember LCARS as minimalist because it felt clean. In reality, it was dense with information. The clarity came from visual hierarchy and restraint. It trusted peripheral cognition and allowed complexity without collapsing into chaos. Good UX is rarely the elimination of information; it is the reduction of cognitive fear.
 
-Advanced technology becomes more humane.
+I suspect that is why the Okudas' work still resonates with me nearly forty years later. They imagined a future in which extraordinary computational power could coexist with an extraordinary degree of restraint.
 
-That distinction matters more than people realize.
+I have spent much of my career [designing software for people doing complicated work](/writing/field-studies/cadence/). I still think about what it must have felt like to sit down at one of those stations on the Enterprise.
 
-The genius of LCARS was not realism. Realistically, many of its controls made little ergonomic sense. Buttons floated in strange places. Typography occasionally bordered on absurd. The system often prioritized cinematic readability over operational efficiency.
-
-None of that diminished its influence.
-
-Because LCARS solved something deeper than utility.
-
-It solved emotional trust.
-
-The interface implied that the computer was there to assist you, not dominate you. Information density existed without visual panic. Hierarchy was clear without becoming authoritarian. Even the color palette carried psychological intent. Warm peaches, muted blues, lavender tones, restrained contrast. The future was no longer screaming at the user.
-
-It was listening.
-
-That was radical.
-
-Especially in the late 1980s.
-
----
-
-Modern UX design still carries the fingerprints of LCARS whether designers acknowledge it or not.
-
-Touch-first thinking before touchscreens existed.  
-Contextual panels.  
-Card-based information clusters.  
-Spatial grouping instead of rigid windowing systems.  
-Reduced chrome.  
-Environmental computing.  
-Interfaces that blend into architecture rather than interrupt it.
-
-Even the idea that a computer interface could reflect institutional values instead of raw engineering traces back to systems like LCARS.
-
-Compare the bridge of the Enterprise-D to contemporary enterprise software from the same era and the contrast becomes almost comical.
-
-One imagined dignity.
-
-The other looked like accounting software bolted to a bunker wall.
-
----
-
-What fascinates me most is that LCARS was not really predicting technology.
-
-It was predicting relationships.
-
-The Okudas understood something many modern AI companies still struggle to grasp:
-
-people do not merely use interfaces.
-
-They emotionally negotiate with them.
-
-Every interface communicates a philosophy about human beings.
-
-Some systems assume users are incompetent and dangerous.  
-Some assume users are revenue streams.  
-Some assume users are interruptions to the machine.
-
-LCARS assumed users were capable.
-
-That subtle assumption changed everything.
-
-The bridge crew of the Enterprise did not fight the computer. They collaborated with it. The system surfaced information without theatrics. The interface rarely demanded attention for its own sake. It respected operator focus.
-
-Ironically, nearly forty years later, many modern products feel less emotionally evolved than a fictional operating system from syndicated television.
-
-We built devices with extraordinary computational power and then filled them with notification badges, engagement traps, dark patterns, subscription funnels, behavioral manipulation systems, and algorithmic anxiety loops.
-
-LCARS imagined post-scarcity cognition.
-
-We built slot machines with OLED displays.
-
----
-
-There is another layer here that matters.
-
-LCARS was not minimalist.
-
-People often misremember it that way because it felt clean.
-
-In reality, it was dense with information. The brilliance came from visual hierarchy and restraint. The interface trusted peripheral cognition. It allowed complexity without collapsing into chaos.
-
-That lesson has aged remarkably well.
-
-Good UX is not the elimination of information.  
-Good UX is the reduction of cognitive fear.
-
-The difference is enormous.
-
----
-
-I suspect this is why LCARS still resonates with designers, engineers, and systems thinkers decades later.
-
-It represented competence without cruelty.
-
-A future where intelligence and elegance coexisted.
-
-A future where the machine did not need to humiliate the human in order to prove its sophistication.
-
-That may ultimately be the quiet legacy of Michael and Denise Okuda.
-
-They did not just design the future.
-
-They designed a future that believed people deserved calm once they arrived there.
+Somebody designing the future had apparently decided that the people working there deserved a little peace and quiet.
