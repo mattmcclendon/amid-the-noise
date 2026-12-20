@@ -10,54 +10,12 @@ tags: ["Memory", "Place", "Signal"]
 tier: "tier-2"
 ---
 
-They arrive without leaves.
+[Red spider lilies](https://plants.ces.ncsu.edu/plants/lycoris-radiata/) arrive without leaves, so you wake up one morning and find the ground changed, red everywhere, as though something surfaced overnight without asking permission. Late September in Oklahoma always carried a distinct weight, with the wind turning north, the air getting honest, [my birthday drawing closer](/writing/the-version-that-stayed/), and Halloween right behind it in that stretch of the year when things begin to tighten.
 
-You wake up and the ground has changed. Red, everywhere, like something surfaced overnight and didn’t ask permission.
+I knew we already had some lilies of our own, yet we had amassed a remarkable number of them from other yards, other houses, and other lives. As a kid, I always thought that made it super cool. Back in the late seventies and early eighties, our mom and dad were quite young compared to most of the members of our [Masonic and Eastern Star family](/writing/before-i-had-the-language/). As some of those older folks became ill or passed away, bulbs and clippings from their gardens would find their way into ours. My dad would occasionally show up with a shovel before a house was sold or emptied. He would bring the bulbs home, and my mom would find somewhere to put them. I doubt either of them thought much about what they were building at the time.
 
-Late September in Oklahoma always had a feel to it. The wind turns north. The air gets honest.
+Having bulbs and clippings to pass around was a quiet, generous habit among people who had spent a considerable portion of their lives together. It happened often enough that you stopped noticing when a new cluster appeared, with one patch emerging where nothing used to grow and another following the next year until by the time I paid real attention, our yard had become an accumulation of other people's gardens—people I knew, people I barely remember, and people I probably never met.
 
-My birthday is close. Halloween right behind it. That stretch of the year where things start to tighten.
+The lilies never explain any of that. They simply show up without leaves or context, and if you did not know better, you would think they came from nowhere. I have occasionally wondered how many of the houses those bulbs originally came from are still standing, or whether anyone living in them today would recognize the names of the people who planted them. Nearly fifty years later, some of those same lilies are still blooming, though they were late this year and there were considerably fewer of them, leaving me wondering how much the changing climate had to do with that. I doubt my parents ever imagined that something as ordinary as passing bulbs between friends would have me paying attention to the flowering schedule of somebody else's garden nearly half a century later. Yet here we are.
 
-For a long time, I thought those flowers were just ours.
-
-They weren’t.
-
-They came from other yards. Other houses. Other lives.
-
-As people from the lodge got older, my dad had a habit. Before a house was sold or emptied, he’d show up with a shovel.
-
-He’d dig up the bulbs. That was the thing he took.
-
-He’d bring them home. My mom would find somewhere for them. No ceremony. Just a quiet decision about where they might live next.
-
-It happened again and again. Enough that you stop noticing when it starts.
-
-A new cluster shows up in a place that used to be empty. Another one the year after that.
-
-By the time I paid attention, the yard wasn’t a yard anymore.
-
-It was accumulation.
-
-Each bloom tied to someone who isn’t tending it anymore. People I knew. People I barely remember. Some I probably never met.
-
-The flowers don’t explain any of that. They just show up. No leaves. No context. If you didn’t know better, you’d think they came from nowhere.
-
-Late September still lands the same way.
-
-The light shifts. The air changes. You feel it before you think about it.
-
-Then the lilies come back.
-
-Sharp. Red. Impossible to miss.
-
-No one planned this. No one said, let’s build something out of this. It just kept happening because someone showed up, and someone else made room.
-
-That’s all it took.
-
-Every year, it blooms all at once.
-
-Then it’s gone again.
-
-Not decoration.
-
-Something closer to a record.
+They persist.
