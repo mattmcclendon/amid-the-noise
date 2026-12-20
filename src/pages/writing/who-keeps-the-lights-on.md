@@ -10,100 +10,28 @@ tags: ["CIVIC SYSTEMS", "INFRASTRUCTURE", "DIGNITY"]
 tier: "tier-2"
 ---
 
-In Silicon Valley, we celebrate invention.
+In Silicon Valley, we celebrate invention. Disruption, innovation, growth, and scale sit at the center of the regional mythology. Founders become folklore, venture capital pulls everything toward it, and entire industries organize themselves around the next thing arriving before the current thing has fully settled. Creation is exciting, and maintenance rarely receives the same reverence. Yet the older I get, the more convinced I become that civilization does not hold together through invention alone. It survives because someone keeps showing up to keep the lights on.
 
-Disruption.
-Innovation.
-Growth.
-Scale.
+I notice this far more now than I once did. Years ago, I probably viewed public infrastructure through the same arrogant lens many Americans quietly inherit: people should work harder, buy a car, figure it out, and make better choices. In much of suburban California, public transit was treated as something you used only after failure. [Then life became more complicated](/writing/recalibrating-from-consequence/), and the moment you actually need the infrastructure you had previously taken for granted, the world reveals itself differently.
 
-The mythology of the region places creation on a pedestal. Founders become folklore. Venture capital becomes gravitational. Entire industries organize themselves around the next thing arriving before the current thing fully settles.
+Suddenly the missing bench matters, along with the broken elevator, the unusable restroom, the soaked light rail seats, and the bus shelter without shade. Not merely as inconveniences, either, but as systems of dignity. Behind every one of those working pieces is a person whose shift started long before most of us woke up: the bus driver holding a route together through traffic, the maintenance crew fixing an escalator in the rain, the custodian keeping a station habitable, the municipal worker whose ordinary competence makes public life survivable for anyone who is exhausted, older, disabled, or simply trying to get through a difficult stretch.
 
-Creation is exciting.
+I immediately think of a VTA bus driver on a particularly cold day. The bus itself was cold when it pulled up, and there was only one other passenger on board. He got off two stops later. For the rest of that stretch, I had my own personal chauffeur moving me across town on schedule.
 
-Maintenance rarely receives the same reverence.
+I remember thinking about [how inefficient that particular trip must have looked on a spreadsheet](/writing/when-the-world-starts-thinking-back/). An entire bus, a driver, fuel, insurance, maintenance, all to move one person across town.
 
-But the older I get, the more convinced I become that civilization is not held together by invention alone.
+I was considerably less interested in the inefficiency when I was the one person.
 
-It survives because someone keeps showing up to keep the lights on.
+There is a particular humility in that realization when you have [spent decades designing systems](/writing/before-the-tool-exists/) for a living. It is easy to confuse the blueprint with the reality. Becoming dependent on infrastructure other people built and maintained taught me things about reliability, empathy, and human dignity that no product review or conference talk ever did.
 
-I notice this much more now than I once did.
+I think about this often when I travel. When I spent time in Japan, maintenance felt woven into everyday life. I noticed people polishing brass fittings outside fire stations, transit systems staying remarkably clean despite carrying enormous crowds, and streets remaining tidy even without public rubbish bins. The message underneath what I saw felt unmistakable: *this place will still care for you tomorrow.*
 
-Years ago, I probably viewed public infrastructure through the same arrogant lens many Americans quietly inherit:
-people should work harder,
-buy a car,
-figure it out,
-make better choices.
+In Bonn, Germany, I felt a different version of the same instinct. Parts of the city felt ancient in the truest sense, not frozen as spectacle, but continuously preserved through active participation across generations. What I saw there communicated continuity instead of improvisation, as if the systems were genuinely inhabited rather than merely endured.
 
-Transit was something you used only after failure.
+Walking around American cities often leaves me with a different impression. We are extraordinary at creating new things and considerably less patient with maintaining them. The result is subtle and cumulative: closed rest stops, deferred repairs, strained transit systems, and public spaces designed defensively instead of generously. Slowly, infrastructure withdraws comfort from the people who depend on it most, and none of it usually registers to anyone insulated from needing it directly.
 
-At least that was the unspoken assumption embedded into much of suburban California culture.
+I have spent most of my professional life helping companies build things that did not previously exist. I remain enormously proud of that work.
 
-Then life became more complicated.
+I have considerably more appreciation now for the people who get up every morning and make sure the things we built yesterday still work today.
 
-The moment you actually need continuity infrastructure, the world reveals itself differently.
-
-Suddenly the missing bench matters.
-
-The broken elevator matters.
-
-The unusable restroom matters.
-
-The light rail seats soaked because maintenance collapsed under pressure matter.
-
-The bus shelter without shade matters.
-
-Not as inconveniences.
-
-As dignity systems.
-
-A senior who no longer feels safe driving still needs to move through the city.
-
-A disabled person still needs continuity.
-
-Someone exhausted, poor, recovering, overwhelmed, or temporarily unstable still needs the environment to permit participation without punishment.
-
-That realization changed something in me.
-
-Because these systems are not theoretical.
-
-They determine whether public life feels survivable.
-
-I think about this often when I travel.
-
-In Japan, maintenance feels cultural.
-
-People polish brass fittings outside fire stations. Transit systems remain astonishingly clean despite carrying enormous population density. Streets often stay immaculate even in places without public rubbish bins because collective upkeep is treated as shared responsibility rather than invisible labor.
-
-The message underneath all of it feels unmistakable:
-this place will still care for you tomorrow.
-
-Germany carries a different version of the same instinct.
-
-In Bonn, parts of the city feel ancient in the truest sense, not frozen as spectacle, but continuously preserved through active participation across generations. The infrastructure communicates continuity instead of improvisation.
-
-The systems feel inhabited.
-
-America often feels different.
-
-We are extraordinary at creating new things.
-
-Less patient with maintaining them.
-
-The result is subtle but emotionally cumulative:
-closed rest stops,
-deferred repairs,
-failing transit systems,
-public spaces designed defensively instead of generously,
-infrastructure slowly withdrawing comfort from the people who depend on it most.
-
-None of this usually registers to people insulated from needing those systems directly.
-
-That may be the saddest part.
-
-Infrastructure becomes psychologically invisible until vulnerability makes it visible again.
-
-Then suddenly you understand:
-the people keeping the lights on were never peripheral to civilization.
-
-They were its spine.
+At various points in my life, my ability to move forward depended almost entirely on them.
