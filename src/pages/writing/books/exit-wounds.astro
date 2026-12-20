@@ -1,0 +1,46 @@
+---
+import BookLayout from "../../../layouts/BookLayout.astro";
+---
+<BookLayout title="Exit Wounds" cover="/images/writing/exit-wounds-bookcover.png" width={6667} height={10667}
+  description="Poems about addiction, recovery, and survival. Read an excerpt from Exit Wounds and find print and digital editions."
+  alt="Exit Wounds cover. A lone figure on a road beneath a gathering storm."
+  genre="Poetry" formats="Hardcover · Paperback · eBook">
+  <Fragment slot="hook">Poems about addiction, recovery, and the people we try to hold on to while our lives are coming apart.</Fragment>
+  <Fragment slot="actions">
+    <a href="https://a.co/d/0epExT7s" target="_blank" rel="noopener noreferrer">View on Amazon ↗</a>
+    <a href="mailto:info@amidthenoise.com?subject=Signed%20copy%20of%20Exit%20Wounds">Request a signed copy</a>
+  </Fragment>
+  <section>
+    <p><em>Exit Wounds</em> was written while my life was coming apart. Some of these poems were written in motel rooms. Some were written in treatment. Some were written sitting in parked cars trying to decide what to do next. A lot of this book was written before I had enough distance to explain any of it correctly. The poems still carry confusion, exhaustion, attachment, denial, relief, shame, hope, and all the other contradictions I was living inside at the time. Nothing here was written with the benefit of hindsight. That would have been a different book.</p>
+    <p>For a deeper look at the thinking behind the work, see <a href="/writing/exit-wounds/">the accompanying essay</a>.</p>
+  </section>
+  <section>
+    <h2>Excerpt</h2>
+  <blockquote class="poem">
+    You called it a bond.
+    <br /><br />
+    I call it a house made of mirrors,
+    <br />
+    every room shaped like your absence.
+    <br /><br />
+    A devotion with a detonator
+    <br />
+    tucked inside a kiss.
+    <br /><br />
+    The worst thing you ever did
+    <br />
+    was make me apologize
+    <br />
+    for drowning in water
+    <br />
+    you swore wasn’t there,
+    <br />
+    from a well you never meant to fill.
+  </blockquote>
+  <p class="citation">From “Exit Wounds”</p>
+  </section>
+</BookLayout>
+<style>
+  .poem { margin: 1rem 0 .5rem; padding-left: 1.25rem; border-left: 2px solid var(--line); }
+  .citation { font-size: .9rem; color: var(--secondary); }
+</style>

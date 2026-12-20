@@ -1,133 +1,78 @@
 ---
 import Layout from "../../../layouts/Layout.astro";
 
-const title = "Books";
-const description = "Books by Matthew McClendon, including Exit Wounds and Queen’s Triad.";
+const books = [
+  {
+    title: "Queen’s Triad",
+    slug: "queens-triad",
+    cover: "queens-triad.jpg",
+    genre: "Fiction",
+    blurb: "A week is missing from the first season of Star Trek: The Next Generation. What delayed the Enterprise at Omicron Pascal?"
+  },
+  {
+    title: "Exit Wounds",
+    slug: "exit-wounds",
+    cover: "exit-wounds-bookcover.png",
+    genre: "Poetry",
+    blurb: "Poems written in motel rooms, parked cars, and treatment, while the distance between addiction and recovery was still measured in days."
+  }
+];
 ---
-
-<Layout
-  title={title}
-  description={description}
->
-  <section class="books-page" data-pagefind-body>
-
-    <h1>Exit Wounds</h1>
-
-    <div class="book-intro">
-      <div class="book-copy">
-        <p>
-          <em>Exit Wounds</em> was written while my life was coming apart. Some of these poems were written in motel rooms. Some were written in treatment. Some were written sitting in parked cars trying to decide what to do next. A lot of this book was written before I had enough distance to explain any of it correctly. The poems still carry confusion, exhaustion, attachment, denial, relief, shame, hope, and all the other contradictions I was living inside at the time. Nothing here was written with the benefit of hindsight. That would have been a different book.
-        </p>
-        <p>
-          For a deeper look at the thinking behind the work, see <a href="/writing/exit-wounds" title="Exit Wounds">the accompanying post</a>.
-        </p>
-
-        <br />
-
-        <h2>Excerpt</h2>
-        <blockquote class="poem">
-          You called it a bond.
-          <br /><br />
-          I call it a house made of mirrors,
-          <br />
-          every room shaped like your absence.
-          <br /><br />
-          A devotion with a detonator
-          <br />
-          tucked inside a kiss.
-          <br /><br />
-          The worst thing you ever did
-          <br />
-          was make me apologize
-          <br />
-          for drowning in water
-          <br />
-          you swore wasn’t there,
-          <br />
-          from a well you never meant to fill.
-        </blockquote>
-        <p class="citation">From “Exit Wounds”</p>
-      </div>
-
-      <div class="book-cover">
-        <img
-          src="/images/writing/exit-wounds-bookcover.png"
-          alt="Exit Wounds book cover"
-          loading="eager"
-        />
-      </div>
-    </div>
-
-    <br />
-
-    <h2>Availability</h2>
-    <p>
-      Available as hardcover, paperback, and eBook through Amazon.
-    </p>
-    <p>
-      <a href="https://a.co/d/0epExT7s" target="_blank" rel="noopener noreferrer">
-        Available on Amazon →
-      </a>
-    </p>
-
-    <br />
-
-    <p>
-      Signed copies are available <a href="mailto:info@amidthenoise.com">by request</a>.
-    </p>
-
-  </section>
-  <section class="books-page" data-pagefind-body>
-    <div class="book-intro">
-      <div class="book-copy">
-        <h2>Queen’s Triad</h2>
-        <p>A free, unofficial <em>Star Trek: The Next Generation</em> fan novel by Matthew McClendon.</p>
-        <p>The <em>Enterprise</em> was a week late arriving at Starbase 74. What happened at Omicron Pascal?</p>
-        <p><a href="/writing/books/queens-triad/">Explore Queen’s Triad and download the EPUB or PDF →</a></p>
-      </div>
-      <a class="book-cover" href="/writing/books/queens-triad/">
-        <img src="/images/writing/queens-triad.jpg" width="888" height="1323" alt="Queen’s Triad by Matthew McClendon" loading="lazy" />
-      </a>
+<Layout title="Books" description="Fiction and poetry by Matthew McClendon. Explore Queen’s Triad and Exit Wounds.">
+  <section class="library" data-pagefind-body>
+    <h1 data-pagefind-meta="title">Books</h1>
+    <p class="intro">Fiction and poetry by Matthew McClendon.</p>
+    <div class="shelf">
+      {books.map(book => (
+        <article>
+          <a href={`/writing/books/${book.slug}/`}>
+            <img src={`/images/writing/${book.cover}`} alt="" />
+            <h2>{book.title}</h2>
+          </a>
+          <div class="genre">{book.genre}</div>
+          <p>{book.blurb}</p>
+        </article>
+      ))}
     </div>
   </section>
 </Layout>
 <style>
-  .book-intro {
+  .library { container-type: inline-size; }
+  h1 { margin-bottom: .55rem; }
+  p { font-size: 1rem; line-height: 1.6; }
+  .intro { margin-bottom: 1.6rem; }
+  .shelf {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 280px;
-    gap: 2rem;
-    align-items: start;
-    margin-block: 1rem 1.25rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(1rem, 6cqw, 3rem);
+    padding-top: 1.65rem;
+    border-top: 1px solid var(--line);
+    text-align: center;
   }
-
-  .books-page a:hover,
-  .books-page a:focus-visible {
-    text-decoration: underline;
-    text-decoration-thickness: 1px;
-    text-underline-offset: .14em;
-  }
-
-  .book-cover img {
+  .shelf a { display: block; color: var(--title); }
+  .shelf img {
     display: block;
-    width: 100%;
-    height: auto;
+    height: min(42svh, 65cqw, 368px);
+    width: auto;
+    margin: 0 auto;
+    box-shadow: 0 8px 16px -8px #27180980;
   }
-
-  .book-copy h2 {
-    margin-top: 1.25rem;
+  h2 {
+    font: 550 clamp(1.08rem, 5.2cqw, 1.8rem)/1.2 var(--font-display);
+    letter-spacing: -.025em;
+    text-transform: none;
+    margin: 1rem 0 .4rem;
   }
-
-  .book-copy h2 + .poem {
-    margin-top: 0.5rem;
+  .genre {
+    font: 600 var(--type-label)/1.45 var(--font-ui);
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: var(--secondary);
   }
-
-  @media (max-width: 760px) {
-    .book-intro {
-      grid-template-columns: 1fr;
-    }
-
-    .book-cover {
-      max-width: 320px;
-    }
+  article p { max-width: 33ch; margin: .75rem auto 0; text-wrap: pretty; }
+  @container (max-width: 470px) {
+    article p { text-align: left; font-size: .95rem; line-height: 1.5; }
+    .intro { margin-bottom: 1rem; }
+    .shelf { padding-top: 1.25rem; }
   }
 </style>

@@ -14,7 +14,7 @@ For most of its life, writing exists behind glass. A sentence moves from Notes t
 
 Then one day the writing becomes an object.
 
-When the proof copy of [*Exit Wounds*](/writing/books/) finally arrived, paper changed the emotional physics of the language almost immediately. Some of those poems had been written in motel rooms, in treatment, and sitting in parked cars while I was trying to figure out what to do next. There was something quietly extraordinary about holding all of them together in one place.
+When the proof copy of [*Exit Wounds*](/writing/books/exit-wounds/) finally arrived, paper changed the emotional physics of the language almost immediately. Some of those poems had been written in motel rooms, in treatment, and sitting in parked cars while I was trying to figure out what to do next. There was something quietly extraordinary about holding all of them together in one place.
 
 The words suddenly had dimensions. Margins, weight, cloth binding, and a spine that resisted slightly the first time the cover opened. Sentences that once lived inside browser tabs were now occupying physical space in the world.
 

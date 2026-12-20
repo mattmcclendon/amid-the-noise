@@ -42,7 +42,7 @@ Over time, the purpose shifted. The archive became less concerned with proving w
 
 If the archive vanished tomorrow, I would not mourn the analytics. I would not miss the social media shares or lose sleep over search rankings. What I would lose is far more difficult to replace. I would lose evidence. Evidence that I was here, that I paid attention, and that even during years defined by uncertainty, recovery, reinvention, and loss, there remained a coherent thread connecting one day to the next.
 
-When I published [my first book of poetry](/writing/books/), the experience felt less like publication and more like release. The poems were not being preserved; they were being burned. I often described the process as writing painful thoughts onto flash paper and setting them alight. The purpose was not memory, it was liberation.
+When I published [my first book of poetry](/writing/books/exit-wounds/), the experience felt less like publication and more like release. The poems were not being preserved; they were being burned. I often described the process as writing painful thoughts onto flash paper and setting them alight. The purpose was not memory, it was liberation.
 
 *Amid the Noise* serves a different function.
 

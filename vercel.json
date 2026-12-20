@@ -2,6 +2,26 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/books/exit-wounds",
+      "destination": "/writing/books/exit-wounds/",
+      "permanent": true
+    },
+    {
+      "source": "/books/exit-wounds/",
+      "destination": "/writing/books/exit-wounds/",
+      "permanent": true
+    },
+    {
+      "source": "/books/queens-triad",
+      "destination": "/writing/books/queens-triad/",
+      "permanent": true
+    },
+    {
+      "source": "/books/queens-triad/",
+      "destination": "/writing/books/queens-triad/",
+      "permanent": true
+    },
+    {
       "source": "/writing/the-proper-names-for-things/",
       "destination": "/writing/what-it-was-called-all-along/",
       "permanent": true
