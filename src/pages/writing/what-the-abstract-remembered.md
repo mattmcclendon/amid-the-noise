@@ -1,7 +1,7 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "What the Abstract Remembered"
-subtitle: "A house in Altus and the systems buried beneath ordinary ground"
+subtitle: "A house in Altus and the systems buried beneath ordinary ground."
 description: "A house in southwest Oklahoma reveals how governance survives long after the people who wrote it are gone."
 pubDate: "2026-10-06"
 heroImage: "/images/writing/what-the-abstract-remembered.png"
@@ -10,85 +10,48 @@ tags: ["Governance", "Infrastructure", "Oklahoma"]
 tier: "tier-1"
 ---
 
-I bought a house in Altus, Oklahoma in 1996 for $28,400.
+I bought a house in Altus, Oklahoma, in 1996 for $28,400. It had three bedrooms, one bathroom, and around a thousand square feet. I rented it out for three hundred and fifty dollars a month, and at twenty-three years old, I was enormously proud of it. It felt like the first solid thing I had built for myself. Honestly, I loved the floor plan too. For such a small house, the space had been divided surprisingly well. It felt practical without feeling cramped, which probably says something about the era in which it was built.
 
-Three bedrooms. One bathroom. Around a thousand square feet. I rented it out for three hundred and fifty dollars a month, and at twenty-three years old I was enormously proud of it. It did not feel like a real estate investment so much as proof that my life was beginning to move forward in a tangible way. The house was modest, but it felt like the first solid thing I had built for myself. Honestly, I loved the floor plan too. For such a small house, the space had been divided surprisingly well. It felt practical without feeling cramped, which probably says something about the era it was built in.
+The most interesting part of buying that house turned out to be the abstract, a compiled history of the recorded transactions and legal instruments affecting the property.
 
-The interesting part was never the house itself.
-
-It was the abstract.
-
-I remember sitting there flipping through page after page of paperwork that stretched backward through decades of ownership and territorial filings. Some of it was neatly typed. Some looked like it had survived a flood, a courthouse fire, and three divorces. Names changed. Parcels split apart and recombined. Entire generations passed in signatures.
-
-At first it felt almost comforting somehow. Like touching continuity.
-
-You could trace one piece of Oklahoma dirt through time and watch the country organizing itself around it.
+I remember sitting there flipping through page after page of paperwork stretching backward through decades of ownership and territorial filings. Some of it was neatly typed, while other pages looked as though they had survived a flood, a courthouse fire, and three divorces. Names changed, parcels split apart and recombined, and entire generations passed by in signatures. There was something almost comforting about being able to follow one piece of Oklahoma dirt through time and watch the country organizing itself around it.
 
 Then the language changed.
 
-Buried in the paperwork were the original development restrictions from when the neighborhood had been built in the 1960s. The covenant stated the homes could only be sold to white couples. Black families, Hispanic families, interracial couples, and single mothers were explicitly excluded.
+Buried in the paperwork were the original development restrictions from when the neighborhood was built in the 1960s. As I remember it, the covenant restricted the sale of homes to white couples. Black families, Hispanic families, interracial couples, and single mothers were among those excluded.
 
-What stayed with me all these years later was not even the exclusion itself. I mean, history is full of ugly things once people decide their fears deserve administrative support.
+What stayed with me all these years was the tone. The document read as though someone had been drafting parking regulations or establishing utility easements. The language was procedural, calm, and matter-of-fact. Someone had gone to the trouble of establishing which human beings were acceptable neighbors and filed the answer at the courthouse.
 
-It was the tone.
+In 1948, the United States Supreme Court had already ruled in [*Shelley v. Kraemer*](https://supreme.justia.com/cases/federal/us/334/1/) that state courts could not enforce racially restrictive covenants. If my recollection of the development dates is correct, someone was still putting those restrictions into neighborhood documents more than a decade later.
 
-The document did not read angry. It did not sound hateful or theatrical. Nobody was pounding a table somewhere while writing it. The language felt procedural. Calm. Matter-of-fact. Like somebody drafting parking regulations or utility easements.
+I find that detail particularly interesting now, having spent much of my professional life [designing systems that determine identity, eligibility, access, and permissions](/writing/designing-under-constraint-autodesk/). At twenty-three, I was sitting at a table in Oklahoma reading an earlier implementation of a surprisingly familiar problem.
 
-That was the moment I realized systems rarely announce themselves emotionally.
+Holding those pages changed how I thought about governance. Most people picture governance through elections, legislation, court rulings, and politicians arguing on television. A surprising amount of it lives in paperwork, geography, infrastructure, and decisions made by people whose names we are unlikely ever to encounter. A road, a rail line, a floodplain, a military base, a school boundary, or a deed restriction can shape the circumstances of an ordinary life for generations.
 
-They present themselves as normal.
+Southwest Oklahoma taught me that long before I had the vocabulary for it.
 
-The people who wrote those restrictions probably believed they were protecting stability, property values, or some inherited version of social order that simply felt obvious to them at the time. They likely assumed the language would remain invisible because the system itself was invisible to the people benefiting from it.
+Altus itself began as a small settlement called [Frazer](https://www.okhistory.org/publications/enc/entry?entry=AL013), situated along Bitter Creek. On June 4, 1891, a flash flood nearly destroyed the community. The residents moved to higher ground and eventually adopted the name Altus, Latin for high. The old cemetery remained behind like a bookmark inside an earlier version of the story.
 
-Holding those pages changed the way I thought about governance.
+Farther south, near the Red River, [Doan’s Crossing](/writing/the-last-crossing-before-territory/) became a supply point for cattle drives moving north from Texas into Indian Territory. Water levels determined movement, river crossings shaped commerce, and the eventual arrival of a railroad several miles away helped determine how much of the town would survive.
 
-Not government exactly.
+I think about these things whenever I drive through western Oklahoma after rain. The dirt smells different there. Grain elevators rise above the horizon long before the town itself comes into view. Wind direction matters in a way people from coastal cities easily forget. If you spend enough time driving through those communities, you begin to recognize the decisions that shaped them.
 
-Governance.
-
-The quieter machinery underneath ordinary life.
-
-Most people picture governance as speeches, elections, court rulings, and politicians arguing on television. In reality, a surprising amount of it lives in paperwork, geography, infrastructure, and decisions that become so embedded in the environment people stop noticing them entirely.
-
-A road.
-A rail line.
-A floodplain.
-A military base.
-A school boundary.
-A deed restriction.
-
-Southwest Oklahoma taught me that before I had language for it.
-
-Altus itself exists because another town failed. Frazier, the original settlement nearby, sat too close to the river and flooded repeatedly. Eventually the town moved uphill and became Altus. The old cemetery stayed behind near the original site like a bookmark left inside an earlier version of the story.
-
-Even towns migrate when geography stops cooperating.
-
-Then there’s Done’s Crossing near the Red River, where cattle drives once crossed north from Texas into Oklahoma territory long before anybody talked about logistics infrastructure or supply chains. Water levels determined movement. River crossings determined commerce. Geography was already governing economics before people invented cleaner vocabulary for it.
-
-The land was never passive.
-
-It still isn’t.
-
-I think about that every time I drive through western Oklahoma after rain. The dirt smells different there. Grain elevators rise above the horizon before the town itself comes into view. Wind direction matters in a way people from coastal cities sometimes forget. You can feel infrastructure out there if you pay attention long enough.
-
-Almost every small town has a Main Street and a Broadway. Then there is usually a third road that explains the town more honestly than either one.
-
-In Altus, that road is Falcon Road.
-
-It runs straight toward Altus Air Force Base.
+Almost every small town seems to have a Main Street and a Broadway. Then there is usually a third road that explains the place more honestly than either one. In Altus, that road is Falcon Road, running straight toward Altus Air Force Base.
 
 Main Street told you where commerce happened. Falcon Road told you who paid the bills.
 
-That probably sounds overly poetic until you spend enough time in places like that. After a while you realize towns organize themselves around economic gravity the same way planets organize themselves around mass. Rail towns feel different from military towns. Oil towns feel different from farming towns. Churches often outlive the businesses around them. Old signs remain standing long after the companies disappear. Abandoned rail spurs cut through fields like fossils from earlier operating systems.
+Over the years, that old abstract has come to feel like a remarkably compact history of the forces that shaped the town in which I grew up. The paperwork preserved decisions that had outlived their authors, their enforceability, and, in some cases, the social arrangements they were intended to protect.
 
-The systems remain visible if you know how to read the landscape.
+What I remember most fondly about buying that house was the abstract company adding my own paperwork to the record. Somewhere after all those names, signatures, territorial filings, and changes in ownership, there I was. Twenty-three years old, with a modest house in Altus and a few pages of Oklahoma history that belonged to me.
 
-That old abstract eventually stopped feeling like a historical curiosity to me. It started feeling more like evidence that systems outlive the moral language that created them. By the time I bought the house, those restrictions were legally dead and socially radioactive. The neighborhood had changed. The country had changed.
+There was a certain irony in the fact that the neighborhood’s original developers had been so particular about the composition of the households they were willing to accommodate.
 
-The paperwork remained anyway.
+I was a single gay man.
 
-I still think about those pages sometimes.
+Apparently, the neighborhood survived.
 
-Not because they shocked me.
+Thirty years later, the house has been renovated and rents for nine hundred and fifty dollars a month. I still have considerable affection for that little floor plan. I would happily drop it somewhere here in the Bay Area, preferably at the original purchase price.
 
-Because they felt ordinary.
+The abstract remembered the people who had tried to determine who belonged there.
+
+It remembered me, too.
