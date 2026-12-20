@@ -10,65 +10,30 @@ tags: ["Culture", "Perspective", "Travel"]
 tier: "tier-1"
 ---
 
-Someone online was mocking military time recently.
+Someone online was mocking military time recently. Apparently, using a twenty-four-hour clock was unnecessary and perhaps even a little pretentious. The joke itself was harmless. What caught my attention was the confidence behind it: the assumption that a format perfectly ordinary in much of the world somehow existed outside "normal" life.
 
-Not criticizing it operationally. Mocking it as unnecessary. Pretentious, even.
+That kind of certainty fascinates me, not because the person was wrong, but because exposure changes what the brain stops noticing.
 
-The joke itself was harmless. What caught my attention was the confidence behind it. The assumption that a format used by most of the world somehow existed outside “normal” life.
+I grew up in rural Oklahoma, where certain things felt universal simply because they were everywhere around me. The pace of life, the cadence of speech, Friday night football, American flags on porches, twelve-hour clocks. Entire assumptions about what ordinary life looked like and who sophisticated people were supposed to be.
 
-That kind of certainty fascinates me.
+Then life got bigger. I started traveling for work: airports, international engineering teams, meetings where five countries were represented at the same table, hotel televisions carrying broadcasts in languages I could not understand, schedules written in 24-hour time because people everywhere around me considered it ordinary.
 
-Not because the person was wrong, but because exposure changes what the brain stops noticing.
+In Tokyo, one of the first things I noticed was how quiet a crowded elevator could be. I found myself paying attention to how much space people occupied, how they moved around one another, and how little noise accompanied the whole process. Without quite meaning to, I started becoming more aware of my own volume and how much room I was taking up.
 
-I grew up in rural Oklahoma. Certain things felt universal simply because they were everywhere around me. The pace of life. The cadence of speech. Friday night football. American flags on porches. Twelve-hour clocks. Entire assumptions about who sophisticated people were supposed to be.
+At some point, military time stopped feeling like "military" time. It just became time.
 
-Then life got bigger.
+That shift matters more than it sounds. Exposure separates familiarity from universality. You begin realizing many of the things you once treated as objective reality were simply local defaults repeated often enough to feel permanent.
 
-I started traveling for work. Airports. Tokyo train stations. International engineering teams. Meetings where five countries were represented at the same table. Hotel televisions carrying broadcasts in languages I could not understand. Schedules written in 24-hour time because most of the planet considers it ordinary.
+I noticed something similar with experiences I had once associated with sophistication. International travel gradually became a matter of figuring out which terminal I needed and whether I had enough time to eat before boarding. A particularly good restaurant could simply be somewhere you had dinner with friends. Familiarity had a way of taking the ceremony out of things I had spent years imagining.
 
-At some point, military time stopped feeling like “military” time.
+Exposure works in both directions, too. I suspect someone arriving in Altus from Tokyo would have found plenty of things to wonder about. I simply had the advantage of having grown up there. Traveling did not replace what I already understood about Oklahoma; it gave me the opportunity to recognize which parts of that understanding belonged specifically to Oklahoma.
 
-It just became time.
+That is why exposure matters so much. Not because it makes people superior, but because it makes certainty harder to maintain. You start encountering too many ways to live, too many systems that function differently, and too many intelligent people whose defaults contradict your own without making them wrong.
 
-That shift matters more than it sounds.
+That realization can either threaten a person or deepen them. The healthiest version turns into curiosity. You stop asking why anyone would do it that way and start asking what conditions made that way make sense.
 
-Exposure does something subtle to a person. It separates familiarity from universality. You begin realizing many of the things you once treated as objective reality were simply local defaults repeated often enough to feel permanent.
+I think that question has followed me into nearly every design problem I have worked on. Before deciding that somebody is doing something strangely, I want to understand what made it reasonable in the first place.
 
-The same thing happens with wealth.
+Somewhere along the way, I stopped looking at a clock that said 17:00 and wondering why anyone would write the time that way.
 
-People who perform wealth loudly are often performing an idea of wealth rather than proximity to it. Real exposure tends to have the opposite effect. Things become less exotic as they become more familiar. International travel stops feeling cinematic. Fine dining becomes dinner instead of theater. Luxury becomes quieter. Competence becomes quieter too.
-
-The world expands, and performance starts looking exhausting.
-
-I think that is one reason exposure matters so much.
-
-Not because it makes people superior.
-Because it makes certainty harder to maintain.
-
-You start encountering too many ways to live. Too many systems that function differently. Too many intelligent people whose defaults contradict your own without making them wrong.
-
-That realization can either threaten a person or deepen them.
-
-The healthiest version turns into curiosity.
-
-You stop asking:
-“Why would anyone do it that way?”
-
-You start asking:
-“What conditions made that way make sense?”
-
-That question changes everything.
-
-It changes design.
-It changes policy.
-It changes empathy.
-It changes relationships.
-It changes how you move through the world.
-
-Most importantly, it changes how tightly you grip the idea that your experience represents the center of reality.
-
-Exposure rewrites normal.
-
-Quietly at first.
-
-Then all at once.
+I knew what time it was.
