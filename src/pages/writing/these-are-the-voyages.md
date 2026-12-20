@@ -1,7 +1,7 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "These Are the Voyages"
-subtitle: "A new exploration vessel for a more complicated frontier"
+subtitle: "A new exploration vessel for a more complicated frontier."
 description: "A christening of the USS Kepler and an exploration of why modern Star Trek works best when ships feel inhabited, adaptive, and alive enough for people to evolve inside them."
 pubDate: "2026-10-04"
 heroImage: "/images/writing/these-are-the-voyages.png"
@@ -10,109 +10,22 @@ tags: ["Star Trek", "Systems", "Governance"]
 tier: "tier-2"
 ---
 
-Not everyone in Starfleet wants to serve on the Enterprise.
+Not everyone in Starfleet wants to serve on the *Enterprise*. That realization quietly changed how I think about science fiction. For years, *Star Trek* trained viewers to assume the flagship was the center of gravity: the most prestigious assignment, the sharpest crew, the highest stakes, and the moments where history pivoted. I grew up wanting to serve aboard the *Enterprise*, yet somewhere along the way I became considerably more interested in the rest of Starfleet.
 
-That realization quietly changed the way I think about science fiction.
+The USS *Titan* in *Star Trek: Picard* felt inhabited in a way I particularly appreciated. It was competent, capable, respected, and important, while still feeling like a place where people actually went to work. Captain Shaw had his own expectations about how his ship should operate, and I found myself considerably more sympathetic to his irritation at having his perfectly reasonable schedule disrupted by two retired admirals than I might have been twenty years ago. *Lower Decks* took that idea even further by admitting something large institutions eventually discover: some officers want exploration, some want engineering, some want scientific ambiguity, and some would be perfectly happy serving aboard a ship where the captain still knows everyone’s name. There is an enormous amount of human behavior available to a writer once you dispense with the assumption that everybody wants the same career.
 
-For years, Star Trek trained viewers to believe the flagship was the center of gravity. The biggest ship. The best crew. The highest stakes. History happened there.
+Looking at the ships Starfleet commissions also reveals a great deal about the Federation itself. The Galaxy-class represented institutional confidence at an extraordinary scale, complete with families aboard, schools, diplomatic facilities, scientific laboratories, recreational spaces, and enough residential infrastructure to carry a small town into deep space. Somewhere inside Starfleet, a group of people had decided that raising children aboard an exploratory vessel operating several light-years from the nearest starbase was a perfectly reasonable choice, and I remain fascinated by the civilization that arrived at it. The Sagan-class, introduced through the USS *Stargazer* in *Picard*, caught my attention for different reasons: its proportions, its four nacelles, and the possibilities of a modern exploration vessel commissioned by a Federation that had lived through the Borg, the Dominion War, and a great deal of institutional uncertainty.
 
-Then something shifted.
+By May, we had begun working on the USS *Kepler*, NCC-83639. One of the foundational decisions concerned the circumstances under which she would be commissioned. Frontier Day had exposed a catastrophic vulnerability inside Starfleet itself, turning the organization responsible for protecting Federation citizens into an instrument of extraordinary danger to them. I wanted to explore what happens after the immediate emergency passes and the longer, quieter work of restoring institutional confidence begins. The Frontier Initiative grew out of that conversation. I have often wondered who comes back six months after the *Enterprise* leaves: what happens to a Federation settlement whose communications infrastructure is deteriorating, whose medical facilities have fallen behind, or whose connection to the institutions representing it has grown distant, and what belonging to an interstellar civilization actually means hundreds of light-years from Earth.
 
-The ships started feeling inhabited again.
+The *Kepler* was commissioned to spend time with those questions through scientific exploration, infrastructure, diplomacy, community development, and sustained relationships along the frontier. Putting several hundred intelligent people aboard a starship for long stretches also creates rich narrative ground because they develop routines, friendships, departmental rivalries, traditions, and strong opinions about details nobody at Starfleet Headquarters has ever considered. They rerun simulations after shift change because a mathematical inconsistency bothered them over dinner, or someone in engineering gets curious about field harmonics during routine maintenance and hands the science department a new mystery to chase. I wanted to give those people enough time to grow a culture of their own.
 
-The Titan in *Star Trek: Picard* felt calm in a way Starfleet vessels rarely do. Competent. Capable. Respected. Important, even. Still, it did not feel mythological. The crew felt like people who had learned each other’s rhythms over long deployments rather than symbols standing beneath dramatic lighting.
+There was also a more personal reason for building the *Kepler*: I wanted to learn how to write fiction. My original hope was that eventually different writers would take on individual crew members, each building a voice, history, relationships, and point of view on shared events, especially when characters disagreed about what happened and why. In the meantime, I had a ship full of people I needed to learn how to write, which led me directly into *Queen’s Triad*. Setting the novel during the first season of *The Next Generation* let me work with characters who had appeared briefly on screen and then largely faded from view. Lieutenant Commander Sarah MacDougal, for example, had an entire professional life aboard the *Enterprise* that television barely touched, leaving room to shape her habits, her relationships with her engineering staff, her judgment, and her reasons for preferring Gamma shift. Jean-Luc Picard and Beverly Crusher presented the opposite challenge because decades of storytelling already define how Picard builds an argument, how Beverly responds when professional duty collides with personal conviction, and when either one would never say something just to move a plot along. MacDougal gave me room to build a character from scratch, while Picard and Crusher taught me to respect established boundaries before returning to the *Kepler*.
 
-*Lower Decks* pushed this even further by acknowledging something large institutions eventually discover: not everybody wants the prestige assignment.
+That work connects directly to what I have been doing with Aurelia Reach. I have spent much of my professional life designing systems for people to inhabit, and fiction lets me follow those people home after work, listen to their conversations, see where they disagree, and watch how they relate to one another and to the institutions built around them. I had originally assumed that designing a starship, setting its mission, organizing its departments, and writing its operational history would be the hard part, yet I have far more experience doing all of those things than writing a believable conversation between two people having dinner aboard one. I am working on that.
 
-Some officers want exploration.
-Some want engineering.
-Some want scientific ambiguity.
-Some want stability.
-Some want a ship where the captain still knows everyone’s name.
+Today, after five months of development, I am officially christening the USS *Kepler*.
 
-That distinction matters because ships in Star Trek are not just vehicles. They are governance models.
+I would like to introduce you to her crew.
 
-The Galaxy-class represented institutional confidence at its peak. Massive crews. Families aboard. Diplomatic infrastructure. Floating cities carrying the Federation’s self-image into deep space.
-
-The newer ships feel different.
-
-The Sagan-class, particularly the USS Stargazer, feels post-Borg and post-Dominion War in subtle ways. Less triumphant. More adaptive. More systems-oriented. It feels like a vessel designed by a civilization that learned complexity cannot always be centralized.
-
-That makes it fertile ground for storytelling.
-
-A capital ship naturally bends every narrative toward existential consequence. The Enterprise arrives and history pivots around it. That works beautifully in moderation, but smaller exploratory ships create room for something else: culture.
-
-Routine.
-Ritual.
-Operational drift.
-Scientific obsession.
-Departmental folklore.
-
-A mid-sized exploratory vessel spends enormous stretches doing work that would never make a trailer:
-- recalibrating communications relays
-- validating stellar cartography
-- monitoring ecological systems
-- mapping navigation corridors
-- repairing infrastructure
-- updating long-range sensor networks
-
-That sounds mundane until you place highly intelligent people inside those conditions for years at a time.
-
-People like that do not stay idle.
-
-They investigate things.
-They optimize systems nobody asked them to optimize.
-They rerun simulations after shift change because a mathematical inconsistency bothered them during dinner.
-They accidentally discover entirely new branches of physics because somebody in engineering got curious about field harmonics during a maintenance cycle.
-
-That is where the USS Kepler started for me.
-
-Not as a hero ship, but as a thought experiment:
-What kinds of ships create the most believable long-term cultures?
-
-The answer, I think, is ships with enough autonomy to evolve.
-
-The Kepler is built around the idea that exploration is no longer purely geographic. Starfleet already crossed most of the obvious frontiers centuries ago. The more interesting frontier now is infrastructural and systemic.
-
-How does a civilization maintain trust across interstellar distance?
-How do crews adapt doctrine faster than institutions can update policy?
-What happens when scientific curiosity quietly outruns bureaucracy?
-How do intelligent systems evolve through thousands of small decisions rather than singular historical moments?
-
-Those questions feel more relevant to modern life than another superweapon arc.
-
-One of the most interesting developments in recent Trek lore is how casually transwarp infrastructure is beginning to appear. What once felt unknowable now feels industrialized. Navigable. Operational. Almost normalized.
-
-That shift fascinates me because civilizations rarely understand the consequences of technologies at the same speed they operationalize them.
-
-The Kepler’s crew lives inside that tension.
-
-Not because the ship is secretly evil or powered by forbidden magic, but because exploration has always involved people pushing systems slightly further than they were intended to go.
-
-A chief engineer tweaks a relay optimization.
-A science officer notices a repeating anomaly in subspace telemetry.
-A maintenance cycle reveals behavior nobody fully understands yet.
-
-Then the frontier moves again.
-
-That feels deeply Star Trek to me.
-
-Not the frontier as conquest.
-The frontier as sustained curiosity.
-
-In many ways, the most interesting ships in Star Trek history are the ones that leave room for people to remain people. Voyager worked because an already capable crew was forced to evolve faster than the situation around them. Deep Space Nine worked because institutions collided with ordinary life every single day. Lower Decks works because somebody finally admitted the Federation probably runs on thousands of competent crews history never celebrates.
-
-The Kepler exists somewhere inside that lineage.
-
-Less flagship.
-More living system.
-
-Today marks the official christening of the USS Kepler and the beginning of a larger collaborative storytelling experiment exploring governance, systems evolution, scientific curiosity, and life aboard a Federation vessel designed to adapt rather than dominate.
-
-If any of this sounds interesting, you can follow the project as it develops at:
-
-<a class="standalone-link" href="https://usskepler.org">Launch U.S.S. Kepler →</a>
-
-Because the future of science fiction may not belong to the ships at the center of history.
-
-It may belong to the ships quietly learning how to live with the future before everyone else arrives.
+<a class="standalone-link" href="https://usskepler.org/">Welcome aboard →</a>
