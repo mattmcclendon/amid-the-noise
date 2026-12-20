@@ -24,8 +24,8 @@ There is something particularly compelling about the oral history of a landscape
 
 The cattle drives that moved through Texas and Oklahoma were not the romantic adventures modern mythology likes to imagine. They were enormous logistical operations held together by exhaustion, reputation, and luck. Moving thousands of cattle north through unpredictable terrain meant constantly managing water shortages, river crossings, disease, storms, stampedes, and territorial tensions. A cattle trail was less a path than a moving economy under constant threat of collapse.
 
-<figure class="publication-figure" style="width:100%;max-width:400px;margin:28px auto">
-  <img src="/images/writing/doans-crossing-cattle-drive.jpg" width="400" height="500" loading="lazy" decoding="async" alt="Riders guide a herd of longhorns across the river toward a covered wagon on the near bank.">
+<figure class="publication-figure" style="width:100%;margin:28px 0">
+  <img src="/images/writing/doans-crossing-cattle-drive.jpg" style="width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;object-position:50% 10%" loading="lazy" decoding="async" alt="Riders guide a herd of longhorns across the river with the plains stretching behind them.">
   <figcaption>An illustrative reconstruction of a cattle drive crossing the Red River along the Great Western Trail.</figcaption>
 </figure>
 
