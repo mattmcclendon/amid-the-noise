@@ -10,64 +10,26 @@ tags: ["Systems Thinking", "Signal", "Continuity"]
 tier: "tier-2"
 ---
 
-Star Trek remembers the Enterprise for its clarity.
+I have always been particularly fond of the opening and closing scenes of [*Data’s Day*](https://www.jammersreviews.com/st-tng/s4/datas.php), an episode of *Star Trek: The Next Generation* in which we see Lieutenant Commander Data commanding the night watch aboard the *Enterprise*. The bridge lighting is subdued, most of the familiar faces are absent, and somewhere aboard an enormous starship carrying more than a thousand people, much of the population is asleep. I occasionally wonder what an entire episode of that shift would look like. Most of what we remember about the *Enterprise* involves a distress call, an unfamiliar civilization, a scientific discovery, or a decision made under extraordinary pressure. Forty-five minutes later, the situation resolves and the crew moves on. Presumably, there are also considerable stretches of time when the ship is traveling between destinations, sensors return entirely predictable readings, and someone reports for duty, works eight hours, and goes home without having encountered anything particularly remarkable. Those are still operational hours.
 
-A distress call comes in. An anomaly appears. A decision is made, often under pressure, often with consequence. Forty-five minutes later, the situation resolves. The crew moves on.
+There is a certain discipline involved in paying attention when very little is happening. A sensor reading comes in that does not quite make sense. You run the scan again, compare it against earlier observations, document the discrepancy, and leave it for the next shift. Occasionally, the most responsible thing you can do with incomplete information is allow it to remain incomplete until you have a better understanding of what you are looking at.
 
-That’s the version we keep.
+I have spent a fair amount of my professional life designing the software equivalent of that shift. When I worked at Autodesk, one of my favorite places to visit was the [Autodesk Gallery](https://adsknews.autodesk.com/en/news/reimagined-autodesk-gallery/) at One Market in San Francisco. Among the initiatives Autodesk supported were the design of medical clinics with airflow intended to reduce the transmission of airborne infections and the development of 3D-printed eyeglasses for children in parts of the world where access to corrective eyewear was limited. My own responsibilities involved [Autodesk Account](/writing/designing-under-constraint-autodesk/), identity, licensing, entitlements, subscriptions, and the purchase and provisioning of cloud credits for computationally intensive work such as simulation. The relationship between those two worlds was always front and center for me: I might never design a negative-pressure examination room in a medical clinic, yet I was designing some of the software that allowed the person who did to get on with their work.
 
-What we don’t see as often is everything in between.
+One of the things we pushed particularly hard for was a button. In an enterprise environment, the person consuming simulation credits was frequently someone other than the person authorized to purchase them. A procurement officer or design manager might purchase credits and make them available to a group of designers, and somewhere inside that arrangement lived an extraordinary collection of design problems involving organizational hierarchies, directory services, permissions, and the seemingly eternal debate about what constitutes a message, an alert, or a notification. We wanted a designer who needed additional simulation credits to be able to press a button and immediately notify the person responsible for purchasing or provisioning them.
 
-The hours where nothing quite happens. Sensors return readings that don’t converge. A signal flickers in and out without becoming anything actionable. The crew runs the same scans again, not because they expect a different result, but because the system requires confirmation before anything escalates.
+We got the button.
 
-The ship is still moving. The systems are still running. There’s just no moment to point to. No clean arc. No decision that feels like it matters yet.
+I doubt anyone walking through the Autodesk Gallery ever wondered how a mechanical engineer acquired additional simulation credits. I thought about it quite a bit.
 
-Those are still operational hours.
+In most technology organizations, a considerable portion of this work falls under the heading of keeping the lights on. It can be difficult to generate much excitement around improving a provisioning workflow or making sure a notification reaches the correct person, and the consequences of neglecting those things tend to accumulate gradually. A process takes a little longer than it should, someone maintains a spreadsheet to compensate for missing functionality, and eventually a system people once relied on becomes something they have to manage.
 
-On a real ship, most of the time would look like this. Not crisis, not discovery. Just continuity. People showing up for a shift that may not produce anything visible. Logging data that may not be used. Maintaining systems that only prove their value when something goes wrong.
+My own life has felt a great deal like Gamma shift lately. There are days when everything is functioning reasonably well, my responsibilities have been met, and I still have the distinct sensation that I am treading water. I miss the uncertainty of bringing a new product into the world, and I miss the experience of making decisions that carry real consequences for a market and for the people who depend on what we build.
 
-The night shift on the bridge is probably the closest we get to seeing it.
+Given the opportunity to do that work again tomorrow, I would accept without hesitation.
 
-Lower lights. Fewer voices. No senior staff. The stars move the same way they always do, indifferent to whether anything is happening on the ship. The officer at the console isn’t making history. They’re watching for deviation.
+I have [a much greater appreciation for the people who keep a starship running](/writing/does-it-make-life-better/) than I had when I was younger, even if I would still quite like to be on the bridge when we discover something.
 
-Most of the time, there isn’t any.
-
-That’s the point.
-
-Not everything resolves cleanly out here.
-
-A reading comes in that doesn’t quite make sense. It isn’t wrong, just incomplete. The kind of signal that sits in the system without becoming anything actionable. You run it again, not expecting a different result, but because the system requires confirmation before anything moves forward.
-
-There’s a discipline to that. Letting something remain unresolved without forcing it into a conclusion. Waiting for better information instead of manufacturing certainty.
-
-In most organizations, this gets called “keep the lights on” work.
-
-Portal redesigns. Workflow cleanup. The quiet adjustments that never make it into a release announcement but determine whether anything else works the way it should.
-
-It’s easy to dismiss that layer because it doesn’t look like progress. Nothing ships. Nothing changes in a way that’s easy to point to. But it’s where the system holds its shape.
-
-Without it, things don’t fail all at once.
-
-The ship doesn’t lose atmosphere. It starts to drift.
-
-A process takes a little longer than it should. A result feels slightly less reliable. A signal that used to be clear starts requiring interpretation. Nothing is broken, but nothing is as trustworthy as it was.
-
-You compensate. You adjust. It’s close enough.
-
-Over time, the system stops feeling like something you can rely on and starts feeling like something you have to manage.
-
-It’s a different kind of failure. Quieter. Harder to name. Easy to live with longer than you should.
-
-On the Enterprise, that drift gets corrected early. Not because it’s urgent, but because someone is still paying attention.
-
-Someone is still there on the night shift, watching for deviation, even when there’s nothing happening.
-
-That’s the part we don’t celebrate.
-
-The hours where nothing resolves. The shifts where nothing escalates. The decisions that don’t get made because the data isn’t there yet.
-
-But that’s where the system stays intact.
-
-The Enterprise didn’t stop being the Enterprise on quiet days.
+The *Enterprise* didn’t stop being the *Enterprise* on quiet days.
 
 It just kept running.
