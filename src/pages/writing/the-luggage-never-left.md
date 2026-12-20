@@ -11,67 +11,20 @@ tier: "tier-1"
 
 ---
 
-In 2021, I finally bought the luggage I had wanted for more than twenty years.
+In 2021, I finally bought the luggage I had wanted for more than twenty years. Zero Halliburton stainless steel: large check-in, medium check-in, international carry-on, matching luggage covers, matching packing system, and matching medium and large attachés. The whole setup cost around eleven thousand dollars.
 
-Zero Halliburton stainless steel.
-
-Large check-in.
-Medium check-in.
-International carry-on.
-
-Matching luggage covers.
-Matching packing system.
-Matching medium and large attachés.
-
-The whole setup cost around eleven thousand dollars.
-
-I had obsessed over those cases since I was young. They represented movement to me. Precision. Architecture. International terminals. A certain kind of intentional adulthood that always seemed just slightly ahead of where I was.
-
-So I bought them for myself for Christmas.
+I had obsessed over those cases since I was young. They represented movement to me: precision, architecture, international terminals, and a certain kind of intentional adulthood that always seemed just slightly ahead of where I was. So I bought them for myself for Christmas.
 
 Then my relapse accelerated.
 
-None of the luggage ever went anywhere.
+None of the luggage ever went anywhere. Not Tokyo, not Paris, not New York, not even a weekend trip. For a while, they stayed stacked in their neoprene covers on the top shelf of my master closet. Sitting up there, the black cases looked like a big square off the periodic table, waiting quietly while my life slowly destabilized around them.
 
-Not Tokyo.
-Not Paris.
-Not New York.
-Not even a weekend trip.
+One of the things I remember about that period is how administrative so much of the collapse was. Missed payments, deferred maintenance, disconnected phones, storage debt, expired registrations. Each problem made the next one a little harder to resolve. I was losing recoverability.
 
-The cases sat untouched while my life slowly destabilized around them.
+Eventually, the luggage moved into the storage unit I would end up losing. The last time I saw those cases, they were parked in the corner, still untouched in their neoprene covers.
 
-That is the thing people often misunderstand about collapse. It rarely arrives all at once. Most of the time, it shows up administratively.
+That part still hurts in a way that is difficult to explain. I had spent years traveling for work. I knew what it felt like to live out of a suitcase. I had every reason to believe I would be doing it again.
 
-Missed payments.
-Deferred maintenance.
-Disconnected phones.
-Storage debt.
-Expired registrations.
-Lost access.
-Shrinking margin.
+I think I was trying to build infrastructure for hope. That may be one of the cruelest things about addiction. It slowly erodes your relationship with the future.
 
-A person usually does not lose everything in a dramatic moment.
-
-They lose recoverability.
-
-Eventually, the luggage became part of the storage unit I lost.
-
-That part still hurts in a way that is difficult to explain to people who have never experienced instability firsthand. Not because the luggage was expensive, though it was. Not because it was luxurious.
-
-It hurt because those cases represented a future version of me that I genuinely believed was still coming.
-
-Sometimes consumer culture confuses us into believing preparation is progress. Buy the notebook and become the writer. Buy the luggage and become the traveler. Buy the desk and become the architect of your life.
-
-Reality is less transactional than that.
-
-Still, I do not think the dream itself was fake.
-
-I think I was trying to build infrastructure for hope.
-
-That may be the cruelest part of addiction and systems failure alike. They do not merely interrupt your present. They slowly erode your relationship with the future.
-
-For years, I thought the story was about losing luggage.
-
-It was never about the luggage.
-
-It was about momentum.
+I still picture them parked in that corner, ready for a trip that never happened.
