@@ -108,6 +108,7 @@ const modifiedTime = frontmatter.revisionDate ? new Date(frontmatter.revisionDat
   image={frontmatter.heroImage}
   imageAlt={frontmatter.heroAlt || frontmatter.title}
   ogImage={frontmatter.heroImage}
+  ogImageType={/\.jpe?g$/i.test(frontmatter.heroImage ?? '') ? 'image/jpeg' : undefined}
   ogImageWidth={frontmatter.heroWidth}
   ogImageHeight={frontmatter.heroHeight}
   ogImageAlt={frontmatter.heroAlt || frontmatter.title}
