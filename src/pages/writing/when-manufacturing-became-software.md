@@ -10,56 +10,22 @@ tags: ["Manufacturing", "Technology", "Systems Thinking"]
 tier: "tier-1"
 ---
 
-Fifteen years ago, in 2012, I stood inside the Mandalay Bay Events Center in Las Vegas delivering a keynote on behalf of Autodesk leadership about 3D printing and what many people at the time believed would become the next industrial revolution.
+Fourteen years ago, in 2012, I stood inside the Mandalay Bay Events Center in Las Vegas delivering a keynote on behalf of Autodesk leadership about 3D printing and what many people at the time believed would become the next industrial revolution. The room held more than seven thousand people: engineers, architects, designers, executives, manufacturers. It had that particular conference energy where an industry senses that something fundamental is starting to shift beneath it.
 
-The room held more than seven thousand people. Engineers, architects, designers, futurists, executives, manufacturers. The atmosphere felt enormous in the way technology conferences often do when an industry senses that something fundamental is beginning to shift beneath it.
+At the time, the public conversation around 3D printing focused mostly on novelty. News stories showed plastic figurines, replacement knobs, coffee mugs, and the idea that every family might someday own a printer sitting beside the microwave.
 
-At the time, the public conversation around 3D printing focused mostly on novelty.
+On stage, we were talking about something considerably stranger. We showed 3D printers capable of producing many of their own components. One of the aerospace examples we used was [GE Aviation’s fuel nozzle for the LEAP engine](https://www.geaerospace.com/news/articles/manufacturing/3-keys-meeting-record-engine-demand). The engineering behind that component still fascinates me. A nozzle tip that previously required roughly twenty individual pieces welded together could be manufactured as a single piece, approximately 25 percent lighter. The desktop future beside the microwave mostly never arrived. The industrial future did.
 
-News stories showed plastic figurines, replacement knobs, coffee mugs, and the idea that every family might someday own a printer sitting beside the microwave. The technology was framed as consumer disruption first and industrial transformation second.
+[My own work at Autodesk](/writing/designing-under-constraint-autodesk/) involved some of the less photogenic parts of that transition: identity, licensing, entitlements, subscriptions, and the mechanisms through which customers could consume cloud computing resources. Somewhere behind the extraordinary demonstration of a computationally optimized aircraft component was a considerably more mundane collection of questions. Who was authorized to run the simulation? How much computing capacity would it consume? Whose account would pay for it? Those were becoming design problems too.
 
-That future mostly never arrived.
+Around the same period, Autodesk was building out the [123D ecosystem](https://investors.autodesk.com/news-releases/news-release-details/3d-modeling-masses-debuts-autodesk-123d-design), giving people a place to share, modify, and download printable objects as if they were source files. Once a physical object can be altered, reposted, and fabricated locally, manufacturing starts inheriting some of the behaviors of software.
 
-The more important change happened somewhere quieter.
+Computers had been controlling manufacturing equipment for decades, going back to [numerically controlled milling machines in the 1950s](https://cdn.libraries.mit.edu/dissemination/diponline/AC0069_NewReleases/NewsRelease_1950/AC0069_1952/AC0069_195208_005.pdf). What fascinated me in 2012 was how little physical infrastructure sometimes needed to travel with a design. Someone could modify a model in San Francisco, share it with another person in Munich, and have a physical version of it produced there without either of them shipping the original object across the Atlantic. We had spent years doing that with software. Now we were doing it with things you could hold.
 
-Inside Autodesk, the signals looked very different. Cloud licensing, rendering systems, simulation workflows, and consumable compute credits increasingly intersected with additive manufacturing pipelines. The conversation inside the industry had already moved beyond hobbyist experimentation.
+Even then, it was important to separate the fluidity of the file from the stubbornness of the material. There were still considerable differences between downloading a model and manufacturing an airworthy component. Materials, tolerances, equipment calibration, inspection, and certification continued to matter. A perfectly good digital model could still produce a perfectly unacceptable physical object.
 
-Around the same period, Autodesk acquired platforms centered around sharing and modifying printable objects. That detail mattered more than most people realized at the time.
+Looking back, I think we understood more about the direction manufacturing was taking than we did about where most people would encounter it.
 
-Once a physical object can be downloaded, modified, reposted, customized, and fabricated locally, manufacturing starts inheriting some of the behaviors of software.
+I still do not have a 3D printer sitting beside my microwave.
 
-That changes the equation.
-
-For most of industrial history, production was constrained first by tooling. Engineers designed around molds, machining paths, assembly limitations, material waste, and factory requirements. Manufacturing rewarded repetition and punished variation.
-
-Additive manufacturing altered part of that relationship.
-
-Now geometry could be optimized computationally before it was ever produced physically.
-
-Aerospace companies began printing components that traditional manufacturing methods struggled to create efficiently. Hospitals explored patient-specific devices and implants. Engineers reduced weight, consolidated assemblies, and optimized airflow or thermal performance through geometries that would have been difficult or impossible only a few years earlier.
-
-The printer itself was never the real story.
-
-The story was that physical production had started behaving differently.
-
-Manufacturing was becoming computational.
-
-Looking back nearly fifteen years later, I think many of us were directionally correct even if some of the language surrounding the technology now feels trapped inside the optimism of that era. The desktop printer was never going to replace factories the way some headlines predicted.
-
-Instead, the deeper transformation unfolded more gradually and far more structurally.
-
-Design became increasingly software-defined.
-
-Production became network-aware.
-
-Supply chains became information systems.
-
-Physical objects started inheriting some of the characteristics of digital media. They could be versioned, modified, distributed, iterated, and reproduced with a fluidity that industrial systems historically never possessed.
-
-That transition is still unfolding now.
-
-Artificial intelligence is accelerating generative design. Robotics continue reshaping fabrication. Distributed manufacturing is becoming strategically important again as nations rethink supply-chain resilience. The boundary between simulation and production continues to narrow.
-
-The future turned out to be less about everyone owning a printer.
-
-It was about manufacturing joining the network.
+I am considerably less certain how many things I encounter in an ordinary day have passed through the manufacturing systems we were describing to that room in Las Vegas fourteen years ago.
