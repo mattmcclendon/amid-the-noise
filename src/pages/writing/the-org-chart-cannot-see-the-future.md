@@ -10,130 +10,22 @@ tags: ["Hiring", "Systems Thinking", "Organizational Design"]
 tier: "tier-1"
 ---
 
-Most hiring systems are designed around recognition.
+About a week after I joined [CA Technologies](/writing/field-studies/ca-technologies/) as a Principal Product Designer, people started calling me something else. Depending on who was introducing me, I was either the Designer-in-Residence or the Entrepreneur-in-Residence. Both were familiar titles inside an incubator. What interested me was how quickly the work people expected me to do changed once they had a different name for me. I had been there a week. My qualifications had not changed.
 
-Not recognition of talent. Recognition of familiarity.
+I remember coming across four words on Delphi.ai's careers page that I wish I encountered more frequently. *Pitch Us a Role.* They stuck with me because they acknowledge something many organizations resist admitting: the future often arrives before there is organizational language to describe it.
 
-A requisition opens because a known problem exists. A team defines responsibilities, skills, reporting structures, and expected outputs. Candidates are evaluated against how closely they align with an existing mental model of success.
+I understand why organizations need defined roles. Somebody has to establish compensation, allocate a budget, explain why the position exists, and determine what success looks like. I have had to do those things myself. What concerns me is how easily the administrative description of a position becomes the limit of what an organization is prepared to recognize.
 
-This works reasonably well for stable systems.
+Some of the most interesting people I have worked with would have been difficult to describe in a single requisition. More often, they arrive carrying synthesis: connections between disciplines, operational instincts, and patterns others have not fully noticed yet. Early on, those people frequently look misaligned. Too technical for design, too strategic for operations, too creative for analytics, too systems-oriented for traditional product roles. Organizations built around rigid classification tend to read that ambiguity as risk rather than possibility.
 
-It works poorly for emergence.
+Years later, while working with [Audible through Punchcut](/work/which-contract-terms-apply/), I encountered a different version of the same problem. My agency title was Senior Experience Designer. On the client side, I was working as a Principal UX Designer. Both organizations were describing the contributions of the same person, working on the same engagement, during the same period of time. I find that considerably more interesting than the difference in seniority.
 
-One line on Delphi.ai’s careers page recently caught my attention:
+Many of the most important modern roles lived in that space before organizations knew they needed them. UX design itself existed there for years, alongside DevOps, design systems, data science, and AI governance. The pattern repeats constantly: first the need emerges, and the language forms around it later. Institutions tend to assume legitimacy follows definition. In practice, definition usually follows usefulness.
 
-> "Pitch Us a Role."
+Artificial intelligence is accelerating that gap. AI has made it considerably easier to produce something that looks like the work of an experienced practitioner. It has also made me more interested in [how someone arrived at a decision](/writing/the-difference-between-using-and-understanding/), what alternatives they considered, what they recognized as consequential, and what they knew enough to leave alone. Yet many organizations are still hiring as though work stays neatly separated into isolated disciplines, even when the most useful people are operating between them: design and operations, research and policy, engineering and behavioral systems, product strategy and organizational psychology.
 
-Four words. Quietly radical.
+That is why *Pitch Us a Role* stood out to me. It signals a willingness to let talent influence structure. I would still want to understand what problem someone proposed to solve, why it mattered, and how we would recognize success. I might simply learn something from the fact that nobody inside the organization had thought to write the requisition.
 
-Not because they are unconventional, but because they acknowledge something many organizations resist admitting:
+I still think about those first few days at CA Technologies. Somewhere between Principal Product Designer and Entrepreneur-in-Residence, the organization discovered a different set of things it could ask me to do. I was already there.
 
-The future often arrives before there is organizational language to describe it.
-
----
-
-## The Limits of Role-Based Thinking
-
-Most companies hire against predefined gaps.
-
-That sounds practical. Often it is.
-
-The problem appears when organizations become so optimized around known categories that they lose the ability to detect value outside them.
-
-The person who changes a company rarely arrives carrying a perfectly labeled skill set that maps cleanly to an org chart. More often, they arrive carrying synthesis:
-connections between disciplines, operational instincts, patterns others have not fully noticed yet.
-
-These people frequently look misaligned at first.
-
-Too technical for design.
-Too strategic for operations.
-Too creative for analytics.
-Too systems-oriented for traditional product roles.
-
-Organizations built around rigid classification tend to interpret ambiguity as risk rather than possibility.
-
-That creates a subtle form of institutional blindness.
-
----
-
-## Innovation Usually Starts as Category Error
-
-Many of the most important modern roles emerged before organizations knew they needed them.
-
-UX design itself existed in that space for years.
-
-So did DevOps.
-So did design systems.
-So did data science.
-So did AI safety and model governance.
-
-The pattern repeats constantly:
-first the need emerges, then the language forms around it later.
-
-Institutions tend to assume legitimacy follows definition.
-
-In practice, definition often follows usefulness.
-
-That distinction matters more now than it used to.
-
----
-
-## AI Is Accelerating the Need for Hybrid Thinkers
-
-Artificial intelligence is reshaping work faster than many organizational structures can adapt.
-
-Not because AI replaces expertise entirely, but because it changes where value accumulates.
-
-When information becomes easier to generate, synthesis becomes more valuable.
-
-When outputs become abundant, judgment becomes more important.
-
-When everyone can produce polished artifacts, differentiation moves upstream toward interpretation, systems thinking, trust calibration, and decision quality.
-
-Many organizations are still hiring as though work remains neatly separable into isolated disciplines.
-
-Increasingly, it is not.
-
-The people creating disproportionate value are often operating between categories:
-design and operations,
-research and policy,
-engineering and behavioral systems,
-product strategy and organizational psychology.
-
-Traditional hiring frameworks struggle to recognize these combinations because they were not designed to detect them.
-
----
-
-## "Pitch Us a Role" Signals Organizational Confidence
-
-That is why the phrase stood out to me.
-
-It signals a willingness to let talent influence structure rather than merely occupy it.
-
-More importantly, it signals confidence.
-
-Weak organizations cling tightly to predefined categories because categories create the illusion of certainty.
-
-Adaptive organizations understand that some of the most important opportunities initially appear unstructured.
-
-Inviting people to pitch a role does not mean abandoning rigor. It means recognizing that institutional imagination is itself a competitive advantage.
-
-Some companies hire to preserve the existing map.
-
-Others hire to discover what the map is missing.
-
-The difference between those two mindsets compounds over time.
-
----
-
-## The Real Question
-
-Most organizations ask candidates:
-"Can you fit the role we imagined?"
-
-Far fewer ask:
-"What are we currently incapable of imagining?"
-
-That second question is harder.
-
-It is also where transformation usually begins.
+I wonder how often the person an organization needs for its next phase is sitting inside a job description written for its last one.

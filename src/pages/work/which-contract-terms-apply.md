@@ -5,7 +5,7 @@ shortTitle: Contract Management
 description: "An expired agreement could still appear active in Audible’s contract management system. I redesigned the list and detail views so Deal Operations could see which version was current and when its terms applied. Reviewing the proposed workflows with Product and Engineering raised a question about which date should govern royalty calculations."
 listingDescription: "An expired agreement could still appear active in Audible’s contract system. I redesigned the list and detail views to distinguish the current record from the agreement in effect. The proposed workflows let Deal Operations inspect which terms applied and exposed a royalty question Product still needed to resolve: which date should govern the calculation?"
 company: Audible via Punchcut
-role: Senior Interaction Designer (Punchcut) / Principal UX Designer (Audible)
+role: Senior Experience Designer (Punchcut) / Principal UX Designer (Audible)
 timeframe: July–December 2026
 group: selected-work
 order: 0
