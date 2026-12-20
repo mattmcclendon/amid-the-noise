@@ -14,7 +14,7 @@ I used to seek out nuclear plants on purpose. I went looking for Arkansas Nuclea
 
 <figure class="publication-figure">
   <img src="/images/writing/we-call-it-haunted-when-nobody-repairs-it-rancho-seco.webp" width="1920" height="1440" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;object-position:50% 20%;margin:0" alt="The cooling towers and reactor building at Rancho Seco rise behind rows of solar panels under a clear blue sky.">
-  <figcaption>Rancho Seco Nuclear Generating Station, California. The plant ceased generating electricity in 1989. Photograph by the author.</figcaption>
+  <figcaption>Rancho Seco Nuclear Generating Station, California.<br> The plant ceased generating electricity in 1989.<br> Photograph by the author.</figcaption>
 </figure>
 
 A place becomes haunted when people stop understanding it but keep moving through it anyway, not metaphorically, but operationally. Most of the truly unsettling places in America are [not abandoned at all](/writing/operationally-dead/). They are still functioning. The lights stay on, the doors open on schedule, and people report to work every morning inside systems nobody fully trusts anymore.
