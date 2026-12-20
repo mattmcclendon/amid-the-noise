@@ -12,25 +12,14 @@ tier: "tier-3"
 
 In Antibes, the beach is made of smooth, rounded stones.
 
-When the waves pull back, they clatter against one another, a sound you register more deeply than just your ears.
+The sun has already slipped below the horizon. I sit alone watching the bullet train coast in from Nice to the station in Antibes, lights on in all the cabins.
 
-The air carries a faint salt wind from the Levant,  
-threaded with ghosts from Egypt,  
-sailors, merchants, wanderers,  
-each one folded into the same slow current of return.
+When the waves pull back, all those pebbles clack against one another, a sound you feel in your bones as much as your ears.
 
-On this edge of southern France,  
-the sea feels older than the map.
+The air carries a faint salt wind from the Levant, threaded with ghosts from Egypt, sailors, merchants, wanderers, each one folded into the same slow current of return.
 
-It speaks in borrowed languages,  
-Arabic, Greek, Provençal,  
-all softened by distance, all still understood.
+On this edge of southern France, the sea feels older than the map. It speaks in borrowed languages, Arabic, Greek, Provençal, all softened by distance, all still understood.
 
-I’m not the first to breathe this air,  
-or to be touched by this water.
+I am not the first to breathe this air, or to sit here after dark watching the water move.
 
-The same wind that found them finds me.  
-The same salt settles on our skin.
-
-We are connected in the simplest of ways,  
-by breath, by tide, by time itself.
+The train slides past into town. The same wind that found them finds me. The same salt settles on my skin, and the stones clack back into place.
