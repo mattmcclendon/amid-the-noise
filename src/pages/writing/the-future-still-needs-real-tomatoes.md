@@ -10,101 +10,26 @@ tags: ["Star Trek", "Technology", "Humanity"]
 tier: "tier-1"
 ---
 
-I have always been confused by people who insist modern Star Trek is cynical.
+I have always been confused by people who insist modern Star Trek is cynical. Messier, certainly. More emotional, occasionally uneven. Yet beneath all of it, I still see a future worth reaching for. The Federation in newer Trek does not feel broken to me. It feels lived in. That distinction matters.
 
-Messier? Absolutely.  
-More emotional? Definitely.  
-Occasionally uneven? Of course.
+For years, critics have argued that Kurtzman-era Trek abandoned optimism. I understand where some of that reaction comes from. Earlier Trek often framed the future through institutional confidence. The bridge crew was composed, the systems worked, and even when episodes turned to grief, compassion, or the limits of rationality, the underlying structure felt durable. Watching modern Trek, I keep coming back to a question the earlier shows asked, too. What do we continue doing voluntarily once technology has relieved us of the necessity?
 
-Yet beneath all of it, I still see a future worth reaching for.
+In an episode of *Star Trek: Picard* called *Nepenthe*, Deanna Troi offers Soji a tomato from the garden. Soji explains that she has never eaten anything that did not come from a replicator. There is something particularly beautiful about giving that scene to Soji. She has just discovered that she is synthetic. Much of what she remembers about her childhood never happened. She is still trying to understand which parts of her own existence she can trust when someone hands her a tomato. She takes a bite, and she prefers it.
 
-The Federation in newer Trek does not feel broken to me.  
-It feels lived in.
+Some viewers saw dystopia in the fact that she had gone her whole life without tasting one. I saw something more hopeful. It is difficult to comprehend how much suffering a civilization capable of producing food on demand might have prevented. Yet I have wondered whether the garden would have meant quite as much without the replicator. Riker and Troi live in a civilization that has largely relieved them of the obligation to grow their own food. They grow some of it anyway. Will could have dinner ready in seconds. Instead, he builds a fire and makes pizza for people he loves. That strikes me as one of the most optimistic things about the entire episode. The technology has made the labor optional without making the experience meaningless.
 
-That distinction matters.
+There is an earlier example of this that I particularly like. In a second-season episode of *The Next Generation* called *Time Squared*, Riker invites several members of the crew to his quarters and cooks eggs for them. Data questions the efficiency of the arrangement. Riker agrees that the ship’s computer would be more efficient, then explains how little room that would leave him to put his own touch on the meal.
 
-For years, critics have argued that Kurtzman-era Trek abandoned optimism. I understand where some of that reaction comes from. Earlier Trek often framed the future through institutional confidence. The bridge crew was composed, the systems worked, and humanity appeared to have largely resolved its contradictions.
+Decades later, he is still cooking for people.
 
-Modern Trek asks a different question.
+I find something enormously reassuring about that.
 
-What happens after humanity solves survival?
+*Picard* also made me wonder how often people on Earth thought about Starfleet. Sisko had already raised a version of that question in *Deep Space Nine*. It is considerably easier to maintain confidence in an institution when somebody else is responsible for defending its principles under difficult circumstances.
 
-That is a far more uncomfortable problem.
+That tension between convenience and intimacy is not limited to science fiction. What modern Trek understands is that solving access does not automatically tell us what deserves our attention. *Lower Decks* remembers that institutions are held together by ordinary people still choosing to care about the work. *Prodigy* suggests that resilience can come from forgotten kids inside broken systems. *Strange New Worlds* treats curiosity as something worth protecting, and even *Discovery*, for all its chaos and unevenness, keeps arguing that emotional connection is not a weakness; it is infrastructure.
 
-In *Star Trek: Picard*, there is a small moment that has stayed with me far longer than any battle sequence or speech. An android woman remarks that she has never tasted a real tomato before.
+I think that is why I have trouble accepting the argument that modern Star Trek has abandoned optimism. Somewhere in that future, a civilization capable of transporting matter across space and producing dinner from an energy pattern still has people growing tomatoes, tending gardens, building fires, and inviting old friends over for pizza.
 
-Not replicated.  
-Not synthesized.  
-Real.
+Nobody requires Will Riker to do any of those things.
 
-Some viewers saw dystopia in that scene. I saw recognition.
-
-Replicators solved hunger. They solved scarcity. They likely prevented wars, ecological collapse, and mass suffering on a scale difficult for us to comprehend.
-
-Yet somewhere along the way, humanity also drifted slightly further from the physical world itself.
-
-The future became optimized.
-
-Efficient.  
-Safe.  
-Scalable.
-
-A tomato still existed.  
-Just not *this* tomato.
-
-Not sun-warmed from soil.  
-Not imperfect.  
-Not grown by a person whose hands still smelled faintly of earth.
-
-That scene worked because the future was still beautiful despite the loss.
-
-Honestly, that feels more truthful to me than a frictionless utopia ever could.
-
-Every civilization is a negotiation between convenience and intimacy.
-
-Modern life already reflects this tension everywhere:
-
-- infinite entertainment paired with loneliness
-- algorithmic feeds replacing local community
-- synthetic convenience replacing physical ritual
-- AI-generated fluency replacing slow-earned craft
-- abundance systems that keep people alive while quietly starving them of texture
-
-We solved access.  
-Now we are rediscovering meaning.
-
-That is why so much Kurtzman-era Trek resonates with me.
-
-*Star Trek: Lower Decks* understands that institutions are held together by ordinary people still choosing to care.
-
-*Star Trek: Prodigy* understands that greatness can emerge from forgotten children, broken systems, and people who were never expected to belong anywhere at all.
-
-*Star Trek: Strange New Worlds* remembers that curiosity is still sacred.
-
-Even *Star Trek: Discovery*, for all its chaos and unevenness, repeatedly argues that emotional connection is not weakness. It is infrastructure.
-
-That feels profoundly contemporary to me.
-
-The older versions of Trek often imagined humanity overcoming conflict through intelligence and reason alone.
-
-The newer versions seem more interested in whether humanity can preserve tenderness after optimization.
-
-That may actually be the harder challenge.
-
-Because the danger facing modern civilization is probably not collapse alone.
-
-It is numbness.
-
-A world where everything functions well enough, arrives instantly, scales infinitely, and still leaves people spiritually malnourished.
-
-A world where no one is hungry, but fewer people remember what a real tomato tastes like.
-
-The best moments in modern Trek understand this intuitively.
-
-The future still works.  
-People still cooperate.  
-The stars are still there.
-
-Humanity survived.
-
-Now the question becomes whether we can remain human inside the systems we build.
+He wants to.
