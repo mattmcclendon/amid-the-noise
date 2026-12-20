@@ -12,72 +12,34 @@ tier: "tier-1"
 
 I am happier with my life now than I once believed possible.
 
-Not because everything became perfect.
+Some of that happiness comes from having become considerably more intentional about the people and circumstances I allow to shape my life. I also have a much greater appreciation for the practical requirements of exercising that discretion.
 
-Because I finally became more intentional about what and who I allow to shape it.
+My longest relationship lasted ten years. We met fairly early in my history with substance abuse, and although I eventually got sober for a period, the relationship itself never really stabilized. I tried ending things more than once over the years, sometimes directly, sometimes emotionally, and occasionally through distance. There were always leases, living arrangements, families, financial obligations, history, guilt, and a decade’s worth of accumulated momentum complicating the separation.
 
-That sounds obvious until you realize how many years survival was the primary organizing force behind my decisions. Addiction narrows life aggressively. Relationships formed inside that environment can become less about compatibility and more about mutual orbit. You survive together long enough that eventually the structure itself starts feeling inevitable.
+Near the end, he would not leave, and I could not afford to establish another household.
 
-My longest relationship lasted ten years.
+It turns a broken relationship into a math problem.
 
-We met early in substance abuse. I eventually got sober for a period, though the relationship itself never really stabilized. I tried ending things more than once over the years. Sometimes directly. Sometimes emotionally. Sometimes through distance. None of it fully worked.
+I have occasionally asked myself a fairly simple question. Had someone handed me enough money for a security deposit, first month’s rent, moving expenses, and the ability to satisfy my existing lease obligations, would I have left years earlier?
 
-There were always leases.
-Living situations.
-Families.
-Financial realities.
-History.
-Guilt.
-Momentum.
+Absolutely.
 
-The relationship kept continuing even when parts of it had already stopped functioning.
+There is a considerable difference between being unable to decide whether to leave someone and being unable to afford to leave them. I suspect far more people understand that distinction than we generally acknowledge.
 
-At the time, I interpreted endurance as commitment. I thought refusing to give up automatically made me a better partner. I convinced myself enough time and enough effort could eventually transform incompatibility into stability.
+There were certainly periods when I interpreted endurance as commitment. I thought refusing to give up made me a better partner, and I convinced myself that enough time and effort could eventually turn incompatibility into stability. Over the years, our lives became organized around relapse cycles, recovery attempts, temporary improvements, and long stretches when neither of us was fully emotionally present. We became remarkably experienced at surviving circumstances together that we seemed incapable of improving together.
 
-Now I think I was confusing persistence with avoidance.
+One of the more uncomfortable things I have had to consider in recovery is how much of my own self-destructive behavior served a purpose I was reluctant to acknowledge at the time. I no longer believe all of it was entirely accidental. Sometimes chaos becomes a doorway people use when they cannot find a cleaner exit.
 
-The difficult truth is that some relationships become structurally hard to leave long before they become emotionally healthy to stay in.
+I am not particularly proud of that observation. Understanding the circumstances under which I made certain decisions has done very little to diminish my responsibility for making them.
 
-That does not mean nobody loved each other.
+During my first year of recovery, I had a fairly substantial collection of immediate problems to solve. Staying sober, stabilizing my living situation, rebuilding my finances, and learning to trust my own judgment again occupied much of my attention. Only later did I have the emotional bandwidth to revisit a relationship that had consumed a decade of my life and ask whether we would ever have chosen each other under different circumstances.
 
-It means entanglement can outlive compatibility.
+I still do not know the answer to that question.
 
-Over time our lives organized themselves around instability. Relapse cycles. Recovery attempts. Temporary resets followed by collapse. Long periods where neither of us was fully emotionally present. We were not building a future so much as repeatedly trying to survive the present.
+I do not regret loving someone who was struggling. I was struggling too. I do regret some of the things I did during the years between understanding that the relationship needed to end and finally managing to end it. I wish I had known how to leave gently.
 
-Looking back, I think part of me understood the relationship was already ending years before the official breakup happened.
+I have a much greater appreciation today for the ordinary financial mechanisms of independence. Savings, available credit, a dependable income, and enough money to establish a household of my own.
 
-I just did not know how to leave gently.
+There was a time when I thought those things represented success.
 
-That realization has become uncomfortable to sit with because I no longer believe all self-destruction is purely accidental. Sometimes chaos becomes a doorway people use when they cannot emotionally access a cleaner exit.
-
-I am not proud of that.
-
-I also no longer think honesty is served by pretending I did not understand what I was doing.
-
-The strange thing about recovery is that clarity often arrives slowly and out of order. During the first year sober, survival itself becomes the full-time job. Stay clean. Stabilize emotionally. Rebuild structure. Do not burn your life down impulsively trying to reinvent yourself overnight.
-
-That advice exists for a reason.
-
-Only later do quieter questions begin surfacing.
-
-Do we actually work together?
-
-Would we have chosen each other outside the conditions that created us?
-
-Are we building peace together, or merely familiarity?
-
-Those questions are much harder than relapse itself sometimes.
-
-Especially when history, loyalty, guilt, and shared survival all become tangled together.
-
-I do not regret loving people who were struggling.
-
-I do regret how long I believed struggle itself was proof of compatibility.
-
-There is a difference between helping carry someone through darkness and building a life permanently organized around surviving it.
-
-I understand that distinction more clearly now than I once did.
-
-That understanding arrived late.
-
-Still, late is better than never.
+I understand now that they also represent the ability to leave.
