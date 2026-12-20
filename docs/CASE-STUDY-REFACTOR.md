@@ -1,6 +1,6 @@
 # Case Study Refactor Punch List
 
-Updated December 11, 2026, Pacific time.
+Updated December 20, 2026, Pacific time.
 
 ## Scope
 
@@ -29,6 +29,12 @@ The canonical manuscripts live in `src/pages/work/`. Matthew is also revising th
 - [ ] **CS-09: Audit outcomes, ownership, and related reading across all eleven pieces.** Distinguish Matthew’s decisions from team contributions, measured outcomes from intended benefits, and shipped software from proposals or independent frameworks. Give numeric claims a measurement basis where one is available. Keep full product arcs in Case Studies, specific observed artifacts or workflow moments in Field Study blurbs, and broader syntheses in Essay descriptions. Do not manufacture a scene to make a piece fit its label. Link to named companion pieces and explain what each adds.
 
 - [x] **CS-10: Align related writing with the established site links.** The case-study template now uses the existing `ContentRow` treatment with the title first and content type beneath, established spacing and hairlines, and the appropriate content-type accent. Link destinations are preserved and descriptions are omitted unless authored. The competing bespoke list/link styling was removed from `case-study.css`. This refinement accompanies the smaller, more compact Autodesk portal diagram.
+
+## New case studies
+
+- [ ] **CS-11 · Build a standalone SuperGroups case study.** Start with Matthew’s work as principal designer with Mark Weinstein in 1999, before Friendster. Explore how the team designed for families and private groups. Follow one interaction from choosing an audience to returning to a shared conversation. Identify what Matthew designed, what the team shipped, and what members experienced.
+  - [Before We Called It Social](../src/pages/writing/before-we-called-it-social.md) describes SuperFamily.com, SuperFamilia.com, one-to-one and group communication, and work on a version for military families. Verify how far that version progressed.
+  - [Red or Green](../src/pages/writing/red-or-green.md) places the work in Rio Rancho. The [Friendster field study](../src/pages/writing/field-studies/friendster.md) also names SuperFriends. Confirm which products and dates belong in the case and look for original screens, design notes, or release records.
 
 ## CA evidence and publication decisions
 

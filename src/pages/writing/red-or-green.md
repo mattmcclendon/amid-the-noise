@@ -10,64 +10,24 @@ tags: ["Culture", "New Mexico", "Place"]
 tier: "tier-2"
 ---
 
-I have eaten at McDonald’s all over the world.
+“Red or green?”
 
-Beer in Germany and Austria. Spam and eggs in Hawaii. Teriyaki burgers. Espresso counters in Europe. Every country bending the same corporate skeleton slightly toward local expectation. Most of it felt interesting in the moment, though usually a little self-aware, like globalization trying on regional clothing for an afternoon.
+Of all the questions I expected to be asked at a McDonald’s counter, that particular one had never occurred to me. [I have eaten at McDonald’s all over the world](/writing/exposure-rewrites-normal/), from beer on the menu in Germany and Austria to Spam and eggs in Hawaii, teriyaki burgers, and espresso counters in Europe. I have always been fascinated by the accommodations a company so thoroughly committed to standardization makes for the places in which it operates.
 
-New Mexico felt different.
+What caught my attention in New Mexico was how little ceremony accompanied the question. There was no explanation and no particular emphasis on the regional significance of what I was being offered, just a teenager behind the register asking a question that carried an entire regional identity inside three syllables.
 
-The first time someone at a McDonald’s casually asked me “red or green?” it stopped me cold for a second.
+I lived in Rio Rancho for about a year while working with Mark Weinstein at [SuperGroups](/writing/before-we-called-it-social/). One of my favorite parts of living there was the morning drive down off the plateau from Rio Rancho toward the Cottonwood area of Albuquerque. Depending on the time of year, I would catch the sun coming up behind the Sandia Mountains. I never tired of that drive.
 
-Not because the question was unusual there. Quite the opposite.
+There is something deeply spiritual about New Mexico. I have occasionally struggled to explain that to people who have never spent much time there, although I rarely had to explain it to anyone who lived there. I encountered remarkably intelligent people with wildly different politics, professions, and backgrounds who spoke about the place in surprisingly similar terms.
 
-It was so normal that nobody felt the need to explain it.
+It is an extraordinary collection of people and histories to find sharing the same landscape: physicists and mystics, artists and engineers, Indigenous history and nuclear history, lowriders and laboratories. Somehow, all of it feels entirely plausible once you have spent enough time there.
 
-No themed packaging. No faux desert branding exercise. No “Southwest-inspired experience” assembled by a marketing department somewhere three states away. Just a teenager behind a counter asking a question that carried the weight of an entire region inside four syllables.
+Around September, grocery store parking lots begin smelling like roasting green chile. There is a particular combination of smoke, heat, and sweetness that gets into the air, and for a few weeks [an otherwise unremarkable trip to the grocery store becomes something worth looking forward to](/writing/the-emotional-architecture-of-waiting/). I have come to think of chile in New Mexico as a form of civic infrastructure.
 
-Red or green?
+I suspect that is why the McDonald’s experience stayed with me. An enormous multinational corporation had figured out how to accommodate something so thoroughly embedded in the ordinary lives of its customers that its absence would have been considerably more conspicuous than its presence.
 
-That was the moment I realized the culture of New Mexico was too deeply embedded to flatten.
+I have lived in enough places to appreciate how easily [the physical details of American life become interchangeable](/writing/outside-looking-in/). There are shopping centers I could walk into in California, Oklahoma, or Massachusetts and have considerable difficulty identifying which state I was in without stepping outside.
 
-Most corporations survive through standardization. Same menu boards. Same flooring. Same calibrated familiarity whether you are in San Jose, Tulsa, or suburban Ohio. The point is predictability. Remove friction. Remove regional irregularities. Build a system so consistent the customer barely needs to think.
+Standing at a McDonald’s counter in New Mexico, I never had that problem.
 
-New Mexico quietly resisted all of it.
-
-Not through protest.
-
-Through gravity.
-
-McDonald’s did not invent some ridiculous “McChileRelleno” product to perform cultural awareness. They altered the supply chain because the culture was strong enough that people simply expected chile to exist as part of daily life. The corporation adapted itself to the region instead of trying to reinterpret the region back to itself.
-
-That distinction matters.
-
-At some point I realized chile in New Mexico functioned less like cuisine and more like civic infrastructure.
-
-The smell of roasting chile arrives around September and transforms entire grocery store parking lots into smoke and heat and earth. The air itself changes texture. People debate red versus green with actual conviction. Patios fill with Kokopelli figures, geckos, pottery, chile ristras, and Zia suns without feeling artificially curated. Adobe walls glow gold at sunset beneath impossible blue skies stretched against the Sandia Mountains.
-
-It is hard to flatten a place that culturally coherent.
-
-Even harder when the landscape reinforces it.
-
-New Mexico feels electrically alive to me in a way I still struggle to explain without sounding irrational. The state carries a strange collision of energies that somehow coexist naturally. Physicists and mystics. Artists and engineers. Indigenous history and nuclear history. Lowriders and laboratories. Clay pottery and particle theory occupying the same desert horizon without contradiction.
-
-I noticed something else while I lived there.
-
-The smartest people around me all seemed to sense the same thing.
-
-Different politics. Different professions. Different lives entirely. Yet many of them spoke about New Mexico with language that bordered on spiritual, as though the state existed slightly outside the emotional geometry of the rest of the country.
-
-I understood exactly what they meant.
-
-Some places host you.
-
-Some places alter your internal temperature.
-
-New Mexico felt less like a location and more like a frequency. The light behaved differently there. The distances changed your sense of scale. The desert stripped visual noise away until conversations somehow lasted longer and thoughts arrived cleaner.
-
-Most American cities now feel optimized into one another. Same luxury apartments. Same chain stores. Same reclaimed wood interiors pretending to be local while every neighborhood slowly drifts toward the same algorithmic average of acceptable taste.
-
-New Mexico still feels stubbornly itself.
-
-Even at McDonald’s.
-
-Especially at McDonald’s.
+For the record, I am green all the way.
