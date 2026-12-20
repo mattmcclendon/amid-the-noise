@@ -11,74 +11,26 @@ tier: "tier-1"
 
 ---
 
-The most powerful version of Harry Potter lasted only a few chapters.
+The most powerful version of Harry Potter lasted only a few chapters. Before the prophecies, before the vault of gold, before the whispers about destiny and greatness and chosen bloodlines, back when Harry lived under the stairs: that was the better story.
 
-Before the prophecies.
-Before the vault of gold.
-Before the whispers about destiny and greatness and chosen bloodlines.
+Not because it involved magic, but because it understood something painfully ordinary: the experience of being unseen. Not awkward, not unpopular, structurally invisible. Fed last, spoken over, treated like excess inventory in someone else's life. The cupboard under the stairs was not fantasy. It was emotional realism wearing fantasy clothing.
 
-Back when Harry lived under the stairs.
+There is a detail about the first Hogwarts letter that I find considerably more moving now than I did when I first read the book. It was addressed specifically to the cupboard under the stairs. Somebody knew where he was. The institution reaching out to him recognized the particular circumstances of his existence with greater precision than the people responsible for his care. I could have lived quite happily without the vault of gold or the prophecy. That detail alone was enough to interest me in what might happen to him next.
 
-That was the better story.
+I understand that Harry's importance was established in the opening chapter. The reader knew things about him that he did not yet know about himself. Even the prophecy turns out to be more complicated than simple bloodline destiny. What surprised me, looking back, was how little I needed any of that information to care about him.
 
-Not because it involved magic, but because it understood something painfully ordinary: the experience of being unseen. Not awkward. Not unpopular. Structurally invisible. Fed last. Spoken over. Treated like excess inventory in someone else’s life.
+For one brief stretch, the story carried a genuinely radical possibility: you may matter more than the world currently sees. Then the emotional gravity shifts from discovery to confirmation. He arrives at Hogwarts already famous, already wealthy, already connected to something larger than an ordinary child figuring out who he is.
 
-The cupboard under the stairs was not fantasy. It was emotional realism wearing fantasy clothing.
+I suspect this lands differently depending on where you came from. I loved my youth in Altus, Oklahoma, but we had our own version of the Sorting Hat. Nobody needed to put anything on your head. There were the 4-H and FFA kids, the military kids, the football players, the art and drama types. People had a surprisingly good idea of what you were going to become before you had much opportunity to figure it out yourself.
 
-That is why the invitation to Hogwarts worked.
+The letter I had always hoped to receive was from the Oklahoma School of Science and Mathematics, a new residential high school where students would leave home and live in dorms. I had already spent two summers at [math and science camp](/writing/astronaut-not-astronomer/) at Southwestern Oklahoma State University in Weatherford. Nerd camp, really. Once between my sophomore and junior years and again between my junior and senior years. Living in the dorms and spending those weeks around other kids who cared about the same things felt like a natural stepping stone. That school was my notion of what a leg up on the future looked like. It didn't happen.
 
-The letter was not merely admission into a magical school. It was recognition. A signal that the assumptions surrounding Harry were incomplete. That neglect was not proof of worthlessness. That hidden capability could exist beneath humiliation.
+As it turned out, a friend of mine went there for a while, got kicked out, and joined me for the second half of senior year. By his account, it was not the magical place I had built up in my head. Still, I am not sure his experience would have mattered much to me at the time. I think I would have liked the opportunity to be disappointed in it myself.
 
-For one brief stretch, the story carried a genuinely radical possibility:
+I think most kids who are not Harry, or the Quidditch stars, probably feel some version of that same quiet question: is there something more than this? Not out of contempt for where they grew up, just out of a sense that there might be a bigger room waiting somewhere past the edge of town.
 
-You may matter more than the world currently sees.
+I think the version of Harry Potter I wanted to read would have kept Harry ordinary the entire way through. No prophecy, no cosmic destiny. Just a neglected child slowly becoming capable through friendship, courage, education, discipline, and exposure to a larger world. That story would have preserved uncertainty. Hogwarts itself would have remained the miracle instead of Harry becoming the miracle.
 
-Then the architecture changes.
+I suspect a great many children have lived in some version of that cupboard. Some of them had perfectly ordinary bedrooms. What interested me about Hogwarts was the possibility that somewhere beyond the people who had already decided what you were, there might be an entire institution interested in discovering what you could become.
 
-Harry does not arrive at Hogwarts as an ordinary child discovering capability. He arrives as inherited importance waiting to be unveiled.
-
-He is wealthy beyond comprehension.
-Famous before introduction.
-Connected to prophecy.
-Protected by destiny.
-Special by bloodline.
-Immediately sorted into the institutionally celebrated house.
-
-The emotional gravity shifts from discovery to confirmation.
-
-The story initially asks:
-Who are you really?
-
-Then it quietly answers:
-Someone important by birth.
-
-Those are not the same story.
-
-I suspect this lands differently depending on where you came from.
-
-A kid from rural Oklahoma is often assigned a character before he has written one himself. Yokel. Redneck. High-school football. Small-town ceiling. The social sorting happens early and usually without consent.
-
-People decide whether you are sophisticated before you speak.
-Whether you are intelligent before you think aloud.
-Whether your future is expansion or repetition.
-
-That is why stories about hidden identity resonate so deeply with people from constrained environments. Not because they believe they are secretly wizards, but because they understand what it feels like to be miscategorized by geography.
-
-The opening chapters of Harry Potter briefly reject deterministic identity. They suggest that circumstance is not destiny. That neglect is not definition. That where you begin does not fully determine where you belong.
-
-Then the series pivots toward inherited exceptionalism.
-
-The irony is that the original premise was more powerful than the mythology that replaced it.
-
-A genuinely subversive version of Harry Potter might have kept Harry ordinary the entire way through. No prophecy. No aristocratic lineage. No cosmic destiny. Just a neglected child slowly becoming capable through friendship, courage, education, discipline, and exposure to a larger world.
-
-That story would have preserved uncertainty.
-
-Hogwarts itself would remain the miracle instead of Harry becoming the miracle.
-
-The cupboard under the stairs mattered because it mirrored something real: the fear that the world has already decided what you are allowed to become.
-
-The letter mattered because it challenged that verdict.
-
-Everything after that was spectacle.
-The beginning was truth.
+I would have been perfectly happy with that story.
