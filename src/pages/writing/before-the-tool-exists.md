@@ -1,87 +1,57 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "Before the Tool Exists"
-subtitle: "What children taught us about interaction design before they learned interfaces."
+subtitle: "How much of what we call intuitive have we simply learned?"
 description: "A field study from Evernote on how learned behavior shapes interface expectations, and why familiarity is often mistaken for clarity."
 pubDate: "2026-11-03"
-heroImage: "/images/writing/before-the-tool-exists.png"
-heroAlt: "Abstract paint gestures spreading across a minimal surface without visible interface controls."
+heroImage: "/images/writing/before-the-tool-exists-v2.png"
+heroWidth: 1920
+heroHeight: 1080
+heroAlt: "A blue handprint and overlapping watercolor circles beside the title and subtitle on cream paper."
 tags: ["Design", "UX", "Interaction Design"]
 tier: "tier-1"
 ---
 
-In 2010 at Evernote, under Phil Libin, we were working on a markup tool.
+After Evernote acquired Skitch in 2011, we started doing what we did particularly well at the time. We began working through a roadmap for integrating some of its capabilities into the core Evernote experience.
 
-Phil had one constraint:
+Skitch had joined a family of companion applications that included Evernote Food and Evernote Hello. Each gave us an opportunity to explore a particular human activity in considerably more detail than we could reasonably accommodate inside the flagship application.
 
-No conventional editing controls.
+With Skitch, that activity was marking up an image.
 
-Not a better version. Not a cleaner version.  
-No toolbar waiting to be discovered.  
-No visible set of tools to select at all.
+Phil Libin gave us an interesting constraint. He didn’t want any visible editing controls. No toolbar, no collection of tools to select from, nothing sitting along the edge of the screen waiting for someone to discover it.
 
-The team did what experienced designers often do. We started sketching alternatives that looked different on the surface but behaved the same underneath. Clusters of controls. Grouped actions. Hidden menus. Variations on learned behavior.
+A room full of experienced designers responded by drawing different arrangements of editing controls.
 
-Different clothing. Same skeleton.
+I still find that fairly entertaining.
 
-I suggested something that did not land particularly well with some of my peers.
+We explored clusters of actions, hidden menus, and various ways of making the controls appear only when someone needed them. We were having considerably more difficulty imagining how someone might begin the activity without first selecting a tool.
+
+I suggested something that didn’t land particularly well with some of my peers.
 
 “Let’s go watch kids fingerpaint.”
 
-Not usability participants.  
-Not power users.  
-Not designers evaluating interaction patterns.
+There were a few scoffs. Phil’s eyes lit up immediately.
 
-Children.
+We went looking for Montessori classrooms and kindergarten tables where we could observe children interacting with a surface before they had accumulated years of expectations about how an editing interface was supposed to behave.
 
-Montessori classrooms. Kindergarten tables. Anywhere we could observe how people interact with a surface before they have learned what a “tool” is supposed to be.
+One of the things that stayed with me was what the children did with the leftover paint. They pushed it into little pools on the paper. A finger would return to one of those pools to collect more color, drag an edge outward, or begin an entirely new element of the picture.
 
-There were a few scoffs.
+The paper was becoming a palette while they were painting on it.
 
-Phil’s eyes lit up immediately. He leaned forward instead of away. We ran the observation.
+I wrote about some of the implications for color selection in [*Palette as Exploration*](/writing/field-studies/evernote-research/). What interested me more broadly was how comfortably the children moved between making something and discovering what else they could do with what they had just made.
 
-What stayed with me was not the output of the study itself. It was the contrast.
+We had gone into the exercise carrying a fairly well-established sequence of events. Select a tool, configure it, apply it to the surface, evaluate the result. Most of us had been working with software organized around some variation of that sequence for years.
 
-Adults approach interfaces by interpreting intent first.
+There are perfectly good reasons to design tools that way. If I need to mark up thirty screenshots with the same red arrow, I would appreciate the software remembering my preference.
 
-*What is this trying to do?*
+What concerned me was how little effort it had taken for all of us to arrive at essentially the same answer, even after Phil had explicitly asked us to reconsider it.
 
-Then they act.
+I have thought about that experience many times while watching experienced users successfully complete tasks in interfaces I would have been reluctant to defend. They know where somebody is likely to have hidden a setting. They recognize an unfamiliar control by its proximity to a familiar one. They recover from mistakes quickly enough that the mistakes barely register.
 
-Kids begin with action.
+If I recorded only whether they completed the task, I could leave that session with a remarkably flattering assessment of my own work.
 
-*What happens if I do this?*
+Experienced users bring an extraordinary amount of accumulated design knowledge into a usability session. Every so often, we give the interface credit for something the person sitting in front of it already knew how to do.
 
-Then they discover.
+I went into that classroom hoping to learn something about how children approached an unfamiliar surface.
 
-Same surface. Completely different relationship to it.
-
-Adults carry decades of learned behavior into every interface they touch. We expect menus. We search for controls. We compensate automatically, even when a design is ambiguous or poorly structured.
-
-Children do not compensate.
-
-They engage or they walk away.
-
-That difference matters more than most research frameworks acknowledge.
-
-Much of modern usability testing quietly depends on adaptation. We recruit participants who already understand digital conventions deeply enough to recover from unclear design. If they eventually complete the task, the interface is considered successful.
-
-Completion becomes the metric.
-
-Comprehension rarely is.
-
-Sometimes the signal we are looking for is buried underneath expertise.
-
-Experienced users are extraordinarily good at masking design failure. They infer intent. They fill gaps. They normalize friction because they have spent years learning how software usually behaves.
-
-The result is subtle but important.
-
-Familiarity starts masquerading as clarity.
-
-That day did not instantly transform how we designed products. It did change how I think about certainty inside design rooms.
-
-When everyone rapidly converges on the same solution, it is often because the pattern is already socially familiar, not because it is inherently understandable.
-
-Those are not the same thing.
-
-Design improves when we stop pretending they are.
+I came away considerably more interested in how difficult it had become for the rest of us to see one.
