@@ -10,136 +10,31 @@ tags: ["Civic Systems", "Infrastructure", "Systems Thinking"]
 tier: "tier-2"
 ---
 
-A place becomes haunted when people stop understanding it but continue moving through it anyway.
+I used to seek out nuclear plants on purpose. I went looking for Arkansas Nuclear One near Dardanelle, drove past San Onofre along the coast, and even tried reaching Diablo Canyon near San Luis Obispo before running out of road. On a weekend drive from Sacramento to Murphys, I took a detour just to see [Rancho Seco](https://www.smud.org/about-smud/in-our-community/recreational-areas) up close. The plant shut down in 1989, yet its twin cooling towers still rise out of the flat Central Valley landscape decades after the facility stopped generating power. The most recognizable physical expression of the system remains in view long after its original purpose ended, holding a quiet psychological gravity where the site still feels charged with what it was built to do.
 
-Not metaphorically.
+<figure class="publication-figure">
+  <img src="/images/writing/we-call-it-haunted-when-nobody-repairs-it-rancho-seco.webp" width="1920" height="1440" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;object-position:50% 20%;margin:0" alt="The cooling towers and reactor building at Rancho Seco rise behind rows of solar panels under a clear blue sky.">
+  <figcaption>Rancho Seco Nuclear Generating Station, California. The plant ceased generating electricity in 1989. Photograph by the author.</figcaption>
+</figure>
 
-Operationally.
+A place becomes haunted when people stop understanding it but keep moving through it anyway, not metaphorically, but operationally. Most of the truly unsettling places in America are [not abandoned at all](/writing/operationally-dead/). They are still functioning. The lights stay on, the doors open on schedule, and people report to work every morning inside systems nobody fully trusts anymore.
 
-Most of the truly unsettling places in America are not abandoned. They are still functioning. The lights remain on. The doors still open. People continue reporting to work every morning inside systems nobody fully trusts anymore.
+The longer I spend around large organizations and complex systems, the less it looks like people are reacting only to present conditions. More often, they are reacting to accumulated operational memory. A financial collapse reshapes consumer trust for a generation, and an unpredictable household [changes how someone reads silence](/writing/the-weight-bearing-test/) for the rest of their life. When a home is unstable, quiet stops feeling like rest and starts feeling like a prelude to something else. The original event passes, while the adaptation remains and gradually turns into culture.
 
-That feeling has stayed with me for years.
+During my time at Autodesk, [we unplugged an old desktop computer](/writing/designing-under-constraint-autodesk/) sitting underneath one of my designers’ desks. A few days later, a customer reported that part of the licensing portal had stopped working. Apparently, roughly three customers were still depending on a production service running underneath that desk.
 
-Driving past Rancho Seco does it to me every time.
+Human beings adapt quickly to unstable or opaque architecture, and what starts as temporary survival or a stopgap workaround slowly hardens into inherited ritual until nobody remembers where the rule came from, only that breaking it feels risky.
 
-The cooling towers are gone now, but the memory of the structure remains embedded in the landscape. Even after decommissioning, the site still radiates a strange psychological gravity. People remember what it was built to do. The absence almost feels louder than the facility itself once did.
+Legacy software, governments, religious institutions, families, and cities all fall into this pattern. People pick up navigation habits before they ever gain real understanding, learning which doors stick, which intersections feel tense, which forms trigger delays, and which rooms punish candor. Eventually those workarounds become normalized, and familiarity begins masquerading as stability, which is where trouble starts. A haunted house is unsettling not because of a monster, but because trust in the space breaks down when doors stop leading where you expect, sound detaches from its source, and orientation becomes unreliable.
 
-That is the thing about infrastructure.
+Broken institutions produce a very similar strain. People can handle hard conditions remarkably well when a system stays legible, whereas inconsistency erodes trust by making outcomes feel dependent on unspoken survival rules rather than fairness. Once that happens, people stop moving with confidence and start moving defensively, overpreparing, memorizing workarounds, and warning newcomers where the floorboards give way. Entire groups end up organizing themselves around instability instead of fixing the underlying cause.
 
-Even after systems stop operating, they continue shaping behavior.
+Turning neglect into architecture.
 
-Sometimes entire communities organize themselves around the memory of risk.
+I suspect most organizations keep a few ghosts around: procedures nobody remembers introducing, machines nobody dares unplug, and conversations people have learned to avoid because of something that happened long before the current group arrived. People carry them too.
 
-The longer I work around large institutions and complex systems, the less I think people are reacting to present conditions alone. More often, they are reacting to accumulated operational memory.
+Somewhere along the way, somebody learned to step around a loose floorboard. Eventually, they taught everyone else to step around it. Years later, a completely different group of people is still walking strangely through the same room.
 
-A catastrophic outage ten years ago still influences deployment behavior today.
+I wonder how often we mistake that for culture.
 
-A financial collapse reshapes consumer trust for a generation.
-
-A violent household changes how someone interprets silence for the rest of their life.
-
-The original event passes.
-
-The adaptation remains.
-
-That adaptation eventually becomes culture.
-
-You can watch this happen almost everywhere.
-
-The employee who keeps redundant backups because one failure permanently altered the organization’s tolerance for uncertainty.
-
-The engineer afraid to touch legacy infrastructure because nobody fully understands the downstream dependencies anymore.
-
-The citizen carrying extra documentation because unpredictability trained them to expect friction.
-
-The family member who instinctively changes tone when a certain person enters the room.
-
-Human beings adapt remarkably fast to unstable architecture.
-
-What starts as temporary survival behavior slowly hardens into inherited ritual.
-
-Then nobody remembers where the ritual came from.
-
-Only that violating it feels dangerous.
-
-That may be the clearest definition of a haunted system.
-
-Not a system containing ghosts.
-
-A system still exerting force long after the original conditions disappeared.
-
-Legacy software behaves this way.
-
-Governments behave this way.
-
-Religious institutions behave this way.
-
-Families behave this way.
-
-Entire cities behave this way.
-
-People inherit navigation patterns before they inherit understanding.
-
-They learn which doors stick. Which intersections feel unsafe. Which forms require extra paperwork. Which topics change the atmosphere of a room. Which systems punish unpredictability.
-
-Then eventually those navigation patterns become normalized.
-
-At some point, adaptation starts masquerading as stability.
-
-That is where things become dangerous.
-
-Because familiarity and stability are not the same thing.
-
-One of the defining features of a haunted house is not the presence of a monster. It is the collapse of trust in the environment itself. Doors stop leading where expected. Sound arrives disconnected from source. Orientation becomes unreliable.
-
-The structure behaves incorrectly.
-
-Broken institutions produce the same psychological effect.
-
-People can survive hardship surprisingly well when systems remain legible. What destabilizes people is inconsistency. The sense that outcomes depend less on fairness than on learning invisible behavioral rules.
-
-Once that happens, people stop moving confidently through systems.
-
-They move defensively.
-
-They overprepare.  
-They memorize workarounds.  
-They warn newcomers where the floorboards collapse.
-
-Eventually entire populations begin organizing themselves around instability instead of repairing it.
-
-That is how neglect becomes architecture.
-
-Modern society often feels suspended in this condition.
-
-We patch over exhaustion instead of resolving it. We normalize institutional drift because rebuilding feels politically impossible. We decorate failing systems with better branding while the underlying structure continues deteriorating underneath.
-
-The shell remains operational enough to survive another quarter.
-
-Nobody wants to shut the building down long enough to repair the foundation.
-
-That may be why certain abandoned places feel emotionally charged even when they are objectively harmless.
-
-The emotional residue is real.
-
-Not supernatural residue.
-
-Behavioral residue.
-
-Operational residue.
-
-Places remember what they were designed to survive.
-
-So do people.
-
-So do institutions.
-
-The harder question is whether modern systems still remember how to repair themselves, or whether we have become so accustomed to adaptation that instability now feels normal.
-
-Because eventually every unresolved system produces ghosts.
-
-Not supernatural ones.
-
-Operational ones.
-
-And they continue shaping human behavior long after the original architects disappear.
+I also wonder how many of those floorboards somebody could have fixed.
