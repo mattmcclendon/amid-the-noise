@@ -6,81 +6,29 @@ description: "A reflection on abandoned rail spurs, closed subway platforms, and
 pubDate: "2026-10-20"
 heroImage: "/images/writing/operationally-dead.png"
 heroAlt: "An empty rail platform with dim lighting, faded signage, and tracks disappearing into darkness."
-tags: ["INFRASTRUCTURE", "CIVIC SYSTEMS", "REFLECTION"]
+tags: ["INFRASTRUCTURE", "CIVIC SYSTEMS", "DESIGN"]
 tier: "tier-2"
 ---
 
-I have always been fascinated by infrastructure that still physically exists after the system around it has quietly stopped believing in it.
+Near where I live in San Jose, there is a light rail line that no longer carries trains. VTA discontinued the Almaden Spur between Almaden Lake Park and Ohlone/Chynoweth on December 28, 2019, replacing the rail shuttle with Route 64A bus service. The service ended, yet the tracks, the platforms, and the corridor stayed right where they were. Every time I pass that stretch, it feels caught in an uneasy state between active transit and memory.
 
-Closed subway platforms in New York.
+Farther up the network, I still notice signs that remind me of the old Express Trains era, warning riders that certain trains may not stop. Conditional stops still exist in some circumstances, so those signs can still serve a safety purpose, yet to me they always carry the faint echo of an older operating schedule. The physical environment holds on to the assumptions of an earlier day long after the system around it has changed.
 
-Walled-up tunnels beneath San Francisco.
+Infrastructure is institutional belief made physical.
 
-Unused corridors in transit stations where the signage still implies motion even though nobody has passed through in years.
+A rail line gets built because someone once assumed movement along that corridor would matter for decades. When a system dies cleanly, the emotional effect is different because demolition creates closure. Most systems do not disappear cleanly. They linger in an operationally dead state, neither fully abandoned nor fully active, where the architecture keeps broadcasting expectations the institution itself no longer supports.
 
-There is something emotionally strange about spaces designed for movement that no longer move anyone at all.
+<figure class="publication-figure">
+  <div style="overflow:hidden;aspect-ratio:2/1"><img src="/images/writing/operationally-dead-oakridge.webp" width="2000" height="1500" loading="lazy" decoding="async" style="display:block;width:125%;max-width:none;height:auto;margin:0;border:0;transform:translate(-8%,-32%)" alt="Empty Oakridge platform with a yellow strip beside the rails and a sign pointing toward Almaden."></div>
+  <figcaption>Oakridge station, former Almaden Spur, San Jose.</figcaption>
+</figure>
 
-Near where I live, VTA still carries remnants of the old Express Trains era. Some stations still have signs warning riders that trains may not stop there.
+Having spent most of my career designing interfaces, I find something particularly interesting about an abandoned train platform. It remains remarkably effective at communicating its intended function long after it has lost the ability to perform it. In interaction design, we distinguish between what an environment allows you to do and the signals that tell you what to do. The shape of the curb, the markings on the concrete, the orientation of the shelter all tell your body where to stand and where to look.
 
-The warning survives.
+I have seen the same quiet haunting inside enterprise software. How many systems carry an interface that still exposes a workflow nobody supports anymore? An abandoned feature, a legacy approval process, a button still wired to an organizational structure that was reorganized out of existence years ago. The screen keeps promising a process that the company quietly stopped maintaining.
 
-The trains largely do not.
+That same feeling shows up in older transit systems like New York and San Francisco, where sealed platforms and walled-up tunnels preserve fragments of earlier transit logic beneath cities that moved on. I suspect that is what distinguishes these places from ordinary ruins. A ruin tells you something happened there. An abandoned train platform still suggests something is about to happen.
 
-I think about that often.
+Every time I pass the old Almaden line, some small part of my brain still expects a train.
 
-There is also the old Almaden shuttle spur between Almaden Lake Park and Ohlone/Chynoweth, a rail line that still physically exists but has long since been replaced operationally by bus service.
-
-The tracks remain.
-The platforms remain.
-The corridor remains.
-
-But the future the line was built for appears to have quietly ended.
-
-That may be the part I find hardest to shake.
-
-Infrastructure is never just concrete, steel, or budget allocation. Infrastructure is institutional belief made physical. A rail line exists because someone once believed movement there would matter for decades.
-
-When systems die cleanly, the emotional effect is different. Demolition creates closure.
-
-But many systems do not disappear cleanly.
-
-They linger.
-
-Operationally dead.
-
-Not fully abandoned.
-Not fully active.
-Not removed.
-Not acknowledged.
-
-Just suspended in an uneasy state where the physical environment continues broadcasting assumptions the institution itself no longer supports.
-
-That creates a subtle form of haunting.
-
-Your brain still models movement there. You still imagine trains arriving. You still instinctively interpret the platform as part of a living system because infrastructure teaches expectation through repetition.
-
-The same feeling exists in old subway systems.
-
-New York is filled with sealed platforms and inaccessible corridors where tiled walls and directional signage continue implying a city that once moved differently. San Francisco has its own hidden remnants beneath the streets, fragments of earlier transit logic still embedded beneath the current system.
-
-These places feel different from ordinary ruins.
-
-Not ancient.
-Interrupted.
-
-That distinction matters.
-
-Most infrastructure is optimistic by nature. Transit systems especially are built around assumptions of continuity:
-future riders,
-future density,
-future coordination,
-future budgets,
-future civic alignment.
-
-When those assumptions collapse while the infrastructure remains physically intact, the result feels less like history and more like suspended intention.
-
-I suspect that is why these places linger in the imagination so powerfully.
-
-They remind us that systems rarely fail all at once.
-
-They drift out of coherence slowly enough that the architecture often continues remembering what the institution has already forgotten.
+The infrastructure has a considerably longer memory than the institution that built it.
