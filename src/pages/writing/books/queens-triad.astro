@@ -1,0 +1,120 @@
+---
+import Layout from "../../../layouts/Layout.astro";
+import { createHash } from "node:crypto";
+import { readFileSync } from "node:fs";
+
+const cover = "/images/writing/queens-triad.jpg";
+const title = "Queen’s Triad";
+const author = "Matthew McClendon";
+const description = "A Star Trek: The Next Generation fan novel by Matthew McClendon. What delayed the Enterprise at Omicron Pascal? Download the complete novel free in EPUB or PDF.";
+const editions = ["epub", "pdf"].map(ext => {
+  const href = `/books/Queens-Triad-Matthew-McClendon.${ext}`;
+  const bytes = readFileSync("public" + href);
+  return {
+    href, format: ext.toUpperCase(),
+    type: ext === "epub" ? "application/epub+zip" : "application/pdf",
+    size: bytes.length < 1e6 ? Math.ceil(bytes.length / 1000) + " KB" : (bytes.length / 1e6).toFixed(1) + " MB",
+    digest: createHash("sha256").update(bytes).digest("hex")
+  };
+});
+---
+<Layout title={title + " by " + author} description={description} ogImage={cover} ogImageWidth={888} ogImageHeight={1323} ogImageAlt="Queen’s Triad by Matthew McClendon" ogType="book" ogImageType="image/jpeg">
+  <Fragment slot="head">
+    <meta name="author" content={author} />
+    <meta name="copyright" content="Original contributions © 2026 Matthew McClendon" />
+  </Fragment>
+  <article class="novel" data-pagefind-body>
+    <a class="back" href="/writing/books/">← Books</a>
+    <header>
+      <img src={cover} width="888" height="1323" fetchpriority="high" alt="Cover of Queen’s Triad. Three officers stand beneath a green column of light in an amber sky." />
+      <div class="intro">
+        <div class="label">A Star Trek: The Next Generation fan novel</div>
+        <h1 data-pagefind-meta="title">Queen’s Triad</h1>
+        <p class="byline">by Matthew McClendon</p>
+        <p class="hook">An untold chapter from the first year of <em>Star Trek: The Next Generation</em>—set in the missing week between “Angel One” and “11001001.”</p>
+        <div class="downloads" aria-label="Free downloads">
+          {editions.map(e => (
+            <a href={e.href} download type={e.type}>
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 2v11m-5-5 5 5 5-5M3 14v3h14v-3"/></svg>
+              Download {e.format}
+              <small>{e.size}</small>
+            </a>
+          ))}
+        </div>
+        <div class="formats">Free to read · Reflowable EPUB or 593-page PDF</div>
+      </div>
+    </header>
+    <section class="story" aria-label="About the novel">
+      <p>When the USS <em>Enterprise</em> arrives at Starbase 74 one week behind schedule, Commander William Riker offers a brief explanation: the ship was “unexpectedly delayed at Omicron Pascal.”</p>
+      <p><em>Queen’s Triad</em> is the story of that delay.</p>
+      <p>Still recovering from a shipwide viral outbreak that pushed Sickbay past capacity and left more than a thousand officers, civilians, and children shaken, the <em>Enterprise</em> resumes its exploration of the Cassiopeia Sector with a routine survey of Omicron Pascal IV. On paper, the world is quiet: an abundant Class-M biosphere, eleven thousand weathered structures, no power grid, no transmissions, and no technologically active population.</p>
+      <p class="turn">Then the atmosphere begins to move out of the away team’s way.</p>
+      <p>As Captain Jean-Luc Picard, Commander Data, and the crew investigate a living world whose structures are neither abandoned nor silent, two mysteries converge. On the planet, three distinct centers of judgment—preserving evidence, consequence, and boundary—wait around an absence that none of them hold the authority to fill. Aboard the <em>Enterprise</em>, the ship’s own computer combines valid, independently authorized safety protocols into a conclusion no single officer chose, forcing the crew to confront a question neither technology nor consensus can answer: <em>Can a decision be responsibly made merely because it is correct?</em></p>
+      <p>Anchored by an intimate portrait of Dr. Beverly Crusher—who saved the ship, yet struggles to stop being the person everyone needs—<em>Queen’s Triad</em> is a slow-burn first-contact novel about working systems, human responsibility, and the quiet competence of the people who keep a starship alive after the red alert ends.</p>
+      <p><strong>No villains. No phaser fire. Just words, science, and the weight of choosing what comes next.</strong></p>
+    </section>
+    <section class="rights">
+      <h2>Authorship and permissions</h2>
+      <p><strong>© 2026 Matthew McClendon. All rights reserved in my original contributions.</strong></p>
+      <p>I wrote <em>Queen’s Triad</em>. The story I imagined for that missing week, the characters I created, and the world I built at Omicron Pascal IV are my own contributions to the <em>Star Trek</em> universe.</p>
+      <p>You’re welcome to download the novel for personal reading. Please share <a href="/writing/books/queens-triad/">this page</a> so readers get the complete edition with my name and credits intact. Please ask me before adapting, translating, or reposting my work. Do not sell it or present it as your own.</p>
+      <p>This is an unofficial, noncommercial work of fan fiction. <em>Star Trek</em> and its preexisting characters, settings, and other elements belong to their respective rights holders. This novel is not authorized or endorsed by Paramount or CBS Studios.</p>
+    </section>
+    <details data-pagefind-ignore>
+      <summary>Verify your copy</summary>
+      <p>Choose an EPUB or PDF to compare it with the files on this page. Your browser checks the file on your device. Nothing is uploaded.</p>
+      <label for="copy">Choose your copy</label>
+      <input type="file" id="copy" accept=".epub,.pdf" />
+      <output for="copy" aria-live="polite"></output>
+      {editions.map(e => <p class="digest"><strong>{e.format} · SHA-256</strong><code data-format={e.format}>{e.digest}</code></p>)}
+    </details>
+  </article>
+</Layout>
+<script>
+  const picker = document.querySelector<HTMLInputElement>("#copy")!;
+  const result = document.querySelector<HTMLOutputElement>("output[for=copy]")!;
+  picker.addEventListener("change", async () => {
+    const file = picker.files?.[0];
+    if (!file) { result.value = ""; return; }
+    if (file.size > 10000000) { result.value = "This file is larger than either edition."; return; }
+    result.value = "Checking your copy…";
+    try {
+      const bytes = await crypto.subtle.digest("SHA-256", await file.arrayBuffer());
+      if (file !== picker.files?.[0]) return;
+      const hex = Array.from(new Uint8Array(bytes), b => b.toString(16).padStart(2, "0")).join("");
+      const match = Array.from(document.querySelectorAll<HTMLElement>("code[data-format]")).find(el => el.textContent === hex);
+      result.value = match ? `Exact match for Matthew McClendon’s ${match.dataset.format} edition.` : "This file differs from both downloads. A different edition or a conversion can also cause this.";
+    } catch { result.value = "Unable to check this file. You can compare the SHA-256 values below manually."; }
+  });
+</script>
+<style>
+  .novel {container-type:inline-size}
+  .back, .formats, .label, .downloads, details, .rights h2 {font-family:var(--font-ui)}
+  .back {display:inline-block;font-size:.9rem;margin-bottom:1.4rem}
+  header {display:grid;grid-template-columns:38% minmax(0,1fr);gap:5%;align-items:center}
+  header img {display:block;width:100%;height:auto;box-shadow:0 9px 18px -9px #27180980}
+  .label {font-size:.78rem;letter-spacing:.09em;line-height:1.6;font-weight:600;text-transform:uppercase;color:#894628}
+  h1 {font-size:clamp(2.2rem,7.5cqw,3.5rem);margin:.55rem 0 .25rem;letter-spacing:-.04em}
+  .byline {color:var(--secondary);font-size:1.14rem;margin:0 0 1rem}
+  .hook {font-size:1.1rem;line-height:1.55}
+  .downloads {display:flex;gap:.6rem;flex-wrap:wrap}
+  .downloads a {display:flex;align-items:center;justify-content:center;gap:.4rem;font-size:.86rem;font-weight:600;line-height:1.4;padding:.8rem .6rem;flex:auto;border:1px solid var(--title);color:var(--title)}
+  .downloads a:first-child {background:var(--title);color:var(--bg)}
+  .downloads small {font-size:.78rem;font-weight:400}
+  .downloads a:hover {text-decoration:none;box-shadow:inset 0 -3px var(--accent-brass)}
+  .formats {font-size:.8rem;line-height:1.6;margin-top:.7rem;color:var(--secondary)}
+  .story,.rights,details {border-top:1px solid var(--line);padding-top:1.6rem;margin-top:2rem}
+  .turn {font:italic 1.55rem/1.4 var(--font-display);color:var(--title)}
+  .rights h2 {margin:0 0 1rem}
+  .rights p,details {font-size:1rem;line-height:1.65}
+  summary {cursor:pointer;font-weight:600;color:var(--accent)}
+  details p {margin:1rem 0}
+  input,output,code {display:block;max-width:100%;overflow-wrap:anywhere;margin-top:.4rem}
+  code {font-size:.85rem}
+  @container (max-width:650px) {
+    header {grid-template-columns:1fr;gap:1.5rem}
+    header img {width:min(62%,235px);margin:auto}
+    .intro {text-align:center}
+    .downloads {max-width:420px;margin:auto}
+  }
+</style>
