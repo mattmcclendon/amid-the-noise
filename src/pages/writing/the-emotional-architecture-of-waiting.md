@@ -10,59 +10,22 @@ tags: ["Culture", "Signal", "Memory"]
 tier: "tier-1"
 ---
 
-Every year the country collectively loses its mind over pumpkin spice.
+Every year the country collectively loses its mind over pumpkin spice. Then almost overnight it disappears. The drinks vanish, peppermint takes over, gingerbread arrives, and red cups replace orange ones before autumn has fully finished leaving the trees.
 
-Then almost overnight it disappears. The drinks vanish. Peppermint takes over. Gingerbread arrives. Red cups replace orange ones before autumn has fully finished leaving the trees.
+I started thinking about this years ago while spending time in the south of France. In [Antibes](/writing/the-ocean-connects-us/), I noticed it in the street markets first. Markets change gradually with the weather, and certain foods simply are not around until they are supposed to be. Strawberries arrive when strawberries arrive. In Valbonne, lamb with apricot stew starts appearing when evenings turn cool enough for it to sound comforting instead of heavy. Everyone savors seasonal ingredients like apricot because they know they will be gone soon.
 
-People laugh about it every year, but I think the phenomenon reveals something deeper than most of us realize.
+The best restaurants there operate by the same logic. In some of my favorite restaurants, you walked past the kitchen on your way to the table. I developed a theory that the fewer burners a restaurant had on its stove, the better my dinner was likely to be. They buy everything fresh daily depending on what is in the market that morning. That rhythm changes people, or maybe it changes their relationship to time. You begin looking forward to things differently when the world does not offer everything simultaneously.
 
-Pumpkin spice is not really about flavor.
+Modern American life solved a great many problems through abundance. We can buy almost anything at almost any time of year. Summer fruit appears in winter, streaming libraries never close, and entertainment arrives endlessly through algorithmic recommendation. Convenience became infrastructure.
 
-It is society trying to recover seasonal rhythm inside an age of permanent availability.
+I appreciate being able to buy strawberries in December. I am considerably less certain that I appreciate what happened to June when I could. That loss is harder to notice because it does not feel catastrophic. It feels flattening. Seasons still exist physically, but emotionally they blur together. The same grocery stores carry the same products beneath the same fluorescent lighting whether it is February or September. Algorithms reduce discovery into continuity. Everything arrives immediately, which means fewer things actually arrive at all.
 
-I started thinking about this years ago while spending time in the south of France. People there still shop seasonally in ways that feel emotionally noticeable once you experience them long enough. Markets change gradually with the weather. Certain foods simply are not around until they are supposed to be. Strawberries arrive when strawberries arrive. Lamb with apricot stew starts appearing when evenings become cool enough for it to sound comforting instead of heavy.
+That may be part of why pumpkin spice became such a cultural force. Not because millions of people suddenly developed a craving for cinnamon and nutmeg, but because people still want markers. They want the feeling of a season beginning, shared anticipation, and the small relief of waiting for something to arrive.
 
-That rhythm changes people.
+There is a peculiar irony in watching pumpkin spice arrive in August. Apparently, we have become impatient even with the things we enjoy anticipating. Somewhere along the way, we started trying to hurry autumn along.
 
-Or maybe it changes their relationship to time.
+For much of human history, harvests, weather, regional agriculture, and religious calendars gave people a fairly reliable sense of where they were in the year. Modern consumer culture dissolved many of those structures, then quietly rebuilt synthetic versions through commerce because human beings still needed them. Even now, in a culture built around instant access, people still gather emotionally around seasonal drinks, holiday windows, album releases, weekly television episodes, farmers markets reopening in spring, and the first genuinely cold evening of the year.
 
-You begin looking forward to things differently when the world does not offer everything simultaneously.
+In Antibes, the strawberries told you something about the time of year. In Valbonne, it might have been what was simmering on the stove in a restaurant barely large enough to accommodate the people eating there. I think about that sometimes when the pumpkin spice signs go up.
 
-Modern American life solved an extraordinary number of problems through abundance. We can buy almost anything at almost any time of year. Summer fruit appears in winter. Streaming libraries never close. Entertainment arrives endlessly through algorithmic recommendation. Convenience became infrastructure.
-
-Abundance solved scarcity while accidentally damaging anticipation.
-
-That loss is harder to notice because it does not feel catastrophic. It feels flattening.
-
-Seasons still exist physically, but emotionally they blur together. The same grocery stores carry the same products beneath the same fluorescent lighting whether it is February or September. Algorithms reduce discovery into continuity. Everything arrives immediately, which means fewer things actually arrive at all.
-
-That may be part of why pumpkin spice became such a cultural force.
-
-Not because millions of people suddenly developed a sophisticated craving for cinnamon and nutmeg.
-
-Because people still want markers.
-
-They want the feeling of a season beginning.
-They want shared anticipation.
-They want emotional progression.
-They want something to arrive.
-
-This is society finding signal inside noise by assigning emotional meaning to cinnamon, nutmeg, and cardboard cup sleeves.
-
-Most people will never slow down enough to recognize what they are actually participating in.
-
-But the phenomenon is real.
-
-Older societies built those rhythms naturally through harvests, weather, regional agriculture, and religious calendars. Modern consumer culture dissolved many of those structures, then quietly rebuilt synthetic versions through commerce because human beings still needed them.
-
-That is the part I keep thinking about.
-
-Even now, in a culture built around instant access, people still gather emotionally around the arrival of certain things. Seasonal drinks. Holiday windows. Album releases. Weekly television episodes. Farmers markets reopening in spring. The first genuinely cold evening of the year.
-
-We are still searching for temporal landmarks.
-
-Still trying to feel movement through time instead of merely movement through consumption.
-
-Maybe that instinct never disappears.
-
-Maybe anticipation itself is one of the few luxuries abundance cannot fully replace.
+Back home, we mostly have to build the clock ourselves, one cardboard cup sleeve at a time.
