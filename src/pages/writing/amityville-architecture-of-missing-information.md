@@ -1,128 +1,54 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "Amityville and the Architecture of Missing Information"
-subtitle: "Why the mind completes what systems leave unfinished"
-description: "At Amityville, people don’t just encounter a place. They encounter a narrative that refuses to resolve. The result reveals something more important than whether ghosts exist."
+subtitle: "Why the mind completes what systems leave unfinished."
+description: "I grew up in Oklahoma reading about a house on Long Island. Decades later, standing outside the fence in Amityville, I wondered how much of what I felt had arrived with me in the car."
 pubDate: "2026-07-28"
-heroImage: "/images/writing/amityville-architecture-of-missing-information.png"
-heroAlt: "A waterfront house at dusk on a narrow lot, with its backyard falling directly into the water, suggesting an abrupt and unresolved boundary"
+heroImage: "/images/writing/amityville-architecture-of-missing-information.webp"
+heroAlt: "Illustration of the Amityville house behind an iron fence at dusk, with light in its two former quarter-round attic windows."
 tags: ["AI", "Signal", "Decision Systems"]
 tier: "tier-1"
 ---
 
-I’ve been to the Amityville House.
+We had a paperback copy of Jay Anson’s *The Amityville Horror* in our house when I was a kid. I remember being particularly fascinated by the accounts of the little red room in the basement. Somewhere in Oklahoma, I was developing a surprisingly detailed understanding of the interior of a Dutch Colonial house on Long Island.
 
-It sits on a narrow lot, wedged between two larger homes. The proportions feel slightly off.
+Several decades later, I went looking for it.
 
-The backyard doesn’t resolve it. It just falls away into the water.
+I was traveling to Stony Brook to work with one of my startups in the [CA Technologies Accelerator](/writing/field-studies/ca-technologies/) and made a detour through Amityville, much as I would drive up to Estes Park to visit [The Stanley Hotel](https://www.stanleyhotel.com/) whenever I was working with startups in Boulder.
 
-A quiet street. Trim lawns. Nothing in the environment signals what to do with the place.
+It was an overcast afternoon, the trees were bare, and the street was remarkably quiet. The house occupies an oddly proportioned lot between two larger homes, with the backyard running down to the water. I stood outside the wrought-iron fence and took a photograph of myself. Considering I had just gotten off a red-eye into JFK, I looked remarkably pleased with myself.
 
-That absence lands first.
+<figure class="publication-figure">
+  <div style="aspect-ratio:6/5;overflow:hidden"><img src="/images/writing/amityville-author.webp" width="1280" height="1704" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover;object-position:50% 37%;margin:0;border:0" alt="Matthew smiling outside the black fence, with the Amityville house and its rectangular attic windows behind him."></div>
+  <figcaption>Amityville, Long Island, New York.<br>Photograph by the author.</figcaption>
+</figure>
 
----
+I was genuinely pleased that the neighborhood was quiet. The homeowners have endured decades of unwanted attention, vandalism, and people generally making nuisances of themselves. I appreciate the irony of expressing that sentiment while standing outside their house taking a selfie.
 
-There is a simpler version of this at the visual level. People see faces in clouds, figures in shadows, patterns in noise. The brain resolves incomplete input because missing a real signal once carried a higher cost than seeing a false one.
+The famous quarter-round windows had been replaced with ordinary rectangular ones. The house number had been changed. The property was even blurred on Google Maps.
 
-Amityville operates on the same principle, just at the level of narrative.
+Like that did a damn bit of good.
 
-An incomplete story, given enough weight and proximity, begins to resolve itself. Not as theory. As experience.
+There is a particular energy I associate with standing in front of something recognizable to an extraordinary number of people around the world. I have experienced it in front of buildings, monuments, and works of art that had occupied space in my imagination for years before I encountered them physically. Amityville had that quality about it, along with something else I have considerably more difficulty explaining.
 
-The house becomes a surface where missing information takes form.
+Standing outside that fence, I had the distinct impression that something malignant was hiding in the basement beneath the kitchen, somewhere toward the middle of the house on the left. I could have pointed to where I thought it was. I had the peculiar feeling that it was waiting for the right person to come along.
 
----
+What I cannot tell you is how much of that impression arrived with me in the car.
 
-It is easy to stop here and call it psychology. Clean explanation. Incomplete account.
+Six members of the DeFeo family were murdered inside that house on November 13, 1974. Ronald DeFeo Jr. was subsequently convicted of all six murders. What frustrates me about DeFeo is that the one surviving person who could have told us precisely what happened inside that house was someone whose account I had very little reason to trust. I have listened to his interviews, read his conflicting explanations, and entertained several theories of my own, including the possibility of organized crime involvement. I cannot substantiate that theory. I also recognize that DeFeo [initially offered investigators a similar explanation](https://law.justia.com/cases/federal/district-courts/FSupp/958/104/1881179/), which raises some uncomfortable questions about the provenance of my own speculation.
 
-Environments shape perception before interpretation begins. Architecture constrains movement. Materials shape sound. Light alters depth and distance.
+Then there are the [twenty-eight days](https://abcnews.com/Lifestyle/amityville-horror-house-market-850k/story?id=39639384) the Lutz family spent in the house. I believe something happened to those people. I am considerably less certain about what I believe about ghosts these days.
 
-A building can amplify what is already present.
+I suspect my exposure to data science did some damage to my belief in the supernatural. I have developed a habit of looking at almost everything as a collection of data points belonging to some larger puzzle. I worry occasionally that the [faces we see in windows](https://pmc.ncbi.nlm.nih.gov/articles/PMC7481186/), the figures we recognize in shadows, and some of the experiences we find inexplicable are simply our brains doing something they are extraordinarily good at doing.
 
-That does not prove anything paranormal. It does establish that perception is constructed, not received.
+I would be disappointed to discover that ghosts do not exist. I would be similarly disappointed to discover that the universe is relatively quiet because intelligent civilizations have a habit of destroying themselves before they get around to visiting one another.
 
-The environment sets conditions. Culture provides reference. The mind resolves.
+I would prefer a more interesting universe on both counts.
 
----
+One of the things that concerns me about designing experiences around artificial intelligence is how much work the person receiving an answer contributes to its apparent completeness. [A model can fabricate information](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf#page=10), certainly. It can also present a collection of entirely accurate observations from which someone constructs a deeply inaccurate explanation. We bring our own history, expectations, fears, and preferences to the interpretation of whatever appears on the screen. I have spent much of my professional life helping people make connections between pieces of information. I have considerable respect for how readily we will make those connections without assistance.
 
-The more useful question is not whether anything is there.
+I have accumulated nearly half a century of information about a house on Long Island. I know its floor plan, follow its renovations, and pay attention whenever it comes on the market. I have considerably more information about the place than I did as a child in Oklahoma and remarkably little additional certainty about what happened there.
 
-It is what happens when something is missing.
+I would love to own it.
 
-Amityville is a system with unresolved inputs:
-
-- a violent event without a stable narrative  
-- conflicting signals presented as fact  
-- a physical space that can be occupied but not explained  
-
-That combination creates pressure.
-
-The mind reduces that pressure by completing the story.
-
----
-
-This pattern does not belong to houses.
-
-It belongs to systems.
-
-In civic infrastructure, incomplete or conflicting information produces distrust. People fill gaps with assumption, workaround, or myth.
-
-In relationships, missing communication becomes narrative. Silence is interpreted. Intent is inferred.
-
-The same mechanism shows up in data systems.
-
----
-
-AI makes this visible.
-
-Model outputs arrive as fragments. They are probabilistic, partial, and often stripped of the context required to interpret them correctly.
-
-The person receiving that output does not experience it as a fragment.
-
-They experience it as a story.
-
-Edges get smoothed. Gaps get filled. Confidence gets assigned whether or not it was earned.
-
-This is where risk accumulates.
-
-Not only in what the model produces, but in what the human completes.
-
----
-
-There is a tendency to treat hallucination as a property of the model.
-
-It is also a property of the interaction.
-
-The system produces something incomplete.  
-The human resolves it.
-
-Once resolved, it feels coherent.  
-Coherence is often mistaken for truth.
-
-That is enough to drive action.
-
----
-
-Amityville persists because it never resolved.
-
-Each retelling fills different gaps. Each visitor brings a different completion.
-
-The story sustains itself through participation.
-
-The same dynamic, left unmanaged, shows up in systems that carry real consequences.
-
-If the output leaves too much unsaid, someone will say it.  
-If the system does not establish coherence, the user will construct it.
-
-The question is whether that construction aligns with reality.
-
----
-
-We do not need to prove that anything is haunting the house.
-
-The more durable insight is simpler.
-
-The mind does not wait for meaning. It produces it.
-
-If a system leaves meaning undefined, someone else will define it.
-
-And once defined, it behaves as if it were real.
+The interior could use some modernization, and restoring those quarter-round windows would be somewhere in my top ten priorities.
