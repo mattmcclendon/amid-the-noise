@@ -5,7 +5,7 @@ subtitle: "The unexpected comfort of my own company."
 description: "I’ve slept on $5,000 mattresses. I still miss the twin XL, the blue blanket, and the crickets outside my window at Muriel Wright."
 pubDate: "2026-09-08"
 heroImage: "/images/writing/the-first-calm-room.webp"
-heroAlt: "Illustration of sunlight falling across poems taped above a twin bed with a blue blanket at Muriel Wright."
+heroAlt: "A blue tie-dye blanket on a twin bed and a yellow handled YETI mug on a sunlit desk beside the window."
 tags: ["Recovery", "Identity", "Reflection"]
 tier: "tier-2"
 ---
