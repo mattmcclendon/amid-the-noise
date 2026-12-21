@@ -1,7 +1,7 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "Paper or Plastic"
-subtitle: "How Safeway forgot the dignity of being a grocer"
+subtitle: "How Safeway forgot the dignity of being a grocer."
 description: "A reflection on executive identity drift, operational reality, and what happens when institutions become embarrassed by their own purpose."
 pubDate: "2026-09-20"
 heroImage: "/images/writing/paper-or-plastic.png"
@@ -12,148 +12,26 @@ tier: "tier-1"
 
 For most of my life, Safeway felt permanent.
 
-Not glamorous.
+It was not glamorous or revolutionary, just the kind of company that disappears into the background of ordinary American life because it is functioning as intended: grocery stores, pharmacies, weekly routines, birthday cakes, and rotisserie chickens turning beneath heat lamps while someone asks whether you want paper or plastic. I grew up with Safeway stores in Altus, Oklahoma, not Silicon Valley or San Francisco, and that mattered to me later because it showed the scale of what the company once was. It had become ordinary enough to weave into daily life across huge parts of the country, which is usually the clearest sign an institution is working. Eventually one of those stores closed and the other became a Homeland.
 
-Not revolutionary.
+Years later, I did a short consulting engagement with Safeway helping redesign parts of the company’s careers experience, and even after working at big tech companies like Yahoo!, the sheer scale stood out immediately. Safeway had [roughly 200,000 employees](https://www.govinfo.gov/content/pkg/CHRG-110shrg36611/pdf/CHRG-110shrg36611.pdf#page=23) working in stores, pharmacies, distribution centers, corporate offices, and technology groups.
 
-Permanent.
+Some employees spent their entire working day in front of a computer. Some warehouse employees shared a single corporate touchscreen that provided access to a rudimentary intranet on the same terminal they used to clock in and out. I had spent years designing software for people who had computers sitting on their desks. Here I was designing for people who did not necessarily have desks. Designing an employment experience across that gap made the complexity of the grocery business impossible to miss, and it showed how differently institutions see and [classify the people working inside them](/writing/the-org-chart-cannot-see-the-future/).
 
-The kind of company that disappears into the background of ordinary American life because it is functioning exactly as intended. Grocery stores. Pharmacies. Weekly routines. Birthday cakes. Rotisserie chickens turning beneath heat lamps while someone asks if you want paper or plastic.
+Safeway was struggling to recruit enough pharmacists at the time. Years later, reading John Carreyrou’s *Bad Blood*, I found myself thinking about those pharmacists again. Safeway had committed substantial resources to an ambitious [partnership with Theranos](https://files.cand.uscourts.gov/files/18-CR-258%20USA%20v.%20Holmes/Trial%20Exh.%200387/Trial%20Exh.%200387%20Purchase%20Agreement.pdf). I remembered how difficult the company had found it to staff the healthcare operation it already had.
 
-I grew up with Safeway stores in Altus, Oklahoma.
+I remember Safeway CEO Steve Burd [testifying before the Senate](https://www.govinfo.gov/content/pkg/CHRG-111shrg50510/html/CHRG-111shrg50510.htm) in 2009 and asking for more latitude to vary health insurance premiums based on employee health and behavior. Weight was among the considerations. I understood the economic argument around controlling healthcare costs. What troubled me was how easily a conversation about healthcare expenditure could become a conversation about which employees were responsible for everyone else's costs.
 
-Not Silicon Valley.
+I had seen companies struggle with their identity before. Yahoo! insisted it was a media company rather than a technology company, and I was never entirely sure Friendster knew what it was. I was surprised to find myself thinking about either company while working for a grocer.
 
-Not San Francisco.
+What bothers me about the pressure to make every business sound revolutionary is how easily [the story you tell about what you hope to become](/writing/the-costume-that-ate-the-person/) can crowd out the work you already do well. Keeping thousands of stores stocked, staffed, and operating on grocery margins struck me as a perfectly respectable ambition.
 
-Altus.
+I keep thinking about Pleasanton, too, where three successive companies have owned the same property. Workday bought Safeway’s [former headquarters](https://www.danvillesanramon.com/real-estate/2026/02/01/pge-purchases-stoneridge-mall-road-property-from-workday/) at 5928 Stoneridge Mall Road in 2016. PG&E bought it from Workday in 2026.
 
-That mattered to me later because it revealed the true scale of what Safeway once was. The company had become ordinary enough to disappear into the fabric of daily life across huge parts of the country. That is usually the clearest sign an institution is working.
+Safeway lost its corporate independence in 2015 when it [merged with Albertsons](https://www.prnewswire.com/news-releases/albertsons-and-safeway-complete-merger-transaction-300028412.html). I still shop at Safeway.
 
-One of those stores eventually closed.
+I have worked for companies whose products were used by hundreds of millions of people, and I have spent much of my career around people who were quite serious about changing the world.
 
-The other became a Homeland.
+I remain rather impressed by the logistical achievement of having fresh strawberries, a rotisserie chicken, a birthday cake, and toilet paper available in the same building in Altus, Oklahoma, on a Tuesday afternoon.
 
-No ceremony. No announcement that a piece of American retail history had quietly shifted shape again. Just another transition in the long process of one institution dissolving into the next.
-
-Years later, I ended up doing a short consulting engagement with Safeway helping redesign parts of the company’s careers experience.
-
-What struck me immediately was the complexity of the workforce itself.
-
-Safeway was not one organization.
-
-It was many.
-
-Store employees.
-Pharmacists.
-Distribution teams.
-Corporate operations.
-Technology groups.
-Regional logistics.
-
-A grocery chain at that scale is really a giant human coordination system disguised as retail.
-
-The pharmacy side especially stayed with me. Safeway was struggling to recruit enough pharmacists at the time, which created real operational pressure inside the business. This was not abstract strategy. It was staffing, healthcare access, labor shortages, retention, regional hiring pipelines.
-
-Very human problems.
-
-At the same time, I remember watching company leadership increasingly talk about healthcare, optimization, and transformation in ways that felt strangely detached from the ordinary people already holding the institution together.
-
-One moment especially stayed with me.
-
-During that same general period, Safeway’s CEO testified before Congress and argued that unhealthy people should pay more for healthcare coverage.
-
-I remember being deeply unsettled by it.
-
-Not because businesses should ignore healthcare costs.
-
-Because the statement revealed something larger.
-
-Safeway leadership had become psychologically alienated from the dignity and complexity of ordinary operational life.
-
-That may have been the real beginning of the company’s decline.
-
-The deeper issue was never simply competition or retail pressure or even Theranos.
-
-It was identity drift.
-
-At some point, leadership stopped respecting the business they actually operated.
-
-Being a grocer is not glamorous work. It is logistics. Margins. Supply chains. Staffing. Trust. Repetition. Consistency at enormous scale. The business succeeds when ordinary life functions smoothly enough that customers barely notice the machinery underneath it.
-
-That kind of operational competence used to carry dignity in America.
-
-Then Silicon Valley changed the cultural atmosphere around business itself.
-
-Suddenly every company needed to sound transformative. Visionary. Disruptive. The culture stopped admiring operational excellence and started admiring narrative ambition.
-
-A grocery chain could no longer simply be good at groceries.
-
-It needed to become something larger.
-Smarter.
-More optimized.
-More culturally important.
-
-That is where the costume appeared.
-
-Safeway leadership did not just want to operate supermarkets anymore. They wanted proximity to innovation mythology itself. Health transformation. Predictive wellness. Technology-enabled retail healthcare.
-
-Theranos fit naturally into that fantasy.
-
-Not because the technology worked.
-
-Because the story worked.
-
-The partnership offered symbolic elevation. A way for a traditional grocer to stop feeling traditional.
-
-That kind of ambition becomes dangerous when executives start identifying emotionally with the upgraded narrative instead of the underlying institution. The role becomes performance. The performance slowly becomes identity.
-
-Then the costume starts eating the person inside it.
-
-I keep thinking about Pleasanton.
-
-For years, Safeway’s headquarters represented thousands of stable corporate jobs tied to a very real operational ecosystem. Merchandising. Procurement. Logistics. Human infrastructure connected to feeding millions of people.
-
-Now Workday occupies much of that physical space.
-
-That transition feels symbolic somehow.
-
-One company drifted away from its center while another inherited the remains.
-
-Northern California lost more than a brand during that collapse. It lost layers of stable professional infrastructure that once supported entire careers and communities.
-
-People talk about these transitions like they are inevitable.
-
-Most of the time they are not.
-
-They are leadership decisions accumulating slowly over years.
-
-What happened to Safeway keeps reminding me that institutions often fail once leadership becomes embarrassed by the simplicity of their actual mission.
-
-Airlines stop wanting to transport passengers and start chasing lifestyle branding.
-
-Media companies stop informing audiences and start optimizing emotional addiction.
-
-Technology companies stop building tools and start chasing historical importance.
-
-At some point the institution stops asking:
-“How do we do this well?”
-
-Instead it starts asking:
-“How do we become culturally significant?”
-
-That shift sounds ambitious.
-
-Sometimes it is fatal.
-
-Safeway did not need to become revolutionary.
-
-It needed to remain excellent at being a grocer.
-
-That probably sounded too ordinary to the people leading it.
-
-I think that assumption may have destroyed the company.
-
-Paper or plastic.
-
-A simple question from a company that once understood the value of ordinary life better than the executives who eventually inherited it.
+I wish Safeway’s leadership had appeared equally impressed.
