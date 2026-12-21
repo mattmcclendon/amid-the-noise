@@ -1,63 +1,42 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "Elysium Wasn’t Broken"
-subtitle: "What systems choose when pressure shows up"
-description: "A system can be perfectly understandable and still be fundamentally unjust. The real question is what it protects when it comes under pressure."
+subtitle: "The uncomfortable economics of self-preservation."
+description: "I would have loved to live on Elysium. Having designed entitlement systems, I kept thinking about who wrote the requirement that a medical bed could refuse to treat a sick child."
 pubDate: "2026-08-23"
-heroImage: "/images/writing/elysium-wasnt-broken.png"
-heroAlt: "A pristine orbital habitat suspended above a dense, deteriorating city below"
+revisionDate: "2026-12-21"
+heroImage: "/images/writing/elysium-wasnt-broken.webp"
+heroAlt: "Orbital paths of a medical shuttle, a private yacht, and other spacecraft above Earth at night."
 tags: ["Systems", "Signal", "Civic Systems"]
 tier: "tier-2"
 ---
 
-A system can be perfectly understandable and still be fundamentally unjust.
+I would have absolutely loved to live on Elysium.
 
-*Elysium* makes that uncomfortable to ignore.
+Quite apart from the medical technology, architecture, and landscaping, I could have spent entire afternoons looking up at the atmosphere curving away from me along the interior of that enormous torus, with Earth visible in the distance behind it. I have been fascinated by the engineering of [orbital habitats](https://ntrs.nasa.gov/citations/19770014162) since childhood, and I thoroughly enjoyed what Neill Blomkamp did with one in [his 2013 film](https://www.sonypictures.com/movies/elysium).
 
-Nothing is hidden. The rules are clear. The boundary is visible. The outcome is predictable.
+Elysium is essentially the ultimate gated community. The people who could afford to leave Earth took their toys with them. Unfortunately, among those toys were clean water, greenery, and some rather spectacular advances in medicine.
 
-The system works exactly as designed.
+We already live with extraordinary disparities in wealth. At Christmas, we occasionally load our children into the car and drive through some of the more spectacular examples of it to admire the lights.
 
-That is the point.
+I have occasionally wondered what would happen to the communities left behind if those neighborhoods simply packed up and left the planet. What happens to the museums, boutiques, performing arts organizations, restaurants, and advertising agencies once a substantial portion of the population with discretionary income is living several hundred miles overhead? Earth would presumably retain an enormous labor force, although beauty would increasingly have to take a back seat to survival.
 
-The failure is not opacity.  
-The failure is priority.
+What genuinely bothered me about *Elysium* was the medical equipment.
 
-A system begins to drift the moment it prioritizes its own continuity over the people it was built to serve.
+I have given some thought to how many passes through one of those medical beds I might require at this point in my life. I initially assumed the residents of Elysium benefited from a lifetime of routine maintenance and that some of us arriving from Earth might require an extended appointment. Matilda appeared to do remarkably well after a single treatment for leukemia, however, which I found encouraging.
 
-In *Elysium*, that shift is complete.
+From the patient’s perspective, the procedure appeared to be about as complicated as having a DEXA scan. I believe access to medical technology of that capability should be a fundamental human right. Of course, restoring someone to perfect health and returning them to the environmental conditions in which they became ill presents an entirely different set of problems.
 
-The technology is extraordinary. The governance is stable. The experience is seamless for those inside the boundary. The system does not break down under pressure. It holds.
+Having spent a fair amount of my professional life designing [entitlement systems](/work/autodesk-composing-the-transition/), I was particularly interested in the fact that somebody had gone to the trouble of preventing those machines from treating [noncitizens](/writing/who-gets-reclassified/). Somewhere in the development of that magnificent piece of medical equipment, somebody had to specify the circumstances under which it would refuse to treat a sick child.
 
-It just no longer serves most people.
+The film was a few years early for some of the conversations we would subsequently have in the United States during the Trump administration about [citizenship and access to public resources](https://www.whitehouse.gov/presidential-actions/2025/02/ending-taxpayer-subsidization-of-open-borders/).
 
-That pattern is not confined to fiction.
+I have participated in professional engagements that still bother me. Some of the segmentation work I encountered involved identifying people particularly susceptible to subconscious influences on their purchasing decisions. Other work involved identifying opportunities to profit from people who had difficulty managing credit or financing their purchases.
 
-You can see it in moments where the rules are clear and the outcome is still out of reach. A process that is transparent but difficult to navigate. A right that exists but is costly to exercise. A system that explains itself without offering a path through it.
+I did as I was told. Some of that work has hung over my head ever since.
 
-Clarity, in those cases, does not resolve the problem. It defines it.
+I would like to tell you that, presented with a similar opportunity today, I would decline it on principle. Given my current financial circumstances and my responsibility to provide for my son, I would probably accept the job.
 
-People stop asking whether the system is fair.  
-They start asking how to survive within it.
+One of the privileges of financial security is having the ability to say no without first calculating what that decision is going to cost your family. I also suspect that, given sufficient financial security, I might find myself having an equally persuasive internal conversation about wealth preservation.
 
-Not all self-preservation is failure.
-
-Some systems must defend their integrity to function at all. Without that, they collapse under pressure or manipulation. Stability matters. Consistency matters.
-
-The distinction is what the system protects.
-
-If it protects integrity in service of people, it holds.  
-If it protects itself at the expense of people, it calcifies.
-
-We talk often about making systems more understandable. That work matters. It makes decisions traceable. It makes outcomes legible. It creates the conditions for accountability.
-
-It does not, on its own, create justice.
-
-The harder question is what the system chooses when pressure shows up.
-
-If it protects people, clarity builds trust.  
-If it protects itself, clarity becomes a boundary.
-
-The system is not failing.
-
-It is choosing.
+I have always found it relatively easy to identify the point at which the residents of Elysium should have been willing to sacrifice some of their personal comfort for the benefit of people they would never meet. I have spent considerably less time identifying that point in my own life.
