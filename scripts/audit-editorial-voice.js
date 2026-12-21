@@ -34,15 +34,24 @@ for (const file of targets) {
 const review = targets.size ? [...selected].sort(compare) : sequence;
 console.log("Editorial prompts only. * marks a requested essay. No files changed.");
 const counts = new Map();
+const sentences = new Intl.Segmenter("en", { granularity: "sentence" });
 for (const { file, date, paragraphs } of review) {
-  const hits = paragraphs.join(" ").match(patterns) ?? [];
+  const body = paragraphs.join(" ");
+  const hits = body.match(patterns) ?? [];
   const unique = new Set(hits.map(h => /^civ/i.test(h) ? "civilization" : h.toLowerCase()));
+  const qualifiers = body.match(/\bconsiderabl[ey]\b/gi)?.length ?? 0;
+  const last = paragraphs.at(-1) ?? "";
+  if (qualifiers) unique.add("considerable/considerably");
+  const sentenceText = last.replace(/\b(Ms|Mr|Mrs|Dr|Prof)\.(?=\s+[A-Z])/g, "$1");
+  if (/^I\b/.test(last) && [...sentences.segment(sentenceText)].length === 1)
+    unique.add("standalone I ending");
   for (const key of unique) counts.set(key, (counts.get(key) ?? 0) + 1);
-  if (!targets.size && !hits.length) continue;
-  console.log(targets.has(file) ? "*" : " ", date || "undated", file, [...unique].join(" / "));
+  if (!targets.size && !unique.size) continue;
+  console.log(targets.has(file) ? "*" : " ", date || "undated", file,
+    [...unique].map(key => key === "considerable/considerably" ? key + " ×" + qualifiers : key).join(" / "));
   if (targets.size && paragraphs.length) {
     console.log("  Opens:", paragraphs[0].split(/(?<=[.!?])\s/)[0]);
-    console.log("  Ends:", paragraphs.at(-1).split(/(?<=[.!?])\s/).at(-1));
+    console.log("  Ends:", paragraphs.slice(-2).join(" ¶ "));
   }
 }
 console.log("Essays reviewed:", review.length, "Essays containing each cue:", Object.fromEntries(counts));

@@ -2387,7 +2387,7 @@
   {
     "pubDate": "2026-04-17",
     "title": "One Degree of Drift",
-    "subtitle": "How small deviations become destiny",
+    "subtitle": "How small deviations become destiny.",
     "slug": "one-degree-of-drift",
     "description": "Small deviations rarely announce themselves. Over time, they compound into direction, culture, and outcome, especially in systems that stop learning.",
     "tags": [
@@ -2863,23 +2863,6 @@
     "status": "Published"
   },
   {
-    "pubDate": "2026-06-06",
-    "title": "The Infrastructure of Belonging",
-    "subtitle": "Reducing the Gap Between Services and the People They Serve",
-    "slug": "the-infrastructure-of-belonging",
-    "description": "A civic research paper on distance, reachability, and the hidden infrastructure that allows public services to become usable, navigable, and intended for the people they serve.",
-    "tags": [
-      "Civic Systems",
-      "Public Services",
-      "Design"
-    ],
-    "tier": "tier-1",
-    "heroImage": "/images/writing/the-infrastructure-of-belonging.png",
-    "heroAlt": "Abstract civic infrastructure map showing connected pathways between public services and people.",
-    "url": "https://amidthenoise.com/writing/papers/the-infrastructure-of-belonging",
-    "status": "Published"
-  },
-  {
     "pubDate": "2026-06-07",
     "title": "What a Decision System Actually Requires",
     "subtitle": "From records to decisions under uncertainty",
@@ -3073,7 +3056,7 @@
     "title": "Truth, Structured",
     "subtitle": "How systems shape what becomes visible",
     "slug": "truth-structured",
-    "description": "Truth does not arrive raw. It is shaped upstream by systems that select, order, and frame information before it reaches us, influencing interpretation before evaluation begins.",
+    "description": "A system can disclose every relevant fact and still leave its audience poorly informed simply through the way those facts are arranged.",
     "tags": [
       "Signal",
       "Systems Thinking",
@@ -3088,9 +3071,9 @@
   {
     "pubDate": "2026-06-25",
     "title": "The System Decides First",
-    "subtitle": "Choice shaped before awareness",
+    "subtitle": "How design shapes the choices we inherit",
     "slug": "the-system-decides-first",
-    "description": "Decisions rarely begin at the moment of choice. They are shaped upstream by systems that select, rank, and frame what becomes visible.",
+    "description": "A system can preserve your freedom to choose while determining, in advance, which outcome will require your effort to prevent.",
     "tags": [
       "Signal",
       "Systems Thinking",
@@ -3107,7 +3090,7 @@
     "title": "Reclaiming Signal",
     "subtitle": "Holding uncertainty past the point of comfort",
     "slug": "reclaiming-signal",
-    "description": "You don’t escape the system. You learn how to move within it without surrendering your judgment, even when clarity arrives too easily.",
+    "description": "The hardest distinction to maintain in practice is the difference between having enough information to take the next step and having enough information to settle the question.",
     "tags": [
       "Signal",
       "Systems Thinking",
@@ -3124,7 +3107,7 @@
     "title": "From Signal to Decision",
     "subtitle": "Carrying uncertainty to the point of action",
     "slug": "from-signal-to-decision",
-    "description": "Better decisions do not come from better answers alone. They come from systems that preserve uncertainty long enough for it to matter.",
+    "description": "A pilot dashboard shows how designers can distinguish confidence from coverage, match a decision to the evidence, and record what remains unresolved.",
     "tags": [
       "Signal",
       "Systems Thinking",
@@ -3330,7 +3313,7 @@
     "title": "Transformation Without Amnesia",
     "subtitle": "Modernizing inherited systems without pretending their history can be erased",
     "slug": "designing-under-constraint-autodesk",
-    "description": "What Autodesk taught me about collective legibility, institutional memory, and changing complex systems without making customers absorb the violence of the transition.",
+    "description": "What Autodesk taught me about collective legibility, institutional memory, and changing complex systems without asking customers to absorb the costs of the transition.",
     "tags": [
       "Systems Thinking",
       "Legacy Systems",
@@ -3362,9 +3345,9 @@
   {
     "pubDate": "2026-07-28",
     "title": "Amityville and the Architecture of Missing Information",
-    "subtitle": "Why the mind completes what systems leave unfinished",
+    "subtitle": "Why the mind completes what systems leave unfinished.",
     "slug": "amityville-architecture-of-missing-information",
-    "description": "At Amityville, people don’t just encounter a place. They encounter a narrative that refuses to resolve. The result reveals something more important than whether ghosts exist.",
+    "description": "I grew up in Oklahoma reading about a house on Long Island. Decades later, standing outside the fence in Amityville, I wondered how much of what I felt had arrived with me in the car.",
     "tags": [
       "AI",
       "Signal",
@@ -3430,7 +3413,7 @@
   {
     "pubDate": "2026-08-06",
     "title": "Exit Wounds",
-    "subtitle": "Written from the trailing edge",
+    "subtitle": "Written from the trailing edge.",
     "slug": "exit-wounds",
     "description": "Exit Wounds was written in the early days of recovery, while still in rehab and at the trailing edge of housing instability. It became a way to express the pain of a toxic relationship with both a person and a drug.",
     "tags": [
@@ -3550,51 +3533,51 @@
   {
     "pubDate": "2026-08-23",
     "title": "Elysium Wasn’t Broken",
-    "subtitle": "What systems choose when pressure shows up",
+    "subtitle": "The uncomfortable economics of self-preservation.",
     "slug": "elysium-wasnt-broken",
-    "description": "A system can be perfectly understandable and still be fundamentally unjust. The real question is what it protects when it comes under pressure.",
+    "description": "I would have loved to live on Elysium. Having designed entitlement systems, I kept thinking about who wrote the requirement that a medical bed could refuse to treat a sick child.",
     "tags": [
       "Systems",
       "Signal",
       "Civic Systems"
     ],
     "tier": "tier-2",
-    "heroImage": "/images/writing/elysium-wasnt-broken.png",
-    "heroAlt": "A pristine orbital habitat suspended above a dense, deteriorating city below",
+    "heroImage": "/images/writing/elysium-wasnt-broken.webp",
+    "heroAlt": "Orbital paths of a medical shuttle, a private yacht, and other spacecraft above Earth at night.",
     "url": "https://amidthenoise.com/writing/elysium-wasnt-broken",
     "status": "Published"
   },
   {
     "pubDate": "2026-08-25",
     "title": "Who Gets Reclassified",
-    "subtitle": "How systems actually change once they harden",
+    "subtitle": "The consequences of changing who qualifies.",
     "slug": "who-gets-reclassified",
-    "description": "Hardened systems don’t soften. They change when pressure forces them to redefine who and what they include.",
+    "description": "I’ve spent years designing software that determines who is entitled to what. The ending of Elysium got me thinking about two fields on an Ohio death certificate.",
     "tags": [
       "Systems",
       "Signal",
       "Civic Systems"
     ],
     "tier": "tier-2",
-    "heroImage": "/images/writing/who-gets-reclassified.png",
-    "heroAlt": "Orbital telemetry arcs surrounding Earth, with some paths fading or breaking off",
+    "heroImage": "/images/writing/who-gets-reclassified.webp",
+    "heroAlt": "A golden light shines through an open gateway between two lanes closed by barriers.",
     "url": "https://amidthenoise.com/writing/who-gets-reclassified",
     "status": "Published"
   },
   {
     "pubDate": "2026-08-27",
     "title": "The Museum Effect",
-    "subtitle": "Why curated environments feel restorative in an age of constant contextual switching.",
+    "subtitle": "The pleasure of inhabiting a thoughtfully designed world.",
     "slug": "the-museum-effect",
-    "description": "A reflection on Disneyland, museums, concerts, and the hidden psychology of immersive environments that reduce interpretive fatigue by keeping their governing logic legible.",
+    "description": "I can spend hours at the Louvre and come away rested. A few minutes switching between messages on my phone can wear me out. Disneyland helped me understand why.",
     "tags": [
-      "SIGNAL",
-      "DESIGN",
-      "CULTURE"
+      "Signal",
+      "Design",
+      "Culture"
     ],
     "tier": "tier-2",
-    "heroImage": "/images/writing/the-museum-effect.png",
-    "heroAlt": "An atmospheric, carefully curated public environment with controlled lighting and architectural continuity.",
+    "heroImage": "/images/writing/the-museum-effect.webp",
+    "heroAlt": "Sunlight and leafy shadows fall across a museum archway framing a stone sculpture.",
     "url": "https://amidthenoise.com/writing/the-museum-effect",
     "status": "Published"
   },
@@ -3618,17 +3601,17 @@
   {
     "pubDate": "2026-08-30",
     "title": "Betty White and I",
-    "subtitle": "What the ocean revealed beneath the machinery of fame.",
+    "subtitle": "An unexpected connection through Monterey Bay.",
     "slug": "betty-white-and-i",
-    "description": "A reflection on Betty White, the Monterey Bay Aquarium, and the strange intimacy of discovering shared values beneath public identity.",
+    "description": "Star Trek IV brought me to the Monterey Bay Aquarium. Years later, a lapel pin and a small white card told me what Ms. White and I had in common.",
     "tags": [
       "Reflection",
       "Ocean",
       "Signal"
     ],
     "tier": "tier-2",
-    "heroImage": "/images/writing/betty-white-and-i.png",
-    "heroAlt": "Sea otters floating in calm kelp forest water beneath shafts of Pacific light",
+    "heroImage": "/images/writing/betty-white-and-i.webp",
+    "heroAlt": "Two sea otters floating side by side in sunlit kelp beneath the title Betty White and I.",
     "url": "https://amidthenoise.com/writing/betty-white-and-i",
     "status": "Published"
   },
@@ -3637,65 +3620,65 @@
     "title": "History Prefers Clean Narratives",
     "subtitle": "What we lose when people become symbols.",
     "slug": "history-prefers-clean-narratives",
-    "description": "Public memory compresses people into simple stories. Reality rarely cooperates.",
+    "description": "Coming out in southwestern Oklahoma, I needed Barney Frank to be someone I could look up to. Decades later, I read Bil Browning’s account of meeting him.",
     "tags": [
       "Signal",
       "Systems",
       "Reflection"
     ],
     "tier": "tier-1",
-    "heroImage": "/images/writing/history-prefers-clean-narratives.png",
-    "heroAlt": "Fragmented black and white portraits dissolving into geometric shapes",
+    "heroImage": "/images/writing/history-prefers-clean-narratives.webp",
+    "heroAlt": "Black-and-white collage of Barney Frank and Lyndon B. Johnson with newsprint and the Capitol dome beside the title History Prefers Clean Narratives.",
     "url": "https://amidthenoise.com/writing/history-prefers-clean-narratives",
     "status": "Published"
   },
   {
     "pubDate": "2026-09-03",
     "title": "Copy, Paste, and the Myth of the Inventor",
-    "subtitle": "Most things arrive carrying more people than history remembers.",
+    "subtitle": "What I remember about Larry Tesler.",
     "slug": "copy-paste-and-the-myth-of-the-inventor",
-    "description": "Innovation rarely emerges from a single flash of genius. More often, it accumulates through refinement, mentorship, and invisible lineage.",
+    "description": "Larry Tesler was my boss at Yahoo. In all our conversations, I can’t recall ever discussing copy and paste. We were too busy talking about what we were going to do next.",
     "tags": [
       "Systems",
       "Design",
       "Signal"
     ],
     "tier": "tier-1",
-    "heroImage": "/images/writing/copy-paste-and-the-myth-of-the-inventor.png",
-    "heroAlt": "Fragmented monochrome interface elements layered over archival-style portraits and geometric forms",
+    "heroImage": "/images/writing/copy-paste-and-the-myth-of-the-inventor.webp",
+    "heroAlt": "Portrait of Larry Tesler alongside a classic Edit menu with Copy highlighted and a diagram of a double-click.",
     "url": "https://amidthenoise.com/writing/copy-paste-and-the-myth-of-the-inventor",
     "status": "Published"
   },
   {
     "pubDate": "2026-09-06",
     "title": "The Party That Never Started",
-    "subtitle": "On preparing yourself for opportunities that may never have been real to begin with",
+    "subtitle": "The peculiar loneliness of being ready.",
     "slug": "the-party-that-never-started",
-    "description": "Modern professional life increasingly asks people to perform exhaustive readiness for opportunities that may not materially exist.",
+    "description": "After hundreds of applications and hundreds of rejections, I began to wonder whether my career in technology was over. Meanwhile, I was documenting it in extraordinary detail.",
     "tags": [
       "Work",
       "Systems",
       "Reflection"
     ],
     "tier": "tier-1",
-    "heroImage": "/images/writing/the-party-that-never-started.png",
-    "heroAlt": "An immaculate dining room waiting in silence",
+    "heroImage": "/images/writing/the-party-that-never-started.webp",
+    "heroAlt": "The Party That Never Started beside an ivory archway and the shadow of a branch.",
     "url": "https://amidthenoise.com/writing/the-party-that-never-started",
     "status": "Published"
   },
   {
     "pubDate": "2026-09-08",
     "title": "The First Calm Room",
-    "subtitle": "Recovery began the moment I stopped performing long enough to simply exist.",
+    "subtitle": "The unexpected comfort of my own company.",
     "slug": "the-first-calm-room",
-    "description": "A reflection on Muriel Wright, private rooms, recovery, and the strange disorientation of entering an environment where identity maintenance finally stopped.",
+    "description": "I’ve slept on $5,000 mattresses. I still miss the twin XL, the blue blanket, and the crickets outside my window at Muriel Wright.",
     "tags": [
-      "RECOVERY",
-      "IDENTITY",
-      "REFLECTION"
+      "Recovery",
+      "Identity",
+      "Reflection"
     ],
     "tier": "tier-2",
-    "heroImage": "/images/writing/the-first-calm-room.png",
+    "heroImage": "/images/writing/the-first-calm-room.webp",
     "heroAlt": "A quiet, minimally furnished room lit by soft morning light.",
     "url": "https://amidthenoise.com/writing/the-first-calm-room",
     "status": "Published"
@@ -3754,7 +3737,7 @@
   {
     "pubDate": "2026-09-17",
     "title": "The Hotel and the Hard Reset",
-    "subtitle": "What A Gentleman in Moscow taught me about surviving paradigm change",
+    "subtitle": "What Count Rostov knew about ordinary joy.",
     "slug": "the-hotel-and-the-hard-reset",
     "description": "A reflection on identity, adaptation, and the strange discipline of remaining yourself after the architecture of your life changes.",
     "tags": [
@@ -3763,7 +3746,7 @@
       "Systems"
     ],
     "tier": "tier-1",
-    "heroImage": "/images/writing/the-hotel-and-the-hard-reset.png",
+    "heroImage": "/images/writing/the-hotel-and-the-hard-reset-ordinary-joy.webp",
     "heroAlt": "A quiet hotel corridor overlooking a distant winter Moscow skyline",
     "url": "https://amidthenoise.com/writing/the-hotel-and-the-hard-reset",
     "status": "Published"
@@ -3771,7 +3754,7 @@
   {
     "pubDate": "2026-09-20",
     "title": "Paper or Plastic",
-    "subtitle": "How Safeway forgot the dignity of being a grocer",
+    "subtitle": "How Safeway forgot the dignity of being a grocer.",
     "slug": "paper-or-plastic",
     "description": "A reflection on executive identity drift, operational reality, and what happens when institutions become embarrassed by their own purpose.",
     "tags": [
@@ -3788,7 +3771,7 @@
   {
     "pubDate": "2026-09-22",
     "title": "The Order That Shouldn’t Have Been His",
-    "subtitle": "Authority, Identity, and the Gap Between Command and Control",
+    "subtitle": "Authority, identity, and the gap between command and control.",
     "slug": "the-order-that-shouldnt-have-been-his",
     "description": "When institutions become too dependent on symbolic figures, operational legitimacy begins to dissolve around them.",
     "tags": [
@@ -3805,7 +3788,7 @@
   {
     "pubDate": "2026-09-24",
     "title": "The Lighting Felt Familiar",
-    "subtitle": "Why certain experiences feel more like recognition than entertainment",
+    "subtitle": "What happens when someone puts the way you experience music on a stage.",
     "slug": "the-lighting-felt-familiar",
     "description": "Some performances do more than entertain. They reveal the hidden structures through which certain people experience sound, emotion, and the world itself.",
     "tags": [
@@ -3873,7 +3856,7 @@
   {
     "pubDate": "2026-10-04",
     "title": "These Are the Voyages",
-    "subtitle": "A new exploration vessel for a more complicated frontier",
+    "subtitle": "A new exploration vessel for a more complicated frontier.",
     "slug": "these-are-the-voyages",
     "description": "A christening of the USS Kepler and an exploration of why modern Star Trek works best when ships feel inhabited, adaptive, and alive enough for people to evolve inside them.",
     "tags": [
@@ -3890,7 +3873,7 @@
   {
     "pubDate": "2026-10-06",
     "title": "What the Abstract Remembered",
-    "subtitle": "A house in Altus and the systems buried beneath ordinary ground",
+    "subtitle": "A house in Altus and the systems buried beneath ordinary ground.",
     "slug": "what-the-abstract-remembered",
     "description": "A house in southwest Oklahoma reveals how governance survives long after the people who wrote it are gone.",
     "tags": [
@@ -3907,7 +3890,7 @@
   {
     "pubDate": "2026-10-08",
     "title": "Orientation",
-    "subtitle": "Why the Zia sun continues to feel timeless",
+    "subtitle": "Why the Zia sun continues to feel timeless.",
     "slug": "orientation",
     "description": "A reflection on the Zia sun symbol, sacred geometry, and why certain forms continue to anchor human meaning across generations.",
     "tags": [
@@ -4015,7 +3998,7 @@
     "tags": [
       "INFRASTRUCTURE",
       "CIVIC SYSTEMS",
-      "REFLECTION"
+      "DESIGN"
     ],
     "tier": "tier-2",
     "heroImage": "/images/writing/operationally-dead.png",
@@ -4077,17 +4060,17 @@
   {
     "pubDate": "2026-10-29",
     "title": "The Costume That Ate the Person",
-    "subtitle": "The hiding place becomes the person",
+    "subtitle": "When a temporary identity outlives the season.",
     "slug": "the-costume-that-ate-the-person",
-    "description": "Halloween used to end at midnight. Modern life increasingly rewards the performance that survives daylight.",
+    "description": "After a few layoffs, I started choosing work for the stability it seemed to offer and kept making that choice long after my circumstances changed.",
     "tags": [
       "Identity",
-      "Signal",
+      "Career",
       "Systems"
     ],
     "tier": "tier-1",
-    "heroImage": "/images/writing/the-costume-that-ate-the-person.png",
-    "heroAlt": "An abandoned retail storefront glowing under fluorescent lights at night",
+    "heroImage": "/images/writing/the-costume-that-ate-the-person-v2.png",
+    "heroAlt": "A dark silhouette wears a pale mask in profile as tangled lines dissolve into birds.",
     "url": "https://amidthenoise.com/writing/the-costume-that-ate-the-person",
     "status": "Published"
   },
@@ -4111,7 +4094,7 @@
   {
     "pubDate": "2026-11-03",
     "title": "Before the Tool Exists",
-    "subtitle": "What children taught us about interaction design before they learned interfaces.",
+    "subtitle": "How much of what we call intuitive have we simply learned?",
     "slug": "before-the-tool-exists",
     "description": "A field study from Evernote on how learned behavior shapes interface expectations, and why familiarity is often mistaken for clarity.",
     "tags": [
@@ -4120,8 +4103,8 @@
       "Interaction Design"
     ],
     "tier": "tier-1",
-    "heroImage": "/images/writing/before-the-tool-exists.png",
-    "heroAlt": "Abstract paint gestures spreading across a minimal surface without visible interface controls.",
+    "heroImage": "/images/writing/before-the-tool-exists-v2.png",
+    "heroAlt": "A blue handprint and overlapping watercolor circles beside the title and subtitle on cream paper.",
     "url": "https://amidthenoise.com/writing/before-the-tool-exists",
     "status": "Published"
   },
@@ -4147,11 +4130,11 @@
     "title": "Outside Looking In",
     "subtitle": "Legitimacy, belonging, and the quiet feeling of standing outside your own life.",
     "slug": "outside-looking-in",
-    "description": "A reflection on addiction, exclusion, and the quiet realization that other people’s lives are not proof of your absence from your own.",
+    "description": "Looking through apartment lobbies and townhouse windows, I mistook other people’s apparent stability for evidence that I was falling behind.",
     "tags": [
-      "Recovery",
       "Belonging",
-      "Identity"
+      "Identity",
+      "Perspective"
     ],
     "tier": "tier-1",
     "heroImage": "/images/writing/outside-looking-in.png",
@@ -4510,6 +4493,23 @@
     "status": "Published"
   },
   {
+    "pubDate": "2026-12-14",
+    "title": "The Infrastructure of Belonging",
+    "subtitle": "Reducing the gap between services and the people they serve",
+    "slug": "the-infrastructure-of-belonging",
+    "description": "Drawing on election work, recovery and public transit in Santa Clara County, Matthew McClendon examines what makes a public service reachable and how people know they belong.",
+    "tags": [
+      "Civic Systems",
+      "Public Services",
+      "Design"
+    ],
+    "tier": "tier-1",
+    "heroImage": "/images/writing/the-infrastructure-of-belonging.png",
+    "heroAlt": "Abstract civic infrastructure map showing connected pathways between public services and people.",
+    "url": "https://amidthenoise.com/writing/papers/the-infrastructure-of-belonging",
+    "status": "Published"
+  },
+  {
     "pubDate": "2026-12-15",
     "title": "The Difference Between Using and Understanding",
     "subtitle": "Operational success can create the illusion of mastery.",
@@ -4524,7 +4524,7 @@
     "heroImage": "/images/writing/the-difference-between-using-and-understanding.png",
     "heroAlt": "A lone spacecraft navigating an unstable corridor of deep blue slipspace.",
     "url": "https://amidthenoise.com/writing/the-difference-between-using-and-understanding",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-12-17",
@@ -4541,7 +4541,7 @@
     "heroImage": "/images/writing/when-the-armor-started-feeling-normal.png",
     "heroAlt": "An armored police vehicle moving through an ordinary civic corridor beside hospitals and transit infrastructure.",
     "url": "https://amidthenoise.com/writing/when-the-armor-started-feeling-normal",
-    "status": "Scheduled"
+    "status": "Published"
   },
   {
     "pubDate": "2026-12-18",
@@ -4558,7 +4558,24 @@
     "heroImage": "/images/writing/designing-for-domain-competence.png?v=2",
     "heroAlt": "Overlapping amber and graphite planes on a warm paper background, beside the essay title and subtitle.",
     "url": "https://amidthenoise.com/writing/designing-for-domain-competence",
-    "status": "Scheduled"
+    "status": "Published"
+  },
+  {
+    "pubDate": "2026-12-18",
+    "title": "Graceful Degradation",
+    "subtitle": "Space Infrastructure, Civic Resilience, and the Governance of Failure",
+    "slug": "graceful-degradation",
+    "description": "A power grid can remain stable while a family loses heat for days. From Winter Storm Uri to lunar microgrids, Matthew McClendon examines who decides which services survive a failure and who bears the cost.",
+    "tags": [
+      "Infrastructure",
+      "Governance",
+      "Systems Design"
+    ],
+    "tier": "tier-1",
+    "heroImage": "/images/writing/graceful-degradation.png",
+    "heroAlt": "Abstract resilient infrastructure systems inspired by orbital engineering and distributed civic networks.",
+    "url": "https://amidthenoise.com/writing/papers/graceful-degradation",
+    "status": "Published"
   },
   {
     "pubDate": "2026-12-20",
@@ -4575,7 +4592,25 @@
     "heroImage": "/images/writing/the-magic-in-the-dark.png",
     "heroAlt": "Vintage frosted C9 Christmas bulbs glowing against a winter evening sky.",
     "url": "https://amidthenoise.com/writing/the-magic-in-the-dark",
-    "status": "Scheduled"
+    "status": "Published"
+  },
+  {
+    "pubDate": "2026-12-21",
+    "title": "Recalibrating from Consequence",
+    "subtitle": "What stability looks like when I still don’t know what comes next.",
+    "slug": "recalibrating-from-consequence",
+    "description": "Four days before Christmas, I know more about what I’ll publish in June than where I’ll be working, and I’m learning what stability in recovery feels like.",
+    "tags": [
+      "Recovery",
+      "Perspective",
+      "Systems",
+      "Writing"
+    ],
+    "tier": "tier-1",
+    "heroImage": "/images/writing/recalibrating-from-consequence.jpeg",
+    "heroAlt": "Matthew McClendon in clear-framed glasses and a dark sweater beside the essay title on an ivory background.",
+    "url": "https://amidthenoise.com/writing/recalibrating-from-consequence",
+    "status": "Published"
   },
   {
     "pubDate": "2026-12-22",
@@ -4852,9 +4887,9 @@
   {
     "pubDate": "2027-01-28",
     "title": "When Decisions Move Faster Than Responsibility",
-    "subtitle": "AI, blockchain, and the part of the system that won’t disappear",
+    "subtitle": "AI, settlement rails, and the part of the system that won’t disappear",
     "slug": "when-decisions-move-faster-than-responsibility",
-    "description": "AI is compressing decision-making. Blockchain is compressing settlement. What remains is the layer that absorbs failure when both are wrong.",
+    "description": "As AI accelerates decisions and faster settlement rails move money in seconds, who investigates mistakes and carries the loss?",
     "tags": [
       "Decision Systems",
       "AI",
@@ -4864,6 +4899,24 @@
     "heroImage": "/images/writing/when-decisions-move-faster-than-responsibility.png",
     "heroAlt": "Abstract system diagram showing two opposing forces compressing toward a narrow center point, representing decision acceleration and settlement finality",
     "url": "https://amidthenoise.com/writing/when-decisions-move-faster-than-responsibility",
+    "status": "Scheduled"
+  },
+  {
+    "pubDate": "2027-01-31",
+    "title": "I Was Just Getting Started",
+    "subtitle": "Over a decade later, I’m still discovering what I lost at Autodesk.",
+    "slug": "i-was-just-getting-started",
+    "description": "I used to drive from Willow Glen to San Francisco or San Rafael every working day. More than a decade after leaving Autodesk, I still think about why I looked forward to that commute.",
+    "tags": [
+      "Recovery",
+      "Belonging",
+      "Work",
+      "Memory"
+    ],
+    "tier": "tier-1",
+    "heroImage": "/images/writing/i-was-just-getting-started.webp",
+    "heroAlt": "Illustration of the Mercedes-Benz BIOME concept car with an open white frame and four sculpted wheels.",
+    "url": "https://amidthenoise.com/writing/i-was-just-getting-started",
     "status": "Scheduled"
   },
   {
@@ -4903,9 +4956,9 @@
   {
     "pubDate": "2027-02-16",
     "title": "The Future as Projection",
-    "subtitle": "Science fiction often reveals what societies fear becoming.",
+    "subtitle": "Science fiction rarely predicts what is coming. Mostly, it shows us what we assume will survive.",
     "slug": "the-future-as-projection",
-    "description": "From Weyland-Yutani to cyberpunk megacorporations, science fiction reflects the anxieties of the cultures creating it.",
+    "description": "What the naval ranks of Star Trek and the language of Dune reveal about the cultures and institutions we expect to survive.",
     "tags": [
       "science-fiction",
       "systems",
@@ -4954,7 +5007,7 @@
   {
     "pubDate": "2027-02-23",
     "title": "Hollywood as Infrastructure",
-    "subtitle": "Every city normalizes its dominant industry",
+    "subtitle": "Every city normalizes its dominant industry.",
     "slug": "hollywood-as-infrastructure",
     "description": "A reflection on Los Angeles, visible labor, and the difference between mythology and ordinary civic life.",
     "tags": [
@@ -4971,7 +5024,7 @@
   {
     "pubDate": "2027-02-25",
     "title": "Worlds Without Blue Skies",
-    "subtitle": "Science fiction lives somewhere between science and emotional survivability",
+    "subtitle": "Science fiction lives somewhere between science and emotional survivability.",
     "slug": "worlds-without-blue-skies",
     "description": "A reflection on alien worlds, environmental psychology, and the possibility that reality may be stranger than science fiction prepares us to imagine.",
     "tags": [
@@ -4988,7 +5041,7 @@
   {
     "pubDate": "2027-02-28",
     "title": "When Words Become Objects",
-    "subtitle": "Watching language leave the screen and enter the physical world",
+    "subtitle": "Watching language leave the screen and enter the physical world.",
     "slug": "when-words-become-objects",
     "description": "A reflection on the strange transition that happens when digital writing becomes a hardcover book.",
     "tags": [
@@ -5004,8 +5057,8 @@
   },
   {
     "pubDate": "2027-03-02",
-    "title": "The Architecture had Already Failed",
-    "subtitle": "Relapse, identity fracture, and the quiet panic of midlife",
+    "title": "The Architecture Had Already Failed",
+    "subtitle": "Relapse, identity fracture, and the quiet panic of midlife.",
     "slug": "the-architecture-had-already-failed",
     "description": "A reflection on relapse, aging, identity, and the moment old survival mechanisms reactivate under pressure.",
     "tags": [
@@ -5022,7 +5075,7 @@
   {
     "pubDate": "2027-03-04",
     "title": "Beam Me Up",
-    "subtitle": "Why adults still need places where imagination is allowed to breathe",
+    "subtitle": "Why adults still need places where imagination is allowed to breathe.",
     "slug": "beam-me-up",
     "description": "A reflection on cosplay, world-building, imagination, and the quiet human need to keep playing make-believe as adults.",
     "tags": [
@@ -5156,18 +5209,18 @@
   },
   {
     "pubDate": "2027-03-23",
-    "title": "Graceful Degradation",
-    "subtitle": "Space infrastructure may teach Earth how to survive instability without collapsing all at once.",
+    "title": "Ten Days in Altus",
+    "subtitle": "The fragility of everyday infrastructure.",
     "slug": "graceful-degradation",
-    "description": "A reflection on resilient systems, distributed infrastructure, and why the future grid may increasingly resemble a space habitat.",
+    "description": "An ice storm left my parents without electricity for ten days. I keep coming back to the question Apollo 13’s crew faced. When we cannot keep everything running, what do we refuse to let stop?",
     "tags": [
       "Infrastructure",
       "Resilience",
       "Systems Design"
     ],
     "tier": "tier-1",
-    "heroImage": "/images/writing/graceful-degradation.png",
-    "heroAlt": "Abstract resilient infrastructure systems inspired by orbital engineering and distributed civic networks.",
+    "heroImage": "/images/writing/ten-days-in-altus.webp",
+    "heroAlt": "Ten Days in Altus, beside a brick house, bare tree and power lines coated in ice.",
     "url": "https://amidthenoise.com/writing/graceful-degradation",
     "status": "Scheduled"
   },
@@ -5184,7 +5237,7 @@
     ],
     "tier": "tier-1",
     "heroImage": "/images/writing/surviving-gravity.png",
-    "heroAlt": "Muted spring light over a quiet landscape with orbital forms suspended in the distance.",
+    "heroAlt": "A lone figure stands on a rocky peak before a large sphere traced by fine orbital paths.",
     "url": "https://amidthenoise.com/writing/surviving-gravity",
     "status": "Scheduled"
   },
@@ -5244,15 +5297,15 @@
     "title": "Recursive",
     "subtitle": "The engagement itself had become the reward.",
     "slug": "recursive",
-    "description": "A reflection on optimization loops, emotional regulation, and the strange comfort of endless research.",
+    "description": "Revising essays with AI taught me how easily the pleasure of one more pass can postpone the decision only the author can make.",
     "tags": [
       "reflection",
-      "psychology",
-      "systems thinking"
+      "AI systems",
+      "authorship"
     ],
     "tier": "tier-1",
     "heroImage": "/images/writing/recursive.png",
-    "heroAlt": "An abstract looping system dissolving softly into layered patterns and unfinished pathways.",
+    "heroAlt": "A lone figure stands on a pale ribbon of pathway that spirals inward beside the title Recursive.",
     "url": "https://amidthenoise.com/writing/recursive",
     "status": "Scheduled"
   },
@@ -5276,7 +5329,7 @@
   {
     "pubDate": "2027-04-08",
     "title": "Half-Presence",
-    "subtitle": "Some absences arrive slowly",
+    "subtitle": "Some absences arrive slowly.",
     "slug": "half-presence",
     "description": "A reflection on addiction, professional absence, and the delayed realization that instability rarely harms only the person carrying it.",
     "tags": [
@@ -5286,14 +5339,14 @@
     ],
     "tier": "tier-1",
     "heroImage": "/images/writing/half-presence.png",
-    "heroAlt": "An empty office hallway at dusk with light still glowing from distant rooms",
+    "heroAlt": "A figure seen from behind fades into an empty office overlooking a city at sunset.",
     "url": "https://amidthenoise.com/writing/half-presence",
     "status": "Scheduled"
   },
   {
     "pubDate": "2027-04-11",
     "title": "Forgotten Candy Bars",
-    "subtitle": "Artifacts from previous lives",
+    "subtitle": "Artifacts from previous lives.",
     "slug": "forgotten-candy-bars",
     "description": "A reflection on Zero bars, memory, relapse, Oklahoma, and the strange things the brain reaches for when trying to find its way back to itself.",
     "tags": [
@@ -5303,14 +5356,14 @@
     ],
     "tier": "tier-2",
     "heroImage": "/images/writing/forgotten-candy-bars.png",
-    "heroAlt": "A silver-wrapped Zero candy bar resting on a worn convenience store counter beneath fluorescent lights",
+    "heroAlt": "A silver Zero wrapper among rows of candy bars on a store shelf beside the title Forgotten Candy Bars.",
     "url": "https://amidthenoise.com/writing/forgotten-candy-bars",
     "status": "Scheduled"
   },
   {
     "pubDate": "2027-04-13",
     "title": "The Age of Recursive Doubt",
-    "subtitle": "What happens when nobody trusts the people responsible for closing uncertainty",
+    "subtitle": "What happens when nobody trusts the people responsible for closing uncertainty.",
     "slug": "the-age-of-recursive-doubt",
     "description": "Modern citizens increasingly perform fragments of intelligence work without the safeguards intelligence work normally requires. This essay explores what happens when institutions lose the ability to close uncertainty with legitimacy.",
     "tags": [
@@ -5344,7 +5397,7 @@
   {
     "pubDate": "2027-04-18",
     "title": "Queer Infrastructure",
-    "subtitle": "Before discoverability became ordinary",
+    "subtitle": "Before discoverability became ordinary.",
     "slug": "queer-infrastructure",
     "description": "Queer people once built connection from symbols, phone lines, bookstores, VHS tapes, and the fragile systems that made recognition possible.",
     "tags": [
@@ -5354,16 +5407,16 @@
     ],
     "tier": "tier-1",
     "heroImage": "/images/writing/queer-infrastructure.png",
-    "heroAlt": "Abstract signal lines and soft geometric pathways fading into a warm neutral background.",
+    "heroAlt": "A SILENCE=DEATH sticker with a pink triangle, two VHS tapes and a handwritten list of bulletin boards.",
     "url": "https://amidthenoise.com/writing/queer-infrastructure",
     "status": "Scheduled"
   },
   {
     "pubDate": "2027-04-20",
     "title": "When the Air Became Infrastructure",
-    "subtitle": "Radio changed communication from delivery into presence",
+    "subtitle": "Radio changed communication from delivery into presence.",
     "slug": "when-the-air-became-infrastructure",
-    "description": "Radio turned distance into presence, making information feel ambient before television, the internet, smartphones, and AI pushed the pattern closer to the mind.",
+    "description": "Growing up in Altus, I could predict what KQ106 would play next. A century of broadcasting later, the technology is trying to predict me.",
     "tags": [
       "technology",
       "infrastructure",
@@ -5378,7 +5431,7 @@
   {
     "pubDate": "2027-04-22",
     "title": "The Architecture of Attention",
-    "subtitle": "Sesame Street and the last great optimistic media experiment",
+    "subtitle": "Sesame Street and the last great optimistic media experiment.",
     "slug": "the-architecture-of-attention",
     "description": "Sesame Street proved that persuasive media systems could be designed around human development instead of extraction.",
     "tags": [
@@ -5463,7 +5516,7 @@
   {
     "pubDate": "2027-05-04",
     "title": "Where the Weight Belongs",
-    "subtitle": "The difference between mercy and euphemism",
+    "subtitle": "The difference between mercy and euphemism.",
     "slug": "where-the-weight-belongs",
     "description": "I once argued that softened language robs moments of their weight. I still believe that. I was wrong about where the weight always belongs.",
     "tags": [
@@ -5496,7 +5549,7 @@
   },
   {
     "pubDate": "2027-05-13",
-    "title": "Il aimait que je l’aime 🇫🇷",
+    "title": "Il aimait que je l’aime",
     "subtitle": "A poem about the difference between being loved and being needed.",
     "slug": "il-aimait-que-je-laime",
     "description": "A poem about recognition, asymmetry, and the moment clarity becomes mercy.",
@@ -5547,8 +5600,8 @@
   },
   {
     "pubDate": "2027-06-03",
-    "title": "The Cases We Don't Design For",
-    "subtitle": "What happens when a person no longer fits the model",
+    "title": "The Cases We Don’t Design For",
+    "subtitle": "What happens when a person no longer fits the model.",
     "slug": "the-cases-we-dont-design-for",
     "description": "Modern systems excel at handling ordinary cases. The challenge begins when a person arrives carrying circumstances that do not fit neatly into a category.",
     "tags": [
@@ -5566,7 +5619,7 @@
   {
     "pubDate": "2027-06-10",
     "title": "The Cost of Small Problems",
-    "subtitle": "When a trivial failure becomes something larger",
+    "subtitle": "When a trivial failure becomes something larger.",
     "slug": "the-cost-of-small-problems",
     "description": "A missing package becomes a reflection on margin, infrastructure, and why some problems grow larger than their original size.",
     "tags": [
@@ -5600,9 +5653,9 @@
   {
     "pubDate": "2027-06-17",
     "title": "Toy Stories",
-    "subtitle": "A three-year-old sees characters. A six-year-old sees events. An adult sees motivations.",
+    "subtitle": "What we bring to the stories we think we already know.",
     "slug": "toy-stories",
-    "description": "What Toy Story, Pizza Planet, and a six-year-old taught me about how we learn to see beyond the highlights.",
+    "description": "Watching Toy Story with my seven-year-old, I found myself sympathizing with Woody in ways I never would have at twenty-two.",
     "tags": [
       "Parenting",
       "Storytelling",
@@ -5610,14 +5663,14 @@
     ],
     "tier": "tier-1",
     "heroImage": "/images/writing/toy-stories.png",
-    "heroAlt": "A child watching familiar toys while seeing a different story with each passing year.",
+    "heroAlt": "A cowboy hat on a wooden floor beneath a shooting star.",
     "url": "https://amidthenoise.com/writing/toy-stories",
     "status": "Scheduled"
   },
   {
     "pubDate": "2027-06-20",
     "title": "Capability vs. Perceived Capability",
-    "subtitle": "The difference between feeling strong and being strong",
+    "subtitle": "The difference between feeling strong and being strong.",
     "slug": "capability-vs-perceived-capability",
     "description": "The most dangerous failures often begin when a system loses the ability to accurately perceive itself.",
     "tags": [
@@ -5634,9 +5687,9 @@
   {
     "pubDate": "2027-06-24",
     "title": "Ni siquiera lo intentó",
-    "subtitle": "A Spanish Translation of He Didn’t Even Try",
+    "subtitle": "On the difference between being loved and being given just enough reason to hope.",
     "slug": "ni-siquiera-lo-intento",
-    "description": "A European Spanish translation of He Didn’t Even Try, preserving the poem's emotional restraint, longing, and final boundary.",
+    "description": "A Spanish interpretation of He Didn’t Even Try alongside the original English poem.",
     "tags": [
       "poetry",
       "translation",
@@ -5644,16 +5697,16 @@
     ],
     "tier": "tier-1",
     "heroImage": "/images/writing/ni-siquiera-lo-intento.png",
-    "heroAlt": "Abstract image evoking absence, longing, and emotional distance",
+    "heroAlt": "A solitary figure beside an open doorway casts a long shadow.",
     "url": "https://amidthenoise.com/writing/ni-siquiera-lo-intento",
     "status": "Scheduled"
   },
   {
     "pubDate": "2027-06-27",
     "title": "Civilization Leaves Fossils",
-    "subtitle": "The clues are not the thing. They are evidence of the thing.",
+    "subtitle": "How the world we inherited reveals the world that built it.",
     "slug": "civilization-leaves-fossils",
-    "description": "A cemetery, a glass door, a city boundary, an old symbol. Civilization leaves low-information artifacts behind, fragments that reveal the larger systems that produced them.",
+    "description": "A glass door in Palo Alto and a cemetery outside Altus, Oklahoma, reveal how two vanished towns still shape everyday life.",
     "tags": [
       "History",
       "Systems Thinking",
@@ -5661,7 +5714,7 @@
     ],
     "tier": "tier-1",
     "heroImage": "/images/writing/civilization-leaves-fossils.png",
-    "heroAlt": "Fragments of civic history including cemetery markers, historic lettering, map boundaries, and symbolic artifacts arranged like fossils awaiting interpretation.",
+    "heroAlt": "Headstones and iron fencing in a prairie cemetery beneath a row of trees.",
     "url": "https://amidthenoise.com/writing/civilization-leaves-fossils",
     "status": "Scheduled"
   },
@@ -5685,12 +5738,12 @@
   {
     "pubDate": "2027-07-06",
     "title": "The Signals We Ignore",
-    "subtitle": "What songs, poems, and everyday conversations can tell us about a nation",
+    "subtitle": "What songs, poems, and everyday conversations can tell us about a nation.",
     "slug": "signals-we-ignore",
     "description": "The most valuable signals are not always hidden. Sometimes they are simply ignored.",
     "tags": [
       "National Security",
-      "Signal Intelligence",
+      "Cultural Analysis",
       "Civic Systems"
     ],
     "tier": "tier-1",
@@ -5704,7 +5757,7 @@
     "title": "The Roundhouse That Isn't There",
     "subtitle": "Most people in Altus drive past it without knowing it ever existed.",
     "slug": "the-roundhouse-that-isnt-there",
-    "description": "A forgotten railroad roundhouse survived for decades in family stories. Aerial photographs revealed the rest of the story.",
+    "description": "I remember the deep red brick and the curve of the Altus roundhouse. Decades later, I found that same curve in an aerial photograph.",
     "tags": [
       "Altus",
       "History",

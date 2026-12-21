@@ -2,7 +2,7 @@
 layout: "../../layouts/CaseStudyLayout.astro"
 title: "Does Amanda Really Need That?"
 description: "In 2009, I introduced personas to a skeptical group of stakeholders while helping redesign Safeway’s careers website. A workshop centered on two fictional job candidates changed how the room evaluated content, navigation, and the information prospective employees needed to make a decision."
-listingDescription: "I introduced personas to a skeptical group of stakeholders while helping redesign Safeway’s careers website. By the end of the workshop, people who had questioned the value of fictional applicants were arguing on their behalf. Those conversations helped shape four employment paths and the content accompanying each."
+listingDescription: "I introduced personas to skeptical stakeholders during the redesign of Safeway’s careers website, contrasting a high school student with a licensed pharmacist. By the end of the workshop, people who had questioned fictional applicants were arguing on their behalf, shaping four paths: Stores, Pharmacy, Warehouse, and Corporate."
 company: Safeway
 role: UX Design Consultant
 timeframe: "2009"
