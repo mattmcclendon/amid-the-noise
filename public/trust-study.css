@@ -22,6 +22,15 @@
 .trust-study button { font:inherit; border:1px solid #938977; background:white; border-radius:5px; padding:8px 12px; margin:10px 5px 0 0; cursor:pointer}
 .trust-study button:disabled { opacity:.5; cursor:default}
 .trust-study #apply { background:#24564d; color:white}
+.trust-study #reset {
+  background:none;
+  border:0;
+  color:#24564d;
+  text-decoration:underline;
+  text-underline-offset:.2em;
+}
+.trust-study #reset:hover { text-decoration-thickness:2px }
+.trust-study #reset:focus-visible { outline:2px solid currentColor; outline-offset:2px }
 .trust-study aside { padding:14px; background:#f6f5f0; overflow-wrap:anywhere; margin:10px 0}
 .trust-study code { overflow-wrap:anywhere}
 .trust-study output { display:block; margin-top:12px}
