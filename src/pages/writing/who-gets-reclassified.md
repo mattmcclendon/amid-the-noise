@@ -21,6 +21,12 @@ I have spent a fair amount of my professional life designing software that deter
 
 At [Wells Fargo](/work/wells-fargo/), the consequences of classification became considerably more interesting. A mortgage banker needed to understand how a system arrived at a decision, what information contributed to it, and under what circumstances someone with the appropriate authority could override it.
 
+Growing up in Altus, Oklahoma, home to a major Air Force base, I remember a surprising amount of panic among some of the men at the Masonic lodge over the circumference of their necks.
+
+I have long since forgotten the particulars, although I distinctly remember conversations about having to get the situation under control fairly quickly or risk being discharged from the Air Force.
+
+In 1991, the Air Force [revised its weight management program](https://airweaassn.org/observer/1991/199106.pdf#page=3) to incorporate body-fat calculations involving measurements of the neck and abdomen for men. Repeated failure to meet the standards could result in [administrative separation](https://digitalarchives.aum.edu/sites/default/files/2025-02/Thesis_018_O%27Connors.pdf#page=29). I cannot say with any certainty that this was the particular policy responsible for those conversations, but I remember the anxiety surrounding them remarkably well.
+
 I have participated in more conversations about the contents of a dropdown menu than I would care to admit.
 
 As a gay man who came out in southwestern Oklahoma in the early 1990s, I also have a rather personal appreciation for the significance of being included in one.
