@@ -1,138 +1,47 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "Conflicting Clarity"
-subtitle: "Why teams struggle to align on what their MVP is really for."
-description: "Most teams do not struggle to define an MVP technically. They struggle to align on what uncertainty the MVP is supposed to reduce."
+subtitle: "How product teams agree on an acronym and disagree on the work."
+description: "A San Francisco startup asked me to help twenty people agree on an MVP. An hour together revealed how differently they understood the problem their company existed to solve."
 pubDate: "2026-09-13"
-heroImage: "/images/writing/conflicting-clarity.png"
-heroAlt: "A wall covered in colorful sticky notes arranged into collaborative affinity diagrams"
-tags: ["Product Strategy", "Systems Thinking", "AI"]
+heroImage: "/images/writing/conflicting-clarity.webp"
+heroAlt: "Workshop sticky notes grouped by competing definitions of an MVP and the uncertainties each might resolve."
+tags: ["Product Strategy", "Systems Thinking", "Organizational Behavior"]
 tier: "tier-1"
 ---
 
-Last week I ran a 1-hour MVP workshop with a cross-functional group in San Francisco. Founders, designers, engineers, operators. About twenty people total.
+A stealth startup in San Francisco invited me to [facilitate a workshop](/writing/papers/designing-the-collaborative-surface/) on minimum viable products based on my experience with the [Accelerator at CA Technologies](/writing/field-studies/ca-technologies/). The company was experiencing considerable internal disagreement about what its MVP should be, and I had an hour with approximately twenty people to help them resolve it.
 
-We did a simple exercise. Sticky notes. Definitions of MVP. Current blockers. Where projects tend to drift.
+It became apparent fairly early in the conversation that they were having difficulty articulating the problem they intended to solve.
 
-What surprised me was this:
+We started with a fairly conventional exercise involving sticky notes, individual definitions of an MVP, current blockers, and the places where everyone felt the project was losing direction. Among the founders, designers, engineers, and operators in attendance, there was surprisingly little disagreement about the textbook definition of a minimum viable product. There was substantially more disagreement about what theirs was supposed to accomplish.
 
-Nobody seemed confused about what an MVP *is*.
+My impression was that much of the room regarded the MVP as a means of establishing a commercial toehold in the market. I approached it primarily as an opportunity to gather information that would influence subsequent product and investment decisions.
 
-Everyone already knew the textbook answer.
+Having worked extensively with [Lean Startup](https://theleanstartup.com/principles) methodologies inside the Accelerator at CA Technologies, I had become particularly interested in how quickly we could get an MVP generating useful telemetry. We wanted to understand what people actually did with a product, which assumptions survived contact with prospective customers, and whether the opportunity justified further investment. Occasionally, a relatively inexpensive experiment could save us the considerable expense of building something nobody particularly wanted.
 
-The friction showed up somewhere else.
+One of the more interesting experiences I had at CA involved a venture exploring the extraction of professional skills from email correspondence. I could have given you a reasonably accurate estimate of the design and engineering effort required to build that capability. Determining whether a prospective customer would permit us to examine their employees’ email in the first place required a conversation.
 
-One team thinks MVP means:
-“Get something in market fast.”
+I suggested to the group in San Francisco that there was a reasonable possibility that many of their earliest customers would no longer be customers by the time they pursued a Series A investment.
 
-Another thinks:
-“Test assumptions before we overcommit.”
+That observation was met with a fair amount of scoffing.
 
-Another thinks:
-“Build the core experience properly.”
+Someone willing to spend time with an emerging company, tolerate an incomplete product, participate in interviews, and accommodate frequent changes may have very different expectations from someone evaluating a mature commercial offering against several established competitors. The product itself may change substantially during that interval, along with its pricing, distribution, target market, and even the identity of the person authorized to purchase it.
 
-All reasonable. All defensible.
+I walked them through some of my experiences at CA, the differences between early adopters and mainstream customers, and how substantially a company's understanding of its market could evolve during those early stages of development. Ultimately, it was venture capital data supporting that position that turned the room.
 
-The problem is those definitions pull in different directions.
+I found that experience particularly interesting given what I had already observed among the participants.
 
-So you end up with teams saying “we need an MVP” while quietly optimizing for completely different outcomes.
+Disagreement over a particular idea appeared to diminish the perceived value of virtually everything else the person advocating it had to say. Once two people had established opposing positions, their willingness to entertain one another's subsequent observations deteriorated remarkably quickly. I had come fairly close to experiencing it myself, despite having been invited into the room specifically for my experience in the subject.
 
-That felt strangely familiar to me. I’ve seen versions of this inside larger organizations too. Especially in enterprise software.
+I have encountered similar situations in much larger organizations. Two executives can agree on a product roadmap, approve the same budget, and authorize the same engineering resources while holding fundamentally different opinions about what business they are in. Whether you believe you are building [a technology company or a media company](/writing/paper-or-plastic/), for example, has enormous implications for where you invest, whom you hire, what you measure, and what you ultimately consider valuable. You can spend a surprising amount of time debating individual features before anyone discovers that disagreement.
 
-You’ll have ten people sprinting toward “the MVP” through Jira tickets and standups and roadmap meetings...
+By the end of the workshop, I had a much better understanding of why this particular group had experienced so much difficulty defining its MVP. Several people were quite clear about what they wanted to build. They were operating from different understandings of what the company existed to accomplish.
 
-…but if you stop and ask:
+I left them with a solid plan. I never had the opportunity to see what they ultimately built. The startup subsequently dissolved over internal disagreements.
 
-> What are we actually trying to learn right now?
+One of the disciplines I have had to develop as a consultant is remembering the scope of the engagement, particularly when I can see problems extending well beyond it.
 
-…the answers can vary wildly.
+I was there to help them define an MVP.
 
----
-
-## The problem with “minimum”
-
-I kept coming back to the word *minimum*.
-
-I think it’s overloaded.
-
-Sometimes minimum means:
-- least engineering effort
-- fastest possible ship date
-- smallest feature set
-- quickest path to validation
-
-Those are not the same thing at all.
-
-A team can optimize aggressively for one while quietly undermining another.
-
-This also explains why so many organizations overbuild.
-
-Not because they lack discipline.
-
-Because nobody aligned on what uncertainty the MVP was supposed to reduce in the first place.
-
-- Customer behavior?
-- Market demand?
-- Usability?
-- Stakeholder confidence?
-- Revenue potential?
-
-Those lead to very different MVPs.
-
----
-
-## AI and the disappearing pause
-
-One participant wrote something on a sticky note that stuck with me:
-
-> “AI-assisted product + design is harder to simplify.”
-
-I don’t think they meant AI tools are bad.
-
-I think they were describing a feeling.
-
-Building now feels *easy*.
-
-You can prototype faster. Generate faster. Ship faster. Iterate faster.
-
-Which sounds great until you realize the reflective pause before building is disappearing.
-
-That small moment where a team sits together and asks:
-
-> Wait. What are we actually trying to learn from this?
-
-AI accelerates execution beautifully.
-
-It does not automatically improve intention.
-
-In some ways it may actually reward momentum before clarity.
-
-That feels important.
-
-Because most teams don’t overbuild because they’re reckless.
-
-They overbuild because motion feels productive, especially when the cost of producing artifacts keeps approaching zero.
-
-The discipline of *not* building has to become intentional.
-
-That is not a tooling problem.
-
-It is a human one.
-
----
-
-## What the strongest teams do differently
-
-The strongest teams I’ve worked with weren’t necessarily the fastest builders.
-
-They were the clearest about:
-- why they were building this version
-- for which audience
-- to reduce which uncertainty
-- and what signal would determine the next move
-
-That clarity changes everything.
-
-Otherwise “MVP” becomes a deadline label attached to motion.
-
-Not learning. Not strategy. Just momentum. 🫠
+I was not there to save the world.

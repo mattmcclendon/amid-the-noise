@@ -3720,17 +3720,17 @@
   {
     "pubDate": "2026-09-13",
     "title": "Conflicting Clarity",
-    "subtitle": "Why teams struggle to align on what their MVP is really for.",
+    "subtitle": "How product teams agree on an acronym and disagree on the work.",
     "slug": "conflicting-clarity",
-    "description": "Most teams do not struggle to define an MVP technically. They struggle to align on what uncertainty the MVP is supposed to reduce.",
+    "description": "A San Francisco startup asked me to help twenty people agree on an MVP. An hour together revealed how differently they understood the problem their company existed to solve.",
     "tags": [
       "Product Strategy",
       "Systems Thinking",
-      "AI"
+      "Organizational Behavior"
     ],
     "tier": "tier-1",
-    "heroImage": "/images/writing/conflicting-clarity.png",
-    "heroAlt": "A wall covered in colorful sticky notes arranged into collaborative affinity diagrams",
+    "heroImage": "/images/writing/conflicting-clarity.webp",
+    "heroAlt": "Workshop sticky notes grouped by competing definitions of an MVP and the uncertainties each might resolve.",
     "url": "https://amidthenoise.com/writing/conflicting-clarity",
     "status": "Published"
   },
