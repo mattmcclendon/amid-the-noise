@@ -19,7 +19,7 @@ I was traveling to Stony Brook to work with one of my startups in the [CA Techno
 It was an overcast afternoon, the trees were bare, and the street was remarkably quiet. The house occupies an oddly proportioned lot between two larger homes, with the backyard running down to the water. I stood outside the wrought-iron fence and took a photograph of myself. Considering I had just gotten off a red-eye into JFK, I looked remarkably pleased with myself.
 
 <figure class="publication-figure" style="width:100%;max-width:480px;margin:28px auto">
-  <div style="aspect-ratio:6/5;overflow:hidden"><img src="/images/writing/amityville-author.webp" width="1280" height="1704" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover;object-position:50% 37%;margin:0;border:0" alt="Matthew smiling outside the black fence, with the Amityville house and its rectangular attic windows behind him."></div>
+  <div style="aspect-ratio:6/5;overflow:hidden"><img src="/images/writing/amityville-author.webp" width="1280" height="1704" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover;object-position:50% 37%;margin:0" alt="Matthew smiling outside the black fence, with the Amityville house and its rectangular attic windows behind him."></div>
   <figcaption>Amityville, Long Island, New York.<br>Photograph by the author.</figcaption>
 </figure>
 
