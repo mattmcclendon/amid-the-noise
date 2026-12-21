@@ -1,145 +1,46 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "Who Gets Reclassified"
-subtitle: "How systems actually change once they harden"
-description: "Hardened systems don’t soften. They change when pressure forces them to redefine who and what they include."
+subtitle: "The consequences of changing who qualifies."
+description: "I’ve spent years designing software that determines who is entitled to what. The ending of Elysium got me thinking about two fields on an Ohio death certificate."
 pubDate: "2026-08-25"
-heroImage: "/images/writing/who-gets-reclassified.png"
-heroAlt: "Orbital telemetry arcs surrounding Earth, with some paths fading or breaking off"
+revisionDate: "2026-12-21"
+heroImage: "/images/writing/who-gets-reclassified.webp"
+heroAlt: "A golden light shines through an open gateway between two lanes closed by barriers."
 tags: ["Systems", "Signal", "Civic Systems"]
 tier: "tier-2"
 ---
 
-Systems don’t soften.
+One of the things I particularly enjoyed about the ending of *Elysium* was how little additional engineering was required to resolve the central problem of the film.
 
-They either absorb pressure or they redefine who and what they include.
+The medical equipment worked beautifully. The spacecraft were perfectly capable of transporting medical assistance to Earth. The infrastructure necessary to deliver healthcare to an enormous population already existed. Once the inhabitants of Earth were registered as citizens of Elysium, the automated systems began dispatching medical assistance to the very people they had previously excluded.
 
----
+Someone changed the definition of a citizen.
 
-## The hinge
+I have spent a fair amount of my professional life designing software that determines who is entitled to what. At [Autodesk](/work/autodesk-composing-the-transition/), that involved licenses, subscriptions, permissions, organizational relationships, and access to computational resources. Two engineers sitting six feet apart, working for the same company on the same project, could have entirely different experiences attempting to perform precisely the same operation with precisely the same software.
 
-That distinction matters once a system hardens. At that point, it is no longer searching for better answers. It is protecting a working model.
+At [Wells Fargo](/work/wells-fargo/), the consequences of classification became considerably more interesting. A mortgage banker needed to understand how a system arrived at a decision, what information contributed to it, and under what circumstances someone with the appropriate authority could override it.
 
-The rules are set. The outcomes are predictable. The system knows what it values because it has been optimized around those values.
+I have participated in more conversations about the contents of a dropdown menu than I would care to admit.
 
-Change does not come from better explanations.
+As a gay man who came out in southwestern Oklahoma in the early 1990s, I also have a rather personal appreciation for the significance of being included in one.
 
-It comes from pressure the system cannot absorb without changing what it protects.
+In July 2013, James Obergefell and John Arthur traveled from Ohio to Maryland to get married. Arthur was dying of ALS, and moving him was sufficiently difficult that the ceremony took place aboard a medical transport aircraft sitting on the tarmac in Baltimore. They returned home to Ohio, where their marriage was not recognized under state law. Arthur died three months later.
 
-Nothing about the system needs to improve. The technology can stay the same. The rules can remain intact. The structure can hold.
+Among the issues the couple had taken to federal court was how the state of Ohio intended to complete John Arthur’s death certificate.
 
-The only thing that has to change is who qualifies.
+On July 22, 2013, a [federal judge issued an order](https://s3-us-west-2.amazonaws.com/ftm-assets/ftm/archive/files/pdfs/ObergefellvKasichGranted.pdf) requiring the state to recognize Arthur as married and Obergefell as his surviving spouse when the time came to issue that document.
 
-That move feels small. It is not.
+The administrative infrastructure necessary to accommodate both men had existed for generations.
 
-It is the mechanism.
+Two years later, [*Obergefell v. Hodges*](https://www.law.cornell.edu/supremecourt/text/14-556) established the constitutional right of same-sex couples to marry throughout the United States. Courthouses already issued marriage licenses. Employers already administered spousal benefits. Insurance companies already understood how to add a spouse to a policy. An extraordinary amount of American civic and commercial infrastructure had been built around a relationship that millions of Americans were prohibited from entering.
 
----
+I think about the disparity between the enormous effort required to secure that recognition and the relative simplicity of recording it.
 
-## Reclassification
+There are perfectly legitimate reasons to establish eligibility requirements. I would prefer that the people administering my bank account, medical records, and voting registration take those distinctions seriously. Having worked inside some of those systems, I also appreciate how easily a decision made years earlier can acquire an almost biblical authority simply because it has survived several generations of software development.
 
-The cleanest form of change is administrative on the surface.
+Somewhere along the way, a policy becomes a business requirement. A business requirement becomes a validation rule. The validation rule survives a platform migration, three reorganizations, and the departure of everyone who participated in the original discussion. Eventually, someone asks why a particular person cannot complete a transaction and receives an entirely accurate explanation of what the software will allow.
 
-“Not eligible” becomes “eligible.”  
-“External” becomes “internal.”  
-“Exception” becomes “case type.”
+I have been in enough design reviews to know how much easier it is to establish what a system currently permits than to identify the person authorized to reconsider it.
 
-The system does not become kinder. It becomes inclusive in a new way.
-
-The same rules now produce different outcomes.
-
-Reclassification is often framed as policy adjustment. In practice, it is structural change expressed quietly.
-
----
-
-## Cost realignment
-
-Systems harden around what is cheap to enforce.
-
-They begin to shift when the cost of the current behavior exceeds the cost of changing it.
-
-That cost can take different forms. Financial strain. Operational drag. Legal exposure. Reputational damage.
-
-The system does not respond to the argument. It responds to the imbalance.
-
-Once preservation becomes more expensive than adaptation, the logic flips.
-
----
-
-## Constraint injection
-
-Sometimes the system is forced to operate under rules it did not choose.
-
-A court ruling. A capacity limit. A mandate that redraws the boundary of what is allowed.
-
-This does not persuade the system. It redefines the space it operates within.
-
-The system adjusts because it has to.
-
-Compliance comes first. Alignment may follow later.
-
----
-
-## Interface breach
-
-People do not wait for systems to evolve.
-
-They route around them.
-
-Informal networks emerge. Shadow processes take hold. Workarounds become normalized.
-
-At scale, these paths either get absorbed or force a redesign.
-
-This is how change often begins without permission.
-
-The system eventually notices what it can no longer control.
-
----
-
-## Narrative collapse
-
-Every system carries a story about itself.
-
-Why it exists. Who it serves. What makes it fair.
-
-Sometimes the structure holds while the story fails.
-
-The explanations stop working. Trust erodes. Internal alignment fractures.
-
-At that point, preservation becomes harder to justify.
-
-Narrative collapse does not guarantee change. It creates the opening.
-
-Something else still has to move.
-
----
-
-## The boundary
-
-Not all self-preservation is failure.
-
-Some systems must defend their integrity to function at all. Without that, they collapse under pressure or manipulation.
-
-The question is not whether a system protects itself.
-
-The question is what it chooses to protect.
-
-Reclassification changes who is protected.  
-Cost realignment changes what is worth protecting.  
-Constraints change what can be protected.  
-Interface breaches change how protection happens.  
-Narrative collapse changes why protection is justified.
-
-Same system.
-
-Different boundary.
-
----
-
-## Where to start
-
-If you want to change a system, don’t start by explaining it.
-
-Start by asking what it protects.
-
-Then ask what would force that answer to change.
+That was what interested me about the ending of [*Elysium*](/writing/elysium-wasnt-broken/). I have a pretty good idea how many meetings, legal opinions, legislative sessions, elections, demonstrations, and lawsuits would have preceded anyone on Earth getting permission to make that particular change. I suspect the person ultimately responsible for implementing it might have had a relatively uneventful afternoon.
