@@ -26,7 +26,7 @@ Years later, I actually bid on one of the original painted production cels showi
 
 I did not win it.
 
-The fact that I tried probably explains more about what eventually became *Queen’s Triad* than I realized at the time.
+The fact that I tried probably explains more about what eventually became [*Queen’s Triad*](/writing/books/queens-triad/) than I realized at the time.
 
 There is a small continuity gap between “Angel One” and “11001001.” At the end of one episode, the *Enterprise* has survived a shipwide viral outbreak and resumes its mission. At the beginning of the next, the ship arrives at Starbase 74 a week late. Riker gives a passing explanation that the *Enterprise* was unexpectedly delayed at Omicron Pascal, which is exactly the sort of line television uses efficiently: something happened, the audience does not need to know what, and we are moving on.
 
