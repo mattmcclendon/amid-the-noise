@@ -1,0 +1,32 @@
+.trust-study { color-scheme:light; color:#252725; font:15px/1.5 system-ui,sans-serif; margin:3em 0; text-align:left}
+.trust-study * { box-sizing:border-box}
+.trust-study fieldset { min-width:0}
+.trust-study h3 { margin:0 0 .65em; color:#252725}
+.trust-study code { font-size:.92em; color:#225d50}
+.trust-study figcaption { color:var(--text)}
+.trust-study section { background:white; border:1px solid #dad7ce; padding:clamp(12px,3vw,32px); border-radius:9px}
+.trust-study h3 { margin:0 0 .65em; font:normal 25px/1.2 Georgia}
+.trust-study figcaption { color:#605e55; font-size:14px; margin:12px 0}
+.trust-study table { width:100%; border-collapse:collapse; margin-top:18px; table-layout:fixed}
+.trust-study td, .trust-study th { text-align:left; padding:10px 6px; border-bottom:1px solid #e7e4db; overflow-wrap:anywhere}
+.trust-study thead { background:#f5f3ed}
+.trust-study tbody th { font-weight:400}
+.trust-study td:last-child, .trust-study output { color:#225d50; font-weight:600}
+.trust-study tr.off td { color:#716d66; font-weight:400}
+.trust-study small { display:block; color:#645944; font-size:13px; margin-bottom:1em}
+.trust-study fieldset { border:0; margin:1em 0; padding:0}
+.trust-study legend { font-weight:600}
+.trust-study label { display:block; padding:10px 0; cursor:pointer}
+.trust-study input { accent-color:#24564d}
+.trust-study label:has(:checked) { color:#174e44; background:#eff6f3}
+.trust-study button { font:inherit; border:1px solid #938977; background:white; border-radius:5px; padding:8px 12px; margin:10px 5px 0 0; cursor:pointer}
+.trust-study button:disabled { opacity:.5; cursor:default}
+.trust-study #apply { background:#24564d; color:white}
+.trust-study aside { padding:14px; background:#f6f5f0; overflow-wrap:anywhere; margin:10px 0}
+.trust-study code { overflow-wrap:anywhere}
+.trust-study output { display:block; margin-top:12px}
+.trust-study summary { cursor:pointer}
+.trust-study details { margin-top:12px}
+@media(max-width:580px) { .trust-study table { font-size:13px}
+.trust-study td,.trust-study th { padding:8px 3px}
+}
