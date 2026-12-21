@@ -1,67 +1,52 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "Copy, Paste, and the Myth of the Inventor"
-subtitle: "Most things arrive carrying more people than history remembers."
-description: "Innovation rarely emerges from a single flash of genius. More often, it accumulates through refinement, mentorship, and invisible lineage."
+subtitle: "What I remember about Larry Tesler."
+description: "Larry Tesler was my boss at Yahoo. In all our conversations, I can’t recall ever discussing copy and paste. We were too busy talking about what we were going to do next."
 pubDate: "2026-09-03"
-heroImage: "/images/writing/copy-paste-and-the-myth-of-the-inventor.png"
-heroAlt: "Fragmented monochrome interface elements layered over archival-style portraits and geometric forms"
+revisionDate: "2026-12-21"
+heroImage: "/images/writing/copy-paste-and-the-myth-of-the-inventor.webp"
+heroAlt: "Portrait of Larry Tesler alongside a classic Edit menu with Copy highlighted and a diagram of a double-click."
 tags: ["Systems", "Design", "Signal"]
 tier: "tier-1"
 ---
 
-Most people know copy and paste.
+I learned that my former boss had died from a succession of memes about the death of the man who invented copy and paste.
 
-Very few know Larry Tesler.
+I found that particularly irritating.
 
-I knew Larry at Yahoo. Years later, he nearly hired me at 23andMe before the company became the kind of place people casually reference in documentaries about Silicon Valley. At the time, none of that felt historic. It felt like work. Conference rooms. Product conversations. Smart people arguing over details most users would never consciously notice.
+His name was [Larry Tesler](https://www.theguardian.com/technology/2020/feb/28/larry-tesler-obituary).
 
-Larry just happened to be one of the people in those rooms.
+Larry was my boss at Yahoo, and years later he approached me about joining him at 23andMe. I did not get the job, unfortunately. He was an extraordinarily intelligent, kind, soft-spoken man with a remarkably calm demeanor. It was easy to look to Larry as something of a father figure. He took a genuine interest in the professional development of the people around him and thoroughly enjoyed watching them grow.
 
-Only later did I fully appreciate how much of modern computing quietly carried his fingerprints.
+When I first met him, I had absolutely no idea who he was.
 
-Tesler belonged to a generation of computing pioneers whose ideas became so successful they effectively disappeared into normal life. Most people do not think about where copy and paste came from any more than they think about who invented the stoplight. Once infrastructure becomes ordinary, the names attached to it begin to evaporate.
+I had wanted to work in Silicon Valley for as long as I could remember. I think Larry was largely responsible for teaching me to appreciate the company I was keeping once I got there. Some of the people sitting across conference tables from me had already fundamentally changed the way human beings interacted with computers. Others were in the process of doing it.
 
-Meanwhile, culture prefers inventors with stage presence.
+We were pioneers.
 
-That version of innovation is easier to package. Easier to market. Easier to remember.
+In all the conversations I had with Larry, I cannot recall ever discussing [Xerox PARC, his years at Apple, or the origins of copy and paste](https://archive.computerhistory.org/resources/access/text/2014/08/102746675-05-01-acc.pdf). We were generally too busy discussing what we were going to do next.
 
-One person. One breakthrough. One moment where the future suddenly arrives fully formed.
+Larry was a particularly enthusiastic opponent of modal software. His California license plate read NOMODES, and he famously wore a T-shirt bearing the instruction *Don't Mode Me In*. Anyone who has ever inadvertently activated the Insert key and watched perfectly good sentences disappear while attempting to add a few words to a document has some appreciation for what annoyed Larry.
 
-Real technology rarely works that way.
+He was also responsible for what eventually became known as [Tesler’s Law of the Conservation of Complexity](https://lawsofux.com/teslers-law/). Every system contains a certain amount of irreducible complexity. Someone has to deal with it. One of the fundamental responsibilities of a designer is determining how much of that burden can reasonably be assumed by the people building the software before it reaches the person using it.
 
-The farther I moved into design and systems work, the harder it became to believe in the lone genius version of history. Most meaningful breakthroughs seemed to emerge from layers of prior thinking. Someone develops an underlying concept. Years later, someone else figures out how ordinary people might actually live with it. Another team refines the interface. Another company scales the distribution. Eventually the public compresses the entire story into a single recognizable face.
+I have spent much of my professional life working through that particular problem.
 
-Steve Jobs became that face for a generation of consumer technology.
+Steve Jobs had extraordinary instincts for recognizing when a technology was ready to become part of ordinary life and what needed to happen to get it there. I have enormous respect for what he accomplished at Apple. A ninety-minute product introduction does, however, lend itself to a much better documentary than twenty years of people arguing about how to select a word.
 
-That is not an insult. Apple changed the trajectory of modern computing. Jobs had extraordinary instincts around integration, taste, simplification, and emotional resonance. He understood that technology is not experienced as engineering. It is experienced as friction, clarity, confusion, delight, intimidation, momentum.
+It occurred to me recently that I am approaching the age Larry was when I worked for him. I understand his enthusiasm for watching other people develop much better than I did at the time.
 
-That understanding mattered.
+One of the founders I coached on pitching his company and developing his confidence is now the CEO of a rapidly growing startup valued, as I understand it, at approximately $200 million. I still have videos of those early sessions. I am enormously proud of him. I hope I helped him a little along the way. What he accomplished was entirely his own doing.
 
-At the same time, many of the ideas associated with Apple existed long before Apple refined them into mass adoption. The graphical interface. The mouse. Portable computing. Touch interaction. Even the smartphone itself existed in rougher forms before the iPhone arrived and reorganized the category around usability and coherence.
+I loved having a design team at the [CA Technologies Accelerator](/work/ca-technologies/). I enjoyed contributing to improvements at [Audible](/work/which-contract-terms-apply/). Hell, I even loved having a team at a [vote center in Santa Clara County](/work/santa-clara-county-registrar-of-voters/), where one of our election aides suggested during our very first huddle that we operate a dignity-first vote center. We built a remarkably strong team around a set of values we had agreed upon before processing a single ballot.
 
-History tends to flatten that distinction because refinement is difficult to dramatize. A keynote is easier to narrate than twenty years of accumulated interface thinking.
+I have been thinking about Larry quite a bit lately while reconstructing my own professional history and trying to remember all the people who contributed to the work I have been fortunate enough to do.
 
-Larry understood interface thinking deeply.
+In 2012, Larry published [*A Personal History of Modeless Text Editing and Cut/Copy-Paste*](https://worrydream.com/refs/Tesler_2012_-_A_Personal_History_of_Modeless_Text_Editing_and_Cut-Copy-Paste.pdf). In describing the development of the Gypsy text editor at Xerox PARC, he acknowledged the contributions of the people who had developed the earlier Bravo editor, upon which Gypsy was built, and credited Beverly McHugh with conducting the usability research that helped refine its interface.
 
-One of the things I remember most about that era was how much attention serious designers and technologists paid to reducing unnecessary friction. Not adding complexity. Removing it. The work often felt less like inventing something from nothing and more like slowly uncovering the shape something should have had all along.
+I was particularly delighted by his account of the difficulty he had experienced developing a satisfactory method of selecting an individual word. After several of Larry’s proposals had failed, his colleague Tim Mott came up with the idea of double-clicking.
 
-That kind of contribution rarely photographs well.
+Nearly four decades later, Larry summarized what he had learned from the experience.
 
-You can see the same pattern all over technology. The public remembers the founder, the product launch, the breakthrough moment. Meanwhile entire generations of researchers, designers, engineers, operations teams, and mentors quietly disappear into the background once their ideas become ordinary enough to stop looking innovative.
-
-I think about that more now than I used to.
-
-Especially after Larry passed in 2020.
-
-Most people using computers today have benefited from ideas he helped normalize without ever hearing his name. There is something strangely beautiful about that. A little sad too. The work became infrastructure. Invisible in the way successful infrastructure usually does.
-
-Maybe that is the real shape of innovation.
-
-Not lightning.
-
-Accumulation.
-
-Not a single inventor standing alone at the edge of history, but thousands of people handing incomplete ideas to each other across decades until something finally becomes simple enough for the rest of us to use without thinking about it.
-
-Most things arrive carrying more people than history remembers.
+*Lesson learned: You don’t have all the answers. Team up.*
