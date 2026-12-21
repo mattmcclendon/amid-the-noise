@@ -3737,16 +3737,16 @@
   {
     "pubDate": "2026-09-15",
     "title": "Designing Trust Inside Modern Data Infrastructure",
-    "subtitle": "How semantic systems and cognitive legibility transform data platforms into decision environments",
+    "subtitle": "What three Dremio customers reveal about designing for trust.",
     "slug": "designing-trust-inside-modern-data-infrastructure",
-    "description": "Across healthcare, financial services, and enterprise infrastructure, the same pattern kept emerging: modern data systems did not fail at storage or compute. They failed at interpretation.",
+    "description": "What FactSet, NetApp, and TransUnion taught me about designing for trust, from the time it takes to answer a question to deciding which data should travel at all.",
     "tags": [
       "FIELD STUDY",
       "DECISION SYSTEMS",
       "ENTERPRISE SYSTEMS"
     ],
     "tier": "tier-1",
-    "heroImage": "/images/writing/designing-trust-inside-modern-data-infrastructure.png",
+    "heroImage": "/images/writing/designing-trust-inside-modern-data-infrastructure.webp",
     "heroAlt": "Abstract layered data structures resolving into clear pathways",
     "url": "https://amidthenoise.com/writing/designing-trust-inside-modern-data-infrastructure",
     "status": "Published"

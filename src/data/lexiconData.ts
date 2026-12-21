@@ -61,10 +61,10 @@ export const conceptGroups: LexiconSectionData[] = [
       },
       {
         title: 'Designing Trust Inside Modern Data Infrastructure',
-        href: '/writing/field-studies/dremio',
+        href: '/writing/designing-trust-inside-modern-data-infrastructure/',
         meta: 'Field Study',
         description:
-          'A field study on semantic systems, lineage, and cognitive legibility inside modern data infrastructure.',
+          'How query speed, self-service analytics, and access controls shape trust at FactSet, NetApp, and TransUnion.',
       },
     ],
     additionalTitle: 'Additional emerging concepts',
