@@ -1,68 +1,52 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "The First Calm Room"
-subtitle: "Recovery began the moment I stopped performing long enough to simply exist."
-description: "A reflection on Muriel Wright, private rooms, recovery, and the strange disorientation of entering an environment where identity maintenance finally stopped."
+subtitle: "The unexpected comfort of my own company."
+description: "I’ve slept on $5,000 mattresses. I still miss the twin XL, the blue blanket, and the crickets outside my window at Muriel Wright."
 pubDate: "2026-09-08"
-heroImage: "/images/writing/the-first-calm-room.png"
-heroAlt: "A quiet, minimally furnished room lit by soft morning light."
-tags: ["RECOVERY", "IDENTITY", "REFLECTION"]
+heroImage: "/images/writing/the-first-calm-room.webp"
+heroAlt: "Illustration of sunlight falling across poems taped above a twin bed with a blue blanket at Muriel Wright."
+tags: ["Recovery", "Identity", "Reflection"]
 tier: "tier-2"
 ---
 
-One of the strangest moments in recovery was realizing how much energy I had spent performing being okay.
+I have had bedrooms in homes I owned and rented that I preferred to some of the rooms I have stayed in at the Ritz-Carlton.
 
-Not just professionally. Socially too.
+Mulberry jacquard sheets, blankets that absolutely had to be made of 100 percent organic natural fibers, a $5,000 Tempur-Pedic mattress, lighting from Pottery Barn, motorized blinds and draperies, and virtually everything controlled by voice. I was on my fourth Tempur-Pedic. I even had [Withings sleep trackers](https://www.withings.com/en-us/products/sleep) underneath the mattress so I could collect telemetry on my own sleep.
 
-What I wore. How I sounded. Whether I seemed intelligent enough, successful enough, stable enough, interesting enough, together enough. Even during collapse, part of my mind was still trying to manage perception.
+I put an extraordinary amount of thought into the experience of occupying my own bedroom.
 
-Then I arrived at Muriel Wright.
+One of my favorite bedrooms was in a former juvenile detention facility in the hills above San Jose.
 
-We are fortunate there. Everyone gets a private room.
+During my ninety days at [Muriel Wright](https://www.telecarecorp.com/muriel-wright-suds), a residential treatment facility, we were fortunate enough to have private rooms. Several of the guys who had recently been incarcerated remarked on the extraordinary luxury of having their own light switches. I had never given much thought to the privilege of deciding when to turn off a light.
 
-At first, I thought the room itself was the luxury.
+To me, the room felt a little like a monk’s cell. I had three large windows with modest curtains that I kept open, a small two-drawer dresser whose drawers fell out if you attempted to use them, a bedside table with a single drawer and a cubby, and a twin XL bed. Despite being situated on top of a hill, my particular vantage point afforded me a view of a small courtyard thoroughly fried by the California summer sun. It reminded me of Oklahoma in August.
 
-Eventually I realized it was something else.
+I ordered a blue tie-dye shag blanket, a YETI tumbler in a particularly handsome shade of yellow called Beekeeper, and a pillow from Amazon. What Muriel Wright considered a pillow and what I considered a pillow were two very different things.
 
-For ninety days, the outside world largely stopped demanding interpretation from me.
+I have no telemetry to support this observation, but I slept pretty damn well.
 
-I did not need to think about clothes very much because most of us barely had anything. I did not need to maintain an image. I did not need to project momentum. I did not need to perform competence while privately falling apart.
+I kept the YETI almost perpetually full of Nescafé French Roast, the instant coffee that comes in the glass jar. People occasionally cringe when I confess my affection for instant coffee, although I acquired that particular taste in the south of France and Vienna, so I feel absolutely no obligation to apologize for it.
 
-The room reduced life down to something almost unfamiliar.
+I looked forward to returning to my room throughout the day. I would get comfortable with my M1 MacBook Air and write, write, and write some more, occasionally taking a break to watch the third season of [*Star Trek: Strange New Worlds*](https://www.startrek.com/news/strange-new-worlds-july-17-season-3-premiere), which happened to be airing while I was there. As the weeks progressed, the wall beside my bed gradually disappeared beneath printed copies of the poems that would eventually become [*Exit Wounds*](/writing/exit-wounds/).
 
-Sleep. Reading. Writing. Meetings. Silence.
+<figure class="publication-figure">
+  <img src="/images/writing/muriel-wright-wall.webp" width="1200" height="904" loading="lazy" alt="Printed poems taped around three high windows beside my bed and blue tie-dye blanket." />
+  <figcaption><strong>Muriel Wright, June 21, 2025.</strong><br />The beginnings of <em>Exit Wounds</em>, taped to the wall beside my bed.</figcaption>
+</figure>
 
-Just being human.
+One of the more uncomfortable realizations I had during those ninety days was how much energy I had devoted to managing other people’s impressions of me. What I wore, how I sounded, whether I appeared sufficiently intelligent, successful, interesting, or emotionally stable. Even during some of the worst periods of my addiction, when virtually everything in my life was falling apart, I was still devoting an extraordinary amount of attention to how well I appeared to be handling it.
 
-That simplicity felt disorienting at first.
+I occasionally caught myself doing it at Muriel Wright. I would find myself mentally rehearsing an explanation for something, refining the language, anticipating questions, and constructing a considerably more composed version of myself than the one actually sitting on the bed.
 
-My nervous system kept waiting for interruption. It kept trying to restart old patterns of performance and self-management even though there was no real audience left to manage.
+Who exactly was I preparing all of this for?
 
-Sometimes I could feel my mind beginning to drift toward performance again, trying to construct a version of myself that sounded sharper, more polished, more in control than I actually felt.
+I suspect much of the value of that room was having very little available to distract me from the experience of being myself. I had a few possessions I was particularly fond of, a reasonably predictable schedule, and an abundance of time to become reacquainted with the person occupying the room.
 
-Whenever that happened, I would stop.
+It turns out I rather enjoyed his company.
 
-Take a breath.
+I experienced a good deal of anxiety as my discharge date approached. There were plenty of unresolved circumstances waiting for me outside Muriel Wright, and I had grown quite comfortable with [the life I had established inside it](/writing/the-hotel-and-the-hard-reset/).
 
-Then consciously return to being myself.
+I still miss that room.
 
-That may have been one of the most important skills recovery gave me.
-
-Not performance.
-Not reinvention.
-
-Interruption.
-
-The ability to notice when I was drifting away from myself and gently step back before the drift became identity again.
-
-The room itself was small, but cognitively it felt enormous.
-
-For the first time in a very long while, my attention was not fragmented across survival, presentation, instability, fear, desire, shame, and exhaustion all at once. The environment remained stable long enough for my mind to finally settle.
-
-That was where writing returned.
-
-Not because inspiration suddenly appeared, but because there was finally enough internal quiet to hear my own thoughts again.
-
-People often imagine recovery as dramatic transformation. My experience was quieter than that.
-
-Recovery began the moment I stopped trying to construct a person worth saving and allowed myself to simply be one.
+On particularly stressful days, I occasionally wish I could go back there for an afternoon, crawl underneath that ridiculous blue blanket, take a nap, and listen to the crickets outside my window.
