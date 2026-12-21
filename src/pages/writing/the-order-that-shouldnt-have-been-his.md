@@ -1,7 +1,7 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "The Order That Shouldn’t Have Been His"
-subtitle: "Authority, Identity, and the Gap Between Command and Control"
+subtitle: "Authority, identity, and the gap between command and control."
 description: "When institutions become too dependent on symbolic figures, operational legitimacy begins to dissolve around them."
 pubDate: "2026-09-22"
 heroImage: "/images/writing/the-order-that-shouldnt-have-been-his.png"
@@ -10,64 +10,20 @@ tags: ["Systems", "Signal", "Governance"]
 tier: "tier-1"
 ---
 
-I found it deeply unsettling that Jean-Luc Picard ordered the self-destruct aboard the *Stargazer* in the opening episode of *Star Trek: Picard* Season 2.
+In [*The Star Gazer*](https://www.startrek.com/news/recap-star-trek-picard-the-star-gazer), the opening episode of *Star Trek: Picard* Season 2, Guinan greets Jean-Luc Picard by his old rank. When he corrects her, she catches herself: *“Oh, excuse me. Admiral. But you’ll always be Captain to me.”* It plays as a warm moment of familiarity, yet it establishes the exact structural problem the episode runs into before Picard even sets foot aboard the *Stargazer*.
 
-Not because the decision itself was wrong.
+Later on the bridge, when the situation turns critical, Picard orders the self-destruct sequence himself. Strictly speaking, it is difficult to argue that he lacked the rank to weigh in on a crisis involving the whole fleet. Cristóbal Rios explicitly acknowledges him as the ranking officer earlier in the encounter, continues issuing tactical orders, and says *“We’re out of options!”* right before the sequence is initiated. Even in that frame, though, Rios held [responsibility for the crew and the vessel](/writing/even-the-enterprise-has-down-days/). Whatever authority Picard held over the larger engagement, I would have expected the destruction of the *Stargazer* to proceed through its commanding officer.
 
-Because it should not have been his order to give.
+Good institutional storytelling preserves legitimacy under pressure because it understands that authority is not merely symbolic; it is procedural, relational, and earned through role clarity. *Picard* bends toward Jean-Luc Picard gravitationally, and Patrick Stewart carries decades of narrative weight, so the story naturally re-centers him when the stakes peak. The problem is that doing so exposes something much larger about how institutions behave under stress. Organizations often become so dependent on symbolic figures that everyone else slowly stops behaving like they actually hold authority. A founder overrides the operator, an executive sits inside decisions nobody delegated upward, and eventually an admiral is giving orders on someone else’s bridge. Procedure stays visible on paper while legitimacy quietly migrates elsewhere.
 
-The *Stargazer* had a captain.
+I saw that exact pattern repeatedly early in my career. We would be using actual telemetry to make grounded decisions, only to have a founder or CEO ignore all of it, steer in a completely different direction, call the override innovation, and openly dismiss both us and our approach. I have no philosophical objection to a founder overruling a product team; there are circumstances in which I would expect one to do exactly that.
 
-Cristóbal Rios held command authority over that vessel. He carried responsibility for the crew, the mission, and the consequences attached to both. Yet when the moment of irreversible consequence arrived, the series quietly transferred moral and operational authority back to Picard.
+What interested me was how frequently the [authority to make a decision traveled upward](/writing/the-org-chart-cannot-see-the-future/) while accountability for its consequences remained precisely where it had been before.
 
-Most viewers probably experienced the moment emotionally before they understood it structurally.
+I suspect Guinan understood something about Jean-Luc Picard that Starfleet occasionally struggled with itself. He could not stop being the captain, and the institution could not stop treating him like one.
 
-Something felt off.
+I have no particular objection to an admiral making a difficult decision involving the survival of an entire fleet. I would expect someone holding that rank to be capable of precisely that judgment. Yet on a bridge where another officer already commands the vessel, there is a meaningful difference between having [authority over the mission and taking control of the ship](/writing/these-are-the-voyages/).
 
-Good institutional storytelling preserves legitimacy under pressure. It understands that authority is not merely symbolic. It is procedural, relational, and earned through role clarity. When systems abandon those distinctions arbitrarily, audiences feel the fracture instinctively.
+I would have preferred to see Picard turn to Rios and give him the order.
 
-Even in fiction.
-
-Especially in fiction.
-
-The scene works emotionally because *Picard* is ultimately a story about Jean-Luc Picard. The franchise bends toward him gravitationally. Patrick Stewart carries decades of symbolic authority, so the narrative naturally re-centers him during the moment of highest consequence.
-
-The problem is that the scene unintentionally exposes something larger about institutions themselves.
-
-Organizations often become so dependent on symbolic figures that everyone else slowly stops behaving like they actually hold authority.
-
-The founder overrides the operator.
-
-The executive starts sitting inside decisions nobody delegated upward.
-
-Eventually the admiral is giving orders on someone else’s bridge.
-
-Procedure remains visible on paper while legitimacy quietly migrates elsewhere.
-
-At first this can feel efficient. Even comforting. Institutions like certainty. People like recognizable moral centers. Mythology creates emotional coherence faster than governance does.
-
-Then eventually the system begins routing authority according to narrative gravity rather than operational accountability.
-
-That is where trust starts eroding.
-
-One of the things *Star Trek* historically understood better than most science fiction is that command structure matters precisely when pressure arrives. Captains are not merely characters. They are institutional anchors. The chain of command exists to distribute responsibility so that no single individual becomes the entire moral center of the system.
-
-The moment Picard assumes final authority over Rios’s ship, the structure subtly collapses inward around personality.
-
-Ironically, Season 2 is largely about Picard’s inability to relinquish control emotionally. The opening episode accidentally externalizes the same flaw institutionally.
-
-He cannot stop being the captain.
-
-The system cannot stop treating him like one.
-
-That distinction feels increasingly relevant far outside science fiction.
-
-Modern organizations constantly struggle with the gap between symbolic authority and operational authority. Public-facing personas absorb legitimacy while the actual systems beneath them grow increasingly fragile, diffuse, and psychologically disconnected from accountability.
-
-The title remains.
-The ceremony remains.
-Everyone still behaves as though the structure underneath it is intact.
-
-Meanwhile the real structure quietly shifts underneath it.
-
-Sometimes audiences notice before institutions do.
+The *Stargazer* already had a captain.
