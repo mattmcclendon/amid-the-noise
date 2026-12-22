@@ -1,59 +1,47 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "Double Daddies"
-subtitle: "When a cartoon removes a question before it forms"
-description: "A small moment in our home. A children’s show, two dads, and the quiet disappearance of a question that never needed to be asked."
+subtitle: "How Gino found the words for his family."
+description: "Gino picked up the phrase “double daddies” from a cartoon on HBO Max and put it to good use at home."
 pubDate: "2026-08-13"
-heroImage: "/images/writing/double-daddies.png"
-heroAlt: "Abstract illustration of a simple living room scene with two adult silhouettes and a child, rendered in a soft, minimal palette with subtle television glow"
+heroImage: "/images/writing/double-daddies.webp"
+heroAlt: "Two fathers and a child sit together on a sofa facing a glowing television beneath the title Double Daddies."
 tags: ["Signal", "Systems", "Reflection"]
-tier: "tier-2"
+tier: "tier-1"
 ---
 
-We didn’t teach him what to call our family.
+We didn’t teach Gino to call us *double daddies*. He picked that up watching a cartoon on HBO Max.
 
-A cartoon did.
+For a while, my son was thoroughly obsessed with an animated series called *Let’s Go Bananas*. Among the families featured in the series is a little girl named Apple who has two fathers. There is <a href="https://www.hbomax.com/show/028b02c0-390c-4c60-a58d-e30c528b8ee1/s1/e5-double-daddies-daythe-pickle-fixer/8039dee4-c406-4df2-a9fb-550d587dea2d" target="_blank" rel="noopener noreferrer">an entire episode</a> devoted to her efforts to organize Father’s Day festivities for the two of them.
 
-There’s a show on HBO Max he’s been obsessed with. Bright colors, chaotic energy, the kind of thing that feels disposable until it isn’t. Two dads, played for humor more than anything else. Nothing heavy. No explanation. No moment where the story pauses to clarify itself.
+The resemblance to our own household was rather amusing. One of the fathers is loud, playful, and generally a great deal of fun. The other is a little older, more reserved, and wears sweaters.
 
-It just moves.
+I will leave you to speculate about which one I am.
 
-Somewhere in the middle of all that noise, a phrase showed up in our house.
+For quite some time, *double daddies* was a common expression around our house. Gino is seven now and has largely retired the phrase in favor of simply telling people he has two dads. He delivers that information with about as much ceremony as he does most of the other facts about his life.
 
-“Double daddies.”
+He has also developed some fairly strong opinions about where we are permitted to eat.
 
-Not asked. Not tested. Just used.
+At some point, I explained to Gino that our actions are as important as our words and that we try to spend our money with companies whose values we share. I also explained why we do not eat at Chick-fil-A.
 
-It landed with the kind of confidence kids have when something makes immediate sense. No hesitation. No follow-up questions. No need to check if it was right. It simply fit.
+Every single time we drive past a Chick-fil-A, I am reminded that we cannot eat there because he has two dads.
 
-That’s the part that stayed with me.
+Apparently, I explained that one sufficiently well.
 
-There was a version of this conversation that could have happened differently. Slower. More careful. A series of explanations trying to get ahead of confusion that may or may not have existed. Adults tend to anticipate those moments. We prepare language for them. We try to manage the edge cases before they appear.
+Growing up in southwestern Oklahoma, I would have had a difficult time imagining a children’s television program in which a little girl was busy figuring out how to accommodate two fathers on Father’s Day. I have spent a fair amount of time thinking about how much of [my own early education about being gay came from television](/writing/the-system-doesnt-resolve/) and how frequently the circumstances under which gay people appeared on television gave me cause for concern about my future.
 
-This never became an edge case.
+I am delighted that one of my son’s early encounters with a family resembling his own involved a little girl trying to pull off a holiday celebration.
 
-The show removed the question before it formed.
+We have had our own adventures with nomenclature. For most of his life, Gino distinguished between us by referring to one of us as *Dad* and the other as *Matthew* or *Matt Dad*. He has begun calling me *Dad* more frequently, which I enjoy, although I am well aware that in a pinch I am still *Matthew*.
 
-What it offered wasn’t instruction. It didn’t explain our family to him. It recognized it first, then moved on. The story assumed the structure and kept going, and that assumption did all the work.
+I volunteer in his classroom, and there is something mildly embarrassing about having my seven-year-old son call across the room for *Matthew* when he needs assistance, especially when there are other parents present.
 
-He didn’t have to map himself into something unfamiliar. He didn’t have to translate. He didn’t have to ask where he fit.
+His other dad had some concerns about how the children at school might respond to Gino having two fathers. I honestly didn’t give it much thought.
 
-He was already there.
+The first day I volunteered in his classroom, a few of the children did have questions. I remember being amused by the fact that nobody asked me where Gino’s mother was.
 
-The resemblance didn’t hurt either. The two dads on screen mirror our home in ways that feel almost accidental. Close enough to register. Different enough to stay playful. It created a kind of shortcut. Recognition without scrutiny.
+They wanted to know why Gino had two dads.
 
-Again, no pause. Just continuation.
+I told them Gino had two dads who loved him and kept him safe.
 
-It’s easy to dismiss this kind of content. It’s loud, fast, built to hold attention more than deliver meaning. Most of it washes over and disappears.
-
-This didn’t.
-
-Something small took root. A piece of language. A frame that required no effort to adopt. It settled in and started doing its job quietly, without anyone announcing that something had changed.
-
-That’s what I keep coming back to.
-
-Nothing in our house became more complicated because of it. Nothing needed to be defended or explained. If anything, something unnecessary fell away.
-
-No one had to carry it.
-
-It just worked.
+That seemed to satisfy everyone. We went about our business.
