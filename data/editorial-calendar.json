@@ -3482,17 +3482,17 @@
   {
     "pubDate": "2026-08-16",
     "title": "The System Doesn’t Resolve",
-    "subtitle": "What St. Elsewhere understood about decision systems that most software still ignores",
+    "subtitle": "What happens after the credits roll.",
     "slug": "the-system-doesnt-resolve",
-    "description": "A childhood memory of unresolved television reveals a deeper truth about how real systems behave: decisions persist, consequences accumulate, and nothing cleanly resets.",
+    "description": "A childhood worry about an episode of St. Elsewhere follows me into software design and the way I answer my son’s questions.",
     "tags": [
       "Decision Systems",
       "Signal",
       "Systems"
     ],
-    "tier": "tier-2",
-    "heroImage": "/images/writing/the-system-doesnt-resolve.png",
-    "heroAlt": "A hospital corridor fading into darkness with faint lines tracing paths that continue beyond view",
+    "tier": "tier-1",
+    "heroImage": "/images/writing/the-system-doesnt-resolve.webp",
+    "heroAlt": "A physician walks down a hospital corridor beneath lines connecting decisions, consequences, context, and memory.",
     "url": "https://amidthenoise.com/writing/the-system-doesnt-resolve",
     "status": "Published"
   },
