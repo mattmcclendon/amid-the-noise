@@ -3448,17 +3448,17 @@
   {
     "pubDate": "2026-08-11",
     "title": "Working",
-    "subtitle": "How I learned to be read to again",
+    "subtitle": "How I learned to be read to again.",
     "slug": "working",
-    "description": "A small shift in posture turned audiobooks from something I resisted into something that stayed.",
+    "description": "Robert Petkoff’s impression of the Enterprise computer nearly put me off audiobooks on my commute from Fremont to Santa Clara.",
     "tags": [
       "Signal",
       "Behavior",
       "Reflection"
     ],
-    "tier": "tier-2",
+    "tier": "tier-1",
     "heroImage": "/images/writing/working.png",
-    "heroAlt": "Abstract highway lines dissolving into soft signal waves, suggesting a commute turning into narrative flow",
+    "heroAlt": "The title Working and its subtitle beside a star chart showing the Enterprise and a plotted course.",
     "url": "https://amidthenoise.com/writing/working",
     "status": "Published"
   },
