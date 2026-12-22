@@ -5,7 +5,7 @@ subtitle: "The therapeutic value of foul-mouthed puppets."
 description: "Orange furry taxicabs got me to see Avenue Q in Las Vegas, where I discovered how much the Bad Idea Bears knew about my life."
 pubDate: "2026-08-02"
 heroImage: "/images/writing/avenue-q-four-times.webp"
-heroAlt: "Three theater interiors, from an ornate auditorium to a small black box theater, beside the title Avenue Q, Four Times."
+heroAlt: "An orange fur-covered Avenue Q taxi passes palm trees and the Wynn in Las Vegas beside the title Avenue Q, Four Times."
 tags: ["Culture", "Recovery", "Reflection"]
 tier: "tier-1"
 ---
