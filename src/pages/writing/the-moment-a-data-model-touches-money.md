@@ -1,69 +1,73 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "The Moment a Data Model Touches Money"
-subtitle: "Designing decisions when there is no neutral outcome"
-description: "A model can score risk in milliseconds. Deciding what to do with that score is where governance begins."
+subtitle: "How much authority should we give artificial intelligence?"
+description: "At Wells Fargo in 2019, I used a Twix, a Diet Coke, and a software update to explain what a model could identify and how much authority we were prepared to give it."
 pubDate: "2026-07-09"
-heroImage: "/images/writing/the-moment-a-data-model-touches-money.png"
-heroAlt: "Reflecting Pool on the National Mall with the Washington Monument centered at dawn"
+heroImage: "/images/writing/the-moment-a-data-model-touches-money.webp"
+heroAlt: "A wrapped Twix bar to the left of a silver Diet Coke can on an ivory background beside the essay title and subtitle."
 tags: ["Signal", "Systems Thinking", "AI Governance"]
 tier: "tier-1"
 ---
 
-A transaction is flagged.
+In 2019, while working at [Wells Fargo](/work/wells-fargo/), I sat in meetings in which executives expressed a willingness to eliminate the need for mortgage bankers altogether.
 
-The model assigns risk.
+We were still trying to figure out what we could reliably accomplish with artificial intelligence.
 
-The system has to decide whether money moves or stops.
+There was a tremendous amount of enthusiasm surrounding AI at the time, accompanied by what I felt was a rather generous assessment of its capabilities. Opportunities to reduce operating expenses, accelerate decisions, eliminate positions, and gain a competitive advantage were understandably attractive to an organization the size of Wells Fargo. I was somewhat less enthusiastic about the apparent opportunity to dispense with some of the due diligence involved in lending people money.
 
-There is no safe choice. Only a tradeoff.
+We were barely a decade removed from the <a href="https://www.federalreservehistory.org/essays/subprime-mortgage-crisis" target="_blank" rel="noopener noreferrer">mortgage crisis</a>, and Wells Fargo was still dealing with the consequences of some rather spectacular <a href="https://www.consumerfinance.gov/archive/newsroom/consumer-financial-protection-bureau-fines-wells-fargo-100-million-widespread-illegal-practice-secretly-opening-unauthorized-accounts/" target="_blank" rel="noopener noreferrer">failures in corporate ethics</a>. I found some of the conversations we were having a little unnerving given the circumstances.
 
-Block a legitimate payment, and you disrupt a business at the moment it needs to operate. Let a fraudulent one through, and you absorb loss that compounds across accounts, time, and trust. Speed matters. Accuracy matters more. The model does not decide. It produces a signal.
+I also developed the distinct impression that a good number of the executives I encountered were unaccustomed to being told no.
 
-In practice, many teams collapse that signal into a single label. Safe. Risky. Approved. Denied. The uncertainty is still there, but it disappears behind a clean interface. When the system is right, this feels efficient. When it is wrong, there is no place to stand. The decision has already been made, and no one can fully explain how.
+My work within the AI Enterprise Solutions group involved identifying opportunities to apply machine learning and natural language processing to existing business problems. That work required understanding how people arrived at decisions, what information they used, where they exercised discretion, and what happened when they got something wrong.
 
-That is where most systems start to drift.
+One of the examples I enjoyed using involved a Twix and a Diet Coke.
 
-Explainability tools help expose pieces of the reasoning, but explanation alone does not resolve the structural problem. A model can still be technically interpretable while the surrounding system remains operationally opaque.
+If I walked into a Chevron station and purchased a Twix and a Diet Coke, there was a reasonable possibility my bank would categorize the transaction as a gasoline purchase. The merchant had been correctly identified, the amount was accurate, and the transaction had been processed successfully.
 
-The alternative is not explanation instead of structure. It is systems designed so explanation remains connected to accountability, reversibility, and human judgment.
+I hadn't bought a damn drop of gasoline.
 
-That requires treating the model as one component inside a larger decision environment rather than the decision itself.
+We encountered more interesting identification problems while examining ATM fraud. Restrictions on the use of personally identifiable information required us to explore what we could learn from other available data points, including the day of the week, weather conditions, and whether an ATM was located inside a secured lobby or mounted on an exterior wall. Some of the historical data we examined suggested an association between rainy weather and increased fraudulent activity.
 
-In practice, we found that treating the model as one component in a larger decision loop produced more resilient outcomes. The model produced a score, a confidence range, and a set of contributing factors. We preserved that signal. We did not collapse it.
+There was quite a bit we could learn about the circumstances surrounding a transaction without knowing nearly as much about the individual conducting it as one might expect.
 
-From there, we introduced an interpretation layer that translated raw output into decision bands. Low-risk transactions passed without friction. High-risk transactions were held. The space in between did the real work. That middle band was where the system slowed down and asked for judgment.
+Mortgage lending presented a different set of considerations. A mortgage banker needed to understand why the system had arrived at a recommendation, examine the information that contributed to it, and retain the ability to override it when circumstances warranted further consideration.
 
-Those boundaries were explicit. They were versioned. They were auditable. Risk, fraud, operations, and compliance teams reviewed them against observed outcomes and adjusted them when the costs of false positives and false negatives drifted out of balance. When they changed, we knew when, how, and why.
+I have seen firsthand how dramatically someone's financial circumstances can change over a relatively short period of time and how little the resulting financial records reveal about the circumstances that produced them. An interruption in employment, for example, tells you very little about someone's ability to earn a living.
 
+An experienced mortgage banker has the opportunity to ask what happened.
 
-For mid-risk cases, the system routed the transaction to review. The reviewer did not see a black box. They saw a structured summary: the score band, the dominant factors, and the behavioral context around the transaction. Not everything the model processed, but enough to make a defensible decision.
+The answer might very well reinforce the original recommendation. Either way, I have always felt that due diligence involves a great deal more than a comprehensive examination of the available data.
 
-The goal was not to ask reviewers to inspect every transaction. It was to reserve their attention for the narrow band of cases where additional judgment produced measurable value. The system did not eliminate human involvement. It concentrated it where uncertainty mattered most.
+Getting people to understand what a model could identify was relatively straightforward. I generally had to spend a little more time explaining [how much authority they were proposing to give it](/writing/when-decisions-move-faster-than-responsibility/).
 
-Reversibility was not an afterthought. Held transactions could be released. Approved ones could still be flagged downstream. Every action left a trace that could be inspected later. The system assumed it would be wrong sometimes and was designed to absorb that without cascading failure.
+I spent some time explaining the distinctions between human-in-the-loop, human-on-the-loop, and autonomous decision-making. Depending on the audience, I generally started with a software update.
 
-This structural legibility also allowed us to draw a hard line on automation.
+*Human-in-the-loop:* I need to update your computer. Is that okay?
 
-We also chose where not to automate.
+*Human-on-the-loop:* I am about to update your computer. You have thirty seconds to stop me.
 
-That mattered as much as the model itself.
+*Autonomous:* Your computer has been updated.
 
-Some decisions remained human by design. Not because the model lacked capability, but because the operational cost of being wrong exceeded the benefit of moving faster. Certain account actions, transaction patterns, and escalation paths crossed a threshold where judgment needed to remain visible and attributable to a person.
+If I felt the distinction warranted a little more attention, I would change the example.
 
-That tradeoff was intentional. It was written into the system, not left to interpretation. Governance did not live in a policy document somewhere outside the workflow. It existed directly inside the workflow itself.
+*We have an unidentified aircraft approaching. Do we have authorization to fire?*
 
-This changed how the system behaved under pressure.
+*We have an unidentified aircraft approaching. We will fire in thirty seconds unless you intervene.*
 
-It produced meaningfully fewer irreversible errors. Reviewers could revisit decisions without reconstructing events from fragmented logs and guesswork. When the system was wrong, the failure was usually recoverable because the path to the decision remained visible.
+*We shot down the aircraft.*
 
-The system did not become perfect. It became legible. Transparency shows the gears. Legibility makes it possible to understand why the machine behaved the way it did.
+There is quite a bit of territory between an unidentified aircraft and a hostile one. I was interested in how much of that territory we were prepared to allow a machine to cover on our behalf.
 
-That is the difference.
+I was equally interested in whether the person responsible for intervening had sufficient time, information, and authority to make an informed decision. Thirty seconds is a generous amount of time to decide whether I would like to postpone a software update.
 
+Much of what I advocated for at Wells Fargo involved keeping people in the decision process while we developed and evaluated the models, with the possibility of moving toward supervised automation as individual applications demonstrated sufficient reliability. I wanted AI to help people make better decisions and leave them in a better position to defend the decisions they made.
 
-AI does not remove responsibility. It concentrates it at the point where a signal becomes a decision. The question is not whether the model is accurate. It is whether the system around it can absorb error without breaking trust.
+Within three months, [four previously stalled initiatives had moved into pilot phases](/writing/field-studies/wells-fargo/) with documented evaluation criteria and opportunities for human review. I think we succeeded in changing the direction of some of those conversations. I honestly have no idea how much of that thinking survived my departure.
 
-Policies written outside the workflow describe intentions. Policies embedded inside the workflow determine outcomes.
+I remain fascinated by the enthusiasm with which we pursue the elimination of human judgment in industries where we have spent decades developing professional expertise.
 
-That is where design stops being interface work and becomes the actualization of policy.
+If I were designing a mortgage application system today, I would be quite interested in knowing how frequently an experienced banker disagreed with the model, what the banker knew that the model had failed to account for, and how those mortgages subsequently performed.
+
+I suspect I could learn a great deal from the very people we were so eager to get rid of.
