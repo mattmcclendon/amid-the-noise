@@ -1,121 +1,47 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "Las Vegas Is a Living Experiment"
-subtitle: "A decision system in plain sight"
-description: "Las Vegas reveals what most systems hide. It does not decide for you. It designs the conditions where your decisions become predictable."
+subtitle: "The decision under the decision."
+description: "My preference for the Cosmopolitan over the Bellagio illustrates how much a casino resort could learn about its guests before they ever make a reservation."
 pubDate: "2026-07-30"
-heroImage: "/images/writing/las-vegas-living-experiment.png"
-heroAlt: "A casino floor glowing with slot machines and patterned carpet, stretching into the distance under artificial light"
+heroImage: "/images/writing/las-vegas-living-experiment.webp"
+heroAlt: "A couple and a lone visitor watch the illuminated Bellagio fountains from a stone railing at night beside the title Las Vegas Is a Living Experiment."
 tags: ["Decision Systems", "Signal", "Behavior"]
-tier: "tier-2"
+tier: "tier-1"
 ---
 
-Las Vegas is a living experiment in broad daylight.
+*Note: This essay includes brief references to alcohol, tobacco, and gambling.*
 
-No consent form. No debrief. The variables are human. The outcomes are money, time, attention, fatigue. The system runs continuously.
+One of the first things I generally do after checking into my hotel in Las Vegas is make my way to <a href="https://davidoffcigarbarlv.com/" target="_blank" rel="noopener noreferrer">Davidoff</a> and purchase a couple of cigars. For the remainder of my stay, wherever permitted, there is a pretty good chance you will find me smoking one.
 
->This is not a metaphor. It is a place where behavior is measured, shaped, and refined at scale.
+I enjoy Las Vegas. There is an impressive concentration of things I enjoy in a relatively small geographic area, including extravagance, luxury, fine dining, entertainment, and anonymity. Nobody in Las Vegas knows who I am or, for that matter, gives a damn. I am free to indulge in a few of my guilty pleasures.
 
----
-### The Floor
+I even have a routine.
 
-You enter through the casino.
+Cotton candy martinis at the Venetian. Bloody Bulls at the Cosmopolitan. Dinner in Las Vegas is almost always a show in itself, involving bottles of wine, steaks, and somebody standing beside your table shaving truffles onto something. I was quite fond of the $300 Beef Wellington at Rose. Rabbit. Lie., where they had the good sense to prepare it with truffles in place of the mushrooms I cannot eat.
 
-Not past it. Not around it. Through it.
+I generally budget $200 for gambling, which can occupy me for as few as four hands at $50 apiece.
 
-Slot machines sit at the edge of the threshold. Lights pulse. Sounds cascade. There is no moment of orientation. The system begins immediately.
+<a href="https://cosmopolitanlasvegas.mgmresorts.com/en.html" target="_blank" rel="noopener noreferrer">The Cosmopolitan</a> is my hotel of choice. I love the energy of the place, the crowd is younger and more fun, the rooms are excellent, and I thoroughly enjoy watching the Bellagio fountains from across the way. Every time I have stayed at the Bellagio, I have found myself surrounded by what I affectionately refer to as the khaki crowd. Everyone looks as though they are in town for an insurance convention.
 
-No clocks. No windows.
+The <a href="https://cosmopolitanlasvegas.mgmresorts.com/en/hotel/wraparound-terrace-suite-fountain.html" target="_blank" rel="noopener noreferrer">wraparound suite</a> at the Cosmopolitan also commands a certain amount of time spent in it.
 
-Time does not disappear by accident. It is removed because it interferes with decision cadence.
+I have been fascinated by Las Vegas from a design standpoint since my first visit. I would absolutely love to get my hands on the user experience of a casino resort, from the time someone makes a reservation until they get home. Given the opportunity to work for an organization with several properties, I would be even more interested in studying how its various lifestyle brands compete with and complement one another.
 
-- Signals: light, sound, near-wins  
-- Interpretation: I’m close  
-- Action: one more spin  
-- Outcome: money moves, time extends  
+There is an enormous amount of money involved in understanding those distinctions. According to the Nevada Gaming Control Board’s <a href="https://prod.gaming.nv.gov/siteassets/content/about/abstract/abstract-fy-2025.pdf#page=71" target="_blank" rel="noopener noreferrer">2025 Gaming Abstract</a>, the 26 Strip properties generating at least $72 million each in annual gaming revenue collectively earned $6.77 billion from rooms and $5.16 billion from gaming during the fiscal year. Food and beverages accounted for another $5.37 billion.
 
-The loop is tight. Nothing in the environment contradicts it.
+I would dearly love to spend some time with their [telemetry](/writing/designing-trust-inside-modern-data-infrastructure/).
 
-The system does not coerce. It reduces friction until continuation feels natural.
+I would also want to conduct diary studies with people who had already decided to visit Las Vegas and were beginning to make arrangements for their trip. I want to know what prompted someone to consider a restaurant in the first place. Did a friend recommend it? Did they see a photograph of the dining room? Did Ariana Grande mention having an exceptionally good steak and lobster dinner somewhere?
 
----
-### The Strip
+My introduction to [*Avenue Q*](/writing/avenue-q-four-times/), a musical I eventually saw four times in four different cities, was a fleet of orange furry taxicabs running around Las Vegas. I have no idea whether anyone at the Wynn ever established a relationship between the upholstery on those taxicabs and my purchase of a theater ticket.
 
-Movement is guided.
+I am equally interested in what happens when the circumstances surrounding a familiar customer change.
 
-You are lifted onto pedestrian bridges, routed across elevated paths, and dropped into the next property. Street-level crossings are rare where they would break flow.
+Ask me where I would like to stay in Las Vegas and I will tell you the Cosmopolitan without hesitation. Ask me where I would stay if I were taking my seven-year-old son and I would probably suggest <a href="https://vdara.mgmresorts.com/en.html" target="_blank" rel="noopener noreferrer">Vdara</a> or another property without a casino. It would also be a dry trip for me.
 
-You think you are navigating the Strip.
+An organization could have spent years accumulating an accurate record of my behavior in Las Vegas and still make some expensive mistakes attempting to anticipate what I would want to do there with Gino.
 
-The Strip is navigating you.
+Throughout my career in user experience, I have been interested in what I think of as [the decision under the decision](/writing/the-cost-of-being-legible/). I want to understand what someone imagined an experience would be like, where they acquired that expectation, and why they believed one organization was better equipped than another to deliver it.
 
-Distances stretch. Sightlines pull forward. Entrances absorb foot traffic without resistance.
-
-Urban design becomes behavioral design.
-
----
-### The Room
-
-The room is sufficient.
-
-Clean. Repeating. Interchangeable.
-
-It does not compete with the floor. It does not invite you to stay longer than necessary.
-
-Even rest is structured around return.
-
----
-### What Is Being Tested
-
-Vegas does not test games. It tests behavior under constraint.
-
-- How long someone stays without time cues  
-- How proximity changes risk tolerance  
-- How near-wins alter perception of probability  
-- How friction reduction reshapes intent  
-
-Each answer feeds back into the system.
-
-Layout changes. Sound design adjusts. Pathing evolves.
-
-The experiment never stops.
-
----
-### What Vegas Gets Right
-
-Las Vegas does not pretend to be neutral.
-
-It acknowledges a simple truth:
-
-If a decision has value, someone will design the conditions around it.
-
-Primary interpretation  
-Vegas is a complete decision system. Architecture, UX, incentives, and feedback align toward a single outcome. Nothing conflicts. Nothing leaks.
-
-Counterpoint  
-People opt in. No one is forced to play. Discipline exists. Some leave untouched.
-
-Synthesis  
-Agency remains. Distribution shifts.
-
-The system does not decide for you. It moves the curve of what you are likely to decide.
-
----
-### The Inversion
-
-Most systems obscure the experiment.
-
-- A benefits portal that times out mid-application  
-- A risk model that flags without explanation  
-- An AI tool that outputs without accountability  
-
-They shape decisions and call it service.
-
-Vegas shapes decisions and calls it entertainment.
-
----
-### The Line
-
-Your choice is still yours.
-
-The system just made it easier to predict.
+By the time the reservation is made, the interesting part has already happened.
