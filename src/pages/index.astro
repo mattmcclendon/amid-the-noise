@@ -6,51 +6,78 @@ import ContentRow from '../components/ContentRow.astro';
 import PublicationRow from '../components/PublicationRow.astro';
 import FeaturedPublication from '../components/FeaturedPublication.astro';
 
-const selectedSlugs = [
-  'anecdotes-to-systems',
-  'the-systems-we-live-inside',
-  'the-poll-site-is-a-decision-system',
-  'when-ai-is-wrong-a-simple-operating-model-for-real-world-systems',
-  'designing-invisible-systems',
-];
-
-const selectedFieldStudySlugs = [
-  'automation-anywhere',
-  'cadence',
-  'stanford-improv',
-];
-
+const postModules = import.meta.glob('./writing/*.md', { eager: true });
 const fieldStudyModules = import.meta.glob('./writing/field-studies/*.md', { eager: true });
-const selectedLearning = selectedFieldStudySlugs
-  .map((slug) => fieldStudyModules[`./writing/field-studies/${slug}.md`])
-  .filter(Boolean)
-  .filter((study) => !study.frontmatter.draft)
-  .map((study) => ({
+const paperModules = import.meta.glob('./writing/papers/*.md', { eager: true });
+
+const selectedPosts = [
+  {
+    post: postModules['./writing/when-the-system-is-legible.md'],
+    description: 'I once justified a business trip to Japan with a fish tank. I went to Tokyo to understand how Japanese customers used Autodesk software. Fourteen years later, much of what I remember learning happened between appointments.',
+  },
+  {
+    post: postModules['./writing/designing-for-domain-competence.md'],
+    description: 'A customer reports a defect. According to the software, he is a day late. According to an email he received, he still has a day left. Designing enterprise software sometimes requires sitting down with a contract and figuring out when the clock actually started.',
+  },
+  {
+    post: postModules['./writing/conflicting-clarity.md'],
+    description: 'A San Francisco startup invited me to facilitate a discussion about its minimum viable product. Twenty people had an hour to resolve their differences. We had some difficulty agreeing on what problem the company existed to solve in the first place.',
+  },
+  {
+    post: postModules['./writing/the-systems-we-live-inside.md'],
+    description: 'I have been on both sides of a public counter. I have taken a number at a welfare office and helped voters clear up registration discrepancies in Santa Clara County. When a public institution cannot resolve something, whose responsibility does it become?',
+  },
+  {
+    post: postModules['./writing/copy-paste-and-the-myth-of-the-inventor.md'],
+    description: 'Larry Tesler was my boss at Yahoo. In all the conversations I had with the man credited with inventing copy and paste, I cannot recall ever discussing it. We were generally too busy talking about what we were going to do next.',
+  },
+];
+
+const selectedLearning = [
+  {
+    study: postModules['./writing/designing-trust-inside-modern-data-infrastructure.md'],
+    description: 'What happens when somebody adds a column containing sensitive personal information to a data source you connected six months ago? A comparative study of how three Dremio customers, FactSet, NetApp, and TransUnion, approached questions of access, interpretation, and trust.',
+  },
+  {
+    study: fieldStudyModules['./writing/field-studies/automation-anywhere.md'],
+    description: 'An invoice says $18.00. The software reads $13.00 and is sufficiently confident in its answer to proceed. At Automation Anywhere, I designed the tools that allowed people to catch those mistakes and recognize when the same mistake was happening across thousands of documents.',
+  },
+  {
+    study: fieldStudyModules['./writing/field-studies/stanford-improv.md'],
+    description: 'In 2006, nearly every 50-by-50-pixel square on the Yahoo homepage had a product manager with an interest in what occupied it. One of the things I did to prepare my design team for that environment was take them to Stanford to study improvisation.',
+  },
+]
+  .filter(({ study }) => !study.frontmatter.draft)
+  .map(({ study, description }) => ({
     kicker: study.frontmatter.company ?? study.frontmatter.context ?? 'Field Study',
     title: study.frontmatter.title,
     href: study.url,
-    description: study.frontmatter.listingDescription ?? study.frontmatter.description,
+    description,
   }));
 
-const selectedPaperSlugs = [
-  'from-prompt-engineering-to-hermeneutic-prompting',
-  'one-state-many-californias',
-  'designing-the-collaborative-surface',
-];
-
-const paperModules = import.meta.glob('./writing/papers/*.md', { eager: true });
 const featuredPublication = paperModules['./writing/papers/the-reciprocal-intelligence-doctrine.md'];
 const featuredDescription = 'When AI assists with thinking, it can quietly steer a decision before formal approval. I argue for delegating cognition without delegating accountability, while keeping evidence inspectable, interpretations open to challenge, and responsibility clear.';
 
-const selectedPapers = selectedPaperSlugs
-  .map((slug) => paperModules[`./writing/papers/${slug}.md`])
-  .filter(Boolean)
-  .filter((paper) => {
+const selectedPapers = [
+  {
+    paper: paperModules['./writing/papers/designing-the-collaborative-surface.md'],
+    description: 'At the CA Technologies Accelerator, we could get a new startup underway in less than a month. My experiences at LEVEL Studios, Autodesk, CA Technologies, and Dremio taught me how much of the work of collaboration happens before anyone gets into a room together.',
+  },
+  {
+    paper: paperModules['./writing/papers/graceful-degradation.md'],
+    description: 'A power grid can remain stable while a family goes without heat for days. From Winter Storm Uri to the engineering of lunar microgrids, I examine who decides which services survive a failure and who bears the consequences of those decisions.',
+  },
+  {
+    paper: paperModules['./writing/papers/the-infrastructure-of-belonging.md'],
+    description: 'I came to appreciate the importance of a clean, functioning public restroom at the Sunnyvale Caltrain station. What do recovery programs, public transportation, and election administration in Santa Clara County have in common? All three depend on people being able to reach them.',
+  },
+]
+  .filter(({ paper }) => {
     if (paper.frontmatter.draft) return false;
     if (!paper.frontmatter.pubDate) return true;
     return new Date(paper.frontmatter.pubDate).getTime() <= Date.now();
   })
-  .map((paper) => ({
+  .map(({ paper, description }) => ({
     title: paper.frontmatter.title,
     href: paper.url,
     meta: paper.frontmatter.pubDate
@@ -60,7 +87,7 @@ const selectedPapers = selectedPaperSlugs
           timeZone: 'UTC',
         }).format(new Date(paper.frontmatter.pubDate))}`
       : 'Web Paper',
-    description: paper.frontmatter.description,
+    description,
   }));
 
 const papersNote = {
@@ -68,12 +95,6 @@ const papersNote = {
   description:
     'Browse additional papers, PDFs, and longer-form research on civic infrastructure, institutional design, decision systems, public trust, and the social consequences of technology.',
 };
-
-const postModules = import.meta.glob('./writing/*.md', { eager: true });
-
-const selectedPosts = selectedSlugs
-  .map((slug) => postModules[`./writing/${slug}.md`])
-  .filter(Boolean);
 
 const normalizeTags = (tags) => {
   if (Array.isArray(tags)) return tags;
@@ -118,15 +139,13 @@ const formatDate = (date) => new Intl.DateTimeFormat('en-US', {
   <section class="section writing-section">
     <h2>Selected Writing</h2>
 
-    {selectedPosts.map((post) => (
+    {selectedPosts.map(({ post, description }) => (
       <PublicationRow
         href={post.url}
         title={post.frontmatter.title}
         date={formatDate(post.frontmatter.pubDate)}
         datetime={new Date(post.frontmatter.pubDate).toISOString()}
-        description={post.url?.replace(/\/$/, '') === '/writing/designing-invisible-systems'
-          ? 'From network topology and cloud accounts to ambient memory and semiconductor tooling, this essay traces decades of designing interfaces that let people inspect complex systems before acting on recommendations.'
-          : post.frontmatter.description}
+        description={description}
         tags={normalizeTags(post.frontmatter.tags)}
         tagsAsLinks={true}
         accent="var(--accent-posts)"
