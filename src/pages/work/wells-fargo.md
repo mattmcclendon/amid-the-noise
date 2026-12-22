@@ -14,6 +14,9 @@ relatedContent:
 - title: Who Owns the Decision?
   href: /writing/field-studies/wells-fargo/
   type: Field study
+- title: The Moment a Data Model Touches Money
+  href: /writing/the-moment-a-data-model-touches-money/
+  type: Essay
 ---
 
 ---

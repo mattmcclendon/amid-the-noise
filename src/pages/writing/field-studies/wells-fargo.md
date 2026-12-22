@@ -175,6 +175,8 @@ Trust does not emerge from automation alone.
 
 **Trust emerges when people can understand how decisions are being shaped and retain meaningful authority within the system.**
 
+I have written about some of the conversations surrounding mortgage lending and the delegation of decision-making authority in [*The Moment a Data Model Touches Money*](/writing/the-moment-a-data-model-touches-money/).
+
 <figure class="publication-figure">
   <img src="/images/writing/wells-fargo-human-triage.svg" alt="Human-in-the-loop triage model: incoming customer communication produces inspectable risk and confidence signals; a frontline operator validates, corrects, or escalates a case to specialist review, with feedback returning to signal evaluation." loading="lazy" />
   <figcaption><strong>Figure 3. Human-in-the-loop triage and escalation.</strong> Inspectable signals and explicit review paths support human authority rather than turning operators into passive approvers. Conceptual workflow reconstruction.</figcaption>
@@ -269,3 +271,4 @@ These references provide conceptual context for the design approach. They do not
 ## Related Work
 
 - **Case study:** [The AI Sprint Kit](/work/wells-fargo/) follows the contract engagement, the playbook, and the initiatives that progressed into pilots.
+- **Essay:** [*The Moment a Data Model Touches Money*](/writing/the-moment-a-data-model-touches-money/) examines the conversations I had with Wells Fargo executives about automation, due diligence, and the professional judgment of mortgage bankers.
