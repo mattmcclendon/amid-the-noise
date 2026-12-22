@@ -3499,17 +3499,17 @@
   {
     "pubDate": "2026-08-18",
     "title": "The Layer SAP Just Bought",
-    "subtitle": "Where data becomes decision",
+    "subtitle": "What it took to get to the first query.",
     "slug": "the-layer-sap-just-bought",
-    "description": "SAP’s acquisition of Dremio signals a shift toward systems that govern how data is interpreted and acted on.",
+    "description": "At Dremio, the person evaluating the product often needed someone else to connect AWS. Working with the founder, I redesigned setup and cut the time from signup to a usable workspace by 75 percent.",
     "tags": [
       "Decision Systems",
       "Signal",
       "Systems"
     ],
     "tier": "tier-1",
-    "heroImage": "/images/writing/the-layer-sap-just-bought.png",
-    "heroAlt": "Abstract diagram of data flowing through a system with lineage paths and decision points highlighted",
+    "heroImage": "/images/writing/the-layer-sap-just-bought.webp",
+    "heroAlt": "Black and bronze lines connect scattered data points and converge on a single node.",
     "url": "https://amidthenoise.com/writing/the-layer-sap-just-bought",
     "status": "Published"
   },

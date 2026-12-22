@@ -1,53 +1,24 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "The Layer SAP Just Bought"
-subtitle: "Where data becomes decision"
-description: "SAP’s acquisition of Dremio signals a shift toward systems that govern how data is interpreted and acted on."
+subtitle: "What it took to get to the first query."
+description: "At Dremio, the person evaluating the product often needed someone else to connect AWS. Working with the founder, I redesigned setup and cut the time from signup to a usable workspace by 75 percent."
 pubDate: "2026-08-18"
-heroImage: "/images/writing/the-layer-sap-just-bought.png"
-heroAlt: "Abstract diagram of data flowing through a system with lineage paths and decision points highlighted"
+revisionDate: "2026-12-22"
+heroImage: "/images/writing/the-layer-sap-just-bought.webp"
+heroAlt: "Black and bronze lines connect scattered data points and converge on a single node."
 tags: ["Decision Systems", "Signal", "Systems"]
 tier: "tier-1"
 ---
 
-SAP is acquiring Dremio.
+On July 6, [SAP completed its acquisition of Dremio](https://news.sap.com/2026/07/sap-completes-dremio-acquisition/).
 
-I led UX at Dremio during its first year of operation in 2021, stepping away for health reasons.
+When I joined Dremio in 2021 as a principal UX designer, we had an effective way of bringing a product evaluation to a dead stop. A data architect evaluating the product might know which data they wanted to query, yet get blocked right away because we were asking for AWS credentials controlled by someone else in the organization.
 
-Day to day, the work lived in details:
+Working with Dremio’s founder, I redesigned that flow so the architect could set up a project, hand the administrator what was needed to connect AWS, and come back to find the project right where they left it. We cut the time from signup to a usable workspace by 75 percent.
 
-Onboarding flows.  
-OAuth and identity.  
-Tableau integration.  
+In [*Moving the Edge at Dremio*](/work/dremio-enterprise-systems/), I wrote about how our three-person design team went from sorting out that onboarding snag to designing SQL authoring, versioning, and merge workflows in roughly six months. [*Before the Query Runs*](/writing/field-studies/dremio/) takes a closer look at how we divided that work across people with different permissions.
 
-We focused on reducing friction between login, identity resolution, and first meaningful query so users could get to data without getting blocked on permissions or unclear system state.
+I also led the design of the tools that let an analyst look over a few rows of a table, read notes someone else had written about it, and trace where the data came from. That work is in [*Inspecting Data Before the Query*](/work/dremio/).
 
-In parallel, I established an early design pattern library to bring consistency across the product and create a shared foundation for how these flows were built and evolved.
-
-At the time, it felt like feature work.
-
-It wasn’t.
-
-It was the boundary where data becomes usable context.
-
-This acquisition is a clear signal. The industry is consolidating around the layer that governs how information is assembled, interpreted, and turned into action.
-
-That layer is becoming the product.
-
-It’s also where most systems still break.
-
-Three patterns show up consistently:
-
-- Access and intent drift apart. Users see data they don’t fully understand or can’t act on with confidence.  
-- Lineage is abstracted away. The “why” behind a dataset disappears right when decisions are made.  
-- Integration optimizes for connectivity, not clarity. Data moves freely, but meaning degrades as it flows.
-
-These aren’t edge cases. They’re structural.
-
-I would start by making lineage a first-class surface in the query and result view, so every dataset carries its origin and transformations at the moment a decision is made.
-
-That single shift changes how people trust and act on data.
-
-That’s the work I’m focused on now.
-
-There’s a lot more to build in this layer.
+For a broader perspective on the problems we were working to solve, I would start with [*Designing Trust Inside Modern Data Infrastructure*](/writing/designing-trust-inside-modern-data-infrastructure/). It follows three Dremio customers, FactSet, NetApp, and TransUnion, through the decisions they made about which data they could trust and who should have access to it.
