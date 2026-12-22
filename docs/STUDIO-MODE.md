@@ -146,15 +146,21 @@ The draft succeeds when the reader can follow the experience or the reasoning in
 
 Run this review before recommending a lock, including during BUFFER refactors. Compare the proposed draft with the three essays on either side of its publication date, where available. For an unscheduled piece, use its intended neighbors or the most recent published essays. During a batch, compare the revisions with one another too.
 
+**Protect the locked wording.** A repetition review begins with the approved text. Keep the author's syntax, nested thoughts, humor, and cadence. Without Matthew's explicit approval, never split or combine sentences, move paragraph breaks, or add a rhetorical beat during a repetition pass. If a proposed cut needs any further rewriting, leave the sentence intact and flag it for individual review. Preserve quotations, proper names, titles, and subtitles.
+
 1. **Voice.** Read the openings, turns, and endings together. Watch for “The older I get,” “That may be why,” and “The strange thing about,” along with different words doing the same job. Read the passage without the phrase. Keep it if it contributes something specific, such as a real change of mind with age or honest uncertainty. If it only announces a turn, let the next sentence carry it. Swapping in a synonym can leave the habit intact.
-2. **Scale.** Where does the essay move from “I” to “we,” or from a place to a claim about civilization? Identify what the wider claim explains and what supports it. If the passage could close several unrelated essays unchanged, try returning to the particular person, place, or object. Let a memory remain a memory when it already carries the point.
+2. **Scale.** Where does the essay move from “I” to “we,” or from a place to a claim about civilization? Identify what the wider claim explains and what supports it. If the passage could close several unrelated essays unchanged, try returning to the person, place, or object. Let a memory remain a memory when it already carries the point.
 3. **Ending.** Read once without the final explanation. What does the reader lose? Keep a conclusion that changes how we understand the scene. If it only explains an image that already landed, consider stopping there. Preserve real uncertainty without adding a moral or a rhetorical question. In “When Systems Still Had Accents,” the soda leaving Altus with a little of the town inside it already did the work.
 
-4. **Repetition across essays.** Check how often “considerable” and “considerably” appear together across the group. Read the last two paragraphs of each piece aloud. Listen for a reflection followed by a short, isolated first-person verdict. The audit highlights single-sentence final paragraphs beginning with “I” as one clue. Keep a line that earns its place, and watch for the same rhythm in other wording.
+4. **Repetition across essays.** Review “particular,” “particularly,” “considerable,” “considerably,” “extraordinary,” “extraordinarily,” “remarkable,” “remarkably,” “occasionally,” and “reasonably” as prompts. One natural use can stand. Examine a second use in context. At three or more, read the passages together. Compare nearby pieces and those a reader can reach through links. Counts never require a cut.
 
-Use `npm run audit:voice -- <essay-path>` for a read-only comparison with nearby dated essays. Pass multiple paths for a batch or omit paths to scan the dated archive, including scheduled pieces. For a pasted revision, check the new text directly against the neighboring results. The file on disk may still be the earlier version.
+Preserve a word that carries degree, uncertainty, frequency, timing, humor, or personality. If repetition distracts, try deleting only the redundant word and read the original and proposed sentences aloud. Avoid synonym rotation, numerical reduction targets, and automatic edits. Leaving the whole piece unchanged is a valid outcome.
 
-The review is required. A rewrite is optional. A match alone never fails a draft, and a clean scan cannot establish that the ending works. For a concern that affects the piece, quote the passage, explain the effect, and recommend keeping, narrowing, or cutting it. Avoid reporting routine passes or adding review notes to the essay.
+Read the last two paragraphs of neighboring pieces aloud. The audit highlights single-sentence final paragraphs beginning with “I” as one clue. Keep a line that earns its place, and watch for the same rhythm in other wording.
+
+Use `npm run audit:voice -- <essay-path>` for a read-only comparison with nearby dated essays and directly linked writing. Pass multiple paths for a batch or omit paths to scan the dated archive, including scheduled pieces. For a pasted revision, check the new text directly against the neighboring results. The file on disk may still be the earlier version.
+
+The review is required. A match alone never fails a draft, and a clean scan cannot establish that the ending works. For a concern that affects the piece, quote the passage and explain the effect. Keep review notes out of the essay.
 
 ## Editorial purpose
 
