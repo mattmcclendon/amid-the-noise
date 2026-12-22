@@ -3396,17 +3396,17 @@
   {
     "pubDate": "2026-08-04",
     "title": "A Vernacular Built Under Pressure",
-    "subtitle": "What my work repeats, whether I intend it or not",
+    "subtitle": "Five years of pent-up conversation.",
     "slug": "vernacular-built-under-pressure",
-    "description": "Across systems, essays, and case studies, the same words keep resurfacing. Not as style, but as habit. This is the vernacular that holds when decisions carry consequence.",
+    "description": "Reading several hundred of my own essays, I began to recognize the conversations I had missed having for five years.",
     "tags": [
       "Signal",
       "Systems",
       "Writing"
     ],
-    "tier": "tier-2",
-    "heroImage": "/images/writing/vernacular-built-under-pressure.png",
-    "heroAlt": "A restrained composition of clustered words arranged in subtle groupings, suggesting structure and repetition emerging from a quiet field",
+    "tier": "tier-1",
+    "heroImage": "/images/writing/vernacular-built-under-pressure.webp",
+    "heroAlt": "The title A Vernacular Built Under Pressure and subtitle Five years of pent-up conversation beside fine lines and dots converging on an ivory background.",
     "url": "https://amidthenoise.com/writing/vernacular-built-under-pressure",
     "status": "Published"
   },

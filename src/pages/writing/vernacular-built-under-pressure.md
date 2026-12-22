@@ -1,114 +1,45 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "A Vernacular Built Under Pressure"
-subtitle: "What my work repeats, whether I intend it or not"
-description: "Across systems, essays, and case studies, the same words keep resurfacing. Not as style, but as habit. This is the vernacular that holds when decisions carry consequence."
+subtitle: "Five years of pent-up conversation."
+description: "Reading several hundred of my own essays, I began to recognize the conversations I had missed having for five years."
 pubDate: "2026-08-04"
-heroImage: "/images/writing/vernacular-built-under-pressure.png"
-heroAlt: "A restrained composition of clustered words arranged in subtle groupings, suggesting structure and repetition emerging from a quiet field"
+heroImage: "/images/writing/vernacular-built-under-pressure.webp"
+heroAlt: "The title A Vernacular Built Under Pressure and subtitle Five years of pent-up conversation beside fine lines and dots converging on an ivory background."
 tags: ["Signal", "Systems", "Writing"]
-tier: "tier-2"
+tier: "tier-1"
 ---
 
-I did not set out to build a vernacular.
+I have always known I had a few favorite words. I had no idea how fond I was of them until I started reading my own essays two or three at a time.
 
-I thought I was writing about systems. About decisions. About what happens when something moves from model output to real-world consequence.
+Were I to publish my own Ten Commandments of Editing, somewhere around number five would be a warning against the indiscriminate use of *particular*, *considerable*, *extraordinary*, *remarkable*, and their various derivatives. I would be in fairly serious trouble with the church.
 
-Then I stepped back and looked across the work.
+One of the more irritating aspects of editing my own work lately has been discovering that several of the things people have come to regard as evidence of artificial intelligence are things I am reasonably certain I was doing long before its arrival.
 
-Part of that is habit. I move through the world looking for structure, even when it isn’t obvious.
+Out of curiosity, I ran a frequency analysis across the archive. Once I got past my apparent enthusiasm for adjectives and adverbs, I became interested in an [entirely different collection of words](/lexicon/).
 
-I ran a lightweight pass across everything I’ve written. Not for sentiment or style, just frequency and repetition.
+*Signal, clarity, legibility, interpretation, judgment, consequence, governance, accountability, drift, integrity, agency, dignity, trust, belonging.*
 
-The same words kept showing up.
+I suspect a good deal of that vocabulary entered my professional life during my time at CA Technologies, where I had the benefit of working with some exceptionally intelligent data scientists, engineers, entrepreneurs, and business leaders.
 
-Not because they sound good. Most of them don’t.  
-Not because they are current. Most of them aren’t.
+One of the things I used to do with the startups in the CA Technologies Accelerator was conduct [shared vernacular sessions](/writing/papers/designing-the-collaborative-surface/) as part of establishing the ground rules for working together. I wanted everyone involved in building a company to have a common understanding of the terminology we would be using to conduct its business.
 
-They show up because they hold.
+I frequently distinguish between Tier 1 and Tier 2 language.
 
-Because when pressure is applied, when ambiguity increases, when something actually matters, these are the words that still make sense.
+Most of us visiting a hospital have some understanding of what it means when we hear a Code Blue announced over the public address system. A much smaller number of people in the building know precisely what to do about it.
 
----
+I have always imagined the bridge of a starship operating under similar circumstances. I would expect the officer responsible for navigation to have some understanding of what the chief engineer was talking about, even if I would have serious reservations about sending him downstairs to repair the warp drive.
 
-### Signal & Clarity
+One of the hazards of spending several decades in a profession is that a good deal of your Tier 2 vocabulary gradually becomes Tier 1. I suspect there are things I say quite casually today that would have required some explanation when I was twenty-five.
 
-signal, noise, clarity, legibility, interpretation, meaning, distortion, fidelity, trace, pattern
+I would never deliberately speak over someone’s head. It makes people feel stupid, and I have spent much of my professional life trying to prevent beautifully engineered products from having precisely that effect on the people using them.
 
----
+I have also spent roughly five years missing the company of people with whom I could comfortably exercise the full extent of my own vocabulary. I missed being in a room with someone who knew infinitely more about a subject than I did and was willing to spend an hour explaining it to me. I missed the disagreements, the digressions, and the experience of leaving a conversation with half a dozen things I wanted to go home and look up.
 
-### Systems
+Looking through the archive, I was amused to discover how freely my professional vocabulary had migrated into other areas of my life. I write about [boundaries in addiction recovery](/writing/52/) and [financial decision systems](/writing/the-moment-a-data-model-touches-money/), [continuity aboard the USS *Enterprise*](/writing/even-the-enterprise-has-down-days/) and in [my own sobriety](/writing/eight-months-no-applause/), and the relationship between [dignity and the design of public services](/writing/the-systems-we-live-inside/).
 
-system, structure, architecture, layer, stack, flow, constraint, boundary, feedback, emergence
+I had spent years helping groups of people establish a shared vernacular. Apparently, I had developed a fairly extensive one of my own.
 
----
+I have occasionally wondered where I found the time and inclination to write several hundred essays across such a ridiculous assortment of subjects. Having spent some time [reading them together](/writing/the-archive-started-talking-back/), I think I have a better understanding of where at least some of that enthusiasm came from.
 
-### Decision
-
-decision, judgment, action, outcome, consequence, threshold, escalation, response, choice, commitment
-
----
-
-### Governance
-
-governance, accountability, ownership, auditability, control, oversight, responsibility, enforcement, integrity
-
----
-
-### Human
-
-human, dignity, agency, empathy, trust, care, respect, harm, protection, belonging
-
----
-
-### Civic
-
-civic, institution, policy, infrastructure, public, service, access, equity, reform, legitimacy
-
----
-
-### Intelligence Systems
-
-model, output, inference, prediction, intelligence, alignment, calibration, uncertainty, failure
-
----
-
-### Failure
-
-failure, error, drift, fragility, risk, breakdown, edge case, pressure, consequence
-
----
-
-### Recovery
-
-recovery, sobriety, boundary, separation, clarity, truth, discipline, resilience, sovereignty
-
----
-
-### Narrative
-
-story, narrative, frame, lens, language, metaphor, translation, coherence, memory
-
----
-
-This is not a style.
-
-It is a pattern.
-
-If a piece cannot be expressed using some combination of these words, there is a decent chance it is not grounded yet. Or worse, it is avoiding something.
-
-There is a risk here.
-
-Language like this can drift. Words like “governance” and “alignment” can start to stand in for thinking instead of proving it.
-
-The work only holds if the vernacular stays attached to consequence.
-
-To a person.  
-To a system.  
-To a moment where something actually happens.
-
-That is the constraint.
-
-Not what sounds right.
-
-What still makes sense when it matters.
+*Amid the Noise*, in many ways, is five years of pent-up conversation I didn’t get to have with anyone.
