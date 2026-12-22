@@ -1,240 +1,61 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "Before We Called It Social"
-subtitle: "Designing presence before the category existed"
-description: "Human systems were designed before we had language for them. Early constraints around identity, trust, and continuity still shape how networks behave at scale."
+subtitle: "One-to-one, one-to-many, and one-to-world."
+description: "From a shared refrigerator at SuperGroups to the friend graph at Friendster, I spent years thinking about how to reach more people before I thought to try it in reverse."
 pubDate: "2026-04-16"
-heroImage: "/images/writing/before-we-called-it-social.png"
-heroAlt: "An abstract, early-internet-style network with sparse nodes and faint connections emerging in low light"
-tags: ["Civic Systems", "Systems Thinking"]
+heroImage: "/images/writing/before-we-called-it-social.webp"
+heroAlt: "An old-fashioned cream refrigerator with yellow reminders to do the dishes and take a family photo. Two Zia sun bottle-cap magnets hold up snapshots."
+tags: ["Design", "Systems Thinking", "Behavior"]
 tier: "tier-1"
 ---
 
-## The Work Before the Name
+In 1999, one of the more important pieces of real estate on a social network I was helping design was the refrigerator.
 
-In 1999, the internet didn’t feel like a place where people lived. It felt like somewhere you went.
+I was living in [Rio Rancho, New Mexico](/writing/what-comes-home-with-you/), working with Mark Weinstein as a principal designer at SuperGroups. Among the properties we were developing were SuperFamily.com and SuperFamilia.com, where members of a family could communicate with one another, share information, and maintain some semblance of a household despite potentially living thousands of miles apart.
 
-You opened a browser. You arrived. You left.
+We called the main screen the fridge. We used an old-fashioned, single-door refrigerator, where you could leave a yellow Post-it note for the rest of the family. Do the dishes. Family photo this weekend.
 
-Nothing followed you. Nothing stayed. There was no sense that anything would carry forward into the next session, or the one after that.
+Several years later, somebody would call it a wall.
 
-We didn’t have language for identity online. Not in the way we do now. No one was talking about presence, or continuity, or what it meant to exist alongside other people in a shared digital space.
+We spent a good deal of time in those days discussing the implications of three models of communication the internet made available to us: one-to-one, one-to-many, and one-to-world. I frequently described the audience for those communications in terms of orbits. Who was in your orbit, and what were you comfortable sharing with them?
 
-At the time, I was working as a principal designer on SuperGroups, including SuperFamily.com and SuperFamilia.com. A small team. Close work. We were trying to shape something we couldn’t fully name.
+SuperFamily had a relatively straightforward answer to the first question. The name of the product pretty much gave it away.
 
-We weren’t chasing a category.
+One of the more interesting engagements we had at SuperGroups involved working with the United States Department of Defense on a version of SuperFamily for the families of deployed service members. I have always appreciated the suitability of a household refrigerator as a communication device for someone who might be six thousand miles from his kitchen.
 
-We were trying to make something feel real.
+A few years later, I became [Friendster’s first designer](/writing/field-studies/friendster/).
 
-The question we kept circling wasn’t complicated. It just didn’t have a clean answer:
+One of Friendster’s most valuable pieces of intellectual property was its work around the <a href="https://patents.google.com/patent/US7069308B2/en" target="_blank" rel="noopener noreferrer">friend graph</a>. I had absolutely nothing to do with inventing it, although I was delighted to find myself working with a structure so well suited to the way I had been thinking about relationships. At SuperFamily, I knew who belonged in the group before I arrived. At Friendster, I could begin with myself and discover how extensively my orbit intersected with other people’s.
 
-What would it look like if people didn’t just visit the internet, but remained there, together?
+At Friendster, I was quite vocal about expanding our understanding of who might reasonably be included in someone’s orbit. There were any number of things I wanted to do with my friends that had very little to do with my immediate family. One of the scenarios I remember discussing was organizing a picnic. I wanted to be able to invite a group of people, have everyone weigh in on what they were bringing, and presumably avoid arriving at a park with eleven containers of potato salad.
 
----
-## Before the Internet Became the Internet
+I continued having versions of those conversations at Yahoo while contributing to Yahoo! 360°. We literally sat in a pod, and someone would yell a question across it about who ought to be able to see something, how someone might organize their friends, or what ought to happen when they published something. I suspect a good deal of product design occurred within shouting distance of my desk.
 
-It’s easy to project today’s internet backward. It didn’t look like this.
+Mark would eventually return to many of the ideas we had explored at SuperGroups when he <a href="https://www.markweinsteininventor.com/about-old-1" target="_blank" rel="noopener noreferrer">founded MeWe</a>.
 
-Most people in the U.S. hadn’t fully adopted the open web. The experience was inconsistent. Slow. Fragmented depending on how you got there.
+Of the three models of communication, I have always been partial to one-to-one and one-to-many. I have some reasonable expectation that the people receiving a message know something about me, understand my sense of humor, and have sufficient familiarity with the subject to appreciate what prompted me to say something in the first place.
 
-Closed systems still dominated. AOL. CompuServe. You logged in, stayed inside, logged out when you were done.
+If I were sitting in a television studio being interviewed by Sky News tomorrow morning, I would much prefer to be asked about something I had written for a group of people familiar with the subject than about something I had tweeted to the entire planet fifteen years ago.
 
-The open web existed, but it behaved differently. GeoCities gave people a place to exist, but it was mostly static. Often anonymous. You could build a page, decorate it, leave something behind.
+I am aware of the irony involved in expressing that preference on a website where I have published [several hundred essays](/writing/the-archive-started-talking-back/) about everything from enterprise software and election administration to my sexuality, addiction, recovery, and experiences as a father.
 
-There was no expectation you would return.
+There is a bit of a virtual sifter at work here.
 
-Or that anyone else would.
+A sentence or two from something I have written might catch someone’s attention on LinkedIn. Getting to know me and my work requires digging into the material a little. Someone who arrives here through an essay about [*Star Trek*](/writing/even-the-enterprise-has-down-days/) might subsequently discover that I [designed software at Autodesk](/work/autodesk-composing-the-transition/), worked on an early social network, or spent [ninety days in a residential treatment facility](/writing/the-first-calm-room/) in the hills above San Jose.
 
-Continuity was thin. Shared presence was thinner. You weren’t somewhere with someone. You were either inside a system or alone on a page.
+I would happily exchange a hundred thousand people reading a single sentence I had written for a hundred people spending twenty minutes exploring this site. I would take one hiring manager spending an hour here over a million LinkedIn impressions any day of the week.
 
-That environment shaped expectations, whether people realized it or not.
+I would also be delighted to meet someone whose company I enjoyed.
 
-SuperGroups assumed something else.
+I absolutely adore my seven-year-old son. Our conversations rarely extend to the implications of a Russian drone striking the New Safe Confinement structure at Chernobyl or whether the Strait of Hormuz is actually open or closed.
 
-It assumed people would come back. That relationships would persist. That continuity would matter more than novelty once the medium caught up.
+I have a few other interests I would occasionally like to discuss with somebody.
 
-Those assumptions were right.
+I have always been a proponent of building an audience through referrals. There is a good deal to be said for having someone whose judgment you trust send you something with a little note attached saying, *I thought you might enjoy this.*
 
-They were just early.
+Until I sat down to write this essay, I had always thought about those three communication models in ascending order: one-to-one, one-to-many, one-to-world. Each represented an increase in reach.
 
----
-## The Line We Drew
+It had honestly never occurred to me that I might be much more interested in what happens when you travel in the opposite direction.
 
-One decision, early on, matters more than the rest.
-
-We chose not to design for the world. We chose to design for each other.
-
-The system centered on one-to-one and one-to-many interaction within defined groups. It resisted random audiences. It avoided anything that felt like broadcast.
-
-You weren’t performing for strangers. You weren’t speaking into an undefined crowd.
-
-At the time, it felt like restraint.
-
-Looking back, it was something else.
-
-People behave differently when they are known.
-
-A private, relationship-centered network felt safer. More grounded. More honest. It also made sense as a product, even if the market hadn’t caught up.
-
-That single choice changed the environment.
-
-Identity carried context. Interaction accumulated into memory. The system started to feel less like a destination and more like a place.
-
-In hindsight, it’s a fork you can see clearly.
-
-We couldn’t see it then.
-
----
-## When It Became Real
-
-At some point, this stopped being theoretical.
-
-We began working with the United States Department of Defense on a version of SuperFamily for families of deployed service members.
-
-Everything tightened.
-
-This wasn’t about features anymore. It was about connection under strain. Clarity wasn’t optional. Trust wasn’t optional.
-
-People needed to stay in touch without noise. They needed to trust who they were speaking to. They needed continuity across distance and uncertainty.
-
-A broadcast system would have failed there.
-
-It would have introduced exposure where privacy was required. It would have diluted meaning at the exact moment it mattered most.
-
-What we were building held.
-
-At least in principle.
-
-It clarified something we had only felt before:
-
-Privacy is not a setting.
-
-It’s a condition for trust.
-
----
-## The Path Forward, and the Path Taken
-
-A few years later, I found myself inside a system that brought these ideas into public view.
-
-At Friendster, the unit shifted from group to individual. The question didn’t change.
-
-How do you create a network where people are not just visible, but connected in a way that feels real?
-
-It felt, in some ways, like a networked GeoCities. The difference was the unit.
-
-Not a page.
-
-A person.
-
-Identity became the anchor. The system mapped relationships between individuals instead of organizing them inside predefined groups.
-
-Friend graphs started to take shape. Not as a feature, but as structure. You could see how you were connected to someone. Shared friends. School. Proximity.
-
-The system encouraged interaction, but it still held a boundary.
-
-It wasn’t designed for everyone.
-
-It was designed for people you might actually know.
-
-That constraint mattered.
-
-It kept behavior closer to reality. It limited the distance between identity and action. For a while, it felt like connection still carried context.
-
-Then scale showed up.
-
-Boundaries softened. Distance increased. Interaction drifted toward visibility.
-
-That shift introduced something we now recognize immediately:
-
-The tension between connection and performance.
-
-The system wasn’t just mapping relationships anymore.
-
-It was shaping behavior.
-
-There’s a line you can trace through those systems now.
-
-SuperFamily organized around the family.
-
-Friendster shifted to the individual.
-
-MySpace expanded expression. Identity became more performative.
-
-Facebook moved the center of gravity to the feed. What you said began to matter more than who you were.
-
-At each step, reach expanded.
-
-At each step, the distance between identity and behavior widened.
-
-We didn’t call it a tradeoff then.
-
-It was.
-
----
-## What Stayed With Me
-
-That early work never left. It just changed form.
-
-The same questions kept returning.
-
-How does identity stay meaningful as complexity increases?
-
-How does interaction stay clear under pressure?
-
-How do you preserve signal when everything is accelerating?
-
-In enterprise systems, it showed up as decision clarity.
-
-In financial systems, as trust and accountability.
-
-In AI systems, it shows up as interpretability and control.
-
-The environment changes.
-
-The constraint doesn’t.
-
----
-## Now
-
-Today, the internet doesn’t struggle to connect people.
-
-It struggles to stay coherent.
-
-You see it in misinformation. In fragmentation. In the slow erosion of shared reality.
-
-You see it in systems that optimize for engagement without regard for meaning.
-
-You see it in AI systems generating language without grounding or context.
-
-The technology is new.
-
-The pattern isn’t.
-
-We’ve seen what happens when systems optimize for reach instead of relationship. When identity becomes performance instead of something lived. When signal is left unprotected.
-
----
-## Before, and After
-
-In 1999, we were building something we didn’t yet have words for.
-
-We weren’t early because we predicted the future.
-
-We were early because we stayed close to the human problem.
-
-People want to be known.
-
-They want to return.
-
-They want to trust what they’re part of.
-
-That was true then.
-
-It’s still true now.
-
-The difference is scale.
-
-The question is no longer whether we can connect people.
-
-We already have.
-
-The question now is whether the systems we build are worthy of that connection.
+One-to-world affords me the opportunity to introduce myself to people I would otherwise have very little chance of meeting. One-to-many allows some of those people to discover what we have in common. Eventually, a couple of us might sit down over coffee, have a fantastic conversation, discover something worth collaborating on, and get some shit done.
