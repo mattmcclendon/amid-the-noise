@@ -20,7 +20,7 @@ I am always surprised by how little time I actually spent in that building. My m
 
 A few weeks earlier, on February 4, 2020, UX Collective had published an article I wrote entitled <a href="https://uxdesign.cc/partnering-user-experience-designers-with-data-scientists-c35853299e0f" target="_blank" rel="noopener noreferrer"><em>Partnering user experience designers with data scientists</em></a>.
 
-I had joined Automation Anywhere in January and suspect I was interested in establishing a little professional credibility with my new colleagues. Much of what informed that article came from my experience at [CA Technologies](/writing/field-studies/ca-technologies/) and [Wells Fargo](/writing/field-studies/wells-fargo/), where I had spent a good deal of time working alongside data scientists and developing some strong opinions about how our respective disciplines ought to work together.
+I had joined Automation Anywhere in January and suspect I was interested in establishing a little professional credibility with my new colleagues. Much of what informed that article came from my experience at [CA Technologies](/writing/field-studies/ca-technologies/) and [Wells Fargo](/writing/field-studies/wells-fargo/), where I had spent a lot of time working alongside data scientists and developing some strong opinions about how our respective disciplines ought to work together.
 
 I was about to have an opportunity to put many of those opinions into practice.
 
