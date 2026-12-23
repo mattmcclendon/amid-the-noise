@@ -1,0 +1,28 @@
+.custody-status { margin: 2.4em 0; font: 16px/1.5 system-ui,sans-serif; text-align: left; }
+.custody-status * { box-sizing: border-box; }
+.custody-status figcaption, .custody-status small { display: block; font: 14px/1.5 system-ui,sans-serif; }
+.custody-status figcaption { font-weight: 600; margin-bottom: 10px; }
+.custody-status fieldset { color-scheme: light; color: #243447; margin: 0 0 10px; min-width: 0; background: #fff; border: 1px solid #bdcbd4; border-radius: 10px; padding: clamp(12px, 3vw, 28px); }
+.custody-status legend, .custody-status input { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+.custody-status .custody-head { display: flex; align-items: center; flex-wrap: wrap; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+.custody-status .custody-head b { font: 30px/1.15 Georgia,serif; }
+.custody-status .custody-head span { font-size: 13px; background: #f6efdd; color: #654e20; padding: 3px 8px; border-radius: 4px; }
+.custody-status label { display: inline-block; vertical-align: top; text-align: center; cursor: pointer; width: 25%; padding: 10px 0; margin: 18px 0; background: #edf1f4; font-size: clamp(12px, 2.9vw, 15px); }
+.custody-status label span { display: block; font-weight: 650; }
+.custody-status input:checked + label { color: #fff; background: #203f5b; border-radius: 4px; }
+.custody-status input:focus-visible + label { outline: 3px solid #ad5e0a; outline-offset: 2px; position: relative; }
+.custody-status section { display: none; margin: 0; padding: 0; }
+#custody-0:checked ~ #record-0,
+#custody-1:checked ~ #record-1,
+#custody-2:checked ~ #record-2,
+#custody-3:checked ~ #record-3 { display: block; }
+.custody-status .custody-location { background: #eff5f8; border-left: 3px solid #366287; padding: 14px; }
+.custody-status strong { display: block; font: 25px/1.2 Georgia,serif; margin: 3px 0 9px; }
+.custody-status dl { margin: 0; }
+.custody-status dt { border-top: 1px solid #dce2e5; padding-top: 11px; margin-top: 12px; font-weight: 650; }
+.custody-status dd { margin: 2px 0 0; }
+@media (max-width: 410px) {
+  .custody-status label { width: 50%; margin: 0; font-size: 14px; }
+  .custody-status .custody-head + div { margin-bottom: 12px; }
+  .custody-status section { padding-top: 12px; }
+}

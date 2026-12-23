@@ -2,6 +2,16 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/writing/ux-shouldnt-hurt/",
+      "destination": "/writing/the-right-to-a-straight-answer/",
+      "permanent": true
+    },
+    {
+      "source": "/writing/ux-shouldnt-hurt",
+      "destination": "/writing/the-right-to-a-straight-answer/",
+      "permanent": true
+    },
+    {
       "source": "/writing/the-system-stopped-deciding/",
       "destination": "/writing/the-things-i-wasnt-looking-for/",
       "permanent": true

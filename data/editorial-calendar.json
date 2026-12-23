@@ -582,19 +582,19 @@
   },
   {
     "pubDate": "2025-07-31",
-    "title": "UX Shouldn’t Hurt",
-    "subtitle": "When interfaces extend punishment",
-    "slug": "ux-shouldnt-hurt",
-    "description": "A heuristic evaluation of local jail websites shows how poor design decisions create real harm for families and incarcerated individuals trying to stay connected.",
+    "title": "The Right to a Straight Answer",
+    "subtitle": "The information families shouldn’t have to chase.",
+    "slug": "the-right-to-a-straight-answer",
+    "description": "At Muriel Wright, I helped people arrange jail visits and send money to loved ones. Even with nearly thirty years in software design, I struggled to get a straight answer.",
     "tags": [
       "Civic Systems",
       "UX",
-      "Signal"
+      "Accountability"
     ],
     "tier": "tier-1",
-    "heroImage": "/images/writing/ux-shouldnt-hurt.png",
-    "heroAlt": "A solitary figure sits at a desk in a softly lit room, facing a laptop near a barred window, symbolizing frustration, confinement, and digital isolation",
-    "url": "https://amidthenoise.com/writing/ux-shouldnt-hurt",
+    "heroImage": "/images/writing/the-right-to-a-straight-answer.jpg",
+    "heroAlt": "Three blue waiting room seats with a folded tan jacket on one end, beside the essay title and subtitle.",
+    "url": "https://amidthenoise.com/writing/the-right-to-a-straight-answer",
     "status": "Published"
   },
   {
