@@ -4,8 +4,8 @@ title: "When Design Ships, It Becomes Policy"
 subtitle: "The responsibility that comes with designing at speed."
 description: "I can make a field required in seconds. Who gets to decide how many hours other people will spend filling it out?"
 pubDate: "2026-05-14"
-heroImage: "/images/writing/design-ships-policy.webp"
-heroAlt: "A freestanding red asterisk, the symbol for a required field, casts a shadow beside the essay title."
+heroImage: "/images/writing/design-ships-policy-asterisk.jpg"
+heroAlt: "A red three-dimensional asterisk, the symbol for a required field, beside the essay title and subtitle."
 tags: ["Signal", "Systems Thinking", "UX"]
 tier: "tier-1"
 ---
