@@ -1,247 +1,77 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "Leading Without Authority"
-subtitle: "Influence outlasts instruction"
-description: "Authority directs behavior. Influence changes it. A reflection on leadership, relationships, and systems that model behavior instead of enforcing it."
+subtitle: "What I learned from the best boss I ever had."
+description: "My boss at Autodesk ended our one-on-ones with three words. During my first week, I took his advice and talked him out of a major product release strategy."
 pubDate: "2025-08-17"
-heroImage: "/images/writing/leading-without-authority.png"
-heroAlt: "Two minimal figures in a quiet architectural space, one elevated on steps and one below, symbolizing the difference between authority and influence"
+heroImage: "/images/writing/leading-without-authority-whiteboard.jpg"
+heroAlt: "A blue dry-erase marker finishes a four-step release diagram beside the title and subtitle of Leading Without Authority."
 tags: ["Signal", "Leadership", "Systems Thinking"]
 tier: "tier-1"
 ---
 
-I used to think I was being helpful.
+I had homework before I even started working at Autodesk.
 
-When I managed teams, mentored colleagues, or supported people in my personal life, I would say:
+My new boss, a vice president based in San Rafael, wanted me to read Patrick Lencioni’s [*The Five Dysfunctions of a Team*](https://www.tablegroup.com/topics-and-resources/teamwork-5-dysfunctions/). He also had a habit of concluding our one-on-ones with the same three words.
 
-“I’m here to help you avoid the mistakes I made, so we can make new ones together.”
+*Lead without authority.*
 
-It sounded collaborative. Forward-looking. Even generous.
+Autodesk had a healthy appreciation for titles. I remember an occasion in San Rafael when two groups were attempting to establish who had the greater claim to a conference room. Someone in one of the meetings pointed out that they had three vice presidents in attendance to the other group's one.
 
-It wasn’t.
+That pretty much summed it up.
 
-Over time, and through one particularly difficult lesson in my personal life, I realized something uncomfortable.
+My boss understood the authority his title afforded him and was frustrated by how differently people behaved when he walked into a room. He relied heavily on those of us who worked for him to understand what was actually happening throughout the organization. He encouraged me to establish relationships, build consensus, and give everyone involved a fingerprint on the process.
 
-That approach could feel parental. Controlling. Even when delivered gently.
+During my first week at Autodesk, I talked him out of a major product release strategy.
 
-The subtext was clear:
+We had inherited [a customer portal](/writing/designing-under-constraint-autodesk/) that Autodesk had been promising to improve for approximately a decade. His preference was to address the accumulated problems in a single, comprehensive release. I had some experience with the psychology of repeatedly promising customers that things were going to get better and subsequently failing to deliver on that promise.
 
-I know the terrain better than you. Follow my lead.
+I proposed [four incremental releases](/work/autodesk-composing-the-transition/) over roughly fourteen months. Customers would begin experiencing improvements almost immediately, and we would have several opportunities to determine whether we were actually fixing the things they needed us to fix.
 
-That realization did not come from a leadership book.
+I made my case with experience and data, took the proposal to [stakeholders and customers](/writing/when-the-system-is-legible/), and established a customer advisory board for the portal.
 
-It came from a relationship breaking under the weight of that assumption.
+I also employed a slightly less conventional method of building consensus.
 
-My partner had been forced into independence early. He learned to navigate the world without support, without structure, without a safety net. I saw that and wanted to compensate for it. To open doors. To accelerate his path.
+At the time, Autodesk was making the transition from a software company accustomed to shipping boxes once a year to one that would eventually need to deliver software continuously through the cloud. The release cadence I was proposing was unfamiliar to much of the organization.
 
-What I offered as support landed as control.
+Whenever I knew my boss or another executive would be working out of our San Francisco office, I would make my way through several of the conference rooms around 4:30 in the afternoon and draw my proposed deployment diagrams on the whiteboards.
 
-It did not matter how softly I spoke.
+After a few weeks, one of those executives mentioned to me that people were really beginning to talk about my approach. He had been seeing the diagrams on whiteboards all over the office.
 
-The effect was the same.
+I neglected to tell him who was drawing them.
 
-What I should have done was something far less intuitive.
+I have since questioned the ethics of that little exercise. At the time, however, I was pretty sure I knew the future.
 
-Nothing.
+My boss seemed to know everything that happened at Autodesk. I would be surprised if he hadn't figured it out.
 
-Not absence. Not neglect.
+The relationships I had established during [my first six weeks at Autodesk](/writing/i-didnt-climb-the-ladder-i-followed-the-signal/) would eventually prove invaluable to our ability to deliver on that schedule.
 
-Restraint.
+Some of the most productive work we did internally involved understanding how differently people arrived at and articulated an opinion.
 
-I should have let him see how I handle my own failures. How I recover. How I adapt when things break.
+We used the [Myers-Briggs Type Indicator](/writing/papers/designing-the-collaborative-surface/) as a starting point for those conversations. If memory serves, I was an ENTJ. I had also managed to assemble a design team composed predominantly of introverts working alongside some rather outspoken software architects.
 
-Because the truth about leadership is simple:
+I hadn't set out to hire introverts. I hired the best people.
 
-Authority speaks.
+One of the more interesting outcomes of that exercise was watching the architects change the way they engaged with the designers. They began volunteering more background and context, giving the designers time to digest the information, and expecting them to return with a considered response at a subsequent meeting.
 
-Influence acts.
+The quality of those relationships improved. The architects began seeking out the designers independently, and our ability to get work done improved along with it.
 
----
-## The Human Lesson
+Then came my introduction to the corporate hell of annual stack ranking.
 
-The gap between telling and showing is easiest to see in parenting.
+At some point during the discussion of my team's performance, I stood up.
 
-In the early years with our son, I relied too heavily on rules. Structure without agency.
+“Just because you're loud doesn't mean you contribute more.”
 
-He complied.
+I don't think anyone in the room was expecting that response from me.
 
-He did not grow.
+My boss had my back, as he always did.
 
-When I shifted, even slightly, everything changed.
+I have benefited throughout my career from being able to articulate my thinking in a room full of people. I consider that an important professional skill. I would also have been deeply disappointed had someone on my team received a lower performance rating because I happened to be better at it than they were.
 
-I gave him space. Called him “little man.” Showed him how to get what he needed instead of controlling the process.
+I learned an enormous amount working for that man. He challenged me to figure things out for myself, trusted the experience I brought into the organization, and gave me sufficient latitude to put it to use, including the opportunity to talk him out of something he had already decided to do.
 
-His confidence followed almost immediately.
+I felt valued. I felt needed. I loved working for him.
 
-The freedom to act built more capability than instruction ever did.
+He was the best boss I ever had.
 
-That pattern holds everywhere.
-
-In leadership, the most trusted people are not the ones who anticipate every failure.
-
-They are the ones who navigate failure well.
-
-In mentorship, especially in recovery communities, the most effective guides are not those who warn you away from mistakes.
-
-They are the ones who live through them, visibly, and return intact.
-
-We do not learn resilience from instruction.
-
-We learn it from observation.
-
-This is the Example Principle:
-
-Modeled behavior outlasts instruction.
-
-Influence is earned through demonstration.
-
----
-## The National Lesson
-
-This dynamic scales.
-
-Nations operate under the same constraint.
-
-A country cannot credibly advocate for human rights while failing to uphold them internally.
-
-Statements are easy.
-
-Consistency is not.
-
-The same tension exists in climate policy.
-
-We cannot ask others to reduce emissions while maintaining systems that depend on their expansion.
-
-Designers recognize this instinctively.
-
-You cannot drive adoption without modeling behavior.
-
-History offers both directions:
-
-The Marshall Plan demonstrated shared investment and reshaped alliances.
-
-In contrast, calls for transparency ring hollow when domestic systems remain opaque.
-
-The Example Principle holds.
-
-Influence grows when practice aligns with principle.
-
----
-## The Machine Lesson
-
-This raises a different question.
-
-What about machines?
-
-AI systems do not “care” about influence or authority.
-
-But they reflect what they are given.
-
-When systems are built on rigid rules and biased data, they replicate those constraints at scale.
-
-In financial systems, biased training data has produced unequal outcomes across gender and race.
-
-In hiring systems, algorithms have downgraded candidates based on patterns learned from past discrimination.
-
-In content moderation, enforcement often mirrors existing bias rather than correcting it.
-
-Authority, in these systems, is embedded.
-
-And it fails predictably.
-
-Influence, in contrast, must be designed.
-
-It emerges when systems are built to model better decisions, not just automate past ones.
-
-That requires transparency.
-
-An AI that shows its reasoning creates trust.
-
-A system that hides it demands compliance.
-
-Without visibility, authority hardens.
-
-With it, influence becomes possible.
-
----
-## The Design Lesson
-
-For those building systems, this distinction matters.
-
-Good design does more than comply.
-
-It models care.
-
-In accessibility work, teams often aim for minimum standards.
-
-They pass audits.
-
-They miss the opportunity to lead.
-
-The difference lives in small decisions:
-
-- Clear, descriptive language instead of placeholders  
-- Thoughtful captions instead of automated ones  
-- Interfaces that work across input methods without friction  
-
-These choices signal intent.
-
-They say: we considered you before you arrived.
-
-In one civic project, teams went beyond compliance. They tested with real users, iterated based on feedback, and documented their decisions publicly.
-
-Engagement improved.
-
-Not because they claimed accessibility.
-
-Because they demonstrated it.
-
-The same applies to sustainability.
-
-Defaulting to digital delivery. Reducing friction in responsible choices. Explaining why those choices exist.
-
-Behavior shifts when systems model it.
-
----
-## The Personal Return
-
-Shifting from authority to influence changed more than how I lead.
-
-It changed how I relate.
-
-I stopped trying to steer people away from my past.
-
-I focused on living differently in the present.
-
-In my relationship, it meant allowing space for independent decisions.
-
-In my work, it meant resisting the urge to solve too quickly.
-
-I pause more now.
-
-Listen longer.
-
-Speak with more intention.
-
-Leadership without authority begins there.
-
-Not in silence as absence.
-
-In silence as choice.
-
----
-## The Call
-
-Where are you relying on authority?
-
-Where could you model instead?
-
-Where are you telling when you could be showing?
-
-Authority can direct behavior.
-
-Influence changes it.
-
-If your example cannot carry your message,
-
-your authority never will.
+I never told him that.
