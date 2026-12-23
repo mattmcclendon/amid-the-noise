@@ -1,8 +1,8 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "I Didn’t Climb the Ladder. I Followed the Signal."
-subtitle: "Progression as exposure to consequence"
-description: "Progression is not hierarchy. It is exposure to systems where decisions carry consequence under uncertainty."
+subtitle: "How I came to measure professional success."
+description: "I spent a good portion of my professional life wanting to climb the corporate ladder. Working on HARMONIC changed how I measure success."
 pubDate: "2026-04-05"
 heroImage: "/images/writing/career-constellation.jpg"
 heroAlt: "The essay title beside a rising constellation connecting the full-color logos of Netscape, Yahoo, Evernote, Autodesk, Wells Fargo, and Amazon."
@@ -10,110 +10,56 @@ tags: ["Signal", "Career", "Systems Thinking"]
 tier: "tier-1"
 ---
 
-I didn’t follow the script.
+I spent a good portion of my professional life wanting to climb the corporate ladder.
 
-I followed the signal instead.
+I considered the progression of titles on a business card a reliable indication of professional growth and success. I could easily have imagined myself eventually becoming a vice president at a large technology company, and there were periods in my career when I thought I was well on my way to doing precisely that.
 
----
+At Autodesk, I had a team I loved, responsibilities that extended well beyond the products I managed, and the distinction of having been named one of the company's top three leaders to watch. I could see a future for myself there that extended a good fifteen or twenty years beyond my actual tenure.
 
-For most of my career, I thought I had taken the long way around.
+For a long time, I thought I had taken the long way around.
 
-I didn’t stay in one lane. I moved across industries, across problem spaces, across systems that didn’t seem connected at first.
+My résumé includes internet portals, social networking, consumer productivity applications, enterprise software, semiconductor design tools, venture incubation, financial services, data infrastructure, and artificial intelligence. I have spent an amusing amount of time trying to fit all of that onto two sheets of paper.
 
-From the outside, that can look like drift.
+Reconstructing my professional history over the past year has reminded me how often I draw upon something I learned several employers earlier.
 
-It isn’t.
+At [Friendster](/writing/field-studies/friendster/), I learned the importance of understanding exactly what business you are in. We had an enormously popular product and some difficulty agreeing among ourselves about what it was supposed to be. At [Evernote](/writing/field-studies/evernote-research/), I had the opportunity to explore how a company could experiment with entirely different applications of its technology through companion products like Hello and Food without subjecting millions of existing customers to every interesting idea we had.
 
-It’s progression.
+I spent much of [my first six weeks at Autodesk](/work/autodesk-composing-the-transition/) meeting individually with people throughout the organization. By the time I needed another department's cooperation to accomplish something, there was a decent chance I already knew the person I needed to call. I have applied some variation of that practice almost everywhere I have worked since.
 
----
+I recognized a familiar problem shortly after arriving at [Dremio](/writing/field-studies/dremio/). A data architect evaluating the product needed AWS credentials controlled by someone else in the organization. Years earlier, at Autodesk, I had worked through the relationship between a designer who needed additional simulation credits and the person authorized to purchase and provision them.
 
-The corporate ladder assumes depth comes from staying in one domain.
+I knew very little about data lakehouses when I arrived at Dremio. I knew quite a bit about that conversation.
 
-That works when the problem space is stable.
+At [CA Technologies](/work/ca-technologies/), I led a design team supporting twelve early-stage ventures within the company's accelerator. I worked with founders on everything from identifying a market opportunity and establishing what constituted a minimum viable product to standing in front of a room full of people and explaining why they should invest in it.
 
-It breaks when the systems themselves are changing.
+I still have videos from Tel Aviv of myself coaching one of those founders through his elevator pitch. Today, he is the CEO of a thriving enterprise software company.
 
-AI systems, financial infrastructure, and large-scale platforms; these environments are not static. They shift. They adapt. They produce incomplete signals.
+Incidentally, CA Technologies loved titles.
 
-In those environments, progression isn’t about moving up.
+It wasn't until I began working through the provisional patent process for [HARMONIC](/work/harmonic-framework/) that my own feelings about them began to change.
 
-It’s about moving closer to complexity.
+We used to entertain ourselves playing a little venture capital game in which we manufactured startups by combining existing products with unrelated markets. Flickr for sports. LinkedIn for chefs. I have always hated the practice of explaining a problem to someone by immediately relating it to an existing product, and I had absolutely no interest in becoming a founder by way of a random word generator.
 
----
+I had simply never encountered an idea of my own that made me sit up and think, *That's it. That's the thing.*
 
-I’ve come to think of this as “progressive experience.”
+When several people whose professional judgment I respected reviewed HARMONIC and told me they thought it had legs, the Silicon Valley founder experience became tangible for me in a way it hadn't been despite years of helping other people pursue it.
 
-Not title.
+I knew enough at that point to begin protecting the intellectual property and investigating whether the problem I believed I had identified actually existed in the market. My initial research suggests it does. Much of how I have approached that investigation comes directly from my experience at CA. Some of what I learned about establishing relationships at Autodesk informs how I think about assembling a customer advisory board.
 
-Not hierarchy.
+One of the more useful things I learned working with founders is that having an idea worth protecting and having a company worth building are two entirely different determinations.
 
-Exposure to systems where decisions carry real consequences under uncertainty.
+I have very little expectation that HARMONIC will someday occupy several floors of an office building in Mission Bay. I suspect its commercial future is far more likely to involve licensing the intellectual property or selling it outright to an organization equipped to bring it to market. I would consider either outcome a tremendous success.
 
-Each step isn’t a promotion.
+I also have a family whose health, safety, and financial security I am responsible for. I have no intention of gambling any of that on my success as an inventor.
 
-It’s a move into a more demanding signal environment.
+Full-time employment remains both a necessity and something I genuinely want. I love having a team. I enjoy the proximity to intelligent people working through difficult problems, and I derive a great deal of satisfaction from helping an organization accomplish something it had previously struggled to do.
 
----
+I still appreciate the usefulness of a title in communicating to people inside and outside an organization what I do and the responsibilities I carry. As a measure of my professional success, however, it has lost most of its significance.
 
-Early on, the work was about human behavior at scale.
+I am far more interested in whether people seek me out for my experience and opinion, whether the people working with me feel heard, safe, and productive, and whether we are creating or improving products that solve meaningful problems for the people who use them.
 
-What people say. What they do. Where those diverge.
+My former boss at Yahoo, [Larry Tesler](/writing/copy-paste-and-the-myth-of-the-inventor/), died in February 2020. I have written elsewhere about his contributions to personal computing and the influence he had on me early in my career in Silicon Valley.
 
-Later, it moved into financial systems.
+I still think about Larry all the time.
 
-Accuracy mattered. Decisions carried weight. Errors had consequences.
-
-Then into data platforms.
-
-Lineage, reliability, trust. Not just what the system does, but whether it does it consistently.
-
-Now, in AI systems, the ground shifts again.
-
-The outputs are probabilistic. The edges are unclear. Something can be directionally right and still wrong in practice.
-
----
-
-Each step introduced a different kind of complexity.
-
-Each step demanded a different kind of judgment.
-
-This is what progressive experience builds.
-
-You start to see how systems behave under stress.
-
-You recognize where signal breaks down.
-
-You make decisions when the data is incomplete, and the outcome still matters.
-
-Most of all, you learn to design for real conditions, not ideal ones.
-
----
-
-This matters now.
-
-AI systems don’t produce clean answers. They produce probabilities, partial signals, and edge cases.
-
-The work is no longer just building systems.
-
-It’s interpreting them. Governing them. Knowing when not to trust them.
-
----
-
-That requires more than depth in one domain.
-
-It requires exposure to different kinds of complexity and the ability to recognize patterns across them.
-
-For a long time, I described my path as non-linear.
-
-That was inaccurate.
-
-It is progressive.
-
-Each step moved closer to environments where decisions matter, where ambiguity is real, where clarity has to be earned.
-
----
-
-I didn’t climb the ladder.
-
-I followed the signal.
+That alone strikes me as a rather good measure of his impact.
