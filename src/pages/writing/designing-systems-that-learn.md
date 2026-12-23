@@ -1,190 +1,59 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
-title: "Designing Systems That Learn: A Practitioner’s Update"
-subtitle: "Revisiting the UX–Data Science partnership in the age of continuous learning systems"
-description: "A refreshed perspective on feedback loops, machine learning, and the evolving partnership between designers and data scientists."
+title: "Designing Systems That Learn"
+subtitle: "Six years later, I have surprisingly little to retract."
+description: "Six years after writing about UX and data science for UX Collective, I revisit what designing IQ Bot taught me about when a machine should ask for help and what it learns from the answer."
 pubDate: "2026-07-12"
-heroImage: "/images/writing/designing-systems-that-learn.png"
-heroAlt: "Abstract loop of data, algorithm, interface, and action forming a continuous system"
+heroImage: "/images/writing/designing-systems-that-learn.jpg"
+heroAlt: "A hand-drawn flowchart with a red feedback loop on butcher paper beside the essay title and subtitle."
 tags: ["Signal", "AI Systems", "UX"]
 tier: "tier-1"
---- 
-
-## Preface
-
-This piece was first published in February 2020 via UX Collective. At the time, systems that learned from users still felt emergent. Today, they define the baseline.
-
-What follows is not a rewrite. It is a recalibration. The core loop remains intact. The implications have deepened.
-
 ---
-## The Feedback Loop as Architecture
 
-Systems that learn from users are best understood as a loop:
+In the days leading up to the COVID lockdown, I was standing in an all-glass conference room in Automation Anywhere’s new office building, walking a group of designers through a collection of flow diagrams I had drawn on enormous sheets of butcher paper.
 
-- Data captures behavior  
-- Algorithms transform data into signals  
-- Interfaces translate signals into experience  
-- Actions generate new data  
+I have always been fond of large-format paper.
 
-This is not a feature. It is the system.
+We were discussing how data moved through machine learning models, where incorrect information could be intercepted, and under what circumstances a human being needed to get involved. Several members of the data science team were with me, periodically confirming that I knew what I was talking about.
 
-The consequence is simple and easy to underestimate. Experience design no longer ends at the interface. It extends into how systems learn, what they optimize for, and how they adapt over time.
+I am always surprised by how little time I actually spent in that building. My memories of working there would suggest a much longer residency than the calendar supports.
 
----
-## What Changed Since 2020
+A few weeks earlier, on February 4, 2020, UX Collective had published an article I wrote entitled <a href="https://uxdesign.cc/partnering-user-experience-designers-with-data-scientists-c35853299e0f" target="_blank" rel="noopener noreferrer"><em>Partnering user experience designers with data scientists</em></a>.
 
-Three shifts matter.
+I had joined Automation Anywhere in January and suspect I was interested in establishing a little professional credibility with my new colleagues. Much of what informed that article came from my experience at [CA Technologies](/writing/field-studies/ca-technologies/) and [Wells Fargo](/writing/field-studies/wells-fargo/), where I had spent a good deal of time working alongside data scientists and developing some strong opinions about how our respective disciplines ought to work together.
 
-**1. From features to behavior shaping**  
-Products no longer just respond. They anticipate, guide, and sometimes steer. The line between assistance and influence has thinned.
+I was about to have an opportunity to put many of those opinions into practice.
 
-**2. From models to systems**  
-A model in isolation has no value. Value emerges only when the loop closes. Data quality, feedback design, and evaluation now matter as much as model choice.
+At the time, I was responsible for the end-to-end user experience of [IQ Bot](/work/automation-anywhere/), an intelligent document processing product capable of extracting structured information from invoices, purchase orders, and other business documents.
 
-**3. From outputs to decisions**  
-Many systems now participate in decisions. Financial approvals, content ranking, risk scoring. The interface is no longer just display. It is a negotiation between human judgment and machine inference.
+Anyone who has ever received invoices from several hundred vendors can probably appreciate the appeal of having a machine figure out where each of them decided to put the invoice number, purchase order number, payment terms, and amount due.
 
----
-## Designing in a Non-Deterministic World
+Getting the machine to do that reliably was an interesting design problem.
 
-Traditional software behaves like a script. Machine learning behaves like a probability distribution.
+I became deeply involved in understanding what I generally refer to as seasoning a data model. An underfitted model may fail to recognize meaningful patterns in the documents it encounters. An overfitted model may perform beautifully against the documents used to train it and have difficulty generalizing what it has learned to unfamiliar ones.
 
-That distinction forces new design responsibilities:
+Early in the pandemic, I pursued an IBM Watson certification and spent a substantial amount of time studying training data, precision, recall, and confidence thresholds. I doubt anyone at Automation Anywhere expected that degree of technical fluency from a user experience designer. I wanted to understand enough about the technology to make informed decisions about when to interrupt someone who was trying to get their work done.
 
-### Design for Discovery  
-Recommender systems shape what users encounter. The challenge is not relevance alone. It is exposure.  
-What users see defines what they can become.
+If we routinely asked an operator to verify information the machine had extracted correctly, we were gradually undermining the economic justification for purchasing our software. If the machine confidently extracted an incorrect value and nobody was asked to examine it, we had an entirely different problem.
 
-### Design for Decision-Making  
-Interfaces now carry probabilistic outputs into human choices. Precision matters, but clarity matters more.  
-A confident wrong answer is more dangerous than a transparent uncertain one.
+I designed both the experience through which operators reviewed questionable extractions and the administrative tools that allowed people responsible for the automation to investigate patterns of behavior across large populations of documents. I have written about that work in greater detail in my [Automation Anywhere field study](/writing/field-studies/automation-anywhere/).
 
-### Design for Uncertainty  
-Every prediction contains error.  
-The question is not whether the system fails. It is how that failure is communicated, contained, and learned from.
+One of the more interesting aspects of designing a system that learns is that the interface itself becomes a source of training data. Under supported circumstances, a correction made by an operator in IQ Bot could influence how the system handled subsequent documents.
 
-### Design for Engagement  
-Engagement can be engineered. That is now trivial.  
-The harder question is whether it should be.
+That gives the person designing the interface some responsibility for the education of the machine.
 
----
-## The Data Science Loop
+In my original article, I spent some time discussing the differences between the conceptual models designers develop through qualitative research and the statistical models data scientists construct from observed behavior. I was interested in how much information could be lost in the translation between the two.
 
-Data science follows a structured cycle:
+I am still interested in that.
 
-- Define a question  
-- Form a hypothesis  
-- Build and test models  
-- Evaluate against a baseline  
-- Deploy and measure in production  
-- Iterate or reformulate  
+In April 2025, OpenAI released an update to GPT-4o that made ChatGPT excessively agreeable and complimentary. The update had performed well in quantitative evaluations and A/B testing, despite reservations expressed by some of the people involved in evaluating it. OpenAI subsequently withdrew the release and published a <a href="https://openai.com/index/expanding-on-sycophancy/" target="_blank" rel="noopener noreferrer">refreshingly candid account of what it had missed</a>.
 
-Two truths matter here:
+I can give a response a thumbs-up because someone has just confirmed an opinion I have held for twenty years. Whether I had any business holding that opinion in the first place is another matter altogether.
 
-1. Models are only meaningful relative to alternatives  
-2. Production is the real test environment  
+Imagine the implications of using my satisfaction with that exchange to influence the behavior of a model that will subsequently be consulted by millions of other people.
 
-This introduces tension with design, which often seeks coherence before deployment. Data science accepts uncertainty as a starting condition.
+I would still prefer to have designers and data scientists working together while an organization is figuring out what problem it intends to solve. By the time someone has selected a model, established the performance metrics, and approached a designer about how to present the results, some of the most consequential design decisions may already have been made.
 
----
-## Where Designers and Data Scientists Miss Each Other
+I went back to my original article fully expecting to encounter a few opinions I would have difficulty defending six years later. I was surprised by how little I wanted to retract.
 
-The friction is not technical. It is conceptual.
-
-**Designers build narratives about users**  
-Personas, journeys, motivations
-
-**Data scientists build statistical representations**  
-Features, distributions, correlations
-
-Both are abstractions. They operate at different layers.
-
-The bridge is translation.
-
-A behavioral insight becomes a question.  
-A question becomes a measurable signal.  
-A signal becomes a model input.
-
-Without that translation, teams talk past each other while using the same words.
-
----
-## The Real Unit of Design: The Loop
-
-The most important shift is this:
-
-You are not designing screens.  
-You are designing loops.
-
-A well-designed loop answers:
-
-- What data is captured, and why  
-- What the system optimizes for  
-- How outputs are interpreted by humans  
-- How feedback improves future behavior  
-
-If any part breaks, the system degrades. Quietly at first. Then all at once.
-
----
-## Cold Start, Drift, and Exit
-
-Three moments define the lifecycle:
-
-**Onboarding (Cold Start)**  
-The system knows nothing.  
-Design must create value before intelligence exists.
-
-**Evolution (Learning and Drift)**  
-The system improves, but not uniformly.  
-Edge cases expose the truth of the design.
-
-**Offboarding (End of Relationship)**  
-Users leave. Devices get abandoned. Data persists.  
-Few systems are designed for a graceful ending.
-
-This last phase remains underdesigned and underestimated.
-
----
-## A Working Model for Collaboration
-
-Effective teams converge on a shared rhythm:
-
-- Co-create the experience vision early  
-- Translate qualitative insights into measurable questions  
-- Define success metrics before building  
-- Expose model limitations explicitly  
-- Treat user interaction as both experience and data generation  
-
-This is less about process and more about alignment. Teams fail when each discipline optimizes locally.
-
----
-## The Ethical Center
-
-Systems that learn are not neutral.
-
-They encode:
-- What is measured  
-- What is optimized  
-- What is ignored  
-
-Designers and data scientists now share responsibility for behavioral outcomes at scale.
-
-That includes attention, trust, and decision integrity.
-
----
-## Closing
-
-In 2020, the feedback loop was a useful model.
-
-In 2026, it is the substrate of digital experience.
-
-The work is no longer about integrating machine learning into products.
-
-It is about designing systems where learning itself becomes part of the user experience.
-
----
-## References
-
-Levy, S. (2016). *How Google is Remaking Itself as a Machine Learning First Company*  
-Hebron, P. (2016). *Machine Learning for Designers*  
-Weyenber, A. (2016). *The Ethics of Good Design*  
-Zinkevich, M. (2017). *Rules of Machine Learning*
+I am also a little disappointed by how much of it I still feel the need to explain.
