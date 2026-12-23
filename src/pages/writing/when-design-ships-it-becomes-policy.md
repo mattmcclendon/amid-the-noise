@@ -1,170 +1,55 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "When Design Ships, It Becomes Policy"
-subtitle: "Decision authority without a buffer"
-description: "As AI collapses the distance between design and production, the handoff disappears. Design no longer proposes. It decides, making accountability and system behavior inseparable from what ships."
+subtitle: "The responsibility that comes with designing at speed."
+description: "I can make a field required in seconds. Who gets to decide how many hours other people will spend filling it out?"
 pubDate: "2026-05-14"
-heroImage: "/images/writing/design-ships-policy.png"
-heroAlt: "Minimalist architectural corridor with soft light leading toward a bright threshold, symbolizing transition, consequence, and system boundary"
+heroImage: "/images/writing/design-ships-policy.webp"
+heroAlt: "A freestanding red asterisk, the symbol for a required field, casts a shadow beside the essay title."
 tags: ["Signal", "Systems Thinking", "UX"]
 tier: "tier-1"
 ---
 
-I pointed an AI agent at a design system and got working UI in minutes.
+One of the advantages of having spent [three decades designing software](/writing/designing-invisible-systems/) is that I can become productive in an unfamiliar organization relatively quickly and with very little direction.
 
-That part is no longer surprising.
+Give me access to the design system, the product, and whatever documentation is available, and I will generally make my way through most of it independently. I experiment with the things I don't quite understand, identify the people who can answer the questions I cannot resolve on my own, and get on with the business of designing software.
 
-What matters is what disappeared.
+I have recently had opportunities to work with <a href="https://www.erinzingre.com/projects/meridian-marketing-efforts" target="_blank" rel="noopener noreferrer">Amazon’s Meridian design system</a> and experiment with <a href="https://help.figma.com/hc/en-us/articles/39241689698839-Get-started-with-Make-kits" target="_blank" rel="noopener noreferrer">Figma Make</a>. What has changed substantially is how quickly I can translate that familiarity into functioning software. I can point an AI agent at a design system and have a working interface in front of me in a matter of minutes.
 
-For most of the last twenty years, product development relied on a buffer. Designers proposed. Engineers interpreted. QA validated. The handoff absorbed ambiguity. It created space for questions, corrections, and course changes before anything reached a user.
+What has changed very little is my responsibility for understanding the consequences of what I build.
 
-That buffer is collapsing.
+For much of my professional life, a great deal happened between my completing a design and someone actually using the software. Engineers interpreted specifications, questioned assumptions, identified technical dependencies, and negotiated with me over what we could accomplish within the time available. Quality assurance teams had a delightful habit of discovering circumstances under which something I thought I had thoroughly considered would fail.
 
-When designers work directly in code, the distance between intent and outcome shrinks to near zero. The artifact is no longer a mockup. It is the product.
+I have spent a good portion of my career trying to make that process more efficient. I am beginning to appreciate how much protection some of its inefficiencies afforded me.
 
-That changes the role of design.
+Consider something as mundane as making a field required.
 
-Design is no longer a proposal function.
+An organization has accumulated several hundred thousand digital assets that its employees have <a href="https://www.jmollet.com/amazon-journeys" target="_blank" rel="noopener noreferrer">difficulty locating</a> because the people uploading them have been inconsistent about supplying descriptive information. The design system already accommodates required fields, validation, error messaging, and the ability to prevent someone from proceeding until the necessary information has been supplied.
 
-It becomes a decision function.
+I could have a working solution to that problem in front of you before we finished discussing it.
 
----
-## The Shift Most People Are Missing
+I would still like to know whether the person uploading the asset possesses the information I have just made a condition of employment for the afternoon. Does that information exist at the time the asset is created? Is someone in another department responsible for supplying it? What happens when an employee needs to upload several hundred assets at once? Are we confident enough in the value of the information to justify the expense of collecting it?
 
-The current discourse focuses on speed.
+There is also the matter of what people will put into a required field when they have absolutely no idea what the answer is. Anyone who has spent much time examining enterprise data has probably developed an appreciation for the versatility of *N/A*.
 
-Can designers ship faster?  
-Will engineers be replaced?  
-Do tools collapse roles?
+Somewhere in the process of improving search, I have established a new operational requirement for everyone responsible for contributing to the repository.
 
-Those questions stay at the surface.
+Every component on the screen could be used exactly as specified in the design system.
 
-The shift is structural.
+We tend to think of corporate policy as something written by people in legal, compliance, or operations. I have spent much of my career implementing policy through software, including policies that nobody had ever formally articulated. What information you are required to provide, what you are permitted to see, [whose approval you need](/writing/even-the-enterprise-has-down-days/), and what you can do when something goes wrong are all decisions somebody made about how an organization operates. For many people, the software is the only expression of those policies they will ever encounter.
 
-When the handoff disappears, the layer that used to catch misalignment disappears with it. The system no longer absorbs poorly framed decisions. It executes them.
+One of the things I have always valued about [working with experienced engineers](/writing/papers/designing-the-collaborative-surface/) is their familiarity with the accumulated peculiarities of a product. Someone who has spent six years maintaining an application can frequently explain in thirty seconds why an apparently ridiculous accommodation exists. There is a decent chance they were involved in putting it there.
 
-We removed the handoff.
+I have no desire to surrender access to that conversation simply because I have acquired the ability to implement a solution without their assistance.
 
-We did not remove the consequences.
+There were also plenty of occasions when the distance between design and implementation worked against us. Requirements were misunderstood, interactions were simplified to accommodate delivery schedules, and decisions made during development occasionally came as a complete surprise to the person who designed the experience. I thoroughly enjoy being able to work directly with a functioning interface and eliminate some of that interpretation.
 
-When software determines what users can see, which actions are frictionless, which behaviors trigger escalation, or which identities receive trust, design decisions stop behaving like presentation decisions. They become operational policy.
+I see an equally valuable application for AI in the work that precedes implementation. Given access to the appropriate documentation, research, support histories, and operational data, I want to know what exceptions we have encountered previously, how frequently they occur, and what accommodations we have already made for them. That information could materially influence my decision to require the field in the first place.
 
-Historically, organizations absorbed some of that risk through process. Engineers questioned assumptions. QA surfaced edge cases. Infrastructure constraints slowed irresponsible decisions down. The friction was inefficient. It was also protective.
+The ability to generate working software quickly also gives us an opportunity to put competing approaches in front of the people who will have to live with them while we are still relatively inexpensive to persuade.
 
-AI-assisted production removes much of that procedural drag. Judgment no longer hides inside process. It becomes architectural.
+From a design leadership standpoint, I am far more concerned with [how we distribute decision authority](/writing/the-moment-a-data-model-touches-money/) than I am with how quickly we can generate interfaces. If we eliminate three opportunities for someone to challenge a consequential decision during development, we had better understand where that scrutiny is going to occur instead. The fact that I can implement a decision independently does very little to establish that I should have the authority to make it independently.
 
----
-## What Breaks First
+I can make a field required in a matter of seconds.
 
-The early failure mode will not look like failure.
-
-Interfaces will be polished. Flows will render correctly. Components will align to the design system. The product will appear to work.
-
-Underneath, drift begins.
-
-- Decisions made without shared understanding  
-- Output accepted without scrutiny  
-- Edge cases ignored because the happy path looks clean  
-
-This is not a design quality problem. It is a system integrity problem.
-
-A product can look coherent and still behave unpredictably. It can surface the wrong information, guide users into dead ends, quietly prioritize one category of user over another, or produce outcomes no one on the team can fully explain.
-
-None of those decisions arrive labeled as policy.
-
-Users experience them that way anyway.
-
-At scale, that erodes trust.
-
----
-## The New Bottleneck
-
-AI has compressed production.
-
-It has not compressed judgment.
-
-Teams are already feeling the shift. More output, more prototypes, more code. Someone still has to decide what is correct, what is safe, and what is worth shipping.
-
-The bottleneck is no longer production.
-
-It is governance at production speed.
-
-Can a team:
-
-- Trust what the system produces  
-- Explain why it behaves the way it does  
-- Intervene when it fails  
-
-These are operational requirements.
-
----
-## Design as an Operating Function
-
-As design moves closer to production, its responsibility expands.
-
-In AI-assisted product teams, design owns three things:
-
-**Intent clarity**  
-The problem is framed correctly before anything is generated.
-
-**System coherence**  
-Outputs align with the design system, the data model, and the behavior of the product.
-
-**Failure containment**  
-The system behaves predictably when it is wrong. Errors are legible. Recovery paths exist.
-
-This is not about whether designers write code.
-
-It is about whether anyone remains accountable for what ships.
-
----
-## Where AI Actually Belongs
-
-Most teams apply AI to production.
-
-That is visible. Generate UI. Write code. Create prototypes.
-
-The leverage sits upstream.
-
-- Synthesizing research into usable insight  
-- Framing decisions before implementation  
-- Aligning stakeholders on tradeoffs  
-- Reducing the justification tax on every decision  
-
-Speeding up execution without improving alignment accelerates drift.
-
----
-## The Teams That Will Outperform
-
-The highest-performing teams will not be the ones with the most agents.
-
-They will be the ones with the clearest operating model.
-
-Small teams. Tight feedback loops. Design systems enforced in code. Clear ownership of decisions.
-
-In those teams, design is not downstream.
-
-It sits alongside product and engineering, shaping direction and absorbing responsibility for outcomes.
-
-Because the system requires it.
-
----
-## What This Actually Means
-
-The tools will improve. The distance between idea and output will continue to shrink.
-
-That does not reduce the role of design.
-
-It removes the insulation.
-
-There is less space to defer decisions. Fewer layers between intent and consequence.
-
-Every interface encodes assumptions.
-
-Every workflow distributes power.
-
-Every default behavior shapes human outcomes at scale.
-
-Once design ships directly into production, those decisions stop behaving like drafts.
-
-They behave like policy.
+I would be interested in knowing how many hours of somebody else's life I just committed to filling it out.
