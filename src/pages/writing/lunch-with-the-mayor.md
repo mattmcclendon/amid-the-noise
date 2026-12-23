@@ -1,36 +1,44 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "Lunch with the Mayor"
-subtitle: "Presence recognizes presence"
-description: "An unexpected lunch becomes a conversation about identity, visibility, and what it means to become someone the room can recognize."
+subtitle: "An old friend and an unexpected guest at Le Central."
+description: "I went to Le Central for my fifty-second birthday, looking forward to the cassoulet. Then Willie Brown walked over and asked if he could join me."
 pubDate: "2025-10-12"
-heroImage: "/images/writing/lunch-with-the-mayor.jpg"
-heroAlt: "Le Central in San Francisco, CA"
+heroImage: "/images/writing/lunch-with-the-mayor-le-central.jpg"
+heroAlt: "Le Central’s red neon sign and awning on Bush Street beside the title and subtitle of Lunch with the Mayor."
 tags: ["Reflection", "Presence", "Identity"]
-tier: "tier-2"
+tier: "tier-1"
 ---
 
-I went to celebrate a birthday with an old friend—the cassoulet at Le Central—and ended up sharing a table with a living legend.
+I went to San Francisco on Friday to celebrate my fifty-second birthday with an old friend.
 
-Le Central has always been my place. A French restaurant where the servers still wear ties and nothing needs to prove itself. No reinvention, no theater. Just San Francisco: brass fixtures, dark wood, the soft clatter of plates.
+The cassoulet at Le Central.
 
-The cassoulet has been simmering since the restaurant opened in November 1974, thirteen months younger than I am. We’ve both aged in public. Quietly deepening.
+I have been going to <a href="https://www.lecentralbistro.com/" target="_blank" rel="noopener noreferrer">Le Central</a> for at least fifteen years, although I doubt I have eaten there more than ten times. It remains one of my five favorite restaurants in San Francisco for three reasons, in descending order of importance. Cassoulet, comfort, and Badoit.
 
-It was just past lunch on a Friday, the hour when the city exhales. Outside, the streets had gone still. Inside, maybe seven other diners spoke in low voices. I was the only one alone. The maître d’ placed me at a small corner table facing the bar.
+The cassoulet and I are practically the same age. It has been simmering since the restaurant opened in November 1974, making it thirteen months younger than I am, although I suspect it has a more fascinating biography. It survived the <a href="https://www.lecentralbistro.com/history" target="_blank" rel="noopener noreferrer">Loma Prieta earthquake</a> in 1989, and Le Central was still serving it that evening while much of the city was without electricity.
 
-I ordered Badoit. The small bubbles. Precise, almost self-assured, rising in a green glass bottle like they have somewhere to be.
+I remember when the cassoulet turned fifty. I was in the middle of a relapse and missed the festivities.
 
-Then a voice cut through the room from another era.
+My own fiftieth birthday had been something of a missed opportunity for much the same reason. It occurred to me recently that I was also in the midst of a relapse on my fortieth birthday and, come to think of it, my thirtieth.
 
-Willie Brown.
+It felt awfully good to be back in familiar surroundings doing something I had enjoyed for years and had been unable to do for quite some time.
 
-He stood near the bar, unmistakable. The suit carried him as much as he carried it. Orange and black, patterned just enough to catch the light. A hat pulled low, like he was hiding in plain sight.
+It was just past the lunch rush on Friday, and there were perhaps seven other people in the restaurant. I was the only person dining alone. The maître d’ seated me at a small corner table facing the bar, and I ordered a bottle of Badoit.
 
-He was on the phone.
+Shortly thereafter, <a href="https://exhibits.sos.ca.gov/s/breaking-barriers-african-americans/page/aasc-10" target="_blank" rel="noopener noreferrer">Willie Brown</a> walked in.
 
-“Well, Willie Brown thinks this.” A pause. “You’re not coming? I see. I understand.”
+I had seen Mayor Brown walking around San Francisco on several occasions and had even been in Le Central with him once before. I have always enjoyed watching him. The man is a character, and I have always admired his confidence, his wardrobe, and his ability to command a room.
 
-He hung up, scanned the room, and walked over.
+I was already doing a little internal fanboying when I heard him talking on the telephone near the bar.
+
+“Well, Willie Brown thinks this.”
+
+There was a pause.
+
+“You’re not coming? I see. I understand.”
+
+He hung up, looked around the restaurant, and walked over to my table.
 
 “Are you dining alone?”
 
@@ -38,40 +46,38 @@ I nodded.
 
 “Mind if I join you?”
 
-Just like that, he sat down at my table. My birthday table.
+Mayor Brown removed his hat, straightened his tie, and joined me for my birthday lunch.
 
-He removed his hat, straightened his tie. “I can’t stand eating alone. Too quiet. Makes me think I’ve been left out.”
+“I can’t stand eating alone. Too quiet. Makes me think I’ve been left out.”
 
 “Sometimes the quiet’s the point,” I said.
 
 He smiled. “Then you must have something worth listening to.”
 
-We talked for an hour. The city, politics, what it means to stay visible over time. He said San Francisco used to feel like a place where people knew who they were becoming. “You could feel it,” he said. “Now people spend their time trying to remember who they were.”
+We spent the next hour talking about San Francisco, politics, and what it means to remain visible over the course of a long public life. He remarked that San Francisco used to feel like a place where people knew who they were becoming.
 
-I told him a piece of my own story. The reset. The rebuilding. The parts that didn’t survive the year.
+“You could feel it,” he said. “Now people spend their time trying to remember who they were.”
 
-He listened without interruption. Then, quieter, “Sounds like you’ve done something this city hasn’t figured out yet. You found yourself. Most people don’t. The ones who do change the room without trying.”
+Mayor Brown asks very direct questions. I cannot recall precisely how we arrived at the subject of my personal circumstances, although I ended up telling him about [my recovery](/writing/the-first-calm-room/), some of what I had lost over the preceding year, and what I was doing to put my life back together.
 
-He held that for a moment, then added, “I didn’t become Willie Brown until I knew exactly who I was. After that, everything else followed.”
+He listened without interrupting me.
 
-A small nod. Not performative. Final.
+“Sounds like you’ve done something this city hasn’t figured out yet. You found yourself. Most people don’t. The ones who do change the room without trying.”
+
+After a moment, he added, “I didn’t become Willie Brown until I knew exactly who I was. After that, everything else followed.”
+
+What he said next caught me by surprise.
 
 “I’m proud of you,” he said. “Keep becoming.”
 
-When the check came, he waved it away. “Civic duty,” he said, almost amused.
+There was something distinctly paternal about the way he said it. It was the way I would have expected a father to speak to his son, and it was the last thing I would have expected to hear from a man with whom I had become acquainted over the course of lunch.
 
-He stood, adjusted his hat, and left. The room shifted slightly after him, like something had passed through.
+When the check arrived, Mayor Brown waved it away.
 
-I stayed a while longer. The last of the Badoit still rising, still precise. Tiny bubbles finding their way to the surface, one after another.
+“Civic duty,” he said.
 
-At ninety-one, he is still in motion. Still showing up. Still finding someone to share the table.
+He put on his hat and left.
 
----
+I stayed a little while longer and finished my Badoit.
 
-People talk about attraction as if it’s a mechanism. It feels closer to alignment.
-
-This year stripped things down. What stayed feels deliberate. What left needed to.
-
-As I turn fifty-two, I notice something simple. The less I try to force the moment, the more it arrives on its own terms. A talk I once thought was out of reach is now real. A lunch that should have been ordinary became something else entirely.
-
-I don’t read that as coincidence. I read it as readiness.
+I had been looking forward to spending my birthday with a fifty-year-old cassoulet. I had absolutely no idea I would be spending it with the ninety-one-year-old former mayor of San Francisco as well.
