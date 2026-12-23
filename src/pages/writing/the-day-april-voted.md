@@ -1,117 +1,47 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "The Day April Voted"
-subtitle: "Democracy is measured in ballots. Its success is often measured in something else."
-description: "A woman named April came to vote. What happened afterward was a reminder that dignity and belonging are part of democracy too."
+subtitle: "On the simple courtesy of looking someone in the eye."
+description: "April wanted a paper ballot. We gave her a magnifying sheet so she could read it. What stayed with me was what she thanked us for on her way out."
 pubDate: "2026-06-05"
-heroImage: "/images/writing/the-day-april-voted.png"
-heroAlt: "A voter leaving a vote center with a smile after casting a ballot."
+heroImage: "/images/writing/the-day-april-voted.jpg"
+heroAlt: "A curling strip of three I Voted stickers beside the title and subtitle of The Day April Voted."
 tags: ["Democracy", "Community", "Dignity"]
 tier: "tier-1"
 ---
 
-Yesterday, a woman named April came to vote.
+During the <a href="https://www.sos.ca.gov/elections/prior-elections/statewide-election-results/primary-election-june-2-2026/statement-vote" target="_blank" rel="noopener noreferrer">June primary election</a> in Santa Clara County, a woman I’ll refer to simply as April came into our [vote center](/writing/the-poll-site-is-a-decision-system/) pushing a shopping cart and carrying several bags. She introduced herself, shook hands, and smiled at everyone she encountered. She seemed excited to be there, although I could tell she was a little nervous when she asked how the whole thing worked.
 
-She arrived with a shopping cart and several bags, introduced herself, shook hands, and smiled at everyone she met. She seemed genuinely happy to be there.
+We went through our usual check-in process, located her voter registration, verified her information, and asked whether she would prefer to vote electronically or on paper.
 
-At first, she started filling out a Conditional Voter Registration form.
+April wanted a paper ballot.
 
-After a few moments, it became clear she was struggling to read the small print.
+When she mentioned having difficulty reading the small print, I handed her a magnifying sheet she could lay directly over the ballot. You would have thought I had handed her something considerably more sophisticated.
 
-The vote center had a magnifying lens available for exactly that situation, so I handed it to her.
+I have spent much of my professional life designing software, and I doubt I ever stop being a designer. I enjoyed discovering how many of the <a href="https://www.sos.ca.gov/elections/voting-resources/voters-disabilities" target="_blank" rel="noopener noreferrer">accessibility features</a> available to us at the vote center we could put to use. We encouraged voters who were having difficulty reading their paper ballots to consider using the touchscreen machines, where we could increase the type size or adjust the contrast. We dragged folding chairs over to the machines for people who had difficulty standing and tilted the screens down so they could vote comfortably while seated.
 
-She was incredibly grateful.
+I was surprised by how impressed people from the Registrar of Voters were when I described some of the accommodations we had been making.
 
-When we checked the voter rolls, we discovered she was already registered and eligible to vote.
+For God’s sake, if someone is having trouble standing up, get them a chair.
 
-You could see the relief on her face.
+[Two election observers](/writing/papers/the-infrastructure-of-belonging/) who visited our center spent nearly half an hour with me discussing our experiences with voters. I told them about April and several other people we had helped during the election. At one point, the conversation brought them to tears.
 
-What had started as a registration problem suddenly became a celebration.
+Something April said to us before she left has bothered me ever since.
 
-I suggested using the touchscreen ballot, and with a few adjustments we enlarged the text to a size that was comfortable for her to read.
+She thanked us for looking her in the eye. She wanted us to know how much she appreciated that we had acknowledged her and taken her seriously.
 
-She lit up.
+Years ago, I used to take my goddaughters to Costco to buy packages of tube socks and feminine hygiene products. We would then drive up to San Francisco and distribute them to people living on the streets.
 
-The tools were there.
+Mental health and the stigma associated with mental illness have been causes of mine for most of my adult life. I wanted the girls to develop some understanding of the distance between perceived danger and actual danger. We had a few ground rules about approaching strangers, including keeping our names to ourselves, but I was adamant that they look people in the eye and be friendly.
 
-The ballot was there.
+I have long been troubled by how easily we can walk past another human being and behave as though they are invisible. I cannot imagine what it must do to someone psychologically to be on the receiving end of that behavior hundreds of times a day.
 
-The process worked exactly as intended.
+Basic human decency shouldn’t be an event to celebrate.
 
-A few minutes later, she cast her vote.
+I have had the privilege of participating in the administration of several elections. There is a great deal of satisfaction in knowing that you have helped conduct an election properly. Watching someone thoroughly enjoy the experience of voting and leave with the feeling that they had been heard was something I was a little less prepared for emotionally. I think that was true of everyone working with me that day.
 
-When she finished, I handed her several extra "I Voted" stickers.
+After April cast her ballot, I gave her several extra *I Voted* stickers. She thanked everyone again and headed for the door.
 
-She thanked everyone again.
+Just before she walked out, she stopped and did a little impromptu victory dance.
 
-Then she headed toward the door.
-
-Before leaving, she stopped, smiled, and did a little victory dance.
-
-The entire room smiled with her.
-
-The moment has stayed with me.
-
-Not because she voted.
-
-Because of what happened while she was there.
-
-For a few minutes, April was not being evaluated, screened, moved along, ignored, or treated as a problem to be solved.
-
-She was simply a voter, a citizen, and a member of the community.
-
-That distinction matters.
-
-Much of our public conversation about democracy focuses on outcomes.
-
-Turnout numbers.
-
-Polling.
-
-Candidates.
-
-Campaigns.
-
-Those things matter.
-
-They are not the whole story.
-
-Democracy also lives in the experience itself.
-
-It lives in whether people feel welcome when they walk through the door.
-
-It lives in whether they can participate without unnecessary barriers.
-
-It lives in whether they are treated with dignity regardless of their circumstances.
-
-The people who already feel included rarely tell us much about the health of a civic institution.
-
-The people who expect exclusion, and instead encounter respect?
-
-They tell us everything.
-
-The system met her where she was.
-
-The vote center did not ask April to prove she belonged before helping her participate.
-
-It assumed she belonged and helped her participate.
-
-That difference may seem small.
-
-It is the difference between a bureaucracy and a democracy.
-
-Yesterday, April cast a ballot.
-
-What I remember most, however, is the dance.
-
-She walked into the vote center pushing a cart and carrying everything she needed for the day.
-
-She left with a handful of stickers, a smile, and enough excitement to dance on her way out the door.
-
-That may not sound like much.
-
-It felt like a great deal.
-
-Democracy is measured in ballots.
-
-Its success is often measured in moments like that.
+It was an absolutely wonderful expression of joy.
