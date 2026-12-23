@@ -14,7 +14,7 @@ tier: "tier-1"
 
 One of the first things I generally do after checking into my hotel in Las Vegas is make my way to <a href="https://davidoffcigarbarlv.com/" target="_blank" rel="noopener noreferrer">Davidoff</a> and purchase a couple of cigars. For the remainder of my stay, wherever permitted, there is a pretty good chance you will find me smoking one.
 
-I enjoy Las Vegas. There is an impressive concentration of things I enjoy in a relatively small geographic area, including extravagance, luxury, fine dining, entertainment, and anonymity. Nobody in Las Vegas knows who I am or, for that matter, gives a damn. I am free to indulge in a few of my guilty pleasures.
+I enjoy Las Vegas. There is an impressive concentration of things I enjoy in a relatively small geographic area, including extravagance, luxury, fine dining, entertainment, and anonymity. Nobody in Las Vegas knows who I am or, for that matter, cares. I am free to indulge in a few of my guilty pleasures.
 
 I even have a routine.
 

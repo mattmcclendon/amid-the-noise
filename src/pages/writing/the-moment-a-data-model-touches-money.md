@@ -26,7 +26,7 @@ One of the examples I enjoyed using involved a Twix and a Diet Coke.
 
 If I walked into a Chevron station and purchased a Twix and a Diet Coke, there was a reasonable possibility my bank would categorize the transaction as a gasoline purchase. The merchant had been correctly identified, the amount was accurate, and the transaction had been processed successfully.
 
-I hadn't bought a damn drop of gasoline.
+I hadn't bought a single drop of gasoline.
 
 We encountered more interesting identification problems while examining ATM fraud. Restrictions on the use of personally identifiable information required us to explore what we could learn from other available data points, including the day of the week, weather conditions, and whether an ATM was located inside a secured lobby or mounted on an exterior wall. Some of the historical data we examined suggested an association between rainy weather and increased fraudulent activity.
 

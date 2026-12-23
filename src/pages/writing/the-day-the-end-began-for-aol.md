@@ -1,35 +1,73 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "The Day the End Began for AOL"
-subtitle: "When protecting the present killed the future"
-description: "Companies rarely fail from a lack of resources. They fail when they protect the current model instead of investing in what replaces it."
+subtitle: "What organizations are prepared to learn from their own data."
+description: "A remark about broadband at a Netscape all-hands meeting and a roomful of traffic data at Friendster have me reconsidering the questions we asked about our customers."
 pubDate: "2025-09-29"
-heroImage: "/images/writing/the-day-the-end-began-for-aol.png"
-heroAlt: "A crowd gathered on a corporate lawn near a large dinosaur statue with a dial-up modem in the foreground"
+heroImage: "/images/writing/the-day-the-end-began-for-aol.webp"
+heroAlt: "The essay title beside an illustration of Netscape’s Mountain View entrance, with a square silver N medallion beneath the circular vent."
 tags: ["Signal", "Systems Thinking", "Leadership"]
-tier: "tier-2"
+tier: "tier-1"
 ---
 
-I miss Netscape. To this day, almost three decades after it began, I still miss working for Netscape. I left after the acquisition but returned for another two years in 2002 to the AOL/Netscape combo. It was during that time period that I recall the following.
+I miss Netscape.
 
-Netscape was my first tech job in Silicon Valley, and it set the course for my entire career. I could not have chosen a better place to start. We were not just building products—we were defining how the web itself would work. I had the privilege of working alongside giants like Larry Tesler and Erin Malone, and some of the principles we refined together persist to this day as the very bedrock of human interface guidelines and best practices. That is one of the reasons I have always held Marc Andreessen in such high regard: he had the vision to push boundaries at a time when the internet was still uncharted territory.
+[Netscape](/work/designing-systems-before-they-were-called-systems/) was my first technology job in Silicon Valley. I remember interviewing in one of the Quad buildings in Mountain View and being informed that I belonged to a very small percentage of candidates who managed to secure an interview without knowing someone who already worked there.
 
-Which is why I remember with such clarity the moment when everything shifted.
+I had submitted my résumé, and the stars aligned.
 
-It was an all-hands meeting on the Mountain View campus, held in the building that houses the gym and cafeteria. We gathered outside on the lawn, where the huge green fiberglass Mozilla dinosaurs loomed like relics from another era.
+I immersed myself in everything I could learn about the company and how it operated. People I encountered frequently assumed I had worked there for years. I absolutely loved Mozilla, the company's green dinosaur mascot, and had him on virtually everything I owned. I was enormously proud to work for Netscape. I understood that we were participating in something important, although I had very little appreciation for the extent to which it would define the age in which we live.
 
-AOL leadership stood before us and made a declaration that still echoes in my mind:
+I left following the acquisition by America Online and returned in 2002 as a Producer in Technology Development. I still have my offer letter, dated September 24, 2002, on Netscape letterhead.
 
-> “Americans will never pay for high-speed Internet. The cost is just too high.”
+For about a year, it still felt like Netscape.
 
-On that bet, they doubled down on dial-up—pushing more investment into a business model already eroding under its own weight. The reasoning was simple, yet profoundly shortsighted: protect the margins, squeeze a little more profit out of the status quo, and hope that broadband was a fad.
+I remember attending an all-hands meeting in the building that housed the cafeteria and gym on the Mountain View campus. I was sitting somewhere toward the middle back of the room, watching an AOL executive address us from Virginia on a large screen. As I recall, he explained that Americans would never be willing to pay for high-speed Internet access because it was simply too expensive.
 
-Of course, broadband was not a fad. Speed itself became the product. Consumers proved more than willing to pay for faster connections. The competitors who recognized this truth—cable providers, telcos, and later the tech giants—built the world we live in now.
+I can still remember the sound of an entire room expressing disbelief.
 
-Looking back, it was not only a failure of strategy. It was a failure of imagination. Leadership could not see that the future was not about preserving dial-up but about embracing what was next, even if it meant cannibalizing their most profitable line of business.
+Virtually everyone I knew at Netscape already had broadband at home. I believe I was paying approximately $60 a month for <a href="https://www.washingtonpost.com/archive/business/2002/09/15/yahoo-sees-whether-quicker-is-richer/c95ba16b-57aa-4acd-811f-ea1bfc8134e5/" target="_blank" rel="noopener noreferrer">SBC Yahoo! DSL</a> at my apartment on Hope Drive in Santa Clara. I had an exceptionally fast connection for the time, which I was told had something to do with our proximity to Sun Microsystems' campus at the former Agnews development.
 
-The lesson endures: companies do not die from a lack of money—they die from a lack of courage to invest in the future.
+I never looked back at dial-up. Not once.
 
-Today, as AOL’s dial-up era officially closes, I think back to that lawn in Mountain View. To the dinosaurs standing watch. To the leaders who told us what Americans would never do.
+I remember asking people when they had ever heard an American express an unwillingness to have something bigger or faster. Cars, soft drinks, restaurant portions. For God's sake, we had an entire fast-food industry asking people if they wanted to supersize their lunch. Apparently, we were going to draw the line at Internet access.
 
-This morning, NPR played the sound of a dial-up modem connecting—those beeps, hisses, and static pulses that once carried us into a new world. I closed my eyes and remembered how it felt. That sound was the beginning of everything, and for AOL, it was also the beginning of the end.
+AOL had Time Warner Cable. It had already begun <a href="https://www.sec.gov/Archives/edgar/data/1105705/000095013002001845/d10k405.htm" target="_blank" rel="noopener noreferrer">offering broadband over portions of that network in 2001</a>. I could never understand why a company with an established billing relationship with millions of American households wouldn't want to be the company that helped those households transition to broadband.
+
+There is a certain irony in the fact that the company with enormous green fiberglass dinosaurs standing outside its offices in Mountain View was, in my estimation, the more progressive of the two organizations.
+
+Something occurred to me while revisiting that meeting more than twenty years later.
+
+I have absolutely no idea what research AOL leadership had in front of it when evaluating the market for broadband. I can, however, imagine asking an AOL subscriber paying $17.95 a month how much more they would be willing to pay for their existing service and establishing that $23.95 was about as far as they were prepared to go.
+
+I would be interested in asking that same person how much they would pay for a substantially faster connection that was always available and allowed them to use their telephone at the same time.
+
+I have spent enough of my professional life conducting user research to appreciate how easily one can obtain an exceptionally accurate answer to the wrong question.
+
+I also have some experience with inconvenient data.
+
+At [Friendster](/writing/before-we-called-it-social/), our entire research and development organization occupied an enormous room with a ceiling high enough to give the place the appearance of a small aircraft hangar. Somewhere between four and eight projectors suspended from the ceiling displayed traffic statistics and other network operations data across the walls. Our CEO sat out on the floor with the rest of us.
+
+We routinely [filtered traffic originating in the Philippines](/writing/field-studies/friendster/#the-philippines-problem) because people there had the audacity to use our product during the hours we had reserved for system maintenance in California.
+
+At the time, that made perfect sense to me. Between load-balancing problems and the other five thousand technical fire drills we seemed to experience daily, we had to keep the thing running.
+
+I have given considerably more thought lately to what that experience must have been like for someone in the Philippines.
+
+We needed users. We had them. We were projecting evidence of their enthusiasm for our product onto the walls and periodically preventing them from using it.
+
+Whether we could have generated sufficient advertising revenue from that audience to support the cost of serving it is a question I cannot answer. AOL could do no wrong in those days. Friendster was in survival mode from approximately day three.
+
+I do wonder how much of what any of us concluded about our customers was influenced by what we needed to be true about our respective businesses.
+
+Tomorrow, September 30, 2025, AOL will officially <a href="https://help.aol.com/articles/dial-up-internet-to-be-discontinued" target="_blank" rel="noopener noreferrer">discontinue its dial-up Internet service</a>. This morning, <a href="https://www.northcountrypublicradio.org/news/npr/nx-s1-5499539/say-bye-bye-to-the-beeps-and-boops-of-aol-s-dial-up-internet-service" target="_blank" rel="noopener noreferrer">NPR played a recording of a modem establishing a connection</a>. I closed my eyes and listened to a sound I had once heard several times a day.
+
+I found myself thinking about Netscape.
+
+Above the entrance to every building on our Mountain View campus was a large square metal medallion bearing the familiar N from the browser's loading animation. The two or three buildings with publicly accessible lobbies also had NETSCAPE spelled out above the doors.
+
+At some point, our employee badges acquired an AOL overlay. That sucked.
+
+Then one morning I arrived at work and discovered that somebody had removed all the metal Ns from the buildings. For the longest time, you could still see the glue.
+
+To this day, I would love to know what happened to those medallions.

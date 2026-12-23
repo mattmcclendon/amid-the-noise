@@ -38,7 +38,7 @@ I have always been interested in the behind the scenes behind the scenes.
 
 In 2000, while still in my twenties, I joined the Monterey Bay Aquarium’s <a href="https://www.montereybayaquarium.org/support-us/betty-white-ocean-legacy-circle-donors" target="_blank" rel="noopener noreferrer">Ocean Legacy Circle</a>, subsequently renamed in honor of [Betty White](/writing/betty-white-and-i/). The Aquarium recently invited me to share a few thoughts about why I had chosen to support its work through my estate.
 
-At the time I made the commitment, my reasoning was fairly straightforward. I loved the place, the work had to continue, and I thought helping make that possible was a damn good legacy to leave somebody.
+At the time I made the commitment, my reasoning was fairly straightforward. I loved the place, the work had to continue, and I thought helping make that possible was a pretty good legacy to leave somebody.
 
 Can a civilization eventually satisfy its appetite for interstellar exploration?
 
