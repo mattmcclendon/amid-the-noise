@@ -1,126 +1,49 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "Before I Had the Language"
-subtitle: "On growing up inside systems"
-description: "Long before I designed systems, I was shaped by them. A reflection on early exposure to structured environments and how they quietly teach us to see."
+subtitle: "What I inherited from a childhood spent in Masonic lodges."
+description: "In the Masonic lodge in Altus, Oklahoma, I watched my mother install officers, hunted ghosts, and flew the Enterprise from a coffee table in the ladies’ lounge."
 pubDate: "2026-07-21"
-heroImage: "/images/writing/before-i-had-the-language.png"
-heroAlt: "A quiet, symmetrical interior with light falling across a structured space, suggesting order and continuity without revealing its purpose"
-tags: ["Signal", "Systems", "Reflection"]
+heroImage: "/images/writing/before-i-had-the-language-lodge.jpg"
+heroAlt: "The illuminated entrance of a brick Masonic lodge, with the square and compasses in stained glass above the door, beside the essay title and subtitle."
+tags: ["Reflection", "Systems Thinking", "Family"]
 tier: "tier-1"
 ---
 
-I spent time in Masonic lodges before I was ever allowed to be part of one.
+The coffee table in the ladies’ lounge of the Masonic lodge in Altus, Oklahoma, served as the helm of the starship *Enterprise* for a good portion of my childhood.
 
-Not as a member. Just a kid waiting while my parents attended Order of the Eastern Star meetings.
+My mother had a fairly straightforward philosophy concerning childhood boredom. Stupid people got bored. Smart people could always find ways to entertain themselves. Given the amount of time I spent in Masonic lodges growing up, I had ample opportunity to exercise my intelligence.
 
-I remember the room, and I remember the people.
+The lodge in Altus was a purpose-built facility dating from the late 1950s or early 1960s, with a decidedly Atomic Age aesthetic. The ladies’ lounge was a large, comfortably furnished room with a private bathroom where the women could change into their formals before meetings of the [Order of the Eastern Star](https://easternstar.org/). There was the Blue Lodge room itself, a gathering and dining room with an adjoining kitchen, and an enormous basement with another kitchen and ample space for dinners and other events.
 
-Everyone was dressed with intent. Jackets, ties, formalwear. Not for show. For position.
+The basement was flooded approximately 80 percent of the time I knew the building. I have some difficulty remembering the bathrooms down there ever working.
 
-They carried themselves differently once the meeting began. More deliberate. More exact.  
-They weren’t just attending the meeting. They were stepping into roles that were already waiting for them.
+In addition to my responsibilities aboard the *Enterprise*, I occasionally participated in the manufacture of ghost-hunting equipment for use in some of the darker recesses of the building.
 
-Those roles were elected.  
-And they treated them that way.
+I was fascinated by the three lamps surrounding the altar in the lodge room. The filaments inside the incandescent bulbs were shaped like the Masonic letter G. Someone had installed a pressure switch in the altar so that opening the Bible illuminated all three lamps.
 
-The symmetry of the room matched the way people moved within it.
+[My father](/writing/remembering-my-father/) was willing to entertain a surprising number of questions about Freemasonry, although there were limits to what he would tell me. Having subsequently become a Freemason myself, I suspect most of the secrets he so diligently guarded would have been terribly disappointing to a nine-year-old.
 
-Everything had a place, even if I didn’t know what any of it meant.
+I attended numerous public installations of officers for the Order of the Eastern Star. My mother was frequently the installing officer, and even as a child I recognized that her command of the ritual and the precision of her floor work were exceptional. She had the entire thing committed to memory. I can still picture her moving around the room, making those beautifully sharp corners.
 
-My father would answer questions, but only to a point. Enough to suggest that everything in the room had a function. Not enough to explain it.
+My father was a Past Master, and both of my parents held grand offices in Oklahoma. My sister participated in the International Order of the Rainbow for Girls and Job’s Daughters International. My mother was deeply involved in Rainbow as well. I traveled to Lawton to participate in [DeMolay](https://demolay.org/) and eventually became a 32nd-degree Scottish Rite Mason.
 
-It never felt like belief.
+I enjoyed the ritual. I liked knowing where I was supposed to be, what I was expected to do when I got there, and how my participation fit into what everyone else in the room was doing.
 
-It felt like structure.
+Much of what I would eventually come to appreciate professionally about the relationship between physical environments, human behavior, language, and organizational structure was available for my inspection in that building in Altus.
 
----
+I doubt I could have explained any of it to you at the time.
 
-I didn’t have the language for it then, but I was already paying attention to how things were built.
+There is an energy I associate with certain institutional environments that takes me back to the lodge almost immediately. I recognize it in government buildings and have experienced it while working elections for the [Santa Clara County Registrar of Voters](/work/santa-clara-county-registrar-of-voters/). I have spent enough of my professional life examining [how people interact with their surroundings](/writing/the-museum-effect/) that I ought to be able to give you a more sophisticated explanation of what I am responding to.
 
-Not what people believed. How belief was organized.
+It feels a little like home.
 
-I would later move through the system in the way many do—first through DeMolay International, then into Freemasonry, and eventually into the Scottish Rite.
+The people who occupied those rooms in Altus constituted [something of a second family](/writing/the-republic-before-the-republic/). Over the course of my childhood, I watched many of them die. There were fewer people at meetings, and the same names began turning up with increasing regularity on the lists of incoming officers.
 
-At the same time, I saw a parallel track unfold around me. My sister’s involvement in International Order of the Rainbow for Girls and Job's Daughters International. My mother’s deep connection to Rainbow.
+I have learned to exercise some caution when it comes to revisiting places and things I remember with affection. I recently purchased a lava lamp, along with a handful of other replacements for possessions I enjoyed in an earlier version of my life. I had hoped to recover some of the feeling associated with having those things around me.
 
-The language was the same.
+The results have been disappointing.
 
-The expectations were not.
+At some point in my adult life, I also went on eBay and purchased several incandescent light bulbs with filaments shaped like the Masonic letter G.
 
----
-
-Looking back, what stands out is not the content of any one experience. It’s the consistency of the system itself.
-
-Scripted language that removed ambiguity.  
-Defined positions that clarified where you stood.  
-Progression that turned participation into identity.  
-Repetition that made values feel natural, even inevitable.
-
-These were not abstract ideas.
-
-They were embedded in the environment.
-
----
-
-What stayed with me wasn’t what people said.
-
-It was the feeling of stepping into something that didn’t depend on me to exist.
-
-The system would still be there tomorrow. With or without me.
-
-I recognize that feeling now working with the Santa Clara County Registrar of Voters.
-
-A system designed to hold. To function. To maintain integrity regardless of who happens to be inside it on any given day.
-
----
-
-The structure held.
-
-The people didn’t always.
-
----
-
-It wasn’t sudden.
-
-It was drift.
-
-Fewer people in the room.  
-The same names returning to the same roles.  
-Decisions shaped as much by familiarity as by principle.
-
-Nothing broke. Nothing failed outright.
-
-The form stayed intact.
-
-But something underneath it started to thin.
-
----
-
-That was the first time I understood something I rely on now.
-
-A system can be well designed and still lose its clarity in practice.
-
-Not because the structure is wrong.
-
-Because people don’t always operate within it the way it was intended.
-
-Systems don’t fail all at once.
-
-They drift.
-
----
-
-Before I ever designed systems, I was shaped by them.
-
-I didn’t find this work later in life. I grew up inside it.
-
-What I took with me wasn’t doctrine or belief.
-
-It was an awareness that systems are built. That they encode decisions. That they guide behavior long before anyone notices.
-
-Some systems tell you what to think.
-
-The better ones show you how thinking is structured.
-
-And once you see that, you start to recognize it everywhere.
+What on earth I intended to do with them, I have absolutely no idea.
