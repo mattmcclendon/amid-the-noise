@@ -4,8 +4,8 @@ title: "I Didn’t Climb the Ladder. I Followed the Signal."
 subtitle: "Progression as exposure to consequence"
 description: "Progression is not hierarchy. It is exposure to systems where decisions carry consequence under uncertainty."
 pubDate: "2026-04-05"
-heroImage: "/images/writing/i-didnt-climb-the-ladder-i-followed-the-signal.png"
-heroAlt: "A lone figure walking along a glowing path through a landscape of finance, data, and AI systems, surrounded by signals and networks"
+heroImage: "/images/writing/career-constellation.jpg"
+heroAlt: "The essay title beside a rising constellation connecting the full-color logos of Netscape, Yahoo, Evernote, Autodesk, Wells Fargo, and Amazon."
 tags: ["Signal", "Career", "Systems Thinking"]
 tier: "tier-1"
 ---
