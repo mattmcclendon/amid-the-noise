@@ -2,6 +2,16 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/writing/the-system-stopped-deciding/",
+      "destination": "/writing/the-things-i-wasnt-looking-for/",
+      "permanent": true
+    },
+    {
+      "source": "/writing/the-system-stopped-deciding",
+      "destination": "/writing/the-things-i-wasnt-looking-for/",
+      "permanent": true
+    },
+    {
       "source": "/writing/we-replaced-meaning-with-explanation/",
       "destination": "/writing/what-comes-home-with-you/",
       "permanent": true

@@ -3206,19 +3206,19 @@
   },
   {
     "pubDate": "2026-07-14",
-    "title": "The System Stopped Deciding",
-    "subtitle": "From curated memory to infinite capture",
-    "slug": "the-system-stopped-deciding",
-    "description": "Before everything was captured, it was selected. What we kept carried weight because someone decided it should.",
+    "title": "The Things I Wasn’t Looking For",
+    "subtitle": "From the card catalog at Oklahoma State to Dremio.",
+    "slug": "the-things-i-wasnt-looking-for",
+    "description": "I preferred the card catalog to Mosaic. Nearly three decades later, I found myself designing ways for analysts at Dremio to explore data before they knew what to ask.",
     "tags": [
       "Signal",
       "Decision Systems",
-      "Filtering"
+      "Discovery"
     ],
     "tier": "tier-1",
-    "heroImage": "/images/writing/the-system-stopped-deciding.png",
-    "heroAlt": "Edmon Low Library with softened tones against a light neutral background",
-    "url": "https://amidthenoise.com/writing/the-system-stopped-deciding",
+    "heroImage": "/images/writing/the-things-i-wasnt-looking-for.jpg",
+    "heroAlt": "An oak library card catalog drawer filled with index cards, with a handwritten 700–799 label in a brass holder beside the essay title and subtitle.",
+    "url": "https://amidthenoise.com/writing/the-things-i-wasnt-looking-for",
     "status": "Published"
   },
   {
