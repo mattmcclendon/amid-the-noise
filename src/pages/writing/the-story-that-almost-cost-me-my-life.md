@@ -1,53 +1,61 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
 title: "The Story That Almost Cost Me My Life"
-subtitle: "Addiction’s most dangerous grip is the story it tells"
-description: "Addiction sustains itself through narrative, making collapse feel survivable and repetition feel inevitable. Recovery begins when that story breaks."
+subtitle: "The trouble with Teflon underwear."
+description: "I used to measure my resilience by how quickly I could restore my income after a relapse. I had never bothered to calculate the cost of the reboot."
 pubDate: "2025-12-23"
-heroImage: "/images/writing/the-story-that-almost-cost-me-my-life.png"
-heroAlt: "Dimly lit path with a subtle divide, suggesting a turning point between repetition and clarity"
+heroImage: "/images/writing/the-story-that-almost-cost-me-my-life-current.jpg"
+heroAlt: "Beneath a calm stretch of sunlit river, the essay title sits in the turbulent current."
 tags: ["Recovery", "Signal", "Identity"]
 tier: "tier-1"
 ---
 
-The most dangerous part of addiction is not the substance, activity, or behavior.
+I used to tell people I wore Teflon underwear.
 
-It is the internal story that makes the unsustainable feel survivable and the repetition feel inevitable.
+I had an impressive ability to get myself into situations that should have had devastating consequences and emerge from them a few months later with a better job, a more impressive title, and a higher salary.
 
----
+I was actually quite proud of that.
 
-I lived inside that story for years. It was elegant, convincing, and tailored to my strengths. I could rationalize any collapse as temporary. I could frame any comeback as resilience. The narrative looked heroic on the outside while quietly eroding the foundation beneath me.
+Over the course of my career, I have worked for Netscape, Friendster, Yahoo, Evernote, Autodesk, and a number of other companies where I had the opportunity to contribute to the development of some interesting products. My professional accomplishments were real, as was my enthusiasm for the work. I have loved working in Silicon Valley.
 
-I spent decades in Silicon Valley’s engine rooms. Netscape. Friendster. Yahoo. Evernote. Autodesk. Places where entire industries were being shaped in real time. I contributed meaningfully. I led, solved, designed, and delivered. My skills opened doors easily. My addiction closed them with equal precision. The cycle repeated often enough that I mistook motion for momentum.
+I have also spent a substantial portion of my adult life struggling with addiction.
 
----
+Following a relapse, I had a well-established procedure for getting my life back on track. I would sober up, sleep for a few days, clean myself up, eat, and start applying for jobs on LinkedIn. Within a month or three, I was usually back in business.
 
-I used to believe every new role proved I had landed on my feet. The title improved. The salary grew. The work excited me. I told myself that forward movement erased whatever came before. That lie worked because it contained a topical truth. The landing looked clean. The rot stayed beneath the surface.
+My definition of being back on track was having a regular, high income.
 
-Addiction does not always destroy a career outright. Sometimes it keeps brilliance in constant motion. You rebuild so often that rebuilding starts to feel like progress. You call it reinvention when it is really reset. You waste years filling holes you never needed to dig.
+Once the money started coming in again, restoring my previous standard of living was an almost seamless exercise. I was also fortunate in one respect that, in hindsight, may have contributed to my predicament. When I sober up, I generally have very little interest in using. I rarely experience cravings and can go for extended periods without giving my addiction a second thought.
 
----
+Friends and colleagues would remark on my ability to land on my feet. I shared their enthusiasm for my resilience.
 
-My losses were not limited to work. Addiction shaped my relationships with similar gravity. I stayed where I should have walked. I poured years into people who were never prepared to meet me with stability, interest, or truth. I confused intensity for intimacy. I confused chaos for chemistry. I confused loyalty with self-erasure. The cost was not measured in heartbreak. The cost was measured in time I can never reclaim.
+I have spent years helping organizations understand the danger of making business decisions based on vanity metrics. It took me an embarrassingly long time to recognize the extent to which I was employing them in the management of my own life.
 
----
+I had never bothered to calculate the cost of the reboot.
 
-I am not writing any of this from regret. I am writing it from respect. My life deserves honesty. My future deserves clarity. Sobriety, for me, is the end of my ability to lie to myself convincingly.
+There were bank accounts to reestablish, credit scores to repair, relationships to mend, and people who had perfectly legitimate reasons to question my integrity. Professionally, I would start the process of learning another organization, establishing credibility, developing relationships, and earning the influence I had already enjoyed somewhere else.
 
----
+I gave almost no consideration to the value of continuity or what I might have accomplished had I been able to spend some of those years building on work I had already done.
 
-The pattern only broke when I stopped accepting the internal logic that made self-betrayal seem reasonable. Once I dismantled the story, the addiction lost its architecture. Once I saw the cycle clearly, the cycle could not continue.
+Even during active addiction, I could reassure myself with a familiar thought.
 
-> Addiction is not sustained by the substance. It is sustained by the story.
+*I’ll just dust myself off and do it again.*
 
----
+In my case, the story I told myself about my addiction was more dangerous than the substance itself.
 
-I do not mourn the life I could have lived. I honor the life I nearly lost by pretending that constant rebuilding was resilience. The truth is simple. Stability compounds when you stay. Growth compounds when you stop creating rubble. Healing begins when the narrative shifts from survival to sovereignty.
+I had decades of evidence supporting it.
 
----
+During my most recent relapse, the cumulative consequences of that approach finally caught up with me. I remember beginning to panic when the car was gone and my computers had been stolen. Among the things I was losing were the very tools I had historically relied on to put my life back together.
 
-I stopped digging the hole.
+I understand the cycle of relapse, collapse, and rebuilding far better today than I did when I was living through it. I wish I could say the same about the flash point that precipitates a relapse.
 
-I no longer waste my years filling it.
+Even with the benefit of hindsight, I have difficulty identifying it. Relapse feels like falling off a cliff I didn’t see in the fog.
 
-That is the real cost of addiction, and the real beginning of recovery.
+I have yet to seriously entertain the idea of picking up again. Given my age and the condition of my health, I honestly doubt I would survive another relapse. Whether that information will be of any use to me at the flash point is a question I cannot answer.
+
+I think I have a better system in place today. I also have a real respect for that predator lurking out there.
+
+For most of my adult life, I had considerably more respect for my own resilience than I had for my addiction.
+
+My understanding of resilience has changed completely.
+
+I’m alive. That is about as resilient as it gets.
