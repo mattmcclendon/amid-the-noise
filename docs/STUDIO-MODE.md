@@ -460,6 +460,7 @@ Rules:
 
 - Titles should name the idea, tension, object, or recognition. Avoid clickbait and generic declarations.
 - Subtitles should add interpretive information rather than repeat the title.
+- For hero artwork, default to title only at 50 characters or more, counting spaces and punctuation. Check shorter titles at social-card size and omit the subtitle if crowded. This is a review guideline. Preserve approved exceptions, article subtitles and metadata.
 - Descriptions should be one complete sentence, specific enough to distinguish the piece from the archive.
 - Use three or four stable taxonomy tags when possible. Do not invent a new tag for every article.
 - `tier: "tier-1"` is standard for authored publication work.
