@@ -5,7 +5,7 @@ subtitle: "Who owns the consequences?"
 description: "A bank can lift an account restriction in seconds. Who takes care of the returned rent payment, the fees and the tenant’s payment history?"
 pubDate: "2026-06-04"
 heroImage: "/images/writing/most-software-was-never-designed-to-decide.jpg"
-heroAlt: "A row of navy dominoes falling toward an upright red double-three domino beside the essay title."
+heroAlt: "Four navy dominoes lie scattered beside the essay title, three face up and one face down."
 tags: ["Signal", "Systems Thinking", "Decision Design"]
 tier: "tier-1"
 ---
