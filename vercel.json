@@ -2,6 +2,16 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/writing/the-founders-north-star/",
+      "destination": "/writing/three-customers-three-solutions-one-problem/",
+      "permanent": true
+    },
+    {
+      "source": "/writing/the-founders-north-star",
+      "destination": "/writing/three-customers-three-solutions-one-problem/",
+      "permanent": true
+    },
+    {
       "source": "/writing/founder-mode/",
       "destination": "/writing/the-most-expensive-color-of-blue/",
       "permanent": true
