@@ -28,7 +28,7 @@ The older I get, the more I realize the supporting toys may actually be the emot
 
 That may be why the films hold up so well. The toys aren’t really toys; they are people trying to survive changing systems of importance.
 
-That theme lands differently four days after Christmas. Somewhere in a living room right now, a toy that felt magical on December 25th is already sitting slightly farther back on the shelf. New arrivals changed the hierarchy, attention shifted, and something newer became more exciting.
+That theme lands differently [four days after Christmas](/writing/christmas-is-already-over/). Somewhere in a living room right now, a toy that felt magical on December 25th is already sitting slightly farther back on the shelf. New arrivals changed the hierarchy, attention shifted, and something newer became more exciting.
 
 Children move on quickly. Adults just develop more sophisticated stories about why it hurts.
 
