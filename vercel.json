@@ -2,6 +2,16 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/writing/quickbooks-decision-engine/",
+      "destination": "/writing/can-i-afford-to-say-yes/",
+      "permanent": true
+    },
+    {
+      "source": "/writing/quickbooks-decision-engine",
+      "destination": "/writing/can-i-afford-to-say-yes/",
+      "permanent": true
+    },
+    {
       "source": "/writing/ux-shouldnt-hurt/",
       "destination": "/writing/the-right-to-a-straight-answer/",
       "permanent": true
