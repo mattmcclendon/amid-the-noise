@@ -9,6 +9,7 @@ heroAlt: "A large Enterprise money bag weighs down a seesaw. Three smaller bags 
 tags: ["Leadership", "Startups", "Venture Capital"]
 tier: "tier-1"
 series: "Venture Leadership"
+seriesOrder: 5
 locked: true
 ---
 
@@ -126,18 +127,6 @@ I know people who would consider developing a termination strategy for a company
 I have given a great deal of thought to the possibility that [HARMONIC](/work/harmonic-framework/) will never occupy a building in Mission Bay with 5,000 people on its payroll. There are circumstances under which I would be perfectly happy to see the underlying technology patented and licensed to an organization better equipped to commercialize it.
 
 I would still consider that a successful outcome.
-
----
-
-<nav aria-label="Venture Leadership series">
-<p><strong>Venture Leadership</strong> · Also in this series</p>
-<ul>
-<li><a href="/writing/the-other-return-on-investment/">The Other Return on Investment</a></li>
-<li><a href="/writing/papers/what-i-would-fund-alongside-the-founder/">What I Would Fund Alongside the Founder</a></li>
-<li><a href="/writing/the-most-expensive-color-of-blue/">The Most Expensive Color of Blue</a></li>
-<li><a href="/writing/three-customers-three-solutions-one-problem/">Three Customers, Three Solutions, One Problem</a></li>
-</ul>
-</nav>
 
 <small>First published online December 25, 2026.</small>
 

@@ -10,6 +10,7 @@ heroAlt: "Three translucent colored discs overlap at a common center beside the 
 tags: ["Leadership", "Startups", "User Research"]
 tier: "tier-1"
 series: "Venture Leadership"
+seriesOrder: 4
 locked: true
 ---
 
@@ -70,16 +71,5 @@ I had gone to some trouble to recruit people who were willing to tolerate unfini
 In doing so, I had deliberately selected a group of people whose tolerance for the shortcomings of our software was likely to be much higher than that of the people we eventually hoped to sell it to.
 
 I was perfectly comfortable with the possibility that by the time we were preparing for a Series B investment, some of the people who had helped us build the company would no longer be customers.
-
----
-
-<nav aria-label="Venture Leadership series">
-<p><strong>Venture Leadership</strong> · Also in this series</p>
-<ul>
-<li><a href="/writing/the-most-expensive-color-of-blue/">The Most Expensive Color of Blue</a></li>
-<li><a href="/writing/the-other-return-on-investment/">The Other Return on Investment</a></li>
-<li><a href="/writing/papers/what-i-would-fund-alongside-the-founder/">What I Would Fund Alongside the Founder</a></li>
-</ul>
-</nav>
 
 <small>Originally published as <em>The Founder’s North Star</em> on June 8, 2025. Revised December 25, 2026.</small>

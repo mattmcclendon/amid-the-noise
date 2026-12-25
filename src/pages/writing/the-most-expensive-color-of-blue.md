@@ -10,6 +10,7 @@ heroAlt: "Five paper swatches fan out from midnight to pale blue beside the essa
 tags: ["Leadership", "Startups", "Product Design"]
 tier: "tier-1"
 series: "Venture Leadership"
+seriesOrder: 3
 locked: true
 ---
 
@@ -102,15 +103,5 @@ There are circumstances under which I would expect a founder to take an active i
 What I would have appreciated from this founder was an afternoon spent with the designer explaining what he had learned from his most recent conversations with prospective customers, why they were reluctant to install our software and what he thought we might be able to do about it.
 
 She was more than capable of figuring out what color the buttons should be.
-
----
-
-<nav aria-label="Venture Leadership series">
-<p><strong>Venture Leadership</strong> · Also in this series</p>
-<ul>
-<li><a href="/writing/the-other-return-on-investment/">The Other Return on Investment</a></li>
-<li><a href="/writing/papers/what-i-would-fund-alongside-the-founder/">What I Would Fund Alongside the Founder</a></li>
-</ul>
-</nav>
 
 <small>Originally published as <em>Founder Mode</em> on June 3, 2025. Revised December 25, 2026.</small>

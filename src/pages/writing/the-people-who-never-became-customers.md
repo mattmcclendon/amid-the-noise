@@ -9,6 +9,7 @@ heroAlt: "A cherry-red rotary telephone angled away from the essay title, its ha
 tags: ["Leadership", "Startups", "User Research"]
 tier: "tier-1"
 series: "Venture Leadership"
+seriesOrder: 6
 locked: true
 ---
 
@@ -131,19 +132,6 @@ I have maintained professional relationships with people I met under similar cir
 If I were handed the keys to another accelerator tomorrow, unsuccessful customer outreach would be a standing agenda item at every investment review. I expect founders to be able to explain what they have learned, which assumptions they have reconsidered and what changes they are contemplating as a consequence of those conversations.
 
 I am certainly interested in how the three pilot engagements are progressing. We did, however, go to some trouble to identify the other ninety-seven people.
-
----
-
-<nav aria-label="Venture Leadership series">
-<p><strong>Venture Leadership</strong> · Also in this series</p>
-<ul>
-<li><a href="/writing/the-other-return-on-investment/">The Other Return on Investment</a></li>
-<li><a href="/writing/papers/what-i-would-fund-alongside-the-founder/">What I Would Fund Alongside the Founder</a></li>
-<li><a href="/writing/the-most-expensive-color-of-blue/">The Most Expensive Color of Blue</a></li>
-<li><a href="/writing/three-customers-three-solutions-one-problem/">Three Customers, Three Solutions, One Problem</a></li>
-<li><a href="/writing/your-first-customer-could-kill-you/">Your First Customer Could Kill You</a></li>
-</ul>
-</nav>
 
 <small>First published online December 25, 2026.</small>
 

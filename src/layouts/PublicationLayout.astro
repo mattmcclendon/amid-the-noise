@@ -67,6 +67,16 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '');
 const isCareerRoute = currentPath === '/career' || currentPath.startsWith('/career/');
 
 const writingModules = Object.values(import.meta.glob('../pages/writing/*.md', { eager: true }));
+const seriesLinks = frontmatter.series && frontmatter.seriesOrder
+  ? [...writingModules, ...Object.values(import.meta.glob('../pages/writing/papers/*.md', { eager: true }))]
+      .filter(({ frontmatter: entry, url }) =>
+        entry?.series === frontmatter.series && entry.title && url &&
+        url.replace(/\/$/, '') !== currentPath && !entry.draft && !entry.unlisted &&
+        new Date(entry.pubDate).getTime() <= Date.now()
+      )
+      .sort((a, b) => (a.frontmatter.seriesOrder ?? Infinity) - (b.frontmatter.seriesOrder ?? Infinity))
+      .map(({ frontmatter: entry, url }) => ({ title: entry.title, url: url.replace(/\/?$/, '/') }))
+  : [];
 
 const allArticles = writingModules
   .map((module) => ({
@@ -191,6 +201,15 @@ const modifiedTime = frontmatter.revisionDate ? new Date(frontmatter.revisionDat
           <h2>Related essays</h2>
           <ul>{relatedEssays.map((essay) => <li><a href={essay.url}>{essay.title}</a></li>)}</ul>
         </nav>
+      )}
+      {seriesLinks.length > 0 && (
+        <>
+          <hr />
+          <nav aria-label={frontmatter.series + ' series'}>
+            <p><strong>{frontmatter.series}</strong> · Also in this series</p>
+            <ul>{seriesLinks.map((piece) => <li><a href={piece.url}>{piece.title}</a></li>)}</ul>
+          </nav>
+        </>
       )}
     </div>
 

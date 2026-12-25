@@ -5,11 +5,13 @@ subtitle: "The case for an embedded entrepreneur in residence."
 description: "What would happen if a venture firm paid an experienced operator to work alongside a founding team until it could run the business independently? Drawing on my time at the CA Technologies Accelerator, I examine the cost, the conflicts of interest and how I would decide when to step away."
 pubDate: "2026-11-06"
 calendarSlug: "papers/what-i-would-fund-alongside-the-founder"
-relatedEssays: ["the-other-return-on-investment", "leading-without-authority", "the-org-chart-cannot-see-the-future"]
+relatedEssays: ["leading-without-authority", "the-org-chart-cannot-see-the-future"]
 heroImage: "/images/writing/what-i-would-fund-alongside-the-founder.jpg"
 heroAlt: "Two navy chairs drawn up side by side at a drafting table with a shared set of sketches."
 tags: ["Leadership", "Venture Capital", "Organizational Design", "Startups"]
 tier: "tier-1"
+series: "Venture Leadership"
+seriesOrder: 2
 draft: false
 locked: true
 ---

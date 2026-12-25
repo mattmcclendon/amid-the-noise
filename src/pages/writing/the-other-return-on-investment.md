@@ -9,6 +9,8 @@ heroImage: "/images/writing/the-other-return-on-investment.jpg"
 heroAlt: "A miniature open-plan office with three clusters of desks and a shared whiteboard beside the essay title."
 tags: ["Leadership", "Startups", "Systems"]
 tier: "tier-1"
+series: "Venture Leadership"
+seriesOrder: 1
 ---
 
 We gutted the sixth floor of our building in Santa Clara.
