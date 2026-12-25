@@ -73,7 +73,7 @@ We were less successful finding opportunities for everyone. Founders had the sec
 
 I would love to have seen what another five years of that experiment might have produced. We were beginning to see small teams organized around similar principles emerge elsewhere inside CA when [Broadcom acquired the company in November 2018](https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-completes-acquisition-ca-technologies).
 
-I’ve been following what SurveyMonkey is doing with [Labs, its internal incubator](https://www.surveymonkey.com/careers/785c943f-lead-product-designer-incubator/). I was pleased to see that the designer who sits down with an engineer to build a working prototype also gets a say in which ideas the company funds. I rather enjoyed having a seat at both tables.
+I still pay attention to companies that give their employees the opportunity to build new businesses inside established ones. I have been interested in SAP’s approach with [SAP.iO Venture Studio](https://news.sap.com/2022/08/inhouse-venture-program-sap-future-portfolio/), what Atlassian has done with [Point A](https://www.atlassian.com/blog/innovation/point-a-atlassian-innovation-program) and, more recently, what SurveyMonkey is doing with its internal incubator, [Labs](https://www.surveymonkey.com/careers/785c943f-lead-product-designer-incubator/).
 
 I have occasionally wondered how you would go about calculating the return on the money we spent on that sixth floor.
 
