@@ -1,0 +1,34 @@
+#outreach-matrix:not(:empty),#outreach-matrix+details {
+  color-scheme:light;background:#f8f6f0;color:#192f40;
+  font:1rem/1.45 system-ui,sans-serif;font-variant-numeric:tabular-nums;
+  padding:clamp(.75rem,3vw,1.5rem);border:1px solid #ddd8ce;border-radius:10px 10px 0 0
+}
+#outreach-matrix+details {border-top:0;border-radius:0 0 10px 10px;margin-bottom:1em}
+#outreach-matrix label {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.4rem;font-weight:600}
+#outreach-matrix select,#outreach-matrix button {
+  font:inherit;cursor:pointer;color:inherit;background:white;border:1px solid #c3c7c8;
+  padding:.55rem .7rem;border-radius:6px;min-height:44px;max-width:100%
+}
+#outreach-matrix select {font-size:1rem}
+#outreach-matrix .om-instruction {margin:1em 0;font-size:.9rem}
+#outreach-matrix .om-stages {display:grid;gap:.35rem}
+#outreach-matrix button {display:grid;grid-template-columns:1fr auto;gap:.4rem .6rem;align-items:center;text-align:left;font-size:.95rem}
+#outreach-matrix button[aria-pressed=true] {border-color:#153447;background:#153447;color:#fff}
+#outreach-matrix button:hover {border-color:#153447}
+#outreach-matrix b {white-space:nowrap;font-weight:600}
+#outreach-matrix .om-bar {grid-column:1/-1;background:#cbd3d7;border-radius:4px;overflow:hidden}
+#outreach-matrix i {display:block;background:#146b6a;height:6px}
+#outreach-matrix [aria-pressed=true] i {background:#ffcb7c}
+#outreach-matrix [aria-pressed=true] .om-bar {background:#486173}
+#outreach-matrix .om-detail {padding:.95rem 0 0}
+#outreach-matrix .om-detail div {margin-top:.36rem}
+#outreach-matrix+details summary {cursor:pointer}
+#outreach-matrix :focus-visible,#outreach-matrix+details summary:focus-visible {outline:3px solid #b76021;outline-offset:2px}
+#outreach-matrix+details table,#outreach-matrix+table {width:100%;border-collapse:collapse;font: .9rem/1.4 system-ui,sans-serif;margin-top:1rem}
+#outreach-matrix+details :is(th,td),#outreach-matrix+table :is(th,td) {padding:.5em .28em;border-bottom:1px solid #aaa9}
+#outreach-matrix+details th:first-child,#outreach-matrix+table th:first-child {text-align:left}
+@media(max-width:530px){
+  #outreach-matrix+details table,#outreach-matrix+table {font-size:.8rem;overflow-wrap:anywhere;table-layout:fixed}
+  #outreach-matrix+details th:first-child,#outreach-matrix+table th:first-child {width:38%}
+  #outreach-matrix+details th:nth-child(3),#outreach-matrix+table th:nth-child(3) {width:26%}
+}
