@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Browser preference | Amid the Noise</title>
+  <style>
+    body { margin: 12vh auto; max-width: 34rem; padding: 0 1.4rem; font: 1.1rem/1.6 system-ui; color: #222; background: #faf8f3 }
+    h1 { font: 2.3rem/1.15 Georgia, serif }
+    small { letter-spacing: .12em }
+    button, a { font: inherit; color: #214a66 }
+    button { cursor: pointer; background: none; border: 1px solid; padding: .5em 1em; border-radius: .4em }
+  </style>
+</head>
+<body data-pagefind-ignore>
+  <main>
+    <small>AMID THE NOISE</small>
+    <h1>Browser preference</h1>
+    <p id="message" role="status">JavaScript is required to save your preference.</p>
+    <button hidden type="button"></button>
+    <p><a href="/">Return to the homepage</a></p>
+  </main>
+  <script>
+    const key = 'atn-analytics-disabled';
+    const message = document.querySelector('#message');
+    const button = document.querySelector('button');
+    function setPreference(off) {
+      try {
+        if (off) localStorage.setItem(key, '1');
+        else localStorage.removeItem(key);
+        if ((localStorage.getItem(key) === '1') !== off) throw Error();
+        document.querySelector('h1').textContent = off ? 'Analytics is off in this browser.' : 'Analytics is on again.';
+        message.textContent = off
+          ? 'Future visits to Amid the Noise in this browser profile will be excluded from Google Analytics. Clearing site data resets this preference.'
+          : 'Google Analytics can load again on your next page visit.';
+        button.textContent = off ? 'Undo opt-out' : 'Turn off analytics';
+        button.hidden = false;
+        button.onclick = () => setPreference(!off);
+      } catch {
+        document.querySelector('h1').textContent = 'Preference could not be saved.';
+        message.textContent = 'Allow site storage and open this link again in your regular browser.';
+        button.hidden = true;
+      }
+    }
+    setPreference(true);
+  </script>
+</body>
+</html>

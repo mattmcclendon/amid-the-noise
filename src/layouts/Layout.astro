@@ -32,13 +32,36 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
 <html lang="en">
   <head>
     <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-KE5ZDGD6KP"></script>
     <script is:inline>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
+      (() => {
+        const key = 'atn-analytics-disabled';
+        const disabled = () => {
+          try {
+            return localStorage.getItem(key) === '1';
+          } catch {
+            return true;
+          }
+        };
+        if (disabled()) return;
 
-      gtag('config', 'G-KE5ZDGD6KP');
+        // Also honor a change in another tab or while in the back/forward cache.
+        function stopIfDisabled() {
+          if (!disabled()) return;
+          window['ga-disable-G-KE5ZDGD6KP'] = true;
+          window['ga-disable-G-52DXMG6X0J'] = true;
+          window.gtag = undefined;
+        }
+        window.addEventListener('storage', stopIfDisabled);
+        window.addEventListener('pageshow', stopIfDisabled);
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function gtag(){ window.dataLayer.push(arguments); };
+        window.gtag('js', new Date());
+        window.gtag('config', 'G-KE5ZDGD6KP');
+        const tag = document.createElement('script');
+        tag.async = true;
+        tag.src = 'https://www.googletagmanager.com/gtag/js?id=G-KE5ZDGD6KP';
+        document.head.appendChild(tag);
+      })();
     </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width" />
