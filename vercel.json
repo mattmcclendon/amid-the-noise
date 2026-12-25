@@ -2,6 +2,16 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/writing/founder-mode/",
+      "destination": "/writing/the-most-expensive-color-of-blue/",
+      "permanent": true
+    },
+    {
+      "source": "/writing/founder-mode",
+      "destination": "/writing/the-most-expensive-color-of-blue/",
+      "permanent": true
+    },
+    {
       "source": "/writing/quickbooks-decision-engine/",
       "destination": "/writing/can-i-afford-to-say-yes/",
       "permanent": true
