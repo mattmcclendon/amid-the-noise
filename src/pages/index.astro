@@ -136,7 +136,7 @@ const formatDate = (date) => new Intl.DateTimeFormat('en-US', {
     />
   </section>
 
-  <section class="section writing-section">
+  <section class="section writing-section" data-selected-writing>
     <h2>Selected Writing</h2>
 
     {selectedPosts.map(({ post, description }) => (
