@@ -1,0 +1,22 @@
+#prototype-demo {
+  margin: 2em 0; padding: clamp(14px,4vw,32px); background:#f6f1e8; color:#30283b;
+  font: 16px/1.45 system-ui,sans-serif; border-radius:12px; text-align:left;
+}
+#prototype-demo header {display:flex; align-items:center; justify-content:space-between; font-size:20px; margin-bottom:8px}
+#prototype-demo ol {margin:20px 0 0; padding:0; list-style:none}
+#prototype-demo li {display:grid; grid-template-columns:1fr auto auto; align-items:center; gap:6px; margin:14px 0 0;
+  padding:14px; background:repeating-linear-gradient(#fffefb 0 25px,#e6edf5 25px 26px); box-shadow:0 2px 5px #493a2622; color:inherit; font:inherit}
+#prototype-demo li::before {display:none}
+#prototype-demo span {display:block;font-size:14px}
+#prototype-demo button,#prototype-demo summary {cursor:pointer; min-height:44px; min-width:44px; border:0; border-radius:6px; background:#ece2fa; color:#48206b; font:600 20px/1 system-ui}
+#prototype-demo button:disabled {opacity:.3;cursor:default}
+#prototype-demo header button {background:transparent; font-size:15px;text-decoration:underline}
+#prototype-demo details {grid-column:1/-1}
+#prototype-demo summary {background:#ffe797; width:fit-content; box-sizing:border-box; padding:12px 16px; font-size:15px; line-height:20px; border-radius:2px; color:#4c3911;box-shadow:1px 2px 3px #493a2620}
+#prototype-demo details div {padding:12px; background:#fff6cf; transform-origin:top}
+#prototype-demo :focus-visible {outline:3px solid #602496;outline-offset:2px}
+#prototype-demo [role=status] {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+@media(prefers-reduced-motion:no-preference){
+ #prototype-demo details[open] div {animation:paper-unfold .24s ease-out}
+ @keyframes paper-unfold {from{transform:perspective(500px) rotateX(-82deg)}to{transform:perspective(500px) rotateX(0)}}
+}
