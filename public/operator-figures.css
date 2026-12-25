@@ -1,0 +1,41 @@
+.publication-body:has(#operator-review) table {
+  width:100%; border-collapse:collapse; font: 0.93rem/1.5 system-ui,sans-serif;
+  margin:1.5rem 0; overflow-wrap:anywhere; color:inherit;
+}
+.publication-body:has(#operator-review) :is(th,td) {
+  padding:.75em .55em; vertical-align:top; border-bottom:1px solid #87959d66;
+}
+.publication-body:has(#operator-review) th {background:#82929f1c}
+.publication-body:has(#operator-review) th:not([align]) {text-align:left}
+.publication-body:has(#operator-review) tbody tr:last-child {font-weight:600}
+.eir {
+  padding:clamp(.85rem,3vw,1.75rem); background:#f7f5ef; border:1px solid #dcd9d0;
+  color:#172f44; border-radius:12px; margin:1.2rem 0 2rem; font: 1rem/1.5 system-ui,sans-serif;
+  color-scheme:light; font-variant-numeric:tabular-nums;
+}
+.eir select,.eir button {
+  padding:.55rem .65rem; font:inherit; border:1px solid #84939c; border-radius:6px;
+  color:#172f44; background:white; max-width:100%; min-height:44px; cursor:pointer;
+}
+.eir>select { margin-top:1em; width:100%; font-weight:600 }
+.eir button {background:#18364b;color:white;border:none;padding-inline:1rem}
+.eir :focus-visible {outline:3px solid #a85e20;outline-offset:3px}
+.eir-area, .eir label {
+  display:grid;grid-template-columns:1fr auto;gap:.3em 1em;align-items:center;
+  padding-top:1em; margin-top:1em; border-top:1px solid #d8d6cc;
+}
+.eir-area select {grid-column:2;grid-row:1/3}
+.eir details,.eir input {grid-column:1/-1}
+.eir details {font-size:.93em}
+.eir summary {cursor:pointer;color:#2c5974;text-decoration:underline;text-underline-offset:3px}
+.eir input {width:100%;margin:0;accent-color:#21556a;height:2rem;cursor:pointer}
+.eir [role=status] {margin:1.25rem 0;font-weight:600}
+.eir table td:last-child,.eir table th:last-child {text-align:right;white-space:nowrap}
+.eir table tbody {font-weight:400}
+.eir table tr:last-child td {background:#dae8e6}
+@media(max-width:600px) {
+  .eir-area {display:flex;flex-direction:column;align-items:stretch;gap:.6rem}
+  .publication-body:has(#operator-review) table {font-size:.83rem}
+  .publication-body:has(#operator-review) :is(th,td) {padding:.6em .35em}
+  .publication-body:has(#operator-review)>table {table-layout:fixed;hyphens:auto}
+}
