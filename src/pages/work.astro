@@ -1,4 +1,5 @@
 ---
+import FeaturedPublication from '../components/FeaturedPublication.astro';
 import HeroQuote from '../components/HeroQuote.astro';
 import Layout from '../layouts/Layout.astro';
 import SectionPage from '../components/SectionPage.astro';
@@ -216,6 +217,21 @@ const howIWork = [
 
         <hr class="work-divider resume-divider" />
 
+        <section class="featured-section" aria-labelledby="featured-heading">
+          <h3 class="resume-subheading" id="featured-heading">Featured Work</h3>
+          <FeaturedPublication
+            href="/work/dremio-enterprise-systems/"
+            title={getStudy('/work/dremio-enterprise-systems/').title}
+            description="I worked with Dremio’s founder to let data architects pass AWS setup to an administrator without losing their progress. We cut the time from signup to a usable workspace by 75 percent."
+            heroImage="/images/work/case-studies/dremio/featured-aws-handoff.webp"
+            heroAlt="Dremio’s AWS setup screen offers a link to send to an administrator."
+            heroWidth={1040}
+            heroHeight={550}
+            format="Case Study"
+            productDetail
+          />
+        </section>
+
         <section class="resume-subsection" aria-labelledby="experience">
           <h3 class="resume-subheading" id="experience">Experience</h3>
           <div class="resume-list">
@@ -308,6 +324,10 @@ const howIWork = [
 </Layout>
 
 <style>
+  .featured-section {
+    margin-bottom: 1.75rem;
+  }
+
   .work-section > h2 {
     margin: 0 0 1.25rem;
     font-size: 0.95rem;

@@ -10,6 +10,7 @@ interface Props {
   format: string;
   date?: string;
   datetime?: string;
+  productDetail?: boolean;
 }
 
 const {
@@ -23,21 +24,23 @@ const {
   format,
   date,
   datetime,
+  productDetail = false,
 } = Astro.props;
+const Heading = productDetail ? 'h4' : 'h3';
 ---
 
 <article class="featured-publication">
   <a class="featured-link" href={href} aria-labelledby="featured-publication-title">
-    <div class="featured-hero">
+    <div class:list={['featured-hero', { 'product-detail': productDetail }]}>
       <img
         src={heroImage}
         alt={heroAlt}
         width={heroWidth}
         height={heroHeight}
-        loading="lazy"
+        loading={productDetail ? "eager" : "lazy"}
         decoding="async"
       />
-      <h3 id="featured-publication-title">{title}</h3>
+      <Heading id="featured-publication-title">{title}</Heading>
     </div>
     <div class="featured-copy">
       <p class="featured-meta">
@@ -45,7 +48,7 @@ const {
         {date && <><span aria-hidden="true"> · </span><time datetime={datetime}>{date}</time></>}
       </p>
       <p class="featured-description">{description}</p>
-      <span class="featured-read" aria-hidden="true">Read {format === 'Essay' ? 'the essay' : format === 'Field Study' ? 'the field study' : 'the paper'} →</span>
+      <span class="featured-read" aria-hidden="true">Read {format === 'Case Study' ? 'the case study' : format === 'Essay' ? 'the essay' : format === 'Field Study' ? 'the field study' : 'the paper'} →</span>
     </div>
   </a>
 </article>
@@ -72,7 +75,7 @@ const {
     padding: 0 1rem 1rem;
   }
 
-  .featured-hero h3 {
+  .featured-hero :is(h3, h4) {
     margin: 1rem 1rem .35rem;
     font-size: clamp(1.24rem, 1.8vw, 1.42rem);
     line-height: 1.18;
@@ -85,7 +88,26 @@ const {
       position: relative;
     }
 
-    .featured-hero h3 {
+    .featured-hero.product-detail {
+      display: grid;
+      justify-items: end;
+      align-items: end;
+      aspect-ratio: 3;
+      background: #e6f5f7;
+    }
+
+    .featured-hero.product-detail :is(h3, h4) {
+      inset-block-start: 50%;
+      text-wrap: balance;
+    }
+
+    .featured-hero.product-detail img {
+      width: 56%;
+      border-top-left-radius: .6rem;
+      box-shadow: 0 5px 22px #1e435222;
+    }
+
+    .featured-hero :is(h3, h4) {
       position: absolute;
       inset-inline-start: 5%;
       inset-block-start: 40%;
@@ -127,8 +149,8 @@ const {
     text-decoration: none;
   }
 
-  .featured-link:hover h3,
-  .featured-link:focus-visible h3,
+  .featured-link:hover :is(h3, h4),
+  .featured-link:focus-visible :is(h3, h4),
   .featured-link:hover .featured-read,
   .featured-link:focus-visible .featured-read {
     text-decoration: underline;
