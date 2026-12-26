@@ -154,3 +154,72 @@ if (article) {
   }, 1000);
   progress();
 }
+
+// Count each milestone once per /work load, including returns from the back cache.
+// Fixed event names keep the private GA report independent of custom dimensions.
+function trackWork(page: HTMLElement) {
+  const seen = new Set<string>();
+  function once(name: string) {
+    if (seen.has(name)) return;
+    seen.add(name);
+    send(name);
+  }
+  const card = page.querySelector<HTMLAnchorElement>('.featured-link');
+  const targets = new Map<Element, string>();
+  if (card) {
+    targets.set(card, 'work_featured_view');
+    function activate(event: MouseEvent) {
+      if (event.defaultPrevented || event.button !== (event.type === 'auxclick' ? 1 : 0)) return;
+      once('work_featured_view');
+      once('work_featured_click');
+    }
+    card.addEventListener('click', activate);
+    card.addEventListener('auxclick', activate);
+  }
+  for (const id of ['resume', 'experience', 'skills', 'management-experience', 'education', 'how-i-work', 'continue-the-conversation']) {
+    const heading = page.querySelector('#' + id);
+    if (heading) targets.set(heading, 'work_' + id.replaceAll('-', '_'));
+  }
+  page.querySelectorAll<HTMLElement>('[data-work-entry]').forEach(heading => {
+    targets.set(heading, 'work_entry_' + heading.dataset.workEntry);
+  });
+
+  // Measure against the work column, excluding the mobile sidebar and footer.
+  function measure() {
+    if (document.hidden) return;
+    once('work_load');
+    const rect = page.getBoundingClientRect();
+    if (!rect.height) return;
+    for (const [target, name] of targets) {
+      const box = target.getBoundingClientRect();
+      const visible = Math.min(innerHeight, box.bottom) - Math.max(0, box.top);
+      if (box.height && visible >= Math.min(innerHeight, box.height) / 2) {
+        once(name);
+        targets.delete(target);
+      }
+    }
+    if (seen.has('work_featured_view') && !seen.has('work_featured_click') &&
+        card && card.getBoundingClientRect().bottom <= 0) once('work_featured_pass');
+    const depth = (innerHeight - rect.top) / rect.height;
+    for (const percent of [25, 50, 75, 90, 100]) {
+      if (depth >= percent / 100) once('work_depth_' + percent);
+    }
+  }
+  let pending = false;
+  function schedule() {
+    if (pending) return;
+    pending = true;
+    requestAnimationFrame(() => {
+      pending = false;
+      measure();
+    });
+  }
+  window.addEventListener('scroll', schedule, { passive: true });
+  window.addEventListener('resize', schedule);
+  window.addEventListener('pageshow', schedule);
+  document.addEventListener('visibilitychange', schedule);
+  if ('ResizeObserver' in window) new ResizeObserver(schedule).observe(page);
+  measure();
+}
+const work = document.querySelector<HTMLElement>('.work-page');
+if (work && /^\/work\/?$/.test(location.pathname)) trackWork(work);

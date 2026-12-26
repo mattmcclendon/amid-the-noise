@@ -39,6 +39,7 @@ const resumeEntries = [
   {
     years: '2026–Present',
     role: 'Senior Experience Designer (Punchcut) / Principal UX Designer (Audible)',
+    analyticsKey: 'audible',
     company: 'Punchcut (Audible)',
     description: 'Design contract workflows for Audible, clarifying which version governs, when terms apply, and what Deal Operations needs to review.',
     links: [
@@ -49,6 +50,7 @@ const resumeEntries = [
   {
     years: '2022–Present',
     role: 'Founder & Chief Architect',
+    analyticsKey: 'amid',
     company: 'Amid the Noise',
     description: 'Lead an independent design and research practice focused on human oversight of AI-assisted decisions. Created H.A.R.M.O.N.I.C., a middleware framework for authorship, consent, and context in AI-assisted writing and conversation.',
     patent: 'Named inventor on two U.S. provisional patent applications (64/218,418 and 64/218,420) covering human-in-the-loop AI governance, bounded memory stewardship, and cryptographic voiceprint consent.',
@@ -59,6 +61,7 @@ const resumeEntries = [
   {
     years: '2021–2022',
     role: 'Principal UX Designer',
+    analyticsKey: 'dremio',
     company: 'Dremio',
     description: 'Led UX strategy and a three-person design team for a data analytics platform. Designed collaborative SQL workflows and cut the time from signup to a usable workspace by 75 percent.',
     links: [
@@ -69,6 +72,7 @@ const resumeEntries = [
   {
     years: '2020–2021',
     role: 'Principal UX Designer',
+    analyticsKey: 'automation_anywhere',
     company: 'Automation Anywhere',
     description: 'Managed a three-person UX team and designed human review workflows, exception handling, and operational controls for intelligent automation.',
     links: [
@@ -79,6 +83,7 @@ const resumeEntries = [
   {
     years: '2019',
     role: 'Lead Design Thinker, AI Enterprise Solutions · Contract',
+    analyticsKey: 'wells_fargo',
     company: 'Wells Fargo',
     description: 'Created the AI Sprint Kit to help product, data science, legal, and compliance teams frame machine-learning proposals. Four stalled initiatives reached pilots within three months.',
     links: [
@@ -89,6 +94,7 @@ const resumeEntries = [
   {
     years: '2016–2019',
     role: 'Principal Product Designer',
+    analyticsKey: 'ca',
     company: 'CA Technologies',
     description: 'Managed a five-person multidisciplinary design team supporting 12 early ventures, working with founders from problem discovery through validation and development.',
     links: [
@@ -99,6 +105,7 @@ const resumeEntries = [
   {
     years: '2014–2016',
     role: 'Director of User Experience',
+    analyticsKey: 'cadence',
     company: 'Cadence Design Systems',
     description: 'Audited the Virtuoso suite and authored Human Interface Guidelines, then explored machine learning on verification logs to flag recurring failures while preserving engineer judgment.',
     links: [
@@ -109,6 +116,7 @@ const resumeEntries = [
   {
     years: '2012–2013',
     role: 'Senior Manager, User Experience',
+    analyticsKey: 'autodesk',
     company: 'Autodesk',
     description: 'Led a 10-person UX team through Autodesk’s shift to cloud services, redesigning account management and licensing across four releases to cut benchmark provisioning from 5.5 hours to 33 minutes.',
     links: [
@@ -119,6 +127,7 @@ const resumeEntries = [
   {
     years: '1996–2012',
     role: 'Product Design & Systems Innovation',
+    analyticsKey: 'early_career',
     company: 'Netscape · Friendster · Yahoo! · Evernote',
     description: 'Designed consumer software across personalized portals, social networks, and mobile applications, developing interaction standards and reusable design patterns across emerging digital platforms.',
     links: [
@@ -239,7 +248,7 @@ const howIWork = [
               <article class="resume-entry">
                 <p class="resume-years">{entry.years}</p>
                 <div class="resume-entry-body">
-                  <h4>{entry.company}</h4>
+                  <h4 data-work-entry={entry.analyticsKey}>{entry.company}</h4>
                   <p class="resume-role">{entry.role}</p>
                   <p class="resume-description">{entry.description}</p>
                   {entry.patent && (
