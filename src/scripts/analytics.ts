@@ -89,6 +89,7 @@ function followLink(event: MouseEvent) {
   if (!link || selected?.contains(link) && link.closest('.publication-row h3')) return;
   const source = { link_id: placement(link) };
   if (link.protocol === 'mailto:' || link.protocol === 'tel:') {
+    if (link.protocol === 'mailto:' && /^matthew@amidthenoise\.com$/i.test(link.pathname)) trackContact('email');
     send('contact_click', { ...source, method: link.protocol.slice(0, -1) });
     return;
   }
@@ -97,6 +98,7 @@ function followLink(event: MouseEvent) {
     if (link.pathname.replace(/\/$/, '') === location.pathname.replace(/\/$/, '')) return;
     send('internal_link_click', { ...source, link_url: link.origin + link.pathname });
   } else if (/^(www\.)?linkedin\.com$/.test(link.hostname) && /^\/in\/mattmcclendon\/?$/i.test(link.pathname)) {
+    trackContact('linkedin');
     send('linkedin_click', source);
   } else {
     send('external_link_click', { ...source, link_domain: link.hostname });
@@ -114,7 +116,56 @@ document.addEventListener('submit', event => {
 // A second view of /work or a second essay is visible in GA's session paths.
 if (/^\/work(\/|$)/.test(location.pathname)) send('portfolio_view');
 const article = document.querySelector('.publication-body, .case-study-body, article.book');
+// Keep only the last publication path and time in this tab. No query strings,
+// contact addresses, user IDs or cross-tab history are needed.
+const latestKey = 'atn-last-publication';
+const currentPath = location.pathname.replace(/\/$/, '');
+const currentURL = location.origin + currentPath;
+const analyticsEnabled = () => typeof (window as Window & {gtag?: unknown}).gtag === 'function';
+function previousPublication() {
+  try {
+    const raw = sessionStorage.getItem(latestKey);
+    if (!raw) return;
+    const { path, time } = JSON.parse(raw);
+    if (analyticsEnabled() && typeof path === 'string' && /^\/(work|writing)\/[a-z0-9_/-]+$/i.test(path) &&
+        Date.now() - time >= 0 && Date.now() - time < 30 * 60 * 1000) return path as string;
+    sessionStorage.removeItem(latestKey);
+  } catch { /* Some browsers disable session storage. */ }
+}
+function rememberPublication() {
+  if (!analyticsEnabled()) return;
+  try {
+    sessionStorage.setItem(latestKey, JSON.stringify({ path: currentPath, time: Date.now() }));
+  } catch { /* Direct contact measurement still works. */ }
+}
+function trackPublication() {
+  if (!analyticsEnabled()) return;
+  const previous = previousPublication();
+  rememberPublication();
+  window.addEventListener('pageshow', event => { if (event.persisted) rememberPublication(); });
+  window.addEventListener('pagehide', rememberPublication);
+  send('publication_load', {link_url: currentURL});
+  if (!previous || previous === currentPath || !document.referrer) return;
+  const from = new URL(document.referrer);
+  const navigation = performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming | undefined;
+  if (navigation?.type !== 'navigate' || from.origin !== location.origin ||
+      from.pathname.replace(/\/$/, '') !== previous) return;
+  const source = {link_url: location.origin + previous};
+  send('publication_next', source);
+  return source;
+}
+const contactActions = new Set<string>();
+function trackContact(method: 'email' | 'linkedin') {
+  const path = article ? currentPath : previousPublication();
+  if (!path || !analyticsEnabled()) return;
+  const key = method + path;
+  if (contactActions.has(key)) return;
+  contactActions.add(key);
+  send('publication_' + (article ? 'direct_' : 'later_') + method, {link_url: location.origin + path});
+}
+
 if (article) {
+  const onward = trackPublication();
   const interacted = (event: Event) => {
     if (!(event.target instanceof Element) || !event.target.closest('button, summary, select, input[type=range], [role=button]')) return;
     send('figure_interaction');
@@ -145,6 +196,7 @@ if (article) {
     if (!engaged && halfway && visibleSeconds >= 30) {
       engaged = true;
       send('engaged_read');
+      if (onward) send('publication_next_read', onward);
       if (referral) send('discovery_read', referral);
     }
     if (engaged && end) clearInterval(timer);
@@ -238,22 +290,31 @@ function takeReferral() {
     const referrer = new URL(document.referrer);
     if (referrer.origin !== location.origin || referrer.pathname !== source ||
         Date.now() - time > 120000 || path !== location.pathname.replace(/\/$/, '') ||
-        !/^(home|writing)_[a-z]+_\d+$/.test(slot)) return;
+        !/^(home|writing|cases|fields|papers)_[a-z]+_\d+$/.test(slot)) return;
     return { link_id: slot, link_url: location.origin + path };
   } catch { /* Storage may be unavailable. */ }
 }
 const referral = takeReferral();
 
-function trackDiscovery(column: HTMLElement, home: boolean) {
-  const prefix = home ? 'home' : 'writing';
-  const shelves: Record<string, string> = home ? {
+const listings: Record<string, [string, Record<string, string>]> = {
+  '': ['home', {
     featured: '.featured-section', essays: '[data-selected-writing]',
     studies: '.learning-section', papers: '.papers-section',
-  } : {
+  }],
+  '/writing': ['writing', {
     start: '[aria-labelledby="core-title"]', papers: '.papers-shelf',
     studies: '.field-studies-shelf', subjects: '.writing-section[aria-labelledby="subjects-title"]',
     recent: '.recent-writing',
-  };
+  }],
+  '/work/case-studies': ['cases', {
+    selected: '.case-study-group[aria-labelledby="selected-work"]',
+    systems: '.case-study-group[aria-labelledby="systems-frameworks"]',
+  }],
+  '/writing/field-studies': ['fields', { published: '.field-studies-section' }],
+  '/writing/papers': ['papers', { published: '.papers-section' }],
+};
+
+function trackDiscovery(column: HTMLElement, prefix: string, shelves: Record<string, string>) {
   const sent = new Set<string>();
   const once = (name: string) => {
     if (sent.has(name)) return;
@@ -299,7 +360,7 @@ function trackDiscovery(column: HTMLElement, home: boolean) {
         passes.delete(row);
         once(shelf + '_click');
         send('discovery_click', params);
-        if (navigation || link.origin !== location.origin || link.target === '_blank' ||
+        if (navigation || /\.pdf$/i.test(path) || !analyticsEnabled() || link.origin !== location.origin || link.target === '_blank' ||
             event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
         try {
           sessionStorage.setItem(referralKey, JSON.stringify({source: location.pathname, path, slot, time: Date.now()}));
@@ -347,6 +408,5 @@ function trackDiscovery(column: HTMLElement, home: boolean) {
   measure();
 }
 const column = document.querySelector<HTMLElement>('.main-content');
-if (column && 'gtag' in window && /^\/(writing\/?)?$/.test(location.pathname)) {
-  trackDiscovery(column, location.pathname === '/');
-}
+const listing = listings[currentPath];
+if (column && analyticsEnabled() && listing) trackDiscovery(column, ...listing);
