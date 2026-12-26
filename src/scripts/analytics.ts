@@ -1,3 +1,4 @@
+import { trackHiring } from './hiring';
 function send(name: string, params: Record<string, string | number> = {}) {
   const { gtag } = window as Window & {
     gtag?: (command: 'event', name: string, params: Record<string, string | number>) => void;
@@ -89,7 +90,10 @@ function followLink(event: MouseEvent) {
   if (!link || selected?.contains(link) && link.closest('.publication-row h3')) return;
   const source = { link_id: placement(link) };
   if (link.protocol === 'mailto:' || link.protocol === 'tel:') {
-    if (link.protocol === 'mailto:' && /^matthew@amidthenoise\.com$/i.test(link.pathname)) trackContact('email');
+    if (link.protocol === 'mailto:' && /^matthew@amidthenoise\.com$/i.test(link.pathname)) {
+      trackContact('email');
+      hiring?.contact(link, 'email');
+    }
     send('contact_click', { ...source, method: link.protocol.slice(0, -1) });
     return;
   }
@@ -99,6 +103,7 @@ function followLink(event: MouseEvent) {
     send('internal_link_click', { ...source, link_url: link.origin + link.pathname });
   } else if (/^(www\.)?linkedin\.com$/.test(link.hostname) && /^\/in\/mattmcclendon\/?$/i.test(link.pathname)) {
     trackContact('linkedin');
+    hiring?.contact(link, 'linkedin');
     send('linkedin_click', source);
   } else {
     send('external_link_click', { ...source, link_domain: link.hostname });
@@ -122,6 +127,7 @@ const latestKey = 'atn-last-publication';
 const currentPath = location.pathname.replace(/\/$/, '');
 const currentURL = location.origin + currentPath;
 const analyticsEnabled = () => typeof (window as Window & {gtag?: unknown}).gtag === 'function';
+const hiring = trackHiring(send, analyticsEnabled);
 function previousPublication() {
   try {
     const raw = sessionStorage.getItem(latestKey);
@@ -196,6 +202,7 @@ if (article) {
     if (!engaged && halfway && visibleSeconds >= 30) {
       engaged = true;
       send('engaged_read');
+      hiring?.read();
       if (onward) send('publication_next_read', onward);
       if (referral) send('discovery_read', referral);
     }
@@ -217,6 +224,8 @@ function trackWork(page: HTMLElement) {
   function once(name: string) {
     if (seen.has(name)) return;
     seen.add(name);
+    if (name === 'work_featured_view') hiring?.step('featured');
+    if (name === 'work_experience') hiring?.step('experience');
     send(name);
   }
   const card = page.querySelector<HTMLAnchorElement>('.featured-link');

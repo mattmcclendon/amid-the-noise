@@ -27,7 +27,13 @@
     const button = document.querySelector('button');
     function setPreference(off) {
       try {
-        if (off) localStorage.setItem(key, '1');
+        if (off) {
+          localStorage.setItem(key, '1');
+          localStorage.removeItem('atn-portfolio-day');
+          try {
+            for (const item of ['atn-portfolio','atn-discovery','atn-last-publication']) sessionStorage.removeItem(item);
+          } catch { /* The opt-out remains active without session storage. */ }
+        }
         else localStorage.removeItem(key);
         if ((localStorage.getItem(key) === '1') !== off) throw Error();
         document.querySelector('h1').textContent = off ? 'Analytics is off in this browser.' : 'Analytics is on again.';
