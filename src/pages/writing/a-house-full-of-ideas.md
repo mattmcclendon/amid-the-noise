@@ -5,7 +5,7 @@ subtitle: "On collecting things worth keeping."
 description: "I used to set the candle timers a minute apart so the house would light itself one candle at a time. These days I put much the same care into arranging essays."
 pubDate: "2026-12-26"
 heroImage: "/images/writing/a-house-full-of-ideas.webp"
-heroAlt: "A House Full of Ideas beside three glowing ivory pillar candles of different heights on a shallow wooden tray."
+heroAlt: "A House Full of Ideas beside three glowing ivory pillar candles of different heights on a rectangular slab of dark slate."
 tags: ["Signal", "Reflection", "Culture"]
 tier: "tier-1"
 locked: true
