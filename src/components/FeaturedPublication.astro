@@ -1,4 +1,6 @@
 ---
+import ContentTags from './ContentTags.astro';
+
 interface Props {
   title: string;
   href: string;
@@ -10,6 +12,7 @@ interface Props {
   format: string;
   date?: string;
   datetime?: string;
+  tags?: string[];
   productDetail?: boolean;
 }
 
@@ -24,6 +27,7 @@ const {
   format,
   date,
   datetime,
+  tags,
   productDetail = false,
 } = Astro.props;
 const Heading = productDetail ? 'h4' : 'h3';
@@ -48,7 +52,8 @@ const Heading = productDetail ? 'h4' : 'h3';
         {date && <><span aria-hidden="true"> · </span><time datetime={datetime}>{date}</time></>}
       </p>
       <p class="featured-description">{description}</p>
-      <span class="featured-read" aria-hidden="true">Read {format === 'Case Study' ? 'the case study' : format === 'Essay' ? 'the essay' : format === 'Field Study' ? 'the field study' : 'the paper'} →</span>
+      {tags && tags.length > 0 && <ContentTags tags={tags} />}
+      <span class:list={['featured-read', { 'with-tags': tags?.length }]} aria-hidden="true">Read {format === 'Case Study' ? 'the case study' : format === 'Essay' ? 'the essay' : format === 'Field Study' ? 'the field study' : 'the paper'} →</span>
     </div>
   </a>
 </article>
@@ -135,6 +140,11 @@ const Heading = productDetail ? 'h4' : 'h3';
     font-size: 0.98rem;
     line-height: 1.6;
     color: var(--text);
+  }
+
+  .featured-read.with-tags {
+    display: block;
+    margin-top: 12px;
   }
 
   .featured-read {

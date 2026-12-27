@@ -97,6 +97,64 @@ a:hover {
   text-decoration-thickness: 2px;
 }
 
+/* Topic metadata on listing cards, publications and case studies. */
+.content-tags,
+.publication-tags,
+.case-study-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  padding: 0;
+  list-style: none;
+}
+
+.content-tags,
+ul.publication-tags {
+  margin: 0;
+}
+
+.case-study-tags {
+  margin-bottom: 0;
+}
+
+.content-tags > li,
+.publication-tags > li,
+.publication-tags > .tag,
+.case-study-tags .tag {
+  box-sizing: border-box;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  border: 1px solid rgba(31,31,31,.14);
+  border-radius: 999px;
+  padding: .125rem .5rem;
+  font-family: var(--font-ui);
+  font-size: .75rem;
+  line-height: 1.3;
+  letter-spacing: normal;
+  text-transform: uppercase;
+  color: var(--secondary);
+  background: rgba(248,247,244,.4);
+}
+
+.main-content :is(.publication-tags, .case-study-tags) a {
+  color: var(--secondary);
+  text-decoration: none;
+}
+
+.main-content :is(.publication-tags, .case-study-tags) a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.main-content :is(.publication-tags, .case-study-tags) a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+html[data-contrast="high"] :is(.content-tags > li, .publication-tags > li, .publication-tags > .tag, .case-study-tags .tag) {
+  border-color: var(--line);
+}
+
 .site-frame {
   width: min(var(--frame-width), calc(100% - 56px));
   margin: 0 auto;

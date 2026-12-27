@@ -74,27 +74,7 @@
 }
 
 .case-study-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin: 1.25rem 0 0;
-  padding: 0;
-  list-style: none;
-}
-
-/* Match the publication header's outlined tag treatment. */
-.case-study-tags .tag {
-  box-sizing: border-box;
-  max-width: 100%;
-  font-size: var(--type-label);
-  line-height: 1.25;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--secondary);
-  border: 1px solid var(--line);
-  padding: 5px 8px;
-  background: transparent;
-  overflow-wrap: anywhere;
+  margin-top: 1.25rem;
 }
 
 .case-study-body {
