@@ -4681,6 +4681,23 @@
     "status": "Scheduled"
   },
   {
+    "pubDate": "2026-12-26",
+    "title": "A House Full of Ideas",
+    "subtitle": "On collecting things worth keeping.",
+    "slug": "a-house-full-of-ideas",
+    "description": "I used to set the candle timers a minute apart so the house would light itself one candle at a time. These days I put much the same care into arranging essays.",
+    "tags": [
+      "Signal",
+      "Reflection",
+      "Culture"
+    ],
+    "tier": "tier-1",
+    "heroImage": "/images/writing/a-house-full-of-ideas.webp",
+    "heroAlt": "A House Full of Ideas beside three glowing ivory pillar candles of different heights on a shallow wooden tray.",
+    "url": "https://amidthenoise.com/writing/a-house-full-of-ideas",
+    "status": "Published"
+  },
+  {
     "pubDate": "2026-12-27",
     "title": "Finding Meaning From Amid the Noise",
     "subtitle": "Thirty years of experience and an unfinished conversation.",
