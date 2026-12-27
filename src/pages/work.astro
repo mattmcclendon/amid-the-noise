@@ -338,6 +338,14 @@ const howIWork = [
     margin-bottom: 3.25rem;
   }
 
+  @media (min-width: 28rem) and (max-width: 68.75rem) {
+    .featured-section :global(.content-tags) {
+      display: grid;
+      grid-template-columns: repeat(2, max-content);
+      justify-items: start;
+    }
+  }
+
   .work-section > h2 {
     margin: 0 0 1.25rem;
     font-size: 0.95rem;
