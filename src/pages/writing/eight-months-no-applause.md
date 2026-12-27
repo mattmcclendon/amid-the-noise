@@ -4,7 +4,7 @@ title: "Eight Months. No Applause."
 subtitle: "Learning the difference between stopping and staying"
 description: "Sobriety is not the hard part. Longevity is. The difference is not discipline. It is participation."
 pubDate: "2025-12-28"
-heroImage: "/images/writing/eight-months-no-applause.png"
+heroImage: "/images/writing/eight-months-no-applause.webp"
 heroAlt: "A quiet minimalist room with a chair and table in soft morning light"
 tags: ["Reflection", "Recovery", "Systems Thinking"]
 tier: "tier-2"

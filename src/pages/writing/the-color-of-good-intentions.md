@@ -4,7 +4,7 @@ title: "The Color of Good Intentions"
 subtitle: "What a box of crayons revealed about unintended consequences."
 description: "Coloring with my son, I found a small reminder that good intentions can change an experience in ways we never meant to."
 pubDate: "2026-11-14"
-heroImage: "/images/writing/the-color-of-good-intentions.png"
+heroImage: "/images/writing/the-color-of-good-intentions.webp"
 heroAlt: "Muted crayons on off-white paper beside an unfinished drawing of a tree, with one crayon lying apart in the foreground."
 tags: ["Design", "UX", "Design Ethics"]
 tier: "tier-1"

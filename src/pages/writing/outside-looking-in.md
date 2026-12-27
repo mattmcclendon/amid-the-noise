@@ -4,7 +4,7 @@ title: "Outside Looking In"
 subtitle: "Legitimacy, belonging, and the quiet feeling of standing outside your own life."
 description: "Looking through apartment lobbies and townhouse windows, I mistook other people’s apparent stability for evidence that I was falling behind."
 pubDate: "2026-11-08"
-heroImage: "/images/writing/outside-looking-in.png"
+heroImage: "/images/writing/outside-looking-in.webp"
 heroAlt: "Abstract residential windows and soft evening light suggesting distance, longing, and quiet observation."
 tags: ["Belonging", "Identity", "Perspective"]
 tier: "tier-1"

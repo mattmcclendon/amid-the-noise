@@ -4,7 +4,7 @@ title: "Familiar Exits"
 subtitle: "What happens when a city becomes an archive."
 description: "A reflection on geography, memory, recovery, and the exhaustion of living among too many archived selves."
 pubDate: "2027-04-01"
-heroImage: "/images/writing/familiar-exits.png"
+heroImage: "/images/writing/familiar-exits.webp"
 heroAlt: "A freeway interchange dissolving softly into layered memory and distance."
 tags: ["reflection", "recovery", "memory"]
 tier: "tier-1"

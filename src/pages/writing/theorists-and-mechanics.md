@@ -4,7 +4,7 @@ title: "Theorists and Mechanics"
 subtitle: "Every theory eventually collides with a real-world system."
 description: "A reflection on theorists, practitioners, and why trustworthy AI systems require both architecture and grease under the fingernails."
 pubDate: "2027-01-21"
-heroImage: "/images/writing/theorists-and-mechanics.png"
+heroImage: "/images/writing/theorists-and-mechanics.webp"
 heroAlt: "Abstract illustration inspired by Star Trek engineering culture and AI systems design."
 tags: ["AI", "SYSTEMS", "GOVERNANCE"]
 tier: "tier-1"

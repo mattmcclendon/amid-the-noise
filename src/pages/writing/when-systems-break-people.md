@@ -4,7 +4,7 @@ title: "When Systems Break People"
 subtitle: "Hostility as design output"
 description: "What looks like inefficiency in public systems is often something else entirely. Design, when paired with policy, can function as a mechanism of exclusion."
 pubDate: "2025-07-22"
-heroImage: "/images/writing/when-systems-break-people.png"
+heroImage: "/images/writing/when-systems-break-people.webp"
 heroAlt: "A solitary figure seated at a government kiosk in an empty institutional space, head bowed in quiet frustration"
 tags: ["Civic Systems", "Signal", "Design"]
 tier: "tier-1"

@@ -4,7 +4,7 @@ title: "How to Convince Investors"
 subtitle: "Proof before pitch"
 description: "Conviction comes from truth. Fundraising works when the substance is already there and the pitch becomes translation."
 pubDate: "2025-06-05"
-heroImage: "/images/writing/how-to-convince-investors.png"
+heroImage: "/images/writing/how-to-convince-investors.webp"
 heroAlt: "Minimal abstract composition showing signal strengthening into clarity and alignment"
 tags: ["Signal", "Startups", "Fundraising"]
 tier: "tier-2"

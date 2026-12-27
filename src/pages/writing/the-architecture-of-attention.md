@@ -4,7 +4,7 @@ title: "The Architecture of Attention"
 subtitle: "Sesame Street and the last great optimistic media experiment."
 description: "Sesame Street proved that persuasive media systems could be designed around human development instead of extraction."
 pubDate: "2027-04-22"
-heroImage: "/images/writing/the-architecture-of-attention.png"
+heroImage: "/images/writing/the-architecture-of-attention.webp"
 heroAlt: "Abstract educational shapes and soft broadcast-style geometry against a warm neutral background."
 tags: ["media", "education", "attention"]
 tier: "tier-1"

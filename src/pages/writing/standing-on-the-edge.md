@@ -4,7 +4,7 @@ title: "Standing on the Edge"
 subtitle: "Where certainty ends and systems begin"
 description: "Nuclear risk had a boundary. Artificial intelligence does not. This piece explores what it means to govern systems where the edge is no longer fixed."
 pubDate: "2026-05-28"
-heroImage: "/images/writing/standing-on-the-edge.png"
+heroImage: "/images/writing/standing-on-the-edge.webp"
 heroAlt: "A solitary figure stands at the edge of a stark cliff above a pale, fog-filled expanse, suggesting quiet tension, uncertainty, and the shifting boundary between control and consequence."
 tags: ["Signal", "Systems Thinking", "Governance"]
 tier: "tier-1"

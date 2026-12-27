@@ -5,7 +5,7 @@ subtitle: "How design shapes the choices we inherit"
 description: "A system can preserve your freedom to choose while determining, in advance, which outcome will require your effort to prevent."
 pubDate: "2026-06-25"
 revised: true
-heroImage: "/images/writing/the-system-decides-first.png"
+heroImage: "/images/writing/the-system-decides-first.webp"
 heroAlt: "A minimalist interface-like composition where ordered elements subtly guide attention, suggesting decisions shaped before they are consciously made."
 tags: ["Signal", "Systems Thinking", "Decision Design"]
 tier: "tier-1"

@@ -4,7 +4,7 @@ title: "The Quiet Builders of Los Angeles"
 subtitle: "The city kept changing because people kept showing up to build it."
 description: "A reflection on Los Angeles Metro, invisible civic labor, and the long effort to reconnect one of the world’s most fragmented cities."
 pubDate: "2026-12-08"
-heroImage: "/images/writing/the-quiet-builders-of-los-angeles.png"
+heroImage: "/images/writing/the-quiet-builders-of-los-angeles.webp"
 heroAlt: "A Los Angeles Metro train moving beneath layered freeway infrastructure at dusk."
 tags: ["CIVIC SYSTEMS", "INFRASTRUCTURE", "TRANSIT"]
 tier: "tier-2"

@@ -4,7 +4,7 @@ title: "The Roundhouse That Isn't There"
 subtitle: "Most people in Altus drive past it without knowing it ever existed."
 description: "I remember the deep red brick and the curve of the Altus roundhouse. Decades later, I found that same curve in an aerial photograph."
 pubDate: "2027-07-08"
-heroImage: "/images/writing/the-roundhouse-that-isnt-there.png"
+heroImage: "/images/writing/the-roundhouse-that-isnt-there.webp"
 heroAlt: "Ghost outline of the former Altus railroad roundhouse overlaid on modern aerial imagery."
 tags: ["Altus", "History", "Infrastructure"]
 tier: "tier-1"
@@ -49,7 +49,7 @@ The final image, taken in 2023, revealed something remarkable. Faintly visible i
 
 <!-- Populate the template with the five aerial photographs before enabling.
 <figure class="publication-figure">
-  <img src="/images/writing/altus-roundhouse-timeline.png" alt="Aerial timeline of the Altus roundhouse site from 1938 through 2023." />
+  <img src="/images/writing/altus-roundhouse-timeline.webp" alt="Aerial timeline of the Altus roundhouse site from 1938 through 2023." />
   <figcaption>Aerial views of the site from 1938, 1957, 1960, 1983, and 2023.</figcaption>
 </figure>
 -->
@@ -69,7 +69,7 @@ Neither could tell me how deeply red those bricks were.
 I could.
 
 <figure class="publication-figure">
-  <img src="/images/writing/the-roundhouse-that-isnt-there.png" loading="lazy" alt="Illustration of the curved roundhouse footprint and turntable over a modern aerial view." style="aspect-ratio:4/5; object-fit:cover; object-position:right center" />
+  <img src="/images/writing/the-roundhouse-that-isnt-there.webp" loading="lazy" alt="Illustration of the curved roundhouse footprint and turntable over a modern aerial view." style="aspect-ratio:4/5; object-fit:cover; object-position:right center" />
   <figcaption><em>Illustrative</em> reconstruction of the roundhouse footprint on the modern site.</figcaption>
 </figure>
 

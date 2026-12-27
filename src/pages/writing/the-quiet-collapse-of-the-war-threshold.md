@@ -4,7 +4,7 @@ title: "The Quiet Collapse of the War Threshold"
 subtitle: "When escalation becomes ambient"
 description: "Conflict is no longer defined by clear lines. It emerges through normalization, habituation, and AI-mediated systems that move action upstream while diffusing responsibility downstream."
 pubDate: "2026-01-06"
-heroImage: "/images/writing/the-quiet-collapse-of-the-war-threshold.png"
+heroImage: "/images/writing/the-quiet-collapse-of-the-war-threshold.webp"
 heroAlt: "Minimal horizon with a faint dividing line, suggesting the erosion of boundaries and thresholds"
 tags: ["Signal", "Governance", "National Security"]
 tier: "tier-1"

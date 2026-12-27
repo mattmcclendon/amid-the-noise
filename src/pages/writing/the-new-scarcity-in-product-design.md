@@ -4,7 +4,7 @@ title: "The New Scarcity in Product Design"
 subtitle: "As AI makes interface creation easier, the scarce resource in product design is shifting from production to judgment."
 description: "As AI makes interface creation easier, the scarce resource in product design is shifting from production to judgment."
 pubDate: "2026-06-19"
-heroImage: "/images/writing/the-new-scarcity-in-product-design.png"
+heroImage: "/images/writing/the-new-scarcity-in-product-design.webp"
 heroAlt: "Abstract design canvas with multiple interface directions emerging from a quiet grid"
 tags: ["Product Design", "AI", "Design Leadership"]
 tier: "tier-1"

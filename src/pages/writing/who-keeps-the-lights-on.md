@@ -4,7 +4,7 @@ title: "Who Keeps the Lights On?"
 subtitle: "Civilization depends on people most systems barely acknowledge."
 description: "A reflection on maintenance, public infrastructure, and the quiet dignity systems that determine whether people can continue participating in public life."
 pubDate: "2026-10-22"
-heroImage: "/images/writing/who-keeps-the-lights-on.png"
+heroImage: "/images/writing/who-keeps-the-lights-on.webp"
 heroAlt: "An illuminated bus stop at dusk with empty benches beneath warm street lighting in a quiet urban setting."
 tags: ["CIVIC SYSTEMS", "INFRASTRUCTURE", "DIGNITY"]
 tier: "tier-2"

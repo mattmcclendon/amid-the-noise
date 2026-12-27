@@ -4,7 +4,7 @@ title: "Amityville and the Architecture of Missing Information"
 subtitle: "Why the mind completes what systems leave unfinished."
 description: "I grew up in Oklahoma reading about a house on Long Island. Decades later, standing outside the fence in Amityville, I wondered how much of what I felt had arrived with me in the car."
 pubDate: "2026-07-28"
-heroImage: "/images/writing/amityville-architecture-of-missing-information.png"
+heroImage: "/images/writing/amityville-architecture-of-missing-information-legacy.webp"
 heroAlt: "A waterfront house at dusk on a narrow lot, with its backyard falling directly into the water, suggesting an abrupt and unresolved boundary"
 tags: ["AI", "Signal", "Decision Systems"]
 tier: "tier-1"

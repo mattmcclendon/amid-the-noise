@@ -4,7 +4,7 @@ title: "The Archive Started Talking Back"
 subtitle: "The writing stopped feeling like output and started feeling like a mirror."
 description: "A reflection on long-form writing, continuity, and the strange experience of discovering that the archive preserved patterns and values long before they were fully visible in real time."
 pubDate: "2026-09-27"
-heroImage: "/images/writing/the-archive-started-talking-back.png"
+heroImage: "/images/writing/the-archive-started-talking-back.webp"
 heroAlt: "A dimly lit workspace with layered pages, notes, and soft evening light."
 tags: ["WRITING", "MEMORY", "REFLECTION"]
 tier: "tier-2"

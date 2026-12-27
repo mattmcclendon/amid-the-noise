@@ -4,7 +4,7 @@ title: "The Signals We Ignore"
 subtitle: "What songs, poems, and everyday conversations can tell us about a nation."
 description: "The most valuable signals are not always hidden. Sometimes they are simply ignored."
 pubDate: "2027-07-06"
-heroImage: "/images/writing/signals-we-ignore.png"
+heroImage: "/images/writing/signals-we-ignore.webp"
 heroAlt: "Abstract visualization of cultural signals emerging from everyday public life"
 tags: ["National Security", "Cultural Analysis", "Civic Systems"]
 tier: "tier-1"

@@ -4,7 +4,7 @@ title: "Ghost in the House Called Solace"
 subtitle: "Presence without participation"
 description: "Emotional sobriety is tested not in isolation, but in proximity to what no longer includes you. A reflection on erasure, restraint, and remaining intact."
 pubDate: "2025-07-27"
-heroImage: "/images/writing/ghost-in-the-house-called-solace.png"
+heroImage: "/images/writing/ghost-in-the-house-called-solace.webp"
 heroAlt: "A solitary figure stands outside a softly lit room, looking in through a window at others gathered inside, symbolizing distance, erasure, and quiet observation"
 tags: ["Reflection", "Recovery", "Emotional Sobriety"]
 tier: "tier-2"

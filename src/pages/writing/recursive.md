@@ -4,7 +4,7 @@ title: "Recursive"
 subtitle: "The engagement itself had become the reward."
 description: "Revising essays with AI taught me how easily the pleasure of one more pass can postpone the decision only the author can make."
 pubDate: "2027-04-04"
-heroImage: "/images/writing/recursive.png"
+heroImage: "/images/writing/recursive.webp"
 heroAlt: "A lone figure stands on a pale ribbon of pathway that spirals inward beside the title Recursive."
 tags: ["reflection", "AI systems", "authorship"]
 tier: "tier-1"

@@ -4,7 +4,7 @@ title: "The Cost of Small Problems"
 subtitle: "When a trivial failure becomes something larger."
 description: "A missing package becomes a reflection on margin, infrastructure, and why some problems grow larger than their original size."
 pubDate: "2027-06-10"
-heroImage: "/images/writing/the-cost-of-small-problems.png"
+heroImage: "/images/writing/the-cost-of-small-problems.webp"
 heroAlt: "Packages waiting outside an apartment building entrance"
 tags: ["Infrastructure", "Systems", "Economics"]
 tier: "tier-1"

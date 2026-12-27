@@ -4,7 +4,7 @@ title: "The Last Illusion to Go"
 subtitle: "Recovery began when I stopped negotiating with gravity."
 description: "A reflection on Step One, collapse, control, and the strange relief that arrives when the performance finally ends."
 pubDate: "2026-05-31"
-heroImage: "/images/writing/the-last-illusion-to-go.png"
+heroImage: "/images/writing/the-last-illusion-to-go.webp"
 heroAlt: "Abstract threshold imagery with subtle geometric lines fading into open space."
 tags: ["recovery", "AA", "reflection"]
 tier: "tier-3"

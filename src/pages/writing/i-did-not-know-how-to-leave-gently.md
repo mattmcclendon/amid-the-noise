@@ -4,7 +4,7 @@ title: "I Did Not Know How to Leave Gently"
 subtitle: "Some relationships end long before anyone walks away."
 description: "A reflection on addiction, relational inertia, and the delayed clarity that sometimes arrives only after survival stops being the primary task."
 pubDate: "2026-12-06"
-heroImage: "/images/writing/i-did-not-know-how-to-leave-gently.png"
+heroImage: "/images/writing/i-did-not-know-how-to-leave-gently.webp"
 heroAlt: "A quiet apartment interior at dusk with winter light fading beyond the windows."
 tags: ["Recovery", "Relationships", "Reflection"]
 tier: "tier-1"

@@ -4,7 +4,7 @@ title: "The Nautilus"
 subtitle: "Growth is not escape. It is structural memory."
 description: "The nautilus does not abandon its previous chambers. It survives by building forward."
 pubDate: "2026-10-25"
-heroImage: "/images/writing/the-nautilus.png"
+heroImage: "/images/writing/the-nautilus.webp"
 heroAlt: "An abstract nautilus shell rendered in soft geometric lines against a pale background."
 tags: ["Nature", "Systems Thinking", "Growth"]
 tier: "tier-2"

@@ -4,7 +4,7 @@ title: "The Dopamine of Dialogue"
 subtitle: "Curiosity as a creative environment"
 description: "Creativity depends on environment. When ideas are met with curiosity instead of dismissal, exploration expands and confidence follows."
 pubDate: "2025-10-09"
-heroImage: "/images/writing/the-dopamine-of-dialogue.png"
+heroImage: "/images/writing/the-dopamine-of-dialogue.webp"
 heroAlt: "A typewriter with soft branching lines of light rising upward in a minimalist composition"
 tags: ["Signal", "Reflection", "Creativity"]
 tier: "tier-2"

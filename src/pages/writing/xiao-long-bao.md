@@ -4,7 +4,7 @@ title: "xiao long bao (小笼包)"
 subtitle: "The dumplings were never the story."
 description: "After a morning of election work and phone calls, a familiar fast-food routine nearly wins out over the lunch I wanted."
 pubDate: "2026-10-10"
-heroImage: "/images/writing/xiao-long-bao.png"
+heroImage: "/images/writing/xiao-long-bao.webp"
 heroAlt: "A bamboo steamer resting on a table beside an open doorway."
 tags: ["Attention", "Recovery", "Decision Making"]
 tier: "tier-1"

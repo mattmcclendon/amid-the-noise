@@ -5,7 +5,7 @@ subtitle: "Designing the first few months of a startup at idealab!"
 description: "In 1999, I sat in an idealab! meeting about letting website visitors drive a lunar rover. I already streamed a webcam on my fish tank; the real question was who got the controls. As Designer-in-Residence across startups like CarsDirect and eLease, I shaped early workflows before scoping and hiring design teams."
 company: "idealab!"
 pubDate: "2000-06-15"
-heroImage: "/images/writing/field-study-idealab.png"
+heroImage: "/images/writing/field-study-idealab.webp"
 heroAlt: "Idealab Field Study wordmark beside four colored squares, curved lines, two blocks, and a blue cylinder."
 tags: ["Field Studies", "Venture Design", "Early Web"]
 tier: "tier-1"

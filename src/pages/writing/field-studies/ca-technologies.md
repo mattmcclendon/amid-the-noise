@@ -5,7 +5,7 @@ subtitle: "What early ventures helped CA Technologies learn from customers beyon
 description: "Inside the CA Accelerator, I worked with founders and engineers across a portfolio of early ventures. One incubation, WhoZoo, brought us into conversations with HR and M&A leaders who wanted a better way to find expertise inside their companies. What they ruled out changed what we were prepared to build."
 company: "CA Technologies"
 pubDate: "2018-02-15"
-heroImage: "/images/writing/field-study-ca-technologies.png"
+heroImage: "/images/writing/field-study-ca-technologies.webp"
 heroAlt: "Abstract visualization of interconnected emerging technology systems and operational signal flows"
 tags: ["Field Studies", "Organizational Design", "Emerging Technology", "0→1 Product Design"]
 tier: "tier-1"

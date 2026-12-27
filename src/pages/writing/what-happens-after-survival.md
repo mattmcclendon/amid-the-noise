@@ -4,7 +4,7 @@ title: "What Happens After Survival"
 subtitle: "Earth solved collapse. Meaning proved harder."
 description: "The Expanse imagined a future where humanity survived environmental collapse and material scarcity, only to discover that safety alone could not sustain purpose."
 pubDate: "2027-03-28"
-heroImage: "/images/writing/what-happens-after-survival.png"
+heroImage: "/images/writing/what-happens-after-survival.webp"
 heroAlt: "A restrained futuristic skyline fading into atmospheric haze beneath a civic grid."
 tags: ["Systems Thinking", "Science Fiction", "Civic Infrastructure"]
 tier: "tier-1"

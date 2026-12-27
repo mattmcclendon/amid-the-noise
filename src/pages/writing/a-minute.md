@@ -4,7 +4,7 @@ title: "A Minute"
 subtitle: "Continuity breaks faster than we expect"
 description: "Less than a minute reshaped San Francisco in 1906. A reflection on continuity, disruption, and the moment we assume will continue."
 pubDate: "2026-04-19"
-heroImage: "/images/writing/a-minute.png"
+heroImage: "/images/writing/a-minute.webp"
 heroAlt: "Early morning San Francisco street in soft fog, empty and still, with cable car tracks leading toward a quiet skyline"
 tags: ["Signal", "Systems Thinking"]
 tier: "tier-2"

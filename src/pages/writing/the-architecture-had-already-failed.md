@@ -4,7 +4,7 @@ title: "The Architecture Had Already Failed"
 subtitle: "Relapse, identity fracture, and the quiet panic of midlife."
 description: "A reflection on relapse, aging, identity, and the moment old survival mechanisms reactivate under pressure."
 pubDate: "2027-03-02"
-heroImage: "/images/writing/the-architecture-had-already-failed.png"
+heroImage: "/images/writing/the-architecture-had-already-failed.webp"
 heroAlt: "A solitary figure standing beneath a shifting sky."
 tags: ["RECOVERY", "IDENTITY", "SYSTEMS"]
 tier: "tier-1"

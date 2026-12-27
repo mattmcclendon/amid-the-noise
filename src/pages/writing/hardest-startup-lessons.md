@@ -4,7 +4,7 @@ title: "The Hardest Startup Lessons"
 subtitle: "Rules that hold under pressure"
 description: "A field guide to the patterns that quietly determine whether startups survive or stall, drawn from repeated failure modes and what actually works in the wild."
 pubDate: "2025-06-09"
-heroImage: "/images/writing/hardest-startup-lessons.png"
+heroImage: "/images/writing/hardest-startup-lessons.webp"
 heroAlt: "Minimal abstract composition suggesting iteration, pressure, and forward motion"
 tags: ["Signal", "Startups", "Execution"]
 tier: "tier-2"

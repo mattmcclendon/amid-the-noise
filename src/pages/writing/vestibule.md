@@ -4,7 +4,7 @@ title: "Vestibule"
 subtitle: "Designing conditions for living instead of living itself."
 description: "A reflection on planning, uncertainty, and the strange comfort of living in preparation mode."
 pubDate: "2027-03-30"
-heroImage: "/images/writing/vestibule.png"
+heroImage: "/images/writing/vestibule.webp"
 heroAlt: "A quiet architectural threshold fading into soft geometric distance."
 tags: ["reflection", "recovery", "systems thinking"]
 tier: "tier-1"

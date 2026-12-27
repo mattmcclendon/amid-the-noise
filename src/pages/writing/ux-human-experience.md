@@ -4,7 +4,7 @@ title: "UX and the Human Experience"
 subtitle: "Fluency over novelty"
 description: "User experience is not a layer. It is the system as it is felt. Design aligns with memory, reduces cognitive cost, and earns trust through predictable behavior under real conditions."
 pubDate: "2019-03-04"
-heroImage: "/images/writing/ux-human-experience.png"
+heroImage: "/images/writing/ux-human-experience.webp"
 heroAlt: "Minimal abstract composition showing a human profile integrated with interface elements and soft geometric forms, representing cognition, pattern recognition, and system interaction"
 tags: ["Signal", "Systems Thinking", "UX"]
 tier: "tier-2"

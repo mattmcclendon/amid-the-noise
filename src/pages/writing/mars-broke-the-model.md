@@ -4,7 +4,7 @@ title: "Mars Broke the Model"
 subtitle: "Kepler, AI governance, and the discipline of observing reality honestly."
 description: "A reflection on Johannes Kepler, orbital mechanics, and why trustworthy systems require humility before observed reality."
 pubDate: "2027-03-07"
-heroImage: "/images/writing/mars-broke-the-model.png"
+heroImage: "/images/writing/mars-broke-the-model.webp"
 heroAlt: "Abstract editorial illustration inspired by orbital mechanics, AI governance, and observational systems thinking."
 tags: ["AI", "GOVERNANCE", "SYSTEMS"]
 tier: "tier-1"

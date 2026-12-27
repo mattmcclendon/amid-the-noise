@@ -4,7 +4,7 @@ title: "The City Was Still Awake"
 subtitle: "How many more Christmases?"
 description: "A late-night drive home becomes a reflection on recovery, endurance, and the quiet warmth cities sometimes reveal in winter."
 pubDate: "2026-12-13"
-heroImage: "/images/writing/the-city-was-still-awake.png"
+heroImage: "/images/writing/the-city-was-still-awake.webp"
 heroAlt: "Nighttime California cityscape with distant Christmas lights and winter haze"
 tags: ["RECOVERY", "CITIES", "REFLECTION"]
 tier: "tier-2"

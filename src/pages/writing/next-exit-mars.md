@@ -4,7 +4,7 @@ title: "Next Exit: Mars"
 subtitle: "How civilizations turn miracles into infrastructure."
 description: "We imagine the future as a series of breakthroughs. History suggests something different. The real story begins when someone has to maintain, regulate, and pay for the miracle."
 pubDate: "2027-04-29"
-heroImage: "/images/writing/next-exit-mars.png"
+heroImage: "/images/writing/next-exit-mars.webp"
 heroAlt: "A futuristic transit sign pointing toward Mars above a vast transportation network stretching into space."
 tags: ["Infrastructure", "Governance", "Systems Thinking"]
 tier: "tier-1"

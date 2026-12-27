@@ -4,7 +4,7 @@ title: "What I No Longer Optimize For"
 subtitle: "Refusal as design judgment"
 description: "Maturity shows up in what you refuse to optimize. This piece reframes restraint, reversibility, and judgment as operational design choices rather than philosophical ones."
 pubDate: "2026-01-29"
-heroImage: "/images/writing/what-i-no-longer-optimize-for.png"
+heroImage: "/images/writing/what-i-no-longer-optimize-for.webp"
 heroAlt: "A minimalist stepped structure with a single cube placed near an empty outlined space, suggesting a deliberate decision not to complete the system"
 tags: ["Signal", "Systems Thinking", "UX"]
 tier: "tier-1"

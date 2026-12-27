@@ -4,7 +4,7 @@ title: "The Quiet Machinery of Studio Ghibli"
 subtitle: "Why these worlds feel inhabited instead of staged"
 description: "A reflection on operational texture, invisible labor, and the systems-level realism beneath Studio Ghibli’s worlds."
 pubDate: "2027-02-18"
-heroImage: "/images/writing/the-quiet-machinery-of-studio-ghibli.png"
+heroImage: "/images/writing/the-quiet-machinery-of-studio-ghibli.webp"
 heroAlt: "An atmospheric streetscape inspired by the operational texture and quiet infrastructure of Studio Ghibli worlds."
 tags: ["CULTURE", "SYSTEMS", "DESIGN"]
 tier: "tier-1"

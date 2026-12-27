@@ -4,7 +4,7 @@ title: "Signal Integrity"
 subtitle: "Trust under adversarial conditions"
 description: "AI amplifies both signal and distortion. This paper defines how governance detects drift, resists manipulation, and preserves alignment between data and reality under pressure."
 pubDate: "2026-02-24"
-heroImage: "/images/writing/national-security-policy-hero.png"
+heroImage: "/images/writing/national-security-policy-hero.webp"
 heroAlt: "Reflecting Pool on the National Mall with the Washington Monument centered and the U.S. Capitol in the distance at sunrise"
 tags: ["Signal", "Systems Thinking", "Governance"]
 tier: "tier-1"

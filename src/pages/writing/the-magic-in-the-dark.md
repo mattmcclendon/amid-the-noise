@@ -4,7 +4,7 @@ title: "The Magic in the Dark"
 subtitle: "The big colored lights made winter feel alive."
 description: "A reflection on C9 Christmas lights, melted popcorn decorations, and the childhood magic of incandescent Christmases."
 pubDate: "2026-12-20"
-heroImage: "/images/writing/the-magic-in-the-dark.png"
+heroImage: "/images/writing/the-magic-in-the-dark.webp"
 heroAlt: "Vintage frosted C9 Christmas bulbs glowing against a winter evening sky."
 tags: ["Memory", "Culture", "Winter"]
 tier: "tier-1"

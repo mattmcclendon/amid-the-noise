@@ -843,7 +843,7 @@ font-size: 0.72em;
 .footer-treeline {
   height: clamp(160px, 12vw, 240px);
   background-color: var(--bg);
-  background-image: url('/images/atn-footer-coastline.png');
+  background-image: url('/images/atn-footer-coastline.webp');
   background-repeat: no-repeat;
   background-position: center bottom;
   background-size: min(100%, 2400px) auto;

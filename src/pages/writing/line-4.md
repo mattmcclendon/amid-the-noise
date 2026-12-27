@@ -4,7 +4,7 @@ title: "Line 4"
 subtitle: "A short story about civic efficiency and the people systems fail to measure."
 description: "In a city where almost every public service moved online, one physical desk remains impossible to eliminate."
 pubDate: "2027-03-21"
-heroImage: "/images/writing/line-4.png"
+heroImage: "/images/writing/line-4.webp"
 heroAlt: "Abstract editorial illustration inspired by civic systems, public infrastructure, and human presence."
 tags: ["Fiction", "Systems", "Civic"]
 tier: "tier-2"

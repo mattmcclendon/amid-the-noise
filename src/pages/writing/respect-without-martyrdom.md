@@ -4,7 +4,7 @@ title: "Respect Without Martyrdom"
 subtitle: "Respect without agreement"
 description: "Civic maturity requires holding disagreement without dehumanization and refusing to let violence redefine the terms of public life."
 pubDate: "2025-09-30"
-heroImage: "/images/writing/respect-without-martyrdom.png"
+heroImage: "/images/writing/respect-without-martyrdom.webp"
 heroAlt: "A lone figure standing before a distant civic skyline with scattered people in the foreground"
 tags: ["Civic Systems", "Politics", "Power"]
 tier: "tier-1"

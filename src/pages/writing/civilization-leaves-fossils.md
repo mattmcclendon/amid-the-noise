@@ -4,7 +4,7 @@ title: "Civilization Leaves Fossils"
 subtitle: "How the world we inherited reveals the world that built it."
 description: "A glass door in Palo Alto and a cemetery outside Altus, Oklahoma, reveal how two vanished towns still shape everyday life."
 pubDate: "2027-06-27"
-heroImage: "/images/writing/civilization-leaves-fossils.png"
+heroImage: "/images/writing/civilization-leaves-fossils.webp"
 heroAlt: "Headstones and iron fencing in a prairie cemetery beneath a row of trees."
 tags: ["History", "Systems Thinking", "Urbanism"]
 tier: "tier-1"

@@ -4,7 +4,7 @@ title: "Working"
 subtitle: "How I learned to be read to again."
 description: "Robert Petkoff’s impression of the Enterprise computer nearly put me off audiobooks on my commute from Fremont to Santa Clara."
 pubDate: "2026-08-11"
-heroImage: "/images/writing/working.png"
+heroImage: "/images/writing/working.webp"
 heroAlt: "The title Working and its subtitle beside a star chart showing the Enterprise and a plotted course."
 tags: ["Signal", "Behavior", "Reflection"]
 tier: "tier-1"

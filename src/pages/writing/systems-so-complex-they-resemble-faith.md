@@ -4,7 +4,7 @@ title: "Systems So Complex They Resemble Faith"
 subtitle: "The singularity drive, invisible infrastructure, and the modern crisis of trust"
 description: "A reflection on Foundation’s singularity drive, quantum singularity navigation, and the growing dependence on systems most people can no longer meaningfully understand."
 pubDate: "2027-01-12"
-heroImage: "/images/writing/systems-so-complex-they-resemble-faith.png"
+heroImage: "/images/writing/systems-so-complex-they-resemble-faith.webp"
 heroAlt: "Minimal technical diagram of a quantum singularity on a warm off-white background"
 tags: ["systems", "signal-integrity", "science-fiction"]
 tier: "tier-1"

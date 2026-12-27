@@ -4,7 +4,7 @@ title: "Trust Is Not a Feature"
 subtitle: "Behavior defines belief"
 description: "Trust is not added through messaging. It is inferred from how a system behaves under pressure, especially when users make mistakes or need to recover."
 pubDate: "2026-01-20"
-heroImage: "/images/writing/trust-is-not-a-feature.png"
+heroImage: "/images/writing/trust-is-not-a-feature.webp"
 heroAlt: "A minimalist architectural composition with a sphere resting on a block, casting a soft shadow"
 tags: ["Signal", "Systems Thinking", "UX"]
 tier: "tier-1"

@@ -4,7 +4,7 @@ title: "Toy Story"
 subtitle: "And the stories we tell ourselves about being important."
 description: "A reflection on Woody, hierarchy, favoritism, and how adulthood changes the way we interpret status."
 pubDate: "2026-12-29"
-heroImage: "/images/writing/toy-story.png"
+heroImage: "/images/writing/toy-story.webp"
 heroAlt: "Abstract editorial illustration inspired by Toy Story, hierarchy, and identity."
 tags: ["CULTURE", "SYSTEMS", "REFLECTION"]
 tier: "tier-2"

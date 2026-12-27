@@ -4,7 +4,7 @@ title: "Anecdotes to Systems"
 subtitle: "The methodology hiding inside the archive."
 description: "How anecdotes became the method behind Amid the Noise."
 pubDate: "2026-12-01"
-heroImage: "/images/writing/anecdotes-to-systems.png"
+heroImage: "/images/writing/anecdotes-to-systems.webp"
 heroAlt: "A reflection on the relationship between anecdotes and systems."
 tags: ["Systems Thinking", "Writing", "Research"]
 tier: "tier-1"

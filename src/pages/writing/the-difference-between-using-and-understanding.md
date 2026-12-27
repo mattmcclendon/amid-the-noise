@@ -4,7 +4,7 @@ title: "The Difference Between Using and Understanding"
 subtitle: "Operational success can create the illusion of mastery."
 description: "A reflection on HALO slipspace travel, artificial intelligence, and the humility required when humanity begins operating systems it does not yet fully understand."
 pubDate: "2026-12-15"
-heroImage: "/images/writing/the-difference-between-using-and-understanding.png"
+heroImage: "/images/writing/the-difference-between-using-and-understanding.webp"
 heroAlt: "A lone spacecraft navigating an unstable corridor of deep blue slipspace."
 tags: ["Systems", "AI", "Science-Fiction"]
 tier: "tier-1"

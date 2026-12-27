@@ -4,7 +4,7 @@ title: "The Future as Projection"
 subtitle: "Science fiction rarely predicts what is coming. Mostly, it shows us what we assume will survive."
 description: "What the naval ranks of Star Trek and the language of Dune reveal about the cultures and institutions we expect to survive."
 pubDate: "2027-02-16"
-heroImage: "/images/writing/the-future-as-projection.png"
+heroImage: "/images/writing/the-future-as-projection.webp"
 heroAlt: "Abstract futuristic structures dissolving into layered institutional forms."
 tags: ["science-fiction", "systems", "culture"]
 tier: "tier-1"

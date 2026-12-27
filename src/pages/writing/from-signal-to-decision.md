@@ -4,7 +4,7 @@ title: "From Signal to Decision"
 subtitle: "Carrying uncertainty to the point of action"
 description: "A pilot dashboard shows how designers can distinguish confidence from coverage, match a decision to the evidence, and record what remains unresolved."
 pubDate: "2026-06-30"
-heroImage: "/images/writing/from-signal-to-decision.png"
+heroImage: "/images/writing/from-signal-to-decision.webp"
 heroAlt: "A minimalist abstract surface with multiple structured paths, subtle interruptions, and dotted alternative routes, suggesting deliberate decision points rather than a single predetermined outcome."
 tags: ["Signal", "Systems Thinking", "Decision Design"]
 tier: "tier-1"

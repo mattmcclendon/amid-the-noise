@@ -4,7 +4,7 @@ title: "Peek-a-Boo Was Never Innocent"
 subtitle: "Early games, lasting patterns"
 description: "Some of our earliest games are not trivial. They are blueprints for how we endure, trust, and interpret absence."
 pubDate: "2025-09-02"
-heroImage: "/images/writing/peek-a-boo-was-never-innocent.png"
+heroImage: "/images/writing/peek-a-boo-was-never-innocent.webp"
 heroAlt: "Illustrated figure with one eye covered and a faint offset duplicate behind it"
 tags: ["Reflection", "Psychology", "Attachment"]
 tier: "tier-2"

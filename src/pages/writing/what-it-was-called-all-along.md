@@ -4,7 +4,7 @@ title: "What It Was Called All Along"
 subtitle: "Knowing a thing and owning a thing are not the same."
 description: "After thirty years in design and enterprise technology, I found names for skills I’d learned on the job. Those names gave me a place to start reading."
 pubDate: "2027-04-15"
-heroImage: "/images/writing/what-it-was-called-all-along.png"
+heroImage: "/images/writing/what-it-was-called-all-along.webp"
 heroAlt: "An open notebook and pen beside a coffee mug resting on a stack of books about management, systems thinking, and governance."
 tags: ["Learning", "Craft", "Systems Thinking"]
 tier: "tier-2"

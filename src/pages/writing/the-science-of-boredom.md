@@ -4,7 +4,7 @@ title: "The Science of Boredom"
 subtitle: "When calm feels unfamiliar"
 description: "What we call boredom is often the nervous system learning to live without chaos. A reflection on recovery, fatherhood, and the slow retraining of attention."
 pubDate: "2025-09-12"
-heroImage: "/images/writing/the-science-of-boredom.png"
+heroImage: "/images/writing/the-science-of-boredom.webp"
 heroAlt: "A person sitting alone in a wide pale landscape with birds in the distance"
 tags: ["Recovery", "Reflection", "Fatherhood"]
 tier: "tier-2"

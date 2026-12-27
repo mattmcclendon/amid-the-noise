@@ -4,7 +4,7 @@ title: "Between Perception and Perspective"
 subtitle: "How obedience disguises itself as clarity"
 description: "Perception is what we see. Perspective is the story we accept. When we confuse the two, we surrender the act of thinking."
 pubDate: "2025-09-03"
-heroImage: "/images/writing/between-perception-and-perspective.png"
+heroImage: "/images/writing/between-perception-and-perspective.webp"
 heroAlt: "A group of people looking upward in the same direction while one person looks away"
 tags: ["Signal", "Cognitive Bias", "Systems Thinking"]
 tier: "tier-1"

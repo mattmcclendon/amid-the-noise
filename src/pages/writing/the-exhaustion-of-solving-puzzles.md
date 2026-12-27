@@ -4,7 +4,7 @@ title: "The Exhaustion of Solving Puzzles"
 subtitle: "When patterns stop surprising you"
 description: "Clarity is not always relief. When patterns repeat and outcomes converge, recognition can feel more like weight than insight."
 pubDate: "2025-09-09"
-heroImage: "/images/writing/the-exhaustion-of-solving-puzzles.png"
+heroImage: "/images/writing/the-exhaustion-of-solving-puzzles.webp"
 heroAlt: "A lone figure standing in a vast pale landscape facing a distant horizon"
 tags: ["Signal", "Systems Thinking", "Reflection"]
 tier: "tier-2"

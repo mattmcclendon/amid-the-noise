@@ -4,7 +4,7 @@ title: "From Natural Interaction to Legible Agency"
 subtitle: "What changes when AI moves from answering to acting"
 description: "Punchcut's research reveals a gap between frequent AI use and natural interaction. The agentic leap adds a harder design problem: making authority, uncertainty, intervention, and recovery legible."
 pubDate: "2026-07-22"
-heroImage: "/images/writing/from-natural-interaction-to-legible-agency.png"
+heroImage: "/images/writing/from-natural-interaction-to-legible-agency.webp"
 heroAlt: "Fine paths move through a folded boundary and resolve into directed actions, illustrating the transition from natural interaction to legible agency."
 tags: ["AI", "DESIGN", "TRUST", "AGENCY"]
 tier: "tier-1"

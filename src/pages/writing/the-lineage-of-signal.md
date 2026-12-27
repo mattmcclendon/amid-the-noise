@@ -4,7 +4,7 @@ title: "The Lineage of Signal"
 subtitle: "Five disciplines for making systems visible"
 description: "Twain, Baldwin, Serling, Orwell, and Kubrick each solve the same problem in different ways. Together, they form a method for making systems legible."
 pubDate: "2026-04-23"
-heroImage: "/images/writing/the-lineage-of-signal.png"
+heroImage: "/images/writing/the-lineage-of-signal.webp"
 heroAlt: "Minimal black and white abstract landscape suggesting depth and structure"
 tags: ["Signal", "Systems Thinking", "Writing"]
 tier: "tier-1"

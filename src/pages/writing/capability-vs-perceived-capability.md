@@ -4,7 +4,7 @@ title: "Capability vs. Perceived Capability"
 subtitle: "The difference between feeling strong and being strong."
 description: "The most dangerous failures often begin when a system loses the ability to accurately perceive itself."
 pubDate: "2027-06-20"
-heroImage: "/images/writing/capability-vs-perceived-capability.png"
+heroImage: "/images/writing/capability-vs-perceived-capability.webp"
 heroAlt: "Abstract visualization of measurement, feedback, and perception"
 tags: ["Recovery", "Reflection", "Signal"]
 tier: "tier-1"

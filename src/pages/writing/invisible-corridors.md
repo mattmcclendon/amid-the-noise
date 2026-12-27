@@ -4,7 +4,7 @@ title: "Invisible Corridors"
 subtitle: "Modern power moves through systems most people never see."
 description: "A reflection on civic legibility, hidden infrastructure, and the growing distance between visible governance and operational power."
 pubDate: "2027-04-06"
-heroImage: "/images/writing/invisible-corridors.png"
+heroImage: "/images/writing/invisible-corridors.webp"
 heroAlt: "Abstract geopolitical corridor visualization against a soft neutral background"
 tags: ["systems thinking", "governance", "geopolitics"]
 tier: "tier-1"

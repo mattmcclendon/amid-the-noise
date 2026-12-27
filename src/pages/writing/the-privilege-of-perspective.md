@@ -4,7 +4,7 @@ title: "The Privilege of Perspective"
 subtitle: "Stability makes the future visible"
 description: "Perspective is not a trait. It is a condition. When survival pressure lifts, the mind regains the ability to think beyond the present."
 pubDate: "2025-10-27"
-heroImage: "/images/writing/the-privilege-of-perspective.png"
+heroImage: "/images/writing/the-privilege-of-perspective.webp"
 heroAlt: "A lone figure standing near a fence dividing two quiet poolside spaces"
 tags: ["Civic Systems", "Reflection", "Growth"]
 tier: "tier-2"

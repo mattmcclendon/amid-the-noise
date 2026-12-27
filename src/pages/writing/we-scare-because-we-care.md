@@ -4,7 +4,7 @@ title: "We Scare Because We Care"
 subtitle: "New York kept trying to look normal while the city learned how to breathe again."
 description: "A reflection on Monsters, Inc., post-9/11 New York, and the strange persistence of ordinary life after historical rupture."
 pubDate: "2026-12-01"
-heroImage: "/images/writing/we-scare-because-we-care.png"
+heroImage: "/images/writing/we-scare-because-we-care.webp"
 heroAlt: "Bright movie advertisements glowing above a subdued Manhattan street during winter 2001."
 tags: ["Memory", "Culture", "Signal"]
 tier: "tier-1"

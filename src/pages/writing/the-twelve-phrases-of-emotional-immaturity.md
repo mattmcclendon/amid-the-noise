@@ -4,7 +4,7 @@ title: "The Twelve Phrases of Emotional Immaturity"
 subtitle: "Language reveals the pattern"
 description: "Emotional immaturity reveals itself in language long before it reveals itself in behavior. These phrases signal how someone manages accountability, discomfort, and connection."
 pubDate: "2025-11-18"
-heroImage: "/images/writing/the-twelve-phrases-of-emotional-immaturity.png"
+heroImage: "/images/writing/the-twelve-phrases-of-emotional-immaturity.webp"
 heroAlt: "An empty playground with swings at dusk, quiet and still"
 tags: ["Reflection", "Relationships", "Psychology"]
 tier: "tier-2"

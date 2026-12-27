@@ -4,7 +4,7 @@ title: "The Hidden Architecture of Civilization"
 subtitle: "Thought Experiment"
 description: "Civilization leaves clues. Systems leave more."
 pubDate: "2026-05-11"
-heroImage: "/images/writing/hidden-architecture-of-civilization.png"
+heroImage: "/images/writing/hidden-architecture-of-civilization.webp"
 heroAlt: "Abstract systems, networks, and civic structures emerging from a field of connected points"
 tags: ["Thought Experiments", "Aurelia Reach", "Systems", "Civilization"]
 tier: "tier-1"

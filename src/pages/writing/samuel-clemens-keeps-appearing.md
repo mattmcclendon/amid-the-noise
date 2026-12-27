@@ -4,7 +4,7 @@ title: "Samuel Clemens Keeps Appearing"
 subtitle: "On Mark Twain, implication, and the writers who trust the reader."
 description: "A reflection on Disneyland riverboats, Sierra foothill towns, Star Trek, and the enduring influence of Mark Twain’s observational style."
 pubDate: "2027-04-25"
-heroImage: "/images/writing/samuel-clemens-keeps-appearing.png"
+heroImage: "/images/writing/samuel-clemens-keeps-appearing.webp"
 heroAlt: "Minimalist hero image for 'Samuel Clemens Keeps Appearing' featuring subtle riverboat-inspired linework against a warm neutral background."
 tags: ["writing", "mark twain", "observation"]
 tier: "tier-2"

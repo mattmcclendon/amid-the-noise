@@ -4,7 +4,7 @@ title: "Operationally Dead"
 subtitle: "Some systems stop moving long before they disappear."
 description: "A reflection on abandoned rail spurs, closed subway platforms, and the strange emotional residue left behind when infrastructure outlives the future it was built to serve."
 pubDate: "2026-10-20"
-heroImage: "/images/writing/operationally-dead.png"
+heroImage: "/images/writing/operationally-dead.webp"
 heroAlt: "An empty rail platform with dim lighting, faded signage, and tracks disappearing into darkness."
 tags: ["INFRASTRUCTURE", "CIVIC SYSTEMS", "DESIGN"]
 tier: "tier-2"

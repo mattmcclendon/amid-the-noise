@@ -4,7 +4,7 @@ title: "I Forgive You"
 subtitle: "Simple words that turned out to be for me, not them."
 description: "What recovery taught me about forgiveness, attention, and the cost of carrying old grievances."
 pubDate: "2027-07-13"
-heroImage: "/images/writing/i-forgive-you.png"
+heroImage: "/images/writing/i-forgive-you.webp"
 heroAlt: "A reflection on forgiveness, recovery, and letting go."
 tags: ["Recovery", "Forgiveness", "Reflection"]
 tier: "tier-1"

@@ -4,7 +4,7 @@ title: "The Only Metric"
 subtitle: "Twenty-four hours at a time"
 description: "Sobriety does not fail in years. It fails in moments. A reflection on recovery, presence, and why the only metric that matters is today."
 pubDate: "2026-04-29"
-heroImage: "/images/writing/the-only-metric.png"
+heroImage: "/images/writing/the-only-metric.webp"
 heroAlt: "A cluster of partially melted candles on a dark slate surface, their uneven flames casting a warm glow over hardened layers of wax"
 tags: ["Recovery", "Agency", "Reflection"]
 tier: "tier-1"

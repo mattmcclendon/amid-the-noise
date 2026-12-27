@@ -4,7 +4,7 @@ title: "AI as Infrastructure"
 subtitle: "The future significance of artificial intelligence may emerge through continuity, not conversation."
 description: "A reflection on reaction latency, autonomous stabilization, and the emergence of AI as an infrastructural layer woven throughout modern civilization."
 pubDate: "2026-05-21"
-heroImage: "/images/writing/ai-as-infrastructure.png"
+heroImage: "/images/writing/ai-as-infrastructure.webp"
 heroAlt: "Abstract infrastructure systems responding autonomously to emerging operational signals."
 tags: ["Artificial Intelligence", "Infrastructure", "Systems Design"]
 tier: "tier-1"

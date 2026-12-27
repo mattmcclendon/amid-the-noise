@@ -4,7 +4,7 @@ title: "Late September, Red"
 subtitle: "A garden that blooms with the memory of others"
 description: "Each fall, red spider lilies return without warning. In one Oklahoma yard, they carry the quiet inheritance of dozens of lives."
 pubDate: "2026-09-29"
-heroImage: "/images/writing/late-september-red.png"
+heroImage: "/images/writing/late-september-red.webp"
 heroAlt: "Red spider lilies in bloom against a soft neutral background"
 tags: ["Memory", "Place", "Signal"]
 tier: "tier-2"

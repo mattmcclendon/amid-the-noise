@@ -4,7 +4,7 @@ title: "Paper or Plastic"
 subtitle: "How Safeway forgot the dignity of being a grocer."
 description: "A reflection on executive identity drift, operational reality, and what happens when institutions become embarrassed by their own purpose."
 pubDate: "2026-09-20"
-heroImage: "/images/writing/paper-or-plastic.png"
+heroImage: "/images/writing/paper-or-plastic.webp"
 heroAlt: "An aging grocery store fading into modern corporate office buildings"
 tags: ["Systems", "Leadership", "Signal"]
 tier: "tier-1"

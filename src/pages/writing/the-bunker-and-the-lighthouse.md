@@ -4,7 +4,7 @@ title: "The Bunker and the Lighthouse"
 subtitle: "On archives, hope, and the signals we leave behind"
 description: "What began as a portfolio became an archive. What became an archive began to resemble a lighthouse. A reflection on writing, preservation, and the difference between protecting a light and sharing it."
 pubDate: "2027-07-22"
-heroImage: "/images/writing/the-bunker-and-the-lighthouse.png"
+heroImage: "/images/writing/the-bunker-and-the-lighthouse.webp"
 heroAlt: "A solitary lighthouse standing above a rocky island with a stormy sea beyond"
 tags: ["Writing", "Memory", "Infrastructure"]
 tier: "tier-1"

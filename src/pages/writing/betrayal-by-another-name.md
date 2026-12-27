@@ -4,7 +4,7 @@ title: "Betrayal by Another Name"
 subtitle: "How Political Ego Endangers the Republic"
 description: "When leaders prioritize ego and fear over duty, the cost is borne by the Republic itself."
 pubDate: "2025-09-23"
-heroImage: "/images/writing/betrayal-by-another-name.png"
+heroImage: "/images/writing/betrayal-by-another-name.webp"
 heroAlt: "A ship’s wheel resting on jagged rocks"
 tags: ["Civic Systems", "Leadership"]
 tier: "tier-1"

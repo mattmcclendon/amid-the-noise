@@ -4,7 +4,7 @@ title: "The Poll Site Is a Decision System"
 subtitle: "Resolve uncertainty without denying participation"
 description: "Inside a Santa Clara County vote center, elections operate as human-governed decision systems that absorb uncertainty, preserve participation, and produce auditable outcomes."
 pubDate: "2026-07-05"
-heroImage: "/images/writing/the-poll-site-is-a-decision-system.png"
+heroImage: "/images/writing/the-poll-site-is-a-decision-system.webp"
 heroAlt: "Paper forms connected by circular arrows around five labeled steps: voter, check, ballot, count, and audit."
 tags: ["Civic Systems", "Signal", "Systems Thinking"]
 tier: "tier-1"

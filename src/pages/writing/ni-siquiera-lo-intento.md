@@ -4,7 +4,7 @@ title: "Ni siquiera lo intentó"
 subtitle: "On the difference between being loved and being given just enough reason to hope."
 description: "A Spanish interpretation of He Didn’t Even Try alongside the original English poem."
 pubDate: "2027-06-24"
-heroImage: "/images/writing/ni-siquiera-lo-intento.png"
+heroImage: "/images/writing/ni-siquiera-lo-intento.webp"
 heroAlt: "A solitary figure beside an open doorway casts a long shadow."
 tags: ["poetry", "translation", "spanish"]
 tier: "tier-1"

@@ -4,7 +4,7 @@ title: "Beyond Achievement"
 subtitle: "Thought Experiment"
 description: "Achievement answers many questions. Meaning is rarely one of them."
 pubDate: "2026-06-20"
-heroImage: "/images/writing/beyond-achievement.png"
+heroImage: "/images/writing/beyond-achievement.webp"
 heroAlt: "A solitary figure contemplating purpose after a lifetime of achievement"
 tags: ["Thought Experiments", "Aurelia Reach", "Purpose", "Significance"]
 tier: "tier-1"

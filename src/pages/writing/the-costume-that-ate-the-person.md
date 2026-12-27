@@ -4,7 +4,7 @@ title: "The Costume That Ate the Person"
 subtitle: "When a temporary identity outlives the season."
 description: "After a few layoffs, I started choosing work for the stability it seemed to offer and kept making that choice long after my circumstances changed."
 pubDate: "2026-10-29"
-heroImage: "/images/writing/the-costume-that-ate-the-person-v2.png"
+heroImage: "/images/writing/the-costume-that-ate-the-person-v2.webp"
 heroWidth: 1920
 heroHeight: 1080
 heroAlt: "A dark silhouette wears a pale mask in profile as tangled lines dissolve into birds."

@@ -5,7 +5,7 @@ subtitle: "How systems shape what becomes visible"
 description: "A system can disclose every relevant fact and still leave its audience poorly informed simply through the way those facts are arranged."
 pubDate: "2026-06-23"
 revised: true
-heroImage: "/images/writing/truth-structured.png"
+heroImage: "/images/writing/truth-structured.webp"
 heroAlt: "A wide, minimalist ocean scene with cargo ships slightly misaligned from faint route lines, suggesting a subtle divergence between mapped structure and lived reality."
 tags: ["Signal", "Systems Thinking", "Civic Systems"]
 tier: "tier-1"

@@ -4,7 +4,7 @@ title: "Surviving Gravity"
 subtitle: "I thought I could outsmart gravity."
 description: "A reflection on addiction, collapse, recovery, and learning which forces in life are real."
 pubDate: "2027-03-25"
-heroImage: "/images/writing/surviving-gravity.png"
+heroImage: "/images/writing/surviving-gravity.webp"
 heroAlt: "A lone figure stands on a rocky peak before a large sphere traced by fine orbital paths."
 tags: ["RECOVERY", "REFLECTION", "SYSTEMS"]
 tier: "tier-1"

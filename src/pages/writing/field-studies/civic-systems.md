@@ -5,7 +5,7 @@ subtitle: "What a confirmation notice, a referral, and a repeated question revea
 description: "A reference number tells someone their application arrived. It may leave them guessing who has it, what happens next, or whether they’ll have to tell their story again. This study looks at how public services can carry progress across offices while giving residents a say in how their personal histories are shared."
 context: "Civic Systems"
 pubDate: "2026-11-14"
-heroImage: "/images/writing/field-study-civic-systems.png"
+heroImage: "/images/writing/field-study-civic-systems.webp"
 heroAlt: "Abstract civic infrastructure and human pathways intersecting across a public system"
 tags: ["Field Studies","Civic Systems","Service Architecture"]
 tier: "tier-1"

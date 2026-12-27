@@ -4,7 +4,7 @@ title: "Finding Startup Ideas That Stick"
 subtitle: "Where real ideas actually come from"
 description: "Most startup ideas don’t arrive fully formed. They emerge from proximity to change and the discipline to follow friction long enough to understand it."
 pubDate: "2025-06-07"
-heroImage: "/images/writing/finding-startup-ideas-that-stick.png"
+heroImage: "/images/writing/finding-startup-ideas-that-stick.webp"
 heroAlt: "Minimal abstract composition showing emergence, convergence, and signal forming from noise"
 tags: ["Signal", "Startups", "Product"]
 tier: "tier-2"

@@ -4,7 +4,7 @@ title: "Growth Defines a Startup"
 subtitle: "Growth as the operating constraint"
 description: "Growth is not an outcome. It is the constraint that shapes what a startup becomes and how it behaves under pressure."
 pubDate: "2025-06-04"
-heroImage: "/images/writing/growth-defines-a-startup.png"
+heroImage: "/images/writing/growth-defines-a-startup.webp"
 heroAlt: "Minimal abstract composition showing a rising curve emerging from constraint into expansion"
 tags: ["Signal", "Startups", "Growth"]
 tier: "tier-2"

@@ -4,7 +4,7 @@ title: "When the Armor Started Feeling Normal"
 subtitle: "The line between preparedness and militarization is thinner than it looks."
 description: "A reflection on armored police vehicles, civic infrastructure, and the slow normalization of militarized presence inside everyday American life."
 pubDate: "2026-12-17"
-heroImage: "/images/writing/when-the-armor-started-feeling-normal.png"
+heroImage: "/images/writing/when-the-armor-started-feeling-normal.webp"
 heroAlt: "An armored police vehicle moving through an ordinary civic corridor beside hospitals and transit infrastructure."
 tags: ["Civic Systems", "Power", "Signal"]
 tier: "tier-1"

@@ -7,7 +7,7 @@ listingDescription: "People were finding new uses for Friendster while its infra
 company: "Friendster"
 pubDate: "2004-09-20"
 revisionDate: "2026-12-09"
-heroImage: "/images/writing/field-study-friendster.png"
+heroImage: "/images/writing/field-study-friendster.webp"
 heroAlt: "Abstract concentric social graph connections surrounding the Friendster smiley logo on a soft off-white background."
 tags: ["Friendster", "Field Study", "Social Networks"]
 tier: "tier-1"

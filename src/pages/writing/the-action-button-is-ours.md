@@ -4,7 +4,7 @@ title: "The Action Button Is Ours"
 subtitle: "Prompts as the new interface"
 description: "The action button has moved from the interface into the user. Every prompt is an act of design, shaping how systems respond and how decisions take form."
 pubDate: "2025-09-04"
-heroImage: "/images/writing/the-action-button-is-ours.png"
+heroImage: "/images/writing/the-action-button-is-ours.webp"
 heroAlt: "A person pressing a glowing button that dissolves into particles"
 tags: ["Signal", "Systems Thinking", "UX"]
 tier: "tier-1"

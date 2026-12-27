@@ -4,7 +4,7 @@ title: "The Emotional Architecture of Waiting"
 subtitle: "Pumpkin spice is not really about flavor."
 description: "A reflection on seasonal living, anticipation, and what abundance quietly removed from modern emotional life."
 pubDate: "2026-12-03"
-heroImage: "/images/writing/the-emotional-architecture-of-waiting.png"
+heroImage: "/images/writing/the-emotional-architecture-of-waiting.webp"
 heroAlt: "A softly lit European market transitioning from autumn into winter beneath muted seasonal colors."
 tags: ["Culture", "Signal", "Memory"]
 tier: "tier-1"

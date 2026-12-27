@@ -4,7 +4,7 @@ title: "Rewatching Burnham"
 subtitle: "What changes when restraint stops looking weak."
 description: "A reflection on Star Trek: Discovery, institutional trust, and how experience changes our relationship to certainty."
 pubDate: "2027-01-07"
-heroImage: "/images/writing/rewatching-burnham.png"
+heroImage: "/images/writing/rewatching-burnham.webp"
 heroAlt: "A solitary figure framed against the glow of a starship viewport."
 tags: ["systems", "signal", "observation"]
 tier: "tier-2"

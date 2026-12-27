@@ -4,7 +4,7 @@ title: "18 Ways to Sabotage Your Startup"
 subtitle: "The mistakes that kill promising ideas before they scale."
 description: "Promising startups rarely fail all at once. They erode through quiet decisions that compound before anyone calls them fatal."
 pubDate: "2025-06-02"
-heroImage: "/images/writing/18-ways-to-sabotage-your-startup.png"
+heroImage: "/images/writing/18-ways-to-sabotage-your-startup.webp"
 heroAlt: "Minimal abstract composition showing divergence, fragmentation, and misalignment resolving into clarity"
 tags: ["Signal", "Startups", "Execution"]
 tier: "tier-2"

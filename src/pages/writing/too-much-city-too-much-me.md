@@ -4,7 +4,7 @@ title: "Too Much City, Too Much Me"
 subtitle: "When the city stops being the problem"
 description: "Sometimes the place does not change. The lens does. A reflection on arrogance, recovery, and learning to see a city without projecting yourself onto it."
 pubDate: "2025-09-27"
-heroImage: "/images/writing/too-much-city-too-much-me.png"
+heroImage: "/images/writing/too-much-city-too-much-me.webp"
 heroAlt: "A lone figure standing by the water facing a hazy city skyline and bridge"
 tags: ["Recovery", "Reflection", "Place"]
 tier: "tier-2"

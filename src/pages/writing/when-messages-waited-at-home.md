@@ -4,7 +4,7 @@ title: "When Messages Waited at Home"
 subtitle: "There was a time when silence did not mean absence."
 description: "A reflection on voicemail lights, unreachable time, and the psychological cost of permanent accessibility."
 pubDate: "2027-03-16"
-heroImage: "/images/writing/when-messages-waited-at-home.png"
+heroImage: "/images/writing/when-messages-waited-at-home.webp"
 heroAlt: "A softly lit kitchen window at dusk with the faint glow of a voicemail indicator in the distance."
 tags: ["TECHNOLOGY", "MEMORY", "CULTURE"]
 tier: "tier-1"

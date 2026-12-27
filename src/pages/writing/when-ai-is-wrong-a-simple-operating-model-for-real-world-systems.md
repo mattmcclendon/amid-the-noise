@@ -4,7 +4,7 @@ title: "When AI Is Wrong"
 subtitle: "Structuring signal under uncertainty"
 description: "AI systems rarely fail in obvious ways. This paper defines a simple operating model for structuring signal, interpretation, escalation, and response so decisions hold under real-world conditions."
 pubDate: "2026-04-18"
-heroImage: "/images/writing/when-ai-is-wrong.png"
+heroImage: "/images/writing/when-ai-is-wrong.webp"
 heroAlt: "Minimal abstract landscape showing a human figure observing signal converging into a central decision boundary, symbolizing AI systems under uncertainty"
 tags: ["Signal", "Systems Thinking", "AI Governance"]
 tier: "tier-1"

@@ -4,7 +4,7 @@ title: "Confessions of a Literary Pickpocket"
 subtitle: "Influence, voice, and earned permission"
 description: "Influence is not theft. It is transformation. A reflection on Mark Twain, voice, and the small acts of rebellion that shape how we write."
 pubDate: "2025-07-26"
-heroImage: "/images/writing/literary-pickpocket.png"
+heroImage: "/images/writing/literary-pickpocket.webp"
 heroAlt: "A vintage-style portrait of a writer facing a fountain pen across a bold ink stroke, symbolizing influence, authorship, and the evolution of voice"
 tags: ["Signal", "Writing", "Voice"]
 tier: "tier-2"

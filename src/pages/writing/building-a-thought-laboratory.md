@@ -4,7 +4,7 @@ title: "Building a Thought Laboratory"
 subtitle: "Why Aurelia Reach exists."
 description: "Aurelia Reach did not begin as a fictional world. It began as a collection of questions about infrastructure, belonging, trust, significance, and life beyond scarcity."
 pubDate: "2026-06-22"
-heroImage: "/images/writing/building-a-thought-laboratory.png"
+heroImage: "/images/writing/building-a-thought-laboratory.webp"
 heroAlt: "Planning sketches and civic diagrams exploring the foundations of Aurelia Reach."
 tags: ["Aurelia Reach", "Thought Experiments", "Infrastructure"]
 tier: "tier-1"

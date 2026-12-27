@@ -4,7 +4,7 @@ title: "Toy Stories"
 subtitle: "What we bring to the stories we think we already know."
 description: "Watching Toy Story with my seven-year-old, I found myself sympathizing with Woody in ways I never would have at twenty-two."
 pubDate: "2027-06-17"
-heroImage: "/images/writing/toy-stories.png"
+heroImage: "/images/writing/toy-stories.webp"
 heroAlt: "A cowboy hat on a wooden floor beneath a shooting star."
 tags: ["Parenting", "Storytelling", "Nuance"]
 tier: "tier-1"

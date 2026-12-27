@@ -4,7 +4,7 @@ title: "Hollywood as Infrastructure"
 subtitle: "Every city normalizes its dominant industry."
 description: "A reflection on Los Angeles, visible labor, and the difference between mythology and ordinary civic life."
 pubDate: "2027-02-23"
-heroImage: "/images/writing/hollywood-as-infrastructure.png"
+heroImage: "/images/writing/hollywood-as-infrastructure.webp"
 heroAlt: "A layered Los Angeles streetscape where production trucks, diners, palm trees, and apartment buildings blend into ordinary city life."
 tags: ["CITIES", "INFRASTRUCTURE", "CULTURE"]
 tier: "tier-1"

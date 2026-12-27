@@ -4,7 +4,7 @@ title: "The Weight-Bearing Test"
 subtitle: "Sometimes survival reveals who was actually carrying the structure."
 description: "A reflection on survival, asymmetry, and the painful realization that presence and partnership are not always the same thing."
 pubDate: "2026-11-10"
-heroImage: "/images/writing/the-weight-bearing-test.png"
+heroImage: "/images/writing/the-weight-bearing-test.webp"
 heroAlt: "Abstract structural forms under tension against a pale background."
 tags: ["Recovery", "Relationships", "Survival"]
 tier: "tier-1"

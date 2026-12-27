@@ -4,7 +4,7 @@ title: "Before It Was Empty, It Was Everything"
 subtitle: "What a depot reveals about the system it served"
 description: "The Katy Depot in Altus was never just a building. It was a node that connected a town to the wider world, until the system around it changed."
 pubDate: "2026-05-07"
-heroImage: "/images/writing/before-it-was-empty-it-was-everything.png"
+heroImage: "/images/writing/before-it-was-empty-it-was-everything.webp"
 heroAlt: "Katy Depot in Altus, Oklahoma shown in a blended past-to-present scene with a working steam-era platform transitioning into its current abandoned state."
 tags: ["Civic Systems", "Systems Thinking", "Place"]
 tier: "tier-2"

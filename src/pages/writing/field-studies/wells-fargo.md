@@ -7,7 +7,7 @@ listingDescription: "At Wells Fargo, teams across 17 business units were explori
 company: "Wells Fargo"
 pubDate: "2019-09-15"
 revisionDate: "2026-12-09"
-heroImage: "/images/writing/field-study-wells-fargo.png"
+heroImage: "/images/writing/field-study-wells-fargo.webp"
 heroAlt: "Abstract visualization of layered decision systems and governed AI workflows"
 tags: ["AI Governance", "Decision Systems", "Enterprise AI", "Workshop Facilitation"]
 tier: "tier-1"

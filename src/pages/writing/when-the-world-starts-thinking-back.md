@@ -4,7 +4,7 @@ title: "The World Told Us"
 subtitle: "We were just too busy to pay attention."
 description: "A reflection on feedback systems, environmental consequence, AI, and the growing reality that civilization can no longer act faster than it can observe itself."
 pubDate: "2026-11-19"
-heroImage: "/images/writing/when-the-world-starts-thinking-back.png"
+heroImage: "/images/writing/when-the-world-starts-thinking-back.webp"
 heroAlt: "An illuminated globe-like network suspended in darkness with layered data lines and atmospheric textures suggesting planetary-scale feedback systems."
 tags: ["SYSTEMS THINKING", "AI", "SIGNAL"]
 tier: "tier-1"

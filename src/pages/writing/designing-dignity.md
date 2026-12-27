@@ -4,7 +4,7 @@ title: "Rebuilding California’s Homelessness Systems from First Principles"
 subtitle: "Dignity as system behavior"
 description: "A proposed California pilot would test whether clearer intake, safer handoffs, and visible case status help people stay connected to homelessness services."
 pubDate: "2026-04-14"
-heroImage: "/images/writing/designing-dignity.png"
+heroImage: "/images/writing/designing-dignity.webp"
 heroAlt: "Architectural system diagram showing fragmented pathways converging into a unified, coherent flow"
 tags: ["Civic Systems", "Systems Thinking", "Governance"]
 tier: "tier-1"

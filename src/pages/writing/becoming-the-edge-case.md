@@ -4,7 +4,7 @@ title: "Becoming the Edge Case"
 subtitle: "When the system no longer sees you"
 description: "Systems rarely fail loudly. They exclude quietly. When you become the edge case, you see what the system was optimized to ignore."
 pubDate: "2026-01-22"
-heroImage: "/images/writing/becoming-the-edge-case.png"
+heroImage: "/images/writing/becoming-the-edge-case.webp"
 heroAlt: "A minimalist grid of blocks with one element misaligned near the edge and a solitary figure nearby"
 tags: ["Civic Systems", "UX", "Accessibility"]
 tier: "tier-1"

@@ -6,7 +6,7 @@ description: "A power grid can remain stable while a family loses heat for days.
 pubDate: "2026-12-18"
 calendarSlug: "papers/graceful-degradation"
 relatedEssays: ["graceful-degradation", "when-decisions-move-faster-than-responsibility"]
-heroImage: "/images/writing/graceful-degradation.png"
+heroImage: "/images/writing/graceful-degradation.webp"
 heroAlt: "Abstract resilient infrastructure systems inspired by orbital engineering and distributed civic networks."
 tags: ["Infrastructure", "Governance", "Systems Design"]
 tier: "tier-1"

@@ -37,7 +37,7 @@ That distinction became a problem at the screen asking for cloud credentials. So
 Working with the founder, I redesigned onboarding around that handoff. The flow began by establishing the organization and project, then introduced the infrastructure requirements in sequence.
 
 <figure class="case-study-figure case-study-figure--wide">
-  <img src="/images/work/case-studies/dremio/1-01-create-project.png" alt="Dremio project creation screen with a persistent onboarding sequence" loading="lazy" decoding="async" width="2912" height="2079">
+  <img src="/images/work/case-studies/dremio/1-01-create-project.webp" alt="Dremio project creation screen with a persistent onboarding sequence" loading="lazy" decoding="async" width="2912" height="2079">
   <figcaption>Figure 1. Project creation established the workspace and showed the remaining setup steps.</figcaption>
 </figure>
 
@@ -46,14 +46,14 @@ When an administrator needed to complete the AWS configuration, the flow preserv
 Allowing setup to continue across two people without losing completed work removed the main drop-off point.
 
 <figure class="case-study-figure case-study-figure--wide">
-  <img src="/images/work/case-studies/dremio/1-02-connect-aws.png" alt="Guided AWS connection setup in Dremio" loading="lazy" decoding="async" width="2912" height="2079">
+  <img src="/images/work/case-studies/dremio/1-02-connect-aws.webp" alt="Guided AWS connection setup in Dremio" loading="lazy" decoding="async" width="2912" height="2079">
   <figcaption>Figure 2. AWS setup supported direct configuration or a handoff to an administrator with the necessary permissions.</figcaption>
 </figure>
 
 Inviting collaborators followed the infrastructure setup. By that point, the project had a connection to its data, and the person setting it up could bring teammates into a working environment.
 
 <figure class="case-study-figure case-study-figure--wide">
-  <img src="/images/work/case-studies/dremio/1-03-invite-users.png" alt="Dremio invitation screen for adding project collaborators" loading="lazy" decoding="async" width="2912" height="2079">
+  <img src="/images/work/case-studies/dremio/1-03-invite-users.webp" alt="Dremio invitation screen for adding project collaborators" loading="lazy" decoding="async" width="2912" height="2079">
   <figcaption>Figure 3. The invitation step let users add collaborators after connecting the project.</figcaption>
 </figure>
 
@@ -78,14 +78,14 @@ That made branch context, change history, and review steps central to the design
 Before editing a table or running a query, a practitioner needed to know which repository and branch held their work. I kept that context visible so users could distinguish their working branch from the shared main branch as they moved through the product.
 
 <figure class="case-study-figure case-study-figure--wide">
-  <img src="/images/work/case-studies/dremio/02-01-repository-navigation.png" alt="Dremio repository navigation with visible branch context" loading="lazy" decoding="async" width="2912" height="2079">
+  <img src="/images/work/case-studies/dremio/02-01-repository-navigation.webp" alt="Dremio repository navigation with visible branch context" loading="lazy" decoding="async" width="2912" height="2079">
   <figcaption>Figure 4. Repository and branch context stayed visible while users navigated their data.</figcaption>
 </figure>
 
 History needed to help people understand what had happened. We organized commits around authorship, timing, affected datasets, and notes so a teammate could inspect a change without reconstructing it from system logs.
 
 <figure class="case-study-figure case-study-figure--wide">
-  <img src="/images/work/case-studies/dremio/2-03-commit-history.png" alt="Commit history for a Dremio data repository" loading="lazy" decoding="async" width="2912" height="2079">
+  <img src="/images/work/case-studies/dremio/2-03-commit-history.webp" alt="Commit history for a Dremio data repository" loading="lazy" decoding="async" width="2912" height="2079">
   <figcaption>Figure 5. Commit history showed who made a change, when it was recorded, and which datasets it affected.</figcaption>
 </figure>
 
@@ -94,14 +94,14 @@ Ahead-and-behind indicators showed how a working branch differed from the shared
 Those indicators provided a reason to inspect the differences before taking the next step.
 
 <figure class="case-study-figure case-study-figure--wide">
-  <img src="/images/work/case-studies/dremio/02-02-change-context.png" alt="Dremio branch comparison showing change context and divergence" loading="lazy" decoding="async" width="2912" height="2079">
+  <img src="/images/work/case-studies/dremio/02-02-change-context.webp" alt="Dremio branch comparison showing change context and divergence" loading="lazy" decoding="async" width="2912" height="2079">
   <figcaption>Figure 6. Branch status showed changes ahead of or behind the shared branch.</figcaption>
 </figure>
 
 The commit flow created a deliberate review point. Users could inspect the affected datasets, review schema and file changes, and add a description before recording the commit in the branch history. More detailed information remained available when the change required closer examination.
 
 <figure class="case-study-figure case-study-figure--wide">
-  <img src="/images/work/case-studies/dremio/02-06-commit-detail.png" alt="Dremio commit review screen showing dataset, schema, and file changes" loading="lazy" decoding="async" width="2912" height="2079">
+  <img src="/images/work/case-studies/dremio/02-06-commit-detail.webp" alt="Dremio commit review screen showing dataset, schema, and file changes" loading="lazy" decoding="async" width="2912" height="2079">
   <figcaption>Figure 7. The commit screen let users review affected datasets, schema changes, and file changes before recording a commit.</figcaption>
 </figure>
 
@@ -116,21 +116,21 @@ As our team’s understanding of the domain grew, we extended the design into SQ
 The job view brought execution history together so users could inspect query status, duration, and previous runs.
 
 <figure class="case-study-figure case-study-figure--wide">
-  <img src="/images/work/case-studies/dremio/3-01-job-monitoring-dashboard.png" alt="Dremio job monitoring dashboard showing query status and history" loading="lazy" decoding="async" width="2912" height="2079">
+  <img src="/images/work/case-studies/dremio/3-01-job-monitoring-dashboard.webp" alt="Dremio job monitoring dashboard showing query status and history" loading="lazy" decoding="async" width="2912" height="2079">
   <figcaption>Figure 8. Job history gave users a place to review query execution and compare previous runs.</figcaption>
 </figure>
 
 The SQL workspace kept dataset navigation, the editor, execution controls, and results together. Someone could find a table, use it in a query, and inspect the output while keeping their repository and branch context in view.
 
 <figure class="case-study-figure case-study-figure--wide">
-  <img src="/images/work/case-studies/dremio/3-02-sql-runner.png" alt="Dremio SQL workspace combining data navigation and query authoring" loading="lazy" decoding="async" width="2912" height="2079">
+  <img src="/images/work/case-studies/dremio/3-02-sql-runner.webp" alt="Dremio SQL workspace combining data navigation and query authoring" loading="lazy" decoding="async" width="2912" height="2079">
   <figcaption>Figure 9. Dataset navigation and SQL authoring shared one workspace.</figcaption>
 </figure>
 
 Results appeared directly beneath the editor. Users could compare the query with its output, revise it, and run it again without leaving the workspace.
 
 <figure class="case-study-figure case-study-figure--wide">
-  <img src="/images/work/case-studies/dremio/3-03-query-results.png" alt="Query results displayed beneath the SQL editor in Dremio" loading="lazy" decoding="async" width="2912" height="2079">
+  <img src="/images/work/case-studies/dremio/3-03-query-results.webp" alt="Query results displayed beneath the SQL editor in Dremio" loading="lazy" decoding="async" width="2912" height="2079">
   <figcaption>Figure 10. Results appeared beneath the query so users could inspect the output while revising their SQL.</figcaption>
 </figure>
 
@@ -141,7 +141,7 @@ Results appeared directly beneath the editor. Users could compare the query with
 The merge workflow needed to show what would be combined before the user committed to the action. We placed the source and destination branches alongside their commit histories so someone could inspect how the two lines of work related.
 
 <figure class="case-study-figure case-study-figure--wide">
-  <img src="/images/work/case-studies/dremio/4-01-merge-ready.png" alt="Dremio merge screen comparing a source branch with the main branch" loading="lazy" decoding="async" width="2912" height="2431">
+  <img src="/images/work/case-studies/dremio/4-01-merge-ready.webp" alt="Dremio merge screen comparing a source branch with the main branch" loading="lazy" decoding="async" width="2912" height="2431">
   <figcaption>Figure 11. The merge view showed the source and destination branches with their commit histories before changes were combined.</figcaption>
 </figure>
 
@@ -150,14 +150,14 @@ The conflict shown here concerned the order of commits. The system could not det
 That gave the practitioner a specific task to complete. They needed to decide how the commits should be ordered before the branches could be combined.
 
 <figure class="case-study-figure case-study-figure--wide">
-  <img src="/images/work/case-studies/dremio/4-02-merge-conflict.png" alt="Dremio merge screen identifying an unresolved commit-order conflict" loading="lazy" decoding="async" width="2912" height="2431">
+  <img src="/images/work/case-studies/dremio/4-02-merge-conflict.webp" alt="Dremio merge screen identifying an unresolved commit-order conflict" loading="lazy" decoding="async" width="2912" height="2431">
   <figcaption>Figure 12. When the system could not determine the correct commit order, it identified the conflict and blocked the merge.</figcaption>
 </figure>
 
 The resolution view let users reorder commits while keeping both histories visible. A drag handle and insertion marker showed where a commit would move, allowing the user to review the proposed sequence before completing the merge.
 
 <figure class="case-study-figure case-study-figure--wide">
-  <img src="/images/work/case-studies/dremio/4-03-merge-reorder.png" alt="Dremio conflict resolution showing a commit being reordered between branch histories" loading="lazy" decoding="async" width="2912" height="2431">
+  <img src="/images/work/case-studies/dremio/4-03-merge-reorder.webp" alt="Dremio conflict resolution showing a commit being reordered between branch histories" loading="lazy" decoding="async" width="2912" height="2431">
   <figcaption>Figure 13. Users could reorder conflicting commits while keeping both branch histories in view.</figcaption>
 </figure>
 

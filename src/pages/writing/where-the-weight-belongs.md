@@ -4,7 +4,7 @@ title: "Where the Weight Belongs"
 subtitle: "The difference between mercy and euphemism."
 description: "I once argued that softened language robs moments of their weight. I still believe that. I was wrong about where the weight always belongs."
 pubDate: "2027-05-04"
-heroImage: "/images/writing/where-the-weight-belongs.png"
+heroImage: "/images/writing/where-the-weight-belongs.webp"
 heroAlt: "Two stones balanced on separate surfaces, one resting gently and one pressing into the ground, representing the different places language can carry weight"
 tags: ["Recovery", "Language", "Reflection"]
 tier: "tier-1"

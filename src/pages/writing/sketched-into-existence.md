@@ -4,7 +4,7 @@ title: "Sketched into Existence"
 subtitle: "Every beloved thing was once small enough to fit on a napkin"
 description: "A reflection on fragile beginnings, collective imagination, and the strange scale of creative work before the world notices it."
 pubDate: "2027-02-21"
-heroImage: "/images/writing/sketched-into-existence.png"
+heroImage: "/images/writing/sketched-into-existence.webp"
 heroAlt: "A dimly lit coffee shop table scattered with sketches, notes, and unfinished character drawings."
 tags: ["CREATIVITY", "CULTURE", "MEMORY"]
 tier: "tier-1"

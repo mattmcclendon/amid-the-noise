@@ -4,7 +4,7 @@ title: "The World Through My Eyes"
 subtitle: "What color assumes."
 description: "A reflection on colorblindness, cooking, sensory ambiguity, and the quiet assumptions built into everyday life."
 pubDate: "2026-12-10"
-heroImage: "/images/writing/the-world-through-my-eyes.png"
+heroImage: "/images/writing/the-world-through-my-eyes.webp"
 heroAlt: "Blurred produce and soft status lights against a neutral background."
 tags: ["systems", "observation", "signal"]
 tier: "tier-2"

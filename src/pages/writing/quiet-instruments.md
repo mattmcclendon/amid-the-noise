@@ -4,7 +4,7 @@ title: "Quiet Instruments"
 subtitle: "Some objects stop being technology and become witnesses."
 description: "A physician’s gold calculator watch becomes a meditation on durable tools, emotional continuity, and the difference between technology that serves us and technology that consumes us."
 pubDate: "2027-03-11"
-heroImage: "/images/writing/quiet-instruments.png"
+heroImage: "/images/writing/quiet-instruments.webp"
 heroAlt: "A gold calculator watch resting against a soft neutral background."
 tags: ["systems", "technology"]
 tier: "tier-1"

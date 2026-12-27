@@ -6,7 +6,7 @@ description: "California's defining achievements were built in response to succe
 pubDate: "2026-12-04"
 revisionDate: "2026-12-04"
 originalPubDate: "2026-07-25"
-heroImage: "/images/writing/one-state-many-californias-hero-v8.png"
+heroImage: "/images/writing/one-state-many-californias-hero-v8.webp"
 heroWidth: 1672
 heroHeight: 941
 heroAlt: "The title and subtitle beside a pale terrain model with a blue water channel, forest contours, and a high-speed train crossing a straight viaduct."

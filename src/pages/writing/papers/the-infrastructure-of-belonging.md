@@ -7,7 +7,7 @@ pubDate: "2026-12-14"
 revisionDate: "2026-12-14"
 originalPubDate: "2026-06-06"
 showRevisionHistory: false
-heroImage: "/images/writing/the-infrastructure-of-belonging.png"
+heroImage: "/images/writing/the-infrastructure-of-belonging.webp"
 heroAlt: "Abstract civic infrastructure map showing connected pathways between public services and people."
 tags: ["Civic Systems", "Public Services", "Design"]
 tier: "tier-1"

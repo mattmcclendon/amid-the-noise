@@ -4,7 +4,7 @@ title: "The Air Jordan Paradox"
 subtitle: "Signal, story, and what we carry"
 description: "What we wear is not just style. It is signal, identity, and memory, often revealing more about where someone is than where they say they’re going."
 pubDate: "2025-10-18"
-heroImage: "/images/writing/the-air-jordan-paradox.png"
+heroImage: "/images/writing/the-air-jordan-paradox.webp"
 heroAlt: "A pair of brown Chelsea boots facing red and white sneakers on a soft reflective surface"
 tags: ["Reflection", "Relationships", "Signal"]
 tier: "tier-2"

@@ -5,7 +5,7 @@ subtitle: "What mobile strategy at Fidelity taught me about attention, financial
 description: "At LEVEL Studios, I worked across accounts including Fidelity, NetApp, Cisco, Saba, and VMware. The Fidelity work raised a question that stayed with me: if an investor understood a stock alert and put the iPhone away, had the app done its job? Behavioral research for Fidelity and Walmart made me think harder about whose interests shape what an interface encourages someone to do next."
 company: "LEVEL Studios"
 pubDate: "2009-10-12"
-heroImage: "/images/writing/field-study-level-studios.png"
+heroImage: "/images/writing/field-study-level-studios.webp"
 heroAlt: "Abstract mobile interface geometry and connected behavioral patterns surrounding the LEVEL Studios logo on a soft off-white background."
 tags: ["Field Studies","Mobile Strategy","Behavioral Systems"]
 tier: "tier-1"

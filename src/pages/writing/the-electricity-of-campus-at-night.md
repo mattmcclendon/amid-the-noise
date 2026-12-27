@@ -4,7 +4,7 @@ title: "The Electricity of Campus at Night"
 subtitle: "The lights stay on for people still becoming."
 description: "A reflection on universities, visible effort, and why campuses carry a kind of hopeful energy that many adult environments quietly lose."
 pubDate: "2026-10-15"
-heroImage: "/images/writing/the-electricity-of-campus-at-night.png"
+heroImage: "/images/writing/the-electricity-of-campus-at-night.webp"
 heroAlt: "A university campus at dusk with illuminated library windows and students crossing between buildings."
 tags: ["LEARNING", "CULTURE", "REFLECTION"]
 tier: "tier-2"

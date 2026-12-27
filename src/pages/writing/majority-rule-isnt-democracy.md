@@ -4,7 +4,7 @@ title: "Majority Rule Isn’t Democracy"
 subtitle: "When gerrymandering becomes bipartisan betrayal"
 description: "Democracy is not defined by who wins, but by whether the process preserves representation for those who lose."
 pubDate: "2025-10-07"
-heroImage: "/images/writing/majority-rule-isnt-democracy.png"
+heroImage: "/images/writing/majority-rule-isnt-democracy.webp"
 heroAlt: "A hand drawing distorted district lines across a muted map of the United States"
 tags: ["Civic Systems", "Politics", "Governance"]
 tier: "tier-1"

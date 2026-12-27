@@ -7,7 +7,7 @@ listingDescription: "When we unplugged an old computer under a designer’s desk
 subtitle: "Modernizing inherited systems without pretending their history can be erased"
 description: "What Autodesk taught me about collective legibility, institutional memory, and changing complex systems without asking customers to absorb the costs of the transition."
 pubDate: "2026-07-23"
-heroImage: "/images/writing/field-study-autodesk.png"
+heroImage: "/images/writing/field-study-autodesk.webp"
 heroAlt: "Autodesk's origami-era identity beside fine architectural lines resolving from a tangled legacy system into an ordered cloud platform"
 tags: ["Systems Thinking", "Legacy Systems", "Organizational Design"]
 tier: "tier-1"

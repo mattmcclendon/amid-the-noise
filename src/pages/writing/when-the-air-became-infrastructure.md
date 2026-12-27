@@ -4,7 +4,7 @@ title: "When the Air Became Infrastructure"
 subtitle: "Radio changed communication from delivery into presence."
 description: "Growing up in Altus, I could predict what KQ106 would play next. A century of broadcasting later, the technology is trying to predict me."
 pubDate: "2027-04-20"
-heroImage: "/images/writing/when-the-air-became-infrastructure.png"
+heroImage: "/images/writing/when-the-air-became-infrastructure.webp"
 heroAlt: "Abstract atmospheric waveforms and transmission lines fading into a warm neutral background."
 tags: ["technology", "infrastructure", "media"]
 tier: "tier-1"

@@ -4,7 +4,7 @@ title: "Two Years In"
 subtitle: "The pattern emerged before I recognized it."
 description: "Two years and more than 300 pieces into Amid the Noise, I began to see how writing about people and places had changed the way I think."
 pubDate: "2027-07-18"
-heroImage: "/images/writing/two-years-in.png"
+heroImage: "/images/writing/two-years-in.webp"
 heroAlt: "Two Years In. Black and gold squares fall into place to form the number 300."
 tags: ["Writing", "Reflection", "Systems Thinking"]
 tier: "tier-1"

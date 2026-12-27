@@ -4,7 +4,7 @@ title: "The Republic Before the Republic"
 subtitle: "Ritual, trust, and the disappearing architecture of civic life."
 description: "Small-town Oklahoma lodges, inherited ritual, and the quiet civic systems that once taught Americans how to practice continuity, obligation, and belonging."
 pubDate: "2027-07-03"
-heroImage: "/images/writing/the-republic-before-the-republic.png"
+heroImage: "/images/writing/the-republic-before-the-republic.webp"
 heroAlt: "An aging Oklahoma Masonic lodge rendered in the Amid the Noise visual language."
 tags: ["Civic Systems", "Freemasonry", "Belonging"]
 dropcap: true

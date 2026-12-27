@@ -4,7 +4,7 @@ title: "Copyright Topography"
 subtitle: "You can feel the shape of cultural power through the hesitation of a machine."
 description: "A reflection on AI image generation, invisible governance systems, and the behavioral geography users begin mapping through interaction."
 pubDate: "2027-02-04"
-heroImage: "/images/writing/copyright-topography.png"
+heroImage: "/images/writing/copyright-topography.webp"
 heroAlt: "Abstract editorial illustration inspired by AI governance, invisible systems, and cultural gravity."
 tags: ["AI", "GOVERNANCE", "SYSTEMS"]
 tier: "tier-1"

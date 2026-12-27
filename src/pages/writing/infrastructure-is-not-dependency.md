@@ -4,7 +4,7 @@ title: "Infrastructure Is Not Dependency"
 subtitle: "Redundancy as independence"
 description: "Independence is not the absence of systems. It is the presence of enough systems that no single one can take your movement away."
 pubDate: "2026-07-07"
-heroImage: "/images/writing/infrastructure-is-not-dependency.png"
+heroImage: "/images/writing/infrastructure-is-not-dependency.webp"
 heroAlt: "Quiet electric train interior with soft daylight and empty seats"
 tags: ["Civic Systems", "Signal", "Agency"]
 tier: "tier-1"

@@ -4,7 +4,7 @@ title: "Do the Things That Don’t Scale (Yet)"
 subtitle: "Momentum before scale"
 description: "Early traction is not discovered. It is created. A practical look at how manual effort forces the first layer of reality into place."
 pubDate: "2025-06-06"
-heroImage: "/images/writing/do-things-that-dont-scale-yet.png"
+heroImage: "/images/writing/do-things-that-dont-scale-yet.webp"
 heroAlt: "Minimal abstract composition showing small manual effort compounding into structured momentum"
 tags: ["Signal", "Startups", "Execution"]
 tier: "tier-2"

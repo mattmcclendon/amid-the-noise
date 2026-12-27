@@ -4,7 +4,7 @@ title: "The Cases We Don’t Design For"
 subtitle: "What happens when a person no longer fits the model."
 description: "Modern systems excel at handling ordinary cases. The challenge begins when a person arrives carrying circumstances that do not fit neatly into a category."
 pubDate: "2027-06-03"
-heroImage: "/images/writing/the-cases-we-dont-design-for.png"
+heroImage: "/images/writing/the-cases-we-dont-design-for.webp"
 heroAlt: "Rows of filing cabinets with a single drawer left open"
 tags: ["Systems", "Governance", "Technology", "Society"]
 tier: "tier-1"

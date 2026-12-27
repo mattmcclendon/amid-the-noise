@@ -4,7 +4,7 @@ title: "When Words Become Objects"
 subtitle: "Watching language leave the screen and enter the physical world."
 description: "A reflection on the strange transition that happens when digital writing becomes a hardcover book."
 pubDate: "2027-02-28"
-heroImage: "/images/writing/when-words-become-objects.png"
+heroImage: "/images/writing/when-words-become-objects.webp"
 heroAlt: "A hardcover book resting in natural light."
 tags: ["WRITING", "BOOKS", "MEMORY"]
 tier: "tier-1"

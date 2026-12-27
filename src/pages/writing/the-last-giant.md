@@ -4,7 +4,7 @@ title: "The Last Giant"
 subtitle: "When structure gives way to chaos"
 description: "The destruction of the Antonov An-225 marks a shift from structured rivalry to unbounded conflict, revealing how assumptions about stability quietly collapse."
 pubDate: "2026-05-05"
-heroImage: "/images/writing/the-last-giant.png"
+heroImage: "/images/writing/the-last-giant.webp"
 heroAlt: "The Antonov An-225 Mriya grounded on a runway, massive and silent, under a gray sky"
 tags: ["Signal", "Civic Systems", "Geopolitics"]
 tier: "tier-1"

@@ -4,7 +4,7 @@ title: "The Real AI Race Is Diffusion"
 subtitle: "Why the future of AI may belong to the systems that quietly increase human capacity."
 description: "The most important divide in artificial intelligence may not be East versus West, but whether AI is treated as spectacle or infrastructure."
 pubDate: "2026-05-19"
-heroImage: "/images/writing/the-real-ai-race-is-diffusion.png"
+heroImage: "/images/writing/the-real-ai-race-is-diffusion.webp"
 heroAlt: "Abstract interconnected systems and infrastructure lines suggesting distributed intelligence across civic and industrial networks."
 tags: ["Artificial Intelligence", "AI Governance", "Civic Systems"]
 tier: "tier-1"

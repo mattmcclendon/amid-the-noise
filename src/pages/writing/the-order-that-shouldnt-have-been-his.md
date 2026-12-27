@@ -4,7 +4,7 @@ title: "The Order That Shouldn’t Have Been His"
 subtitle: "Authority, identity, and the gap between command and control."
 description: "When institutions become too dependent on symbolic figures, operational legitimacy begins to dissolve around them."
 pubDate: "2026-09-22"
-heroImage: "/images/writing/the-order-that-shouldnt-have-been-his.png"
+heroImage: "/images/writing/the-order-that-shouldnt-have-been-his.webp"
 heroAlt: "A portrait of Jean-Luc Picard beside the silhouette of the Stargazer in an abstract editorial composition"
 tags: ["Systems", "Signal", "Governance"]
 tier: "tier-1"

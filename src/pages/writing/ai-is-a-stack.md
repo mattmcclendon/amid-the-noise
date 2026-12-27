@@ -4,7 +4,7 @@ title: "AI Is a Stack"
 subtitle: "Most conversations start at the surface"
 description: "AI is not a single breakthrough but a layered system. The real decisions sit beneath the interface in how each layer acts and is governed."
 pubDate: "2026-04-28"
-heroImage: "/images/writing/ai-is-a-stack.png"
+heroImage: "/images/writing/ai-is-a-stack.webp"
 heroAlt: "Layered AI stack diagram from classical AI to agentic AI"
 tags: ["Signal", "AI Systems", "Governance"]
 tier: "tier-1"

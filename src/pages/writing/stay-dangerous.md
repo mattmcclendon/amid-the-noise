@@ -4,7 +4,7 @@ title: "Stay Dangerous"
 subtitle: "When adaptation replaces protection"
 description: "When safety disappears, behavior adapts. This piece reads a GlockBoyz track as signal, not spectacle, evidence of systems that have stopped showing up."
 pubDate: "2025-07-20"
-heroImage: "/images/writing/stay-dangerous.png"
+heroImage: "/images/writing/stay-dangerous.webp"
 heroAlt: "A fractured urban landscape with a lone figure moving forward, symbolizing resilience within systemic collapse and absence of institutional support"
 tags: ["Civic Systems", "Signal", "Power"]
 tier: "tier-1"

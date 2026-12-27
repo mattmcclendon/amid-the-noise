@@ -4,7 +4,7 @@ title: "Submitted for Your Consideration…"
 subtitle: "The loss of shared frequency"
 description: "The problem is not attention. It is fragmentation. When signal can no longer cross audiences, meaning stops traveling."
 pubDate: "2026-04-21"
-heroImage: "/images/writing/submitted-for-your-consideration.png"
+heroImage: "/images/writing/submitted-for-your-consideration.webp"
 heroAlt: "Black and white alien landscape under a star-filled sky"
 tags: ["Signal", "Media", "Culture"]
 tier: "tier-1"

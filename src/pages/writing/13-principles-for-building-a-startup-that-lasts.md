@@ -4,7 +4,7 @@ title: "13 Principles for Building a Startup That Lasts"
 subtitle: "Timeless habits that separate survivors from statistics"
 description: "Enduring principles that persist across markets, products, and cycles."
 pubDate: "2025-06-01"
-heroImage: "/images/writing/13-principles-for-building-a-startup-that-lasts.png"
+heroImage: "/images/writing/13-principles-for-building-a-startup-that-lasts.webp"
 heroAlt: "Minimal abstract composition showing a central anchor point with surrounding structures forming around it"
 tags: ["Signal", "Startups", "Execution"]
 tier: "tier-2"

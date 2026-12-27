@@ -4,7 +4,7 @@ title: "Practicing Uncertainty"
 subtitle: "What fiction might teach me that analysis cannot."
 description: "A reflection on defensiveness, analysis, observation, and why I want to begin experimenting with fiction."
 pubDate: "2027-03-18"
-heroImage: "/images/writing/practicing-uncertainty.png"
+heroImage: "/images/writing/practicing-uncertainty.webp"
 heroAlt: "Abstract editorial illustration inspired by uncertainty, observation, and storytelling."
 tags: ["WRITING", "REFLECTION", "PROCESS"]
 tier: "tier-2"

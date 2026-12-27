@@ -4,7 +4,7 @@ title: "Nevertheless, I Persist"
 subtitle: "Refusing the story written for you"
 description: "Persistence is not about proving others wrong. It is about refusing to surrender to the story others assign to you and continuing anyway."
 pubDate: "2025-10-05"
-heroImage: "/images/writing/nevertheless-i-persist.png"
+heroImage: "/images/writing/nevertheless-i-persist.webp"
 heroAlt: "A solitary figure standing calmly while a blurred crowd gestures and shouts behind him"
 tags: ["Reflection", "Recovery", "Identity"]
 tier: "tier-2"

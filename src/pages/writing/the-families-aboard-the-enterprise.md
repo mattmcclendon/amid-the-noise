@@ -4,7 +4,7 @@ title: "The Families Aboard the Enterprise"
 subtitle: "What communities choose to protect when conditions become dangerous"
 description: "The Galaxy-class Enterprise was not merely a warship. It was a floating civilization built around the idea that ordinary life should continue even at the edge of the unknown."
 pubDate: "2027-01-19"
-heroImage: "/images/writing/the-families-aboard-the-enterprise.png"
+heroImage: "/images/writing/the-families-aboard-the-enterprise.webp"
 heroAlt: "A contemplative interpretation of the Enterprise-D traveling through space with illuminated civilian windows visible across the saucer section."
 tags: ["SYSTEMS", "CIVIC-INFRASTRUCTURE", "SCIENCE-FICTION"]
 tier: "tier-1"

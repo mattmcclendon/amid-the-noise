@@ -4,7 +4,7 @@ title: "Healing, Not Blame"
 subtitle: "Ownership as the start of recovery"
 description: "Recovery does not begin with exposing what they did. It begins with taking responsibility for what you allowed, ignored, and chose, and reclaiming your agency from it."
 pubDate: "2025-07-17"
-heroImage: "/images/writing/healing-not-blame.png"
+heroImage: "/images/writing/healing-not-blame.webp"
 heroAlt: "A lone figure walking forward into light while a fragmented silhouette dissolves behind them, symbolizing release, accountability, and personal healing"
 tags: ["Recovery", "Reflection", "Agency"]
 tier: "tier-2"

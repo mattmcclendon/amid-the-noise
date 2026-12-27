@@ -4,7 +4,7 @@ title: "When Decisions Move Faster Than Responsibility"
 subtitle: "AI, settlement rails, and the part of the system that won’t disappear"
 description: "As AI accelerates decisions and faster settlement rails move money in seconds, who investigates mistakes and carries the loss?"
 pubDate: "2027-01-28"
-heroImage: "/images/writing/when-decisions-move-faster-than-responsibility.png"
+heroImage: "/images/writing/when-decisions-move-faster-than-responsibility.webp"
 heroAlt: "Abstract system diagram showing two opposing forces compressing toward a narrow center point, representing decision acceleration and settlement finality"
 tags: ["Decision Systems", "AI", "Finance"]
 tier: "tier-2"

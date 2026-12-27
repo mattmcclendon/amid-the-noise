@@ -4,7 +4,7 @@ title: "You Don’t Have to Meet Me Everywhere"
 subtitle: "Love became easier once I stopped asking one person to carry every part of me."
 description: "A reflection on intellectual loneliness, writing, recovery, and learning to let people be fully themselves."
 pubDate: "2027-02-14"
-heroImage: "/images/writing/you-dont-have-to-meet-me-everywhere.png"
+heroImage: "/images/writing/you-dont-have-to-meet-me-everywhere.webp"
 heroAlt: "Abstract editorial illustration about connection, writing, and emotional distribution."
 tags: ["RELATIONSHIPS", "RECOVERY", "REFLECTION"]
 tier: "tier-1"

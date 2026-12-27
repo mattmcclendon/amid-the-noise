@@ -5,7 +5,7 @@ subtitle: "Expert workflows, in-canvas diagnostics, and early machine learning e
 description: "Engineers using Cadence Virtuoso could work from memory until a constraint check sent them away from the layout and into a separate form. I helped define interaction standards across the Virtuoso tools and explored how to bring diagnostic information back to the circuit element an engineer was inspecting."
 company: "Cadence Design Systems"
 pubDate: "2015-06-15"
-heroImage: "/images/writing/field-study-cadence.png"
+heroImage: "/images/writing/field-study-cadence.webp"
 heroAlt: "Abstract semiconductor visualization with layered circuit structures and spatial design systems"
 tags: ["Field Studies", "Complex Systems", "Enterprise Tooling", "Design Systems"]
 ---

@@ -4,7 +4,7 @@ title: "Beam Me Up"
 subtitle: "Why adults still need places where imagination is allowed to breathe."
 description: "A reflection on cosplay, world-building, imagination, and the quiet human need to keep playing make-believe as adults."
 pubDate: "2027-03-04"
-heroImage: "/images/writing/beam-me-up.png"
+heroImage: "/images/writing/beam-me-up.webp"
 heroAlt: "A smiling man in a red science-fiction uniform against a soft cosmic backdrop."
 tags: ["IMAGINATION", "CULTURE", "MEMORY"]
 tier: "tier-1"

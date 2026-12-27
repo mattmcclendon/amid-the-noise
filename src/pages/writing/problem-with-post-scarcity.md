@@ -4,7 +4,7 @@ title: "The Problem With Post-Scarcity"
 subtitle: "Thought Experiment"
 description: "When survival is solved, significance becomes the question."
 pubDate: "2026-05-18"
-heroImage: "/images/writing/problem-with-post-scarcity.png"
+heroImage: "/images/writing/problem-with-post-scarcity.webp"
 heroAlt: "A solitary figure overlooking a prosperous city where every material need has been met"
 tags: ["Thought Experiments", "Aurelia Reach", "Post-Scarcity", "Significance"]
 tier: "tier-1"

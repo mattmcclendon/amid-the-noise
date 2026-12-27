@@ -4,7 +4,7 @@ title: "The Radical Kindness of Baking"
 subtitle: "On craftsmanship, generosity, and the quiet joy of rooting for one another."
 description: "Returning to The Great British Bake Off after years away, I found myself rooting for every baker and wishing I could carry some of that generosity into my own life."
 pubDate: "2027-01-03"
-heroImage: "/images/writing/the-radical-kindness-of-baking.png"
+heroImage: "/images/writing/the-radical-kindness-of-baking.webp"
 heroAlt: "A slice cut from a golden hand-raised pie reveals a checkerboard filling beneath a pastry rose and leaves."
 tags: ["Reflection", "Television", "Craftsmanship"]
 tier: "tier-1"

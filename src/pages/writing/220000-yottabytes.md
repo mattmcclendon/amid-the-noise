@@ -4,7 +4,7 @@ title: "220,000 Yottabytes"
 subtitle: "A number beyond storage. A question of what it means to be human."
 description: "A speculative transporter calculation becomes a reflection on human complexity, institutional compression, and the distance between a person and the data used to represent them."
 pubDate: "2027-05-06"
-heroImage: "/images/writing/220000-yottabytes.png"
+heroImage: "/images/writing/220000-yottabytes.webp"
 heroAlt: "A human figure dissolving into a dense stream of particles between two architectural transport terminals."
 tags: ["Technology", "Humanity", "Systems Thinking"]
 tier: "tier-1"

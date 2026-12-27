@@ -4,7 +4,7 @@ title: "The Aesthetics of Inevitability"
 subtitle: "What Bad Blood revealed about power, pride, and manufactured significance"
 description: "Theranos was not simply a fraud. It was a story about what happens when narrative gravity becomes stronger than verification."
 pubDate: "2026-11-22"
-heroImage: "/images/writing/the-aesthetics-of-inevitability.png"
+heroImage: "/images/writing/the-aesthetics-of-inevitability.webp"
 heroAlt: "An abstract editorial composition of fragmented laboratory systems and staged corporate symbolism"
 tags: ["Signal", "Systems", "Leadership"]
 tier: "tier-1"

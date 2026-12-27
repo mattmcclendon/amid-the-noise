@@ -5,7 +5,7 @@ subtitle: "Designing and shipping human oversight at Automation Anywhere"
 description: "When IQ Bot moved invoice extraction from fixed templates to probabilistic models, high-confidence errors became harder to catch than outright failures. I designed both sides of the oversight architecture: an operator queue that held unverified records out of downstream systems, and an administrator cockpit connected to Control Center alerts that surfaced recurring field failures for model tuning."
 company: "Automation Anywhere"
 pubDate: "2020-10-15"
-heroImage: "/images/writing/field-study-automation-anywhere.png"
+heroImage: "/images/writing/field-study-automation-anywhere.webp"
 heroAlt: "Abstract automation workflows intersecting with human oversight and adaptive systems"
 tags: ["Field Studies", "AI Systems", "Enterprise Automation", "Human-in-the-Loop"]
 tier: "tier-1"

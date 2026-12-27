@@ -4,7 +4,7 @@ title: "Borrowed Time, Fragile Hearts"
 subtitle: "Reset versus recovery"
 description: "The Lazarus logic is not only science fiction. It reflects a pattern of living on borrowed time, where survival postpones change instead of transforming it."
 pubDate: "2025-09-01"
-heroImage: "/images/writing/borrowed-time-fragile-hearts.png"
+heroImage: "/images/writing/borrowed-time-fragile-hearts.webp"
 heroAlt: "A surreal, fractured landscape resembling a looping horizon."
 tags: ["Reflection", "Recovery", "Systems Thinking"]
 tier: "tier-2"

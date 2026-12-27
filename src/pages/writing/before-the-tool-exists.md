@@ -4,7 +4,7 @@ title: "Before the Tool Exists"
 subtitle: "How much of what we call intuitive have we simply learned?"
 description: "A field study from Evernote on how learned behavior shapes interface expectations, and why familiarity is often mistaken for clarity."
 pubDate: "2026-11-03"
-heroImage: "/images/writing/before-the-tool-exists-v2.png"
+heroImage: "/images/writing/before-the-tool-exists-v2.webp"
 heroWidth: 1920
 heroHeight: 1080
 heroAlt: "A blue handprint and overlapping watercolor circles beside the title and subtitle on cream paper."

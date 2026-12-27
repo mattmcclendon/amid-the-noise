@@ -4,7 +4,7 @@ title: "The Civic Threshold"
 subtitle: "Signals of strain, paths to repair"
 description: "Systems rarely fail at once. They drift through infrastructure decay, misaligned incentives, and eroding memory, then recover through deliberate maintenance and aligned purpose."
 pubDate: "2025-12-18"
-heroImage: "/images/writing/the-civic-threshold.png"
+heroImage: "/images/writing/the-civic-threshold.webp"
 heroAlt: "An aging freight train on weathered tracks near a hazy industrial skyline"
 tags: ["Civic Systems", "Systems Thinking", "Policy"]
 tier: "tier-1"

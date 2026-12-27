@@ -4,7 +4,7 @@ title: "The Pool & the Fence"
 subtitle: "Belonging and Babel"
 description: "What divides us is rarely distance. It is the language we use to describe where we stand, and who gets to understand it."
 pubDate: "2025-10-26"
-heroImage: "/images/writing/the-pool-and-the-fence.png"
+heroImage: "/images/writing/the-pool-and-the-fence.webp"
 heroAlt: "Two adjacent pools divided by a wooden fence, one worn and muted, the other clean and minimal"
 tags: ["Civic Systems", "Language", "Reflection"]
 tier: "tier-2"

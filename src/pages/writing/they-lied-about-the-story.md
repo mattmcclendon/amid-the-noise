@@ -4,7 +4,7 @@ title: "They Lied About the Story"
 subtitle: "Narrative as a continuation of control"
 description: "Abuse does not end with silence. It often continues through narrative, shaping perception to preserve the abuser’s identity while erasing the lived reality of the survivor."
 pubDate: "2025-07-18"
-heroImage: "/images/writing/they-lied-about-the-story.png"
+heroImage: "/images/writing/they-lied-about-the-story.webp"
 heroAlt: "A fractured mask and shadowed figure against an open horizon, symbolizing the divide between public narrative and private truth"
 tags: ["Recovery", "Relationships", "Psychology"]
 tier: "tier-1"

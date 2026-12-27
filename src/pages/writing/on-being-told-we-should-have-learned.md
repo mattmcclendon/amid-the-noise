@@ -4,7 +4,7 @@ title: "On Being Told We Should Have Learned"
 subtitle: "When language normalizes harm"
 description: "Moral drift rarely announces itself. It arrives in calm sentences, delivered without urgency, until implication replaces command."
 pubDate: "2026-01-18"
-heroImage: "/images/writing/on-being-told-we-should-have-learned.png"
+heroImage: "/images/writing/on-being-told-we-should-have-learned.webp"
 heroAlt: "A minimalist pale landscape with a wall casting a long shadow and faint quotation marks"
 tags: ["Civic Systems", "Power", "Language"]
 tier: "tier-2"

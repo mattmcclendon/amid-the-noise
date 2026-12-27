@@ -4,7 +4,7 @@ title: "Ellipses and Proof: A Family Method"
 subtitle: "Truth carried across generations"
 description: "Across generations and continents, one method endures: measure carefully, state plainly, and honor the shape truth actually takes."
 pubDate: "2025-09-26"
-heroImage: "/images/writing/ellipses-and-proof-a-family-method.png"
+heroImage: "/images/writing/ellipses-and-proof-a-family-method.webp"
 heroAlt: "A lone figure standing between faint historical scenes with an abstract orbital diagram above"
 tags: ["Reflection", "Lineage", "Systems Thinking"]
 tier: "tier-1"

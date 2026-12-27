@@ -4,7 +4,7 @@ title: "The Companies That Forgot"
 subtitle: "Why modern institutions increasingly feel unstable."
 description: "Modern institutions increasingly behave like systems suffering from identity crises while society depends on them for continuity, trust, and shared perception."
 pubDate: "2027-04-27"
-heroImage: "/images/writing/the-companies-that-forgot.png"
+heroImage: "/images/writing/the-companies-that-forgot.webp"
 heroAlt: "Abstract structural forms and drifting network geometry representing institutional instability and philosophical drift."
 tags: ["SYSTEMS", "INFRASTRUCTURE", "TECHNOLOGY"]
 dropcap: true

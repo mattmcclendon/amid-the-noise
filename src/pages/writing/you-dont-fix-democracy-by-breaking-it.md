@@ -4,7 +4,7 @@ title: "You Don’t Fix Democracy by Breaking It"
 subtitle: "Process as the safeguard"
 description: "Efforts to correct unfairness by manipulating process undermine the system itself. This piece examines why integrity in governance must hold, even under pressure."
 pubDate: "2025-10-25"
-heroImage: "/images/writing/you-dont-fix-democracy-by-breaking-it.png"
+heroImage: "/images/writing/you-dont-fix-democracy-by-breaking-it.webp"
 heroAlt: "A hand holding a pen poised over a map, about to redraw a boundary line"
 tags: ["Civic Systems", "Governance", "Signal"]
 tier: "tier-1"

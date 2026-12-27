@@ -4,7 +4,7 @@ title: "What Gets Found"
 subtitle: "How small features shape discovery"
 description: "Systems don’t need to tell you what to choose. They only need to make some things easier to find than others."
 pubDate: "2026-07-16"
-heroImage: "/images/writing/what-gets-found.png"
+heroImage: "/images/writing/what-gets-found.webp"
 heroAlt: "Minimal composition with structured space and subtle archival texture"
 tags: ["signal", "decision systems", "filtering"]
 tier: "tier-1"

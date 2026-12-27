@@ -4,7 +4,7 @@ title: "Worlds Without Blue Skies"
 subtitle: "Science fiction lives somewhere between science and emotional survivability."
 description: "A reflection on alien worlds, environmental psychology, and the possibility that reality may be stranger than science fiction prepares us to imagine."
 pubDate: "2027-02-25"
-heroImage: "/images/writing/worlds-without-blue-skies.png"
+heroImage: "/images/writing/worlds-without-blue-skies.webp"
 heroAlt: "An alien landscape beneath dim atmospheric light and an unfamiliar sky."
 tags: ["SCIENCE-FICTION", "SCIENCE", "CULTURE"]
 tier: "tier-1"

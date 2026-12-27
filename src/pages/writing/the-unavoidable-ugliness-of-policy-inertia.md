@@ -4,7 +4,7 @@ title: "The Unavoidable Ugliness of Policy Inertia"
 subtitle: "When systems protect themselves"
 description: "Policy inertia is not delay. It is architecture, feedback loops that preserve familiar failure over uncertain reform."
 pubDate: "2025-11-02"
-heroImage: "/images/writing/the-unavoidable-ugliness-of-policy-inertia.png"
+heroImage: "/images/writing/the-unavoidable-ugliness-of-policy-inertia.webp"
 heroAlt: "Pre-dawn street in San Francisco’s Tenderloin, dim and quiet before sunrise, with wet pavement and faint artificial light suggesting motion without progress"
 tags: ["Civic Systems", "Governance", "Signal"]
 tier: "tier-1"

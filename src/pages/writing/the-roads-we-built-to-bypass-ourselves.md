@@ -4,7 +4,7 @@ title: "The Roads We Built to Bypass Ourselves"
 subtitle: "What disappeared when America stopped driving through towns"
 description: "A reflection on Route 66, WPA bridges, interstate highways, and the quiet transformation of American civic life."
 pubDate: "2027-01-24"
-heroImage: "/images/writing/the-roads-we-built-to-bypass-ourselves.png"
+heroImage: "/images/writing/the-roads-we-built-to-bypass-ourselves.webp"
 heroAlt: "An aging steel truss bridge crossing a river at dusk in western Oklahoma"
 tags: ["INFRASTRUCTURE", "SYSTEMS", "MEMORY"]
 tier: "tier-1"

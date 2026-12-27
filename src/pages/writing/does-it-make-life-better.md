@@ -4,7 +4,7 @@ title: "Does It Make Life Better?"
 subtitle: "What writing Queen’s Triad taught me about stories, systems, and the kind of mystery I want to write."
 description: "Writing Queen’s Triad revealed how competent people, incomplete understanding, and one persistent question became the storytelling engine I had been looking for."
 pubDate: "2026-08-28"
-heroImage: "/images/writing/does-it-make-life-better.png"
+heroImage: "/images/writing/does-it-make-life-better.webp"
 heroAlt: "Three Starfleet officers examine handheld instruments on an alien landscape beneath a green beam and an orange sky."
 tags: ["Signal", "Systems Thinking", "Writing"]
 tier: "tier-1"

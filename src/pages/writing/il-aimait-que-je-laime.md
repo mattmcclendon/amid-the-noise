@@ -4,7 +4,7 @@ title: "Il aimait que je l’aime"
 subtitle: "A poem about the difference between being loved and being needed."
 description: "A poem about recognition, asymmetry, and the moment clarity becomes mercy."
 pubDate: "2027-05-13"
-heroImage: "/images/writing/il-aimit-que-je-laime.png"
+heroImage: "/images/writing/il-aimit-que-je-laime.webp"
 heroAlt: "A French-language poem about love, clarity, and self-possession."
 tags: ["Poetry", "Relationships", "Self-Discovery"]
 tier: "tier-3"

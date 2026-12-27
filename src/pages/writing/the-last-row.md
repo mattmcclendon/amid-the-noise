@@ -4,7 +4,7 @@ title: "The Last Row"
 subtitle: "Where the periodic table stops feeling settled"
 description: "A reflection on the outer edge of the periodic table, where certainty gives way to instability, probability, and the unfinished frontier of modern physics."
 pubDate: "2027-01-26"
-heroImage: "/images/writing/the-last-row.png"
+heroImage: "/images/writing/the-last-row.webp"
 heroAlt: "An abstract interpretation of the far edge of the periodic table fading into uncertainty."
 tags: ["SCIENCE", "SYSTEMS", "SIGNAL"]
 tier: "tier-1"

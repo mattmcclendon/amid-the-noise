@@ -4,7 +4,7 @@ title: "From Prompt Engineering to Hermeneutic Prompting"
 subtitle: "How an open question survives revision and review"
 description: "How an AI response can prompt someone to reconsider a request, and how an unresolved question can survive edits and reach the person approving the work."
 pubDate: "2026-12-09"
-heroImage: "/images/papers/hermeneutic-prompting/hero.png"
+heroImage: "/images/papers/hermeneutic-prompting/hero.webp"
 heroAlt: "From Prompt Engineering to Hermeneutic Prompting. How an open question survives revision and review. A person pauses at a fork in a path through misty hills."
 heroWidth: 1717
 heroHeight: 916
@@ -70,8 +70,8 @@ I use *hermeneutic prompting* to describe the practice of working through that m
 An exchange can move between the two practices. If I decide that the purpose of writing is to recognize the team's work, I can ask for a revision and evaluate how well it serves that purpose. I might also decide that the note has no clear purpose and set it aside. In either case, a record of which wording I preferred would tell you very little about what I had worked out.
 
 <figure class="hp-figure" id="figure-1">
-  <a href="/images/papers/hermeneutic-prompting/figure-1.png" aria-label="Open Figure 1 at full size"><img src="/images/papers/hermeneutic-prompting/figure-1.png" width="2280" height="1230" alt="The note is clear. Prompt optimization asks how to shorten it while retaining essential details. Interpretive inquiry asks what sending it asks of colleagues and whether to send it." loading="lazy" decoding="async" /></a>
-  <figcaption>Figure 1. Two ways to read the same draft. A revised purpose can prompt a fresh round of editing. It can also give the writer a reason to stop. <a href="/images/papers/hermeneutic-prompting/figure-1.png">Open full-size figure</a>.</figcaption>
+  <a href="/images/papers/hermeneutic-prompting/figure-1.webp" aria-label="Open Figure 1 at full size"><img src="/images/papers/hermeneutic-prompting/figure-1.webp" width="2280" height="1230" alt="The note is clear. Prompt optimization asks how to shorten it while retaining essential details. Interpretive inquiry asks what sending it asks of colleagues and whether to send it." loading="lazy" decoding="async" /></a>
+  <figcaption>Figure 1. Two ways to read the same draft. A revised purpose can prompt a fresh round of editing. It can also give the writer a reason to stop. <a href="/images/papers/hermeneutic-prompting/figure-1.webp">Open full-size figure</a>.</figcaption>
 </figure>
 
 There is a familiar objection here. A colleague could have written the draft, and I might have had precisely the same reaction. I might have had it reading my own first attempt.
@@ -154,8 +154,8 @@ Reopening asks the same question again when its earlier disposition is in doubt.
 Brush and Bargeron (2001) examined how to keep an annotation attached to the appropriate passage as a document changes. Consider what happens here if the designer replaces *Expired* with *Inactive*. The question still concerns the status field. An implementation that associates the question only with the original word could lose it at precisely the moment the designer begins working through the issue.
 
 <figure class="hp-figure" id="figure-2">
-  <a href="/images/papers/hermeneutic-prompting/figure-2.png" aria-label="Open Figure 2 at full size"><img src="/images/papers/hermeneutic-prompting/figure-2.png" width="2280" height="1230" alt="Expired becomes Ended, then Inactive. The version history confirms a successor. Whether the agreement is in force remains open pending a termination check." loading="lazy" decoding="async" /></a>
-  <figcaption>Figure 2. One field becomes two. The proposed view links both questions to the wording that prompted them. Each can be reviewed separately. <a href="/images/papers/hermeneutic-prompting/figure-2.png">Open full-size figure</a>.</figcaption>
+  <a href="/images/papers/hermeneutic-prompting/figure-2.webp" aria-label="Open Figure 2 at full size"><img src="/images/papers/hermeneutic-prompting/figure-2.webp" width="2280" height="1230" alt="Expired becomes Ended, then Inactive. The version history confirms a successor. Whether the agreement is in force remains open pending a termination check." loading="lazy" decoding="async" /></a>
+  <figcaption>Figure 2. One field becomes two. The proposed view links both questions to the wording that prompted them. Each can be reviewed separately. <a href="/images/papers/hermeneutic-prompting/figure-2.webp">Open full-size figure</a>.</figcaption>
 </figure>
 
 A useful test comes a week later. Someone discovers that the replacement version was withdrawn. The question about whether the earlier version was replaced can now be reopened. The question about whether the agreement remains in force was open all along.

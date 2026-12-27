@@ -5,7 +5,7 @@ subtitle: "Holding uncertainty past the point of comfort"
 description: "The hardest distinction to maintain in practice is the difference between having enough information to take the next step and having enough information to settle the question."
 pubDate: "2026-06-28"
 revised: true
-heroImage: "/images/writing/reclaiming-signal.png"
+heroImage: "/images/writing/reclaiming-signal.webp"
 heroAlt: "A narrow maritime channel with several ships aligned in formation while one vessel subtly diverges from the path, suggesting quiet deviation within constraint."
 tags: ["Signal", "Systems Thinking", "Decision Design"]
 tier: "tier-1"

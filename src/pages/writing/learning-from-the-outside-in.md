@@ -4,7 +4,7 @@ title: "Learning From the Outside In"
 subtitle: "Capability starts at the threshold"
 description: "Capability isn’t given. It’s entered. A reflection on learning, access, and the moment unfamiliar becomes possible."
 pubDate: "2025-11-20"
-heroImage: "/images/writing/learning-from-the-outside-in.png"
+heroImage: "/images/writing/learning-from-the-outside-in.webp"
 heroAlt: "A soft watercolor skyline seen through a window, with a quiet interior in the foreground"
 tags: ["Reflection", "Growth", "Learning"]
 tier: "tier-2"

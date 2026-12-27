@@ -4,7 +4,7 @@ title: "The Comfort of Incomplete Things"
 subtitle: "Some truths can be real even if they never end."
 description: "A reflection on irrational numbers, human approximation, and why some of the most important things in life cannot be completed."
 pubDate: "2027-03-14"
-heroImage: "/images/writing/the-comfort-of-incomplete-things.png"
+heroImage: "/images/writing/the-comfort-of-incomplete-things.webp"
 heroAlt: "An abstract geometric spiral fading outward across a pale field."
 tags: ["SYSTEMS", "MATHEMATICS", "PHILOSOPHY"]
 tier: "tier-1"

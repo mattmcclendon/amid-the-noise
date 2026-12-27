@@ -4,7 +4,7 @@ title: "Single Point of Failure"
 subtitle: "The danger of becoming only one thing."
 description: "A reflection on institutional identity, local belonging, and the danger of becoming only one thing."
 pubDate: "2027-03-09"
-heroImage: "/images/writing/single-point-of-failure.png"
+heroImage: "/images/writing/single-point-of-failure.webp"
 heroAlt: "A minimalist composition featuring a black baseball cap against a geometric background."
 tags: ["IDENTITY", "SYSTEMS", "CULTURE"]
 tier: "tier-1"

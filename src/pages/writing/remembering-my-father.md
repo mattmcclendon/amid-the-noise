@@ -4,7 +4,7 @@ title: "Remembering My Father"
 subtitle: "The older I get, the younger he seems."
 description: "A Christmas photograph, a vote center, and the realization that my father was younger than I am today."
 pubDate: "2027-07-11"
-heroImage: "/images/writing/remembering-my-father.png"
+heroImage: "/images/writing/remembering-my-father.webp"
 heroAlt: "A reflection on a father, memory, and the passage of time."
 tags: ["Family", "Memory", "Reflection"]
 tier: "tier-1"

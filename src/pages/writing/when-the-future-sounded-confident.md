@@ -4,7 +4,7 @@ title: "When the Future Sounded Confident"
 subtitle: "A reflection on Concorde, ambition, and the shrinking horizon of modern imagination."
 description: "Concorde represented more than supersonic travel. It reflected a civilization still willing to pursue difficult and extraordinary things."
 pubDate: "2027-01-10"
-heroImage: "/images/writing/when-the-future-sounded-confident.png"
+heroImage: "/images/writing/when-the-future-sounded-confident.webp"
 heroAlt: "Concorde climbing into dawn above the curvature of Earth."
 tags: ["Concorde", "Systems", "Modernity"]
 tier: "tier-2"

@@ -4,7 +4,7 @@ title: "Anecdotal Evidence"
 subtitle: "What stories reveal that metrics cannot."
 description: "A year after working a Santa Clara County vote center, I found myself thinking less about procedures and more about the stories that revealed what those procedures felt like."
 pubDate: "2027-05-25"
-heroImage: "/images/writing/anecdotal-evidence.png"
+heroImage: "/images/writing/anecdotal-evidence.webp"
 heroAlt: "Abstract illustration representing people, stories, and civic systems."
 tags: ["Elections", "Civic Systems", "Trust"]
 tier: "tier-1"

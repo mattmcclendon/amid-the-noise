@@ -4,7 +4,7 @@ title: "Designing the Collaborative Surface"
 subtitle: "Composing Teams That Can Produce What No Individual Could Create Alone"
 description: "A design philosophy for composing distinct capabilities, shared vernacular, governance, and facilitation into collaborative surfaces that produce stronger decisions and better products."
 pubDate: "2026-07-15"
-heroImage: "/images/writing/designing-the-collaborative-surface.png"
+heroImage: "/images/writing/designing-the-collaborative-surface.webp"
 heroAlt: "Distinct technical, behavioral, visual, and organizational systems converging on an architectural working surface beneath the title Designing the Collaborative Surface."
 tags: ["Design Management", "Leadership", "Systems Thinking", "Workshop Facilitation"]
 tier: "tier-1"

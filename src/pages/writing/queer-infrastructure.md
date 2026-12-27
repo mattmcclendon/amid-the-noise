@@ -4,7 +4,7 @@ title: "Queer Infrastructure"
 subtitle: "Before discoverability became ordinary."
 description: "Queer people once built connection from symbols, phone lines, bookstores, VHS tapes, and the fragile systems that made recognition possible."
 pubDate: "2027-04-18"
-heroImage: "/images/writing/queer-infrastructure.png"
+heroImage: "/images/writing/queer-infrastructure.webp"
 heroAlt: "A SILENCE=DEATH sticker with a pink triangle, two VHS tapes and a handwritten list of bulletin boards."
 tags: ["identity", "community", "technology"]
 tier: "tier-1"

@@ -4,7 +4,7 @@ title: "Across the Street"
 subtitle: "Invisible boundaries can be louder than marked ones."
 description: "A broken window revealed something else."
 pubDate: "2027-05-23"
-heroImage: "/images/writing/across-the-street.png"
+heroImage: "/images/writing/across-the-street.webp"
 heroAlt: "A city street separating two communities that can see each other but no longer fully recognize one another."
 tags: ["Community", "Trust", "Belonging"]
 tier: "tier-1"

@@ -4,7 +4,7 @@ title: "Blackjack"
 subtitle: "What we risk when we stay"
 description: "Every moment we stay is another hand played, and another chance to walk away."
 pubDate: "2025-10-04"
-heroImage: "/images/writing/blackjack.png"
+heroImage: "/images/writing/blackjack.webp"
 heroAlt: "Two playing cards resting on a pale surface in a minimalist composition"
 tags: ["Reflection", "Recovery", "Poetry"]
 tier: "tier-3"

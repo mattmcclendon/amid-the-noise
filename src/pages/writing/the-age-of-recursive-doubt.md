@@ -4,7 +4,7 @@ title: "The Age of Recursive Doubt"
 subtitle: "What happens when nobody trusts the people responsible for closing uncertainty."
 description: "Modern citizens increasingly perform fragments of intelligence work without the safeguards intelligence work normally requires. This essay explores what happens when institutions lose the ability to close uncertainty with legitimacy."
 pubDate: "2027-04-13"
-heroImage: "/images/writing/the-age-of-recursive-doubt.png"
+heroImage: "/images/writing/the-age-of-recursive-doubt.webp"
 heroAlt: "Abstract network lines dissolving into layered interference patterns against a warm neutral background"
 tags: ["Signal", "Governance", "Systems Thinking"]
 tier: "tier-1"

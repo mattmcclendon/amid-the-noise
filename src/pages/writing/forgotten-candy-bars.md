@@ -4,7 +4,7 @@ title: "Forgotten Candy Bars"
 subtitle: "Artifacts from previous lives."
 description: "A reflection on Zero bars, memory, relapse, Oklahoma, and the strange things the brain reaches for when trying to find its way back to itself."
 pubDate: "2027-04-11"
-heroImage: "/images/writing/forgotten-candy-bars.png"
+heroImage: "/images/writing/forgotten-candy-bars.webp"
 heroAlt: "A silver Zero wrapper among rows of candy bars on a store shelf beside the title Forgotten Candy Bars."
 tags: ["Memory", "Recovery", "Reflection"]
 tier: "tier-2"

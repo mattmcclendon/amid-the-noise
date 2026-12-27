@@ -4,7 +4,7 @@ title: "Half-Presence"
 subtitle: "Some absences arrive slowly."
 description: "A reflection on addiction, professional absence, and the delayed realization that instability rarely harms only the person carrying it."
 pubDate: "2027-04-08"
-heroImage: "/images/writing/half-presence.png"
+heroImage: "/images/writing/half-presence.webp"
 heroAlt: "A figure seen from behind fades into an empty office overlooking a city at sunset."
 tags: ["Recovery", "Continuity", "Systems Thinking"]
 tier: "tier-1"
