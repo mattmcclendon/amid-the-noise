@@ -33,7 +33,7 @@ const {
 const Heading = productDetail ? 'h4' : 'h3';
 ---
 
-<article class="featured-publication">
+<article class:list={['featured-publication', { spotlight: productDetail }]}>
   <a class="featured-link" href={href} aria-labelledby="featured-publication-title">
     <div class:list={['featured-hero', { 'product-detail': productDetail }]}>
       <img
@@ -53,7 +53,9 @@ const Heading = productDetail ? 'h4' : 'h3';
       </p>
       <p class="featured-description">{description}</p>
       {tags && tags.length > 0 && <ContentTags tags={tags} />}
-      <span class:list={['featured-read', { 'with-tags': tags?.length }]} aria-hidden="true">Read {format === 'Case Study' ? 'the case study' : format === 'Essay' ? 'the essay' : format === 'Field Study' ? 'the field study' : 'the paper'} →</span>
+      {!productDetail && (
+        <span class="featured-read" aria-hidden="true">Read {format === 'Case Study' ? 'the case study' : format === 'Essay' ? 'the essay' : format === 'Field Study' ? 'the field study' : 'the paper'} →</span>
+      )}
     </div>
   </a>
 </article>
@@ -142,9 +144,9 @@ const Heading = productDetail ? 'h4' : 'h3';
     color: var(--text);
   }
 
-  .featured-read.with-tags {
-    display: block;
-    margin-top: 12px;
+  .spotlight:hover,
+  .spotlight:focus-within {
+    border-color: var(--accent);
   }
 
   .featured-read {
