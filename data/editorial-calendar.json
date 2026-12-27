@@ -4682,20 +4682,20 @@
   },
   {
     "pubDate": "2026-12-27",
-    "title": "Finding Meaning Amid the Noise",
-    "subtitle": "Patterns become visible when you spend enough time paying attention.",
-    "slug": "finding-meaning-amid-the-noise",
-    "description": "A reflection on writing, systems, memory, and the slow emergence of meaning through repeated observation.",
+    "title": "Finding Meaning From Amid the Noise",
+    "subtitle": "Thirty years of experience and an unfinished conversation.",
+    "slug": "finding-meaning-from-amid-the-noise",
+    "description": "Interviewing myself about thirty years of design work has helped me discover connections I missed the first time around and reminded me how much I miss a good argument over coffee.",
     "tags": [
       "Signal",
       "Reflection",
-      "Systems"
+      "Writing"
     ],
     "tier": "tier-1",
-    "heroImage": "/images/writing/finding-meaning-amid-the-noise.png",
-    "heroAlt": "Abstract lines and scattered points slowly converging into visible structure against a pale winter background.",
-    "url": "https://amidthenoise.com/writing/finding-meaning-amid-the-noise",
-    "status": "Scheduled"
+    "heroImage": "/images/writing/finding-meaning-from-amid-the-noise.webp",
+    "heroAlt": "Finding Meaning From Amid the Noise beside a vintage silver desktop microphone and a faint audio waveform.",
+    "url": "https://amidthenoise.com/writing/finding-meaning-from-amid-the-noise",
+    "status": "Published"
   },
   {
     "pubDate": "2026-12-29",

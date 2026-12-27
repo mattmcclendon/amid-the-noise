@@ -2,6 +2,16 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/writing/finding-meaning-amid-the-noise/",
+      "destination": "/writing/finding-meaning-from-amid-the-noise/",
+      "permanent": true
+    },
+    {
+      "source": "/writing/finding-meaning-amid-the-noise",
+      "destination": "/writing/finding-meaning-from-amid-the-noise/",
+      "permanent": true
+    },
+    {
       "source": "/writing/the-founders-north-star/",
       "destination": "/writing/three-customers-three-solutions-one-problem/",
       "permanent": true
