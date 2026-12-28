@@ -1,6 +1,10 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
+    {"source": "/writing/inside-my-design-organization/", "destination": "/writing/inside-a-design-organization/", "permanent": true},
+    {"source": "/writing/inside-my-design-organization", "destination": "/writing/inside-a-design-organization/", "permanent": true},
+    {"source": "/images/writing/inside-my-design-organization.webp", "destination": "/images/writing/inside-a-design-organization.webp", "permanent": true},
+
     {"source":"/images/writing/designing-dignity.png","destination":"/images/writing/designing-dignity.webp","permanent":true},
     {"source":"/images/writing/frontier-day-and-civic-trust.png","destination":"/images/writing/frontier-day-and-civic-trust.webp","permanent":true},
     {"source":"/images/pages/atn-home-001.png","destination":"/images/pages/atn-home-001.webp","permanent":true},

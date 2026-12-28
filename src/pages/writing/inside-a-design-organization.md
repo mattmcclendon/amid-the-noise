@@ -1,10 +1,10 @@
 ---
 layout: "../../layouts/PublicationLayout.astro"
-title: "Inside My Design Organization"
+title: "Inside a Design Organization"
 subtitle: "How we made the work visible."
 description: "At Autodesk, we covered eight-foot sheets of Gatorboard with workflows and competing designs so people could see what went into a handful of buttons."
 pubDate: "2026-10-23"
-heroImage: "/images/writing/inside-my-design-organization.webp"
+heroImage: "/images/writing/inside-a-design-organization.webp"
 heroAlt: "Two tall Gatorboards covered in workflow diagrams, wireframes and voting dots beside an office chair."
 tags: ["Design", "Leadership", "Systems"]
 tier: "tier-1"
