@@ -4749,6 +4749,23 @@
     "status": "Published"
   },
   {
+    "pubDate": "2026-12-28",
+    "title": "Before the Family Group Chat",
+    "subtitle": "Designing a private social network in 1999.",
+    "slug": "supergroups",
+    "description": "I hand-coded a refrigerator for SuperFamily in 1999. Rebuilding it from archived HTML made me wonder how many of our family websites had a membership of one.",
+    "tags": [
+      "Field Studies",
+      "Interaction Design",
+      "Early Web"
+    ],
+    "tier": "tier-1",
+    "heroImage": "/images/writing/field-study-supergroups.webp",
+    "heroAlt": "Before the Family Group Chat beside a beige CRT monitor displaying a mint green refrigerator with two yellow notes in a vintage browser.",
+    "url": "https://amidthenoise.com/writing/field-studies/supergroups",
+    "status": "Published"
+  },
+  {
     "pubDate": "2026-12-29",
     "title": "Toy Story",
     "subtitle": "And the stories we tell ourselves about being important.",

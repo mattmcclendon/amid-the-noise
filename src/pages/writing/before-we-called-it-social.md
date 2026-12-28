@@ -22,7 +22,7 @@ We spent a good deal of time in those days discussing the implications of three 
 
 SuperFamily had a relatively straightforward answer to the first question. The name of the product pretty much gave it away.
 
-One of the more interesting engagements we had at SuperGroups involved working with the United States Department of Defense on a version of SuperFamily for the families of deployed service members. I have always appreciated the suitability of a household refrigerator as a communication device for someone who might be six thousand miles from his kitchen.
+I remember frequent discussions at <a href="/writing/field-studies/supergroups/">SuperGroups</a> about the possibility of providing a version of SuperFamily to the United States Department of Defense for families of deployed service members. I wasn’t involved in those discussions and have no idea how far they progressed. I have always appreciated the suitability of a household refrigerator as a communication device for someone who might be six thousand miles from his kitchen.
 
 A few years later, I became [Friendster’s first designer](/writing/field-studies/friendster/).
 
