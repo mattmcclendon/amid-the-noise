@@ -4,8 +4,8 @@ title: "The Player-Coach"
 subtitle: "What a design organization needs from its leader."
 description: "At CA Technologies, I often designed the first version of a product and then hired someone who was free to rethink it. How do you know when to step aside?"
 pubDate: "2026-11-20"
-heroImage: "/images/writing/the-player-coach.webp"
-heroAlt: "A silver coach’s whistle on a navy cord beside a sharpened red pencil."
+heroImage: "/images/writing/the-player-coach-sketch.webp"
+heroAlt: "A red pencil rests on a stack of hand-drawn interface sketches."
 tags: ["Design Leadership", "Organizational Design", "Product Design"]
 tier: "tier-1"
 locked: true
