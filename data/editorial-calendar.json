@@ -4024,6 +4024,23 @@
     "status": "Published"
   },
   {
+    "pubDate": "2026-10-23",
+    "title": "Inside My Design Organization",
+    "subtitle": "How we made the work visible.",
+    "slug": "inside-my-design-organization",
+    "description": "At Autodesk, we covered eight-foot sheets of Gatorboard with workflows and competing designs so people could see what went into a handful of buttons.",
+    "tags": [
+      "Design",
+      "Leadership",
+      "Systems"
+    ],
+    "tier": "tier-1",
+    "heroImage": "/images/writing/inside-my-design-organization.webp",
+    "heroAlt": "Two tall Gatorboards covered in workflow diagrams, wireframes and voting dots beside an office chair.",
+    "url": "https://amidthenoise.com/writing/inside-my-design-organization",
+    "status": "Published"
+  },
+  {
     "pubDate": "2026-10-25",
     "title": "The Nautilus",
     "subtitle": "Growth is not escape. It is structural memory.",
