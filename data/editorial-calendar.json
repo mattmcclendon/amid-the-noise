@@ -4279,6 +4279,23 @@
     "status": "Published"
   },
   {
+    "pubDate": "2026-11-20",
+    "title": "The Player-Coach",
+    "subtitle": "What a design organization needs from its leader.",
+    "slug": "the-player-coach",
+    "description": "At CA Technologies, I often designed the first version of a product and then hired someone who was free to rethink it. How do you know when to step aside?",
+    "tags": [
+      "Design Leadership",
+      "Organizational Design",
+      "Product Design"
+    ],
+    "tier": "tier-1",
+    "heroImage": "/images/writing/the-player-coach.webp",
+    "heroAlt": "A silver coach’s whistle on a navy cord beside a sharpened red pencil.",
+    "url": "https://amidthenoise.com/writing/the-player-coach",
+    "status": "Published"
+  },
+  {
     "pubDate": "2026-11-22",
     "title": "The Aesthetics of Inevitability",
     "subtitle": "What Bad Blood revealed about power, pride, and manufactured significance",
