@@ -50,7 +50,7 @@ I love having a Christmas tree in my living room. The lights and the sparkle bri
 
 I also thoroughly enjoy watching the collection of wrapped presents underneath it grow over the course of several weeks. There are months of conversations represented under that tree, a few particularly good surprises, and the anticipation of watching people discover what I have been up to.
 
-Christmas afternoon has always felt rather lonely and devoid of purpose to me, much the way the day after my birthday does. I enjoy the buildup to Christmas far more than I enjoy the event itself. By midafternoon, the tree is still beautiful, the lights are still on, and I am already beginning to miss something that technically has another eight or nine hours to go.
+Christmas afternoon has always felt rather lonely and devoid of purpose to me, much the way the day after my birthday does. I enjoy the buildup to Christmas far more than I enjoy the event itself. By midafternoon, the tree is still beautiful, the lights are still on, and I am [already beginning to miss something](/writing/toy-story/) that technically has another eight or nine hours to go.
 
 Apparently, the internet has figured out how to deliver that particular experience several days early.
 
