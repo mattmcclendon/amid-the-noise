@@ -19,6 +19,7 @@ const siteUrl = (Astro.site ?? new URL('https://amidthenoise.com')).toString();
 const pageTitle = title === siteTitle || title.endsWith(`| ${siteTitle}`)
   ? title
   : `${title} | ${siteTitle}`;
+const socialTitle = Astro.props.socialTitle ?? pageTitle;
 const canonicalUrl = new URL(Astro.url.pathname, siteUrl).toString();
 const ogImageUrl = new URL(ogImage, siteUrl).toString();
 const ogImageAlt = ogImage === defaultOgImage
@@ -96,7 +97,7 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
 
     <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content={siteTitle} />
-    <meta property="og:title" content={pageTitle} />
+    <meta property="og:title" content={socialTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalUrl} />
     <meta property="og:image" content={ogImageUrl} />
@@ -106,7 +107,7 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
     <meta property="og:image:type" content={/\.webp$/i.test(new URL(ogImageUrl).pathname) ? "image/webp" : (Astro.props.ogImageType ?? "image/png")} />
 
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:title" content={socialTitle} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImageUrl} />
     {ogImageAlt && <meta name="twitter:image:alt" content={ogImageAlt} />}
