@@ -71,7 +71,8 @@ const resumeEntries = [
     role: 'Principal UX Designer',
     analyticsKey: 'dremio',
     company: 'Dremio',
-    description: 'Led UX strategy and a three-person design team for a data analytics platform. Designed collaborative SQL workflows and cut the time from signup to a usable workspace by 75 percent.',
+    printDescription: 'Led a three-person design team. Worked with Dremio’s founder to redesign onboarding, cutting the time from signup to a usable workspace by 75 percent.',
+    description: 'Led UX strategy for Dremio’s data platform. Redesigned setup so data architects could hand off AWS configuration to an administrator and resume work in the same project once access was in place.',
     links: [
       { kind: 'Case study', href: '/work/dremio-enterprise-systems/' },
       { kind: 'Field study', href: '/writing/field-studies/dremio/' },
@@ -177,10 +178,10 @@ const skills = [
   ['Prototyping', 'prototyping'],
   ['AI governance', 'ai-governance'],
   ['Machine learning', 'machine-learning'],
-  ['Data platforms', 'data-systems'],
+  ['Cross-functional leadership', 'collaborative-systems'],
   ['Workflow design', 'workflow-design'],
   ['Organizational design', 'organizational-design'],
-  ['Cross-functional leadership', 'collaborative-systems'],
+  ['Data platforms', 'data-systems'],
   ['Workshop facilitation', 'workshop-facilitation'],
   ['0→1 product design', '0-1-product-design'],
 ].map(([label, slug]) => ({ label, href: `/writing/tag/${slug}/` }));
@@ -191,10 +192,16 @@ const managementReading = [
 ];
 
 const howIWork = [
-  '/writing/papers/designing-the-collaborative-surface/',
-  '/writing/the-end-of-the-throwaway-prototype/',
-  '/writing/the-other-return-on-investment/',
-].map(href => {
+  { href: '/writing/papers/designing-the-collaborative-surface/' },
+  {
+    href: '/writing/the-end-of-the-throwaway-prototype/',
+    teaser: 'At Yahoo!, I borrowed a few ideas from children’s pop-up books. At Audible, people were doing their jobs with prototypes they were reluctant to give up.',
+  },
+  {
+    href: '/writing/the-other-return-on-investment/',
+    teaser: 'When we closed a startup at the CA Accelerator, we had to decide where its people, technology, and research could go next. Sometimes the answer was a few desks away.',
+  },
+].map(({ href, teaser }) => {
   const study = getStudy(href);
   const paper = href.startsWith('/writing/papers/');
   return {
@@ -203,7 +210,7 @@ const howIWork = [
     meta: paper ? 'Paper' : 'Essay',
     readLabel: paper ? 'Read paper' : 'Read essay',
     accent: paper ? 'var(--accent-papers)' : 'var(--accent-posts)',
-    description: study.listingDescription ?? study.description,
+    description: teaser ?? study.listingDescription ?? study.description,
   };
 });
 ---
@@ -246,7 +253,7 @@ const howIWork = [
           <a href="https://www.linkedin.com/in/mattmcclendon">linkedin.com/in/mattmcclendon</a>
         </div>
         <div class="resume-summary">
-          <p>I’m a principal product designer and design leader with thirty years of experience spanning consumer software, enterprise platforms, mobile, and AI. I’ve partnered with early-stage founders, led multidisciplinary teams of more than thirty people, and remained hands-on in product design.</p>
+          <p>I’ve spent thirty years designing consumer software, enterprise platforms, mobile apps, and AI-assisted workflows. I’ve partnered with early-stage founders, led multidisciplinary teams of more than thirty people, and stayed hands-on in product design.</p>
           <p>The case studies below document the decisions I made, the constraints I worked within, and the results we achieved. The field studies examine the industries, technologies, and working environments I had to understand to make those calls.</p>
         </div>
 
@@ -279,7 +286,11 @@ const howIWork = [
                 <div class="resume-entry-body">
                   <h4 data-work-entry={entry.analyticsKey}>{entry.company}</h4>
                   <p class="resume-role">{entry.role}</p>
-                  <p class="resume-description">{entry.description}</p>
+                  <p class="resume-description">
+                    {entry.printDescription ? (
+                      <><span class="screen-description">{entry.description}</span><span class="print-description">{entry.printDescription}</span></>
+                    ) : entry.description}
+                  </p>
                   {entry.patent && (
                     <p class="resume-description"><strong>Patent pending</strong> · {entry.patent}</p>
                   )}
@@ -442,7 +453,7 @@ const howIWork = [
     text-decoration-thickness: 1px;
   }
 
-  .print-contact { display: none; }
+  .print-contact, .print-description { display: none; }
 
   .resume-actions {
     display: flex;
@@ -560,6 +571,21 @@ const howIWork = [
     font-family: var(--font-ui);
     font-size: var(--type-support);
     line-height: 1.6;
+  }
+
+  @media screen and (max-width: 600px) {
+    .skills-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .skills-list a {
+      width: 100%;
+      height: 100%;
+      justify-content: center;
+      text-align: center;
+      text-wrap: balance;
+    }
   }
 
   .skills-list li {
@@ -755,6 +781,8 @@ const howIWork = [
       padding: 0;
     }
     #top .work-page .resume-heading { margin: 0; }
+    #top .work-page .screen-description { display: none; }
+    #top .work-page .print-description { display: inline; }
     #top .work-page .resume-name { font-size: 22pt; }
     #top .work-page .resume-focus { font-size: 11pt; }
     #top .work-page .print-contact { display: block; margin: 4pt 0 10pt; font: 9pt/1.4 var(--font-ui); }
