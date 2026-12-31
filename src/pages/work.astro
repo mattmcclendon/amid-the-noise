@@ -11,6 +11,7 @@ const description = 'Case studies, career history, and field studies from Matthe
 interface StudyModule {
   frontmatter: {
     title: string;
+    shortTitle?: string;
     description: string;
     listingDescription?: string;
     company?: string;
@@ -20,7 +21,8 @@ interface StudyModule {
 }
 
 const studyModules = import.meta.glob<StudyModule>(
-  ['./work/*.md', './writing/field-studies/*.md', './writing/designing-under-constraint-autodesk.md'],
+  ['./work/*.md', './writing/field-studies/*.md', './writing/designing-under-constraint-autodesk.md',
+    './writing/papers/the-reciprocal-intelligence-doctrine.md'],
   { eager: true }
 );
 const studyByHref = new Map(
@@ -55,7 +57,8 @@ const resumeEntries = [
     description: 'Lead an independent design and research practice focused on human oversight of AI-assisted decisions. Created H.A.R.M.O.N.I.C., a middleware framework for authorship, consent, and context in AI-assisted writing and conversation.',
     patent: 'Named inventor on two U.S. provisional patent applications (64/218,418 and 64/218,420) covering human-in-the-loop AI governance, bounded memory stewardship, and cryptographic voiceprint consent.',
     links: [
-      { kind: 'Framework', href: '/work/harmonic-framework/' },
+      { kind: 'Framework', href: '/work/harmonic-framework/', useShortTitle: true },
+      { kind: 'Paper', href: '/writing/papers/the-reciprocal-intelligence-doctrine/' },
     ],
   },
   {
@@ -138,8 +141,12 @@ const resumeEntries = [
 ].map((entry) => ({
   ...entry,
   links: entry.links.map((link) => {
-    const { title, company } = getStudy(link.href);
-    return { ...link, title, attribution: 'showCompany' in link && link.showCompany ? company : undefined };
+    const { title, shortTitle, company } = getStudy(link.href);
+    return {
+      ...link,
+      title: 'useShortTitle' in link && link.useShortTitle ? shortTitle ?? title : title,
+      attribution: 'showCompany' in link && link.showCompany ? company : undefined,
+    };
   }),
 }));
 
