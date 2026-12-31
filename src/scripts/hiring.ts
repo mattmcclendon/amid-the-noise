@@ -158,7 +158,8 @@ export function trackHiring(send: Send, enabled: () => boolean) {
     resume.querySelectorAll<HTMLAnchorElement>('a[href]').forEach(link => {
       if (link.origin !== location.origin) return;
       const row = link.closest('.resume-entry');
-      const slot = row ? employer(row) : link.closest('.featured-section') ? 'featured' :
+      const slot = row ? employer(row) : link.hasAttribute('download') ? 'download' :
+        link.closest('.featured-section') ? 'featured' :
         link.closest('.skills-list') ? 'skills' : link.closest('.management-reading') ? 'management' :
         link.closest('[aria-labelledby="how-i-work"]') ? 'value' :
         link.closest('[aria-labelledby="education"]') ? 'education' : 'browse';
@@ -177,7 +178,7 @@ export function trackHiring(send: Send, enabled: () => boolean) {
         if (clicked) return;
         send('resume_click',params);
         clicked = true;
-        if (!state || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || link.target === '_blank') return;
+        if (!state || link.hasAttribute('download') || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || link.target === '_blank') return;
         state.pending = {...params, time:Date.now()};
         delete state.credit;
         delete state.credited;

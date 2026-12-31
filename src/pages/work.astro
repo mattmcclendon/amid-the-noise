@@ -6,7 +6,7 @@ import SectionPage from '../components/SectionPage.astro';
 import ContentRow from '../components/ContentRow.astro';
 import LinkedInIcon from '../components/icons/linkedin.astro';
 
-const description = 'Case studies, career history, and field studies from Matthew McClendon’s work in product design and leadership.';
+const description = 'Matthew McClendon’s product design portfolio, featuring enterprise SaaS, AI, mobile, data platforms and design leadership across three decades of technology.';
 
 interface StudyModule {
   frontmatter: {
@@ -22,7 +22,12 @@ interface StudyModule {
 
 const studyModules = import.meta.glob<StudyModule>(
   ['./work/*.md', './writing/field-studies/*.md', './writing/designing-under-constraint-autodesk.md',
-    './writing/papers/the-reciprocal-intelligence-doctrine.md'],
+    './writing/papers/the-reciprocal-intelligence-doctrine.md',
+    './writing/papers/designing-the-collaborative-surface.md',
+    './writing/the-end-of-the-throwaway-prototype.md',
+    './writing/the-other-return-on-investment.md',
+    './writing/inside-a-design-organization.md',
+    './writing/the-player-coach.md'],
   { eager: true }
 );
 const studyByHref = new Map(
@@ -42,8 +47,8 @@ const resumeEntries = [
     years: '2026–Present',
     role: 'Senior Experience Designer (Punchcut) / Principal UX Designer (Audible)',
     analyticsKey: 'audible',
-    company: 'Punchcut (Audible)',
-    description: 'Design contract workflows for Audible, clarifying which version governs, when terms apply, and what Deal Operations needs to review.',
+    company: 'Punchcut',
+    description: 'Redesigned enterprise contract management workflows for Audible, helping Deal Operations identify which agreements govern, when terms apply, and where royalty calculations require review.',
     links: [
       { kind: 'Case study', href: '/work/which-contract-terms-apply/' },
       { kind: 'Field study', href: '/writing/field-studies/audible/' },
@@ -54,8 +59,8 @@ const resumeEntries = [
     role: 'Founder & Chief Architect',
     analyticsKey: 'amid',
     company: 'Amid the Noise',
-    description: 'Lead an independent design and research practice focused on human oversight of AI-assisted decisions. Created H.A.R.M.O.N.I.C., a middleware framework for authorship, consent, and context in AI-assisted writing and conversation.',
-    patent: 'Named inventor on two U.S. provisional patent applications (64/218,418 and 64/218,420) covering human-in-the-loop AI governance, bounded memory stewardship, and cryptographic voiceprint consent.',
+    description: 'Lead an independent product design and research practice focused on AI governance, human oversight, and decision systems. Created HARMONIC, a middleware architecture for preserving authorship, consent, and context in generative AI applications.',
+    patent: 'Named inventor on two U.S. provisional patent applications covering human-in-the-loop AI governance, memory stewardship, and voiceprint consent.',
     links: [
       { kind: 'Framework', href: '/work/harmonic-framework/', useShortTitle: true },
       { kind: 'Paper', href: '/writing/papers/the-reciprocal-intelligence-doctrine/' },
@@ -77,7 +82,7 @@ const resumeEntries = [
     role: 'Principal UX Designer',
     analyticsKey: 'automation_anywhere',
     company: 'Automation Anywhere',
-    description: 'Managed a three-person UX team and designed human review workflows, exception handling, and operational controls for intelligent automation.',
+    description: 'Managed a three-person UX team and led design for IQ Bot, developing human-in-the-loop review workflows, exception handling, and operational controls for AI-assisted document processing.',
     links: [
       { kind: 'Case study', href: '/work/automation-anywhere/' },
       { kind: 'Field study', href: '/writing/field-studies/automation-anywhere/' },
@@ -99,7 +104,7 @@ const resumeEntries = [
     role: 'Principal Product Designer',
     analyticsKey: 'ca',
     company: 'CA Technologies',
-    description: 'Managed a five-person multidisciplinary design team supporting 12 early ventures, working with founders from problem discovery through validation and development.',
+    description: 'Led a five-person multidisciplinary design team supporting 12 early-stage ventures in the CA Accelerator. Partnered with founders on 0→1 product design, customer research, prototyping, and market validation.',
     links: [
       { kind: 'Case study', href: '/work/ca-technologies/' },
       { kind: 'Field study', href: '/writing/field-studies/ca-technologies/' },
@@ -110,7 +115,7 @@ const resumeEntries = [
     role: 'Director of User Experience',
     analyticsKey: 'cadence',
     company: 'Cadence Design Systems',
-    description: 'Audited the Virtuoso suite and authored Human Interface Guidelines, then explored machine learning on verification logs to flag recurring failures while preserving engineer judgment.',
+    description: 'Audited the Virtuoso suite and authored Human Interface Guidelines to standardize interaction patterns across semiconductor design tools. Explored how machine learning could help engineers identify recurring failures in verification logs.',
     links: [
       { kind: 'Case study', href: '/work/moores-law-had-no-human-equivalent/' },
       { kind: 'Field study', href: '/writing/field-studies/cadence/' },
@@ -161,46 +166,54 @@ const managementDisciplines = [
   'Marketing Designers',
 ];
 
-const skills: { label: string; href: string }[] = [
-  { label: 'Product strategy', href: '/writing/tag/product-strategy/' },
-  { label: 'Interaction design', href: '/writing/tag/interaction-design/' },
-  { label: 'Information architecture', href: '/writing/tag/information-architecture/' },
-  { label: 'Design systems', href: '/writing/tag/design-systems/' },
-  { label: 'Design management', href: '/writing/tag/design-management/' },
-  { label: 'Workshop facilitation', href: '/writing/tag/workshop-facilitation/' },
-  { label: 'Cross-functional leadership', href: '/writing/tag/collaborative-systems/' },
-  { label: 'Data platforms', href: '/writing/tag/data-systems/' },
-  { label: '0→1 product development', href: '/writing/tag/0-1-product-design/' },
-  { label: 'Human-in-the-loop workflows', href: '/writing/tag/human-in-the-loop/' },
-  { label: 'AI explainability', href: '/writing/tag/ai-explainability/' },
-  { label: 'Decision design', href: '/writing/tag/decision-design/' },
+const skills = [
+  ['Product strategy', 'product-strategy'],
+  ['Design leadership', 'design-leadership'],
+  ['Enterprise UX', 'enterprise-ux'],
+  ['Interaction design', 'interaction-design'],
+  ['Information architecture', 'information-architecture'],
+  ['Design systems', 'design-systems'],
+  ['User research', 'user-research'],
+  ['Prototyping', 'prototyping'],
+  ['AI governance', 'ai-governance'],
+  ['Machine learning', 'machine-learning'],
+  ['Data platforms', 'data-systems'],
+  ['Workflow design', 'workflow-design'],
+  ['Organizational design', 'organizational-design'],
+  ['Cross-functional leadership', 'collaborative-systems'],
+  ['Workshop facilitation', 'workshop-facilitation'],
+  ['0→1 product design', '0-1-product-design'],
+].map(([label, slug]) => ({ label, href: `/writing/tag/${slug}/` }));
+
+const managementReading = [
+  '/writing/inside-a-design-organization/',
+  '/writing/the-player-coach/',
 ];
 
 const howIWork = [
-  ...['dremio', 'automation-anywhere'].map((slug) => {
-    const href = `/writing/field-studies/${slug}/`;
-    const study = getStudy(href);
-    return {
-      href,
-      title: study.title,
-      meta: `${study.company} · Field study`,
-      readLabel: 'Read field study',
-      accent: 'var(--accent-field-studies)',
-      description: study.listingDescription ?? study.description,
-    };
-  }),
-  {
-    title: 'Designing Invisible Systems',
-    href: '/writing/designing-invisible-systems/',
-    meta: 'Essay',
-    readLabel: 'Read essay',
-    accent: 'var(--accent-posts)',
-    description: 'Looking back at interfaces I designed for Cisco, Autodesk, and Cadence, I kept returning to the same question: how much of the underlying system does someone need to see to make the decision in front of them?',
-  },
-];
+  '/writing/papers/designing-the-collaborative-surface/',
+  '/writing/the-end-of-the-throwaway-prototype/',
+  '/writing/the-other-return-on-investment/',
+].map(href => {
+  const study = getStudy(href);
+  const paper = href.startsWith('/writing/papers/');
+  return {
+    href,
+    title: study.title,
+    meta: paper ? 'Paper' : 'Essay',
+    readLabel: paper ? 'Read paper' : 'Read essay',
+    accent: paper ? 'var(--accent-papers)' : 'var(--accent-posts)',
+    description: study.listingDescription ?? study.description,
+  };
+});
 ---
 
-<Layout title="Matthew McClendon · Work" description={description}>
+<Layout
+  title="Matthew McClendon · Principal Product Designer & Design Leader"
+  description={description}
+  ogImage="/images/work/thirty-years-of-design.webp"
+  ogImageAlt="Thirty Years of Design. Matthew McClendon, Principal Product Designer & Design Leader."
+>
   <div class="work-page" data-pagefind-body>
     <SectionPage section="career" title="Work">
       <HeroQuote slot="statement">I turn complex, high-stakes systems into experiences people can trust.</HeroQuote>
@@ -210,22 +223,30 @@ const howIWork = [
         <div class="resume-heading">
           <div>
             <p class="resume-name">Matthew McClendon</p>
-            <p class="resume-focus">Product Design &amp; Leadership</p>
+            <p class="resume-focus">Principal Product Designer &amp; Design Leader</p>
           </div>
-          <a
-            class="linkedin-link"
-            href="https://www.linkedin.com/in/mattmcclendon"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Matthew McClendon on LinkedIn (opens in a new tab)"
-          >
-            <LinkedInIcon />
-            <span>LinkedIn <span aria-hidden="true">↗</span></span>
-          </a>
+          <div class="resume-actions">
+            <a class="resume-download" href="/Matthew-McClendon-Resume.pdf" download>Résumé (PDF) <span aria-hidden="true">↓</span></a>
+            <a
+              class="linkedin-link"
+              href="https://www.linkedin.com/in/mattmcclendon"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Matthew McClendon on LinkedIn (opens in a new tab)"
+            >
+              <LinkedInIcon />
+              <span>LinkedIn <span aria-hidden="true">↗</span></span>
+            </a>
+          </div>
         </div>
 
+        <div class="print-contact">
+          <a href="mailto:matthew@amidthenoise.com">matthew@amidthenoise.com</a> ·
+          <a href="https://amidthenoise.com/work/?utm_source=resume&amp;utm_medium=document&amp;utm_campaign=portfolio_resume">amidthenoise.com/work</a> ·
+          <a href="https://www.linkedin.com/in/mattmcclendon">linkedin.com/in/mattmcclendon</a>
+        </div>
         <div class="resume-summary">
-          <p>I’m a principal product designer and design leader with three decades of experience across consumer and enterprise software, mobile, data platforms, and AI. I’ve partnered with early-stage founders, led multidisciplinary teams of more than thirty people, and stayed hands-on in the work.</p>
+          <p>I’m a principal product designer and design leader with thirty years of experience spanning consumer software, enterprise platforms, mobile, and AI. I’ve partnered with early-stage founders, led multidisciplinary teams of more than thirty people, and remained hands-on in product design.</p>
           <p>The case studies below document the decisions I made, the constraints I worked within, and the results we achieved. The field studies examine the industries, technologies, and working environments I had to understand to make those calls.</p>
         </div>
 
@@ -260,7 +281,7 @@ const howIWork = [
                   <p class="resume-role">{entry.role}</p>
                   <p class="resume-description">{entry.description}</p>
                   {entry.patent && (
-                    <p class="resume-description"><strong>Patent pending</strong> — {entry.patent}</p>
+                    <p class="resume-description"><strong>Patent pending</strong> · {entry.patent}</p>
                   )}
                   <div class="resume-related">
                     <span class="resume-related-label" aria-hidden="true">Portfolio</span>
@@ -294,20 +315,27 @@ const howIWork = [
 
         <section class="resume-subsection" aria-labelledby="management-experience">
           <h3 class="resume-subheading" id="management-experience">Management Experience</h3>
-          <p class="management-intro">My management experience spans nearly two decades. I’ve led multidisciplinary teams across U.S. and international offices. As a director and senior manager, I’ve also managed managers.</p>
+          <p class="management-intro">My management experience spans nearly two decades. I’ve built and led multidisciplinary design organizations across U.S. and international offices, managed managers, hired and mentored designers, and helped establish how design teams work with product management and engineering.</p>
 
           <p class="management-label" id="disciplines-managed">Disciplines managed</p>
           <ul class="management-disciplines" aria-labelledby="disciplines-managed">
             {managementDisciplines.map((discipline) => <li>{discipline}</li>)}
           </ul>
-          <p class="management-reading"><strong>How I Manage:</strong> <a href="/writing/papers/designing-the-collaborative-surface/">Designing the Collaborative Surface <span aria-hidden="true">→</span></a></p>
+          <div class="management-reading resume-related">
+            <span class="resume-related-label" aria-hidden="true">Portfolio</span>
+            <ul class="resume-links" aria-label="Management portfolio">
+              {managementReading.map(href => (
+                <li><a href={href}>{getStudy(href).title}</a>{' '}<span class="resume-link-kind">(Essay)</span></li>
+              ))}
+            </ul>
+          </div>
         </section>
 
         <hr class="work-divider resume-divider" />
 
         <section class="resume-subsection" aria-labelledby="education">
           <h3 class="resume-subheading" id="education">Education</h3>
-          <p class="education-intro">Nine years of study at MIT—multiple courses across AI, data science, and systems thinking—alongside earlier work at Stanford and Oklahoma State, and a return to formal mathematics.</p>
+          <p class="education-intro">Nine years of continuing education through MIT’s online and executive programs in AI, data science, and systems thinking, alongside earlier studies at Stanford and Oklahoma State and a return to formal mathematics.</p>
           <p class="archive-link"><a href="/education/">Explore my education <span aria-hidden="true">→</span></a></p>
         </section>
       </section>
@@ -316,7 +344,7 @@ const howIWork = [
 
       <section class="work-section" aria-labelledby="how-i-work">
         <h2 id="how-i-work">How I Create Value</h2>
-        <p class="reading-intro">These pieces show how I become useful in unfamiliar domains, help teams make decisions, and make complex systems understandable.</p>
+        <p class="reading-intro">How I bring teams together, test ideas in working software, and decide what to keep when a venture ends.</p>
         {howIWork.map((piece) => <ContentRow {...piece} stretchAccentBar />)}
       </section>
 
@@ -412,6 +440,23 @@ const howIWork = [
     text-decoration: underline;
     text-underline-offset: 0.14em;
     text-decoration-thickness: 1px;
+  }
+
+  .print-contact { display: none; }
+
+  .resume-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.25rem;
+    align-items: center;
+  }
+
+  .resume-download {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    gap: 0.3rem;
+    font: 600 var(--type-support)/1.3 var(--font-ui);
   }
 
   .resume-heading {
@@ -565,11 +610,11 @@ const howIWork = [
     flex: 0 0 auto;
   }
 
+  .resume-download:focus-visible,
   .linkedin-link:focus-visible,
   .contact-email:focus-visible,
   .resume-summary a:focus-visible,
   .resume-links a:focus-visible,
-  .management-reading a:focus-visible,
   .skills-list a:focus-visible,
   .archive-link a:focus-visible {
     outline: 2px solid var(--accent);
@@ -597,6 +642,7 @@ const howIWork = [
     color: var(--secondary);
   }
 
+  .resume-subsection,
   .resume-entry-body {
     min-width: 0;
     container-type: inline-size;
@@ -681,6 +727,68 @@ const howIWork = [
 
     .resume-heading {
       align-items: flex-start;
+    }
+  }
+</style>
+
+<style is:global>
+  @media print {
+    @page { margin: 0.52in 0.58in; }
+    body:has(.work-page) {
+      background: white;
+      color: #111827;
+      font: 10.5pt/1.36 Georgia, serif;
+    }
+    body:has(.work-page) > :not(main),
+    .content-grid:has(.work-page) > :not(.main-content),
+    #top .work-page :is(.section-page__header, #resume, .resume-actions, .archive-link,
+      .featured-section, .resume-summary p + p, .work-divider, .work-section:not([aria-labelledby="resume"]),
+      .management-disciplines, .management-label, .resume-related-label) {
+      display: none !important;
+    }
+    .site-main:has(.work-page), .site-frame:has(.work-page), .content-grid:has(.work-page),
+    .main-content:has(.work-page), .work-page, .work-page :is(.section-page, .section-page__body, .work-section, .resume-list) {
+      display: block;
+      max-width: none;
+      width: auto;
+      margin: 0;
+      padding: 0;
+    }
+    #top .work-page .resume-heading { margin: 0; }
+    #top .work-page .resume-name { font-size: 22pt; }
+    #top .work-page .resume-focus { font-size: 11pt; }
+    #top .work-page .print-contact { display: block; margin: 4pt 0 10pt; font: 9pt/1.4 var(--font-ui); }
+    #top .work-page .resume-summary { margin: 0; }
+    #top .work-page :is(.resume-summary p, .resume-description, .management-intro, .education-intro) {
+      font: 10.5pt/1.36 Georgia, serif;
+      margin: 0 0 3pt;
+    }
+    #top .work-page .resume-subheading {
+      border-top: 1px solid #a9b2bf;
+      margin: 10pt 0 6pt;
+      padding-top: 6pt;
+      font-size: 9pt;
+      break-after: avoid;
+    }
+    #top .work-page .resume-entry {
+      display: block;
+      break-inside: avoid;
+      margin-top: 9pt;
+    }
+    #top .work-page .resume-entry + .resume-entry { margin-top: 12pt; }
+    #top .work-page .resume-entry:has([data-work-entry="ca"]) { break-before: page; }
+    #top .work-page .resume-entry-body, .work-page .resume-subsection { container-type: normal; }
+    #top .work-page .resume-years { float: right; padding: 0; font-size: 9pt; }
+    #top .work-page .resume-entry h4 { font-size: 12pt; margin: 0; }
+    #top .work-page .resume-role { font-size: 9pt; margin: 0 0 3pt; }
+    #top .work-page .resume-related { display: block; margin: 0; }
+    #top .work-page .resume-links, .work-page .skills-list { display: block; font: 9pt/1.45 var(--font-ui); }
+    #top .work-page :is(.resume-links, .skills-list) li { display: inline; }
+    #top .work-page :is(.resume-links, .skills-list) li + li::before { content: " · "; }
+    #top .work-page .resume-link-kind { display: none; }
+    #top .work-page .skills-list a {
+      display: inline; padding: 0; border: none; font: inherit;
+      text-transform: none; letter-spacing: normal; white-space: nowrap;
     }
   }
 </style>
