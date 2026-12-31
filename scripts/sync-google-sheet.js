@@ -1,3 +1,4 @@
+import { planSheetUpdates } from "./editorial-sheet-updates.js";
 import { decodeHTML } from "entities";
 import fs from "fs";
 import path from "path";
@@ -53,10 +54,6 @@ function loadPosts() {
         tier: data.tier || "",
         heroImage: data.heroImage || "",
         status: data.draft ? "Draft" : data.unlisted ? "Unlisted" : new Date(data.pubDate) > new Date() ? "Scheduled" : "Published",
-        linkedinBlurb: "",
-        facebookBlurb: "",
-        twitterBlurb: "",
-        bufferReady: "",
         file,
       };
     })
@@ -114,46 +111,6 @@ function getAccessToken(oAuth2Client) {
   });
 }
 
-function buildRows(posts) {
-  const headers = [
-    "Pub Date",
-    "Title",
-    "Slug",
-    "URL",
-    "Subtitle",
-    "Description",
-    "Tags",
-    "Tier",
-    "Hero Image",
-    "Status",
-    "LinkedIn Blurb",
-    "Facebook Blurb",
-    "Twitter/X Blurb",
-    "Buffer Ready",
-    "File",
-  ];
-
-  const rows = posts.map((post) => [
-    post.pubDate,
-    post.title,
-    post.slug,
-    post.url,
-    post.subtitle,
-    post.description,
-    post.tags,
-    post.tier,
-    post.heroImage,
-    post.status,
-    post.linkedinBlurb,
-    post.facebookBlurb,
-    post.twitterBlurb,
-    post.bufferReady,
-    post.file,
-  ]);
-
-  return [headers, ...rows];
-}
-
 async function main() {
   const posts = loadPosts();
   const auth = await authorize();
@@ -161,42 +118,13 @@ async function main() {
   const { data } = await sheets.spreadsheets.values.get({
     spreadsheetId: SHEET_ID, range: SHEET_RANGE, valueRenderOption: "FORMULA",
   });
-  const [header, ...rows] = data.values ?? [];
-  const [columns, ...inventory] = buildRows(posts);
-  if (header && columns.some((name, i) => name !== header[i])) {
-    throw new Error("Unexpected editorial sheet columns. Check Sheet1 before syncing.");
-  }
-
-  // Update publication metadata by URL. Never clear rows or write to social columns K:N.
-  const key = (url) => url?.replace(/^https?:\/\/(www\.)?amidthenoise\.com/, "").replace(/\/$/, "");
-  const existing = new Map(rows.map((row, i) => [key(row[3]), i]));
-  const updates = [];
-  const additions = [];
-  for (const row of inventory) {
-    const i = existing.get(key(row[3]));
-    if (i === undefined) {
-      additions.push(row);
-      continue;
-    }
-    const previous = rows[i];
-    if (row.slice(0, 10).some((value, j) => value !== (previous[j] ?? ""))) {
-      updates.push({ range: `Sheet1!A${i + 2}:J${i + 2}`, values: [row.slice(0, 10)] });
-    }
-    if (previous[14] !== row[14]) {
-      updates.push({ range: `Sheet1!O${i + 2}`, values: [[row[14]]] });
-    }
-  }
-  console.log(`${posts.length} entries, ${updates.length} changed ranges, ${additions.length} additions.`);
+  const { updates, added } = planSheetUpdates(posts, data.values);
+  console.log(`${posts.length} entries, ${updates.length} write ranges, ${added} additions.`);
   if (process.argv.includes("--check")) {
-    for (const update of updates) console.log("Would update", update.range, update.values[0][1] ?? update.values[0][0]);
+    for (const update of updates) console.log("Would update", update.range);
     console.log("No changes made.");
     return;
   }
-  if (!header) additions.unshift(columns);
-  if (additions.length) updates.push({
-    range: `Sheet1!A${(data.values?.length ?? 0) + 1}:O${(data.values?.length ?? 0) + additions.length}`,
-    values: additions,
-  });
   if (updates.length) await sheets.spreadsheets.values.batchUpdate({
     spreadsheetId: SHEET_ID, requestBody: { valueInputOption: "RAW", data: updates },
   });
