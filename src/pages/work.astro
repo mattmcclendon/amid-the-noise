@@ -255,14 +255,17 @@ const howIWork = [
                   {entry.patent && (
                     <p class="resume-description"><strong>Patent pending</strong> — {entry.patent}</p>
                   )}
-                  <ul class="resume-links" aria-label={`${entry.company} work and reflections`}>
-                    {entry.links.map((link) => (
-                      <li>
-                        <a href={link.href}><span class="resume-link-kind">{link.kind}:</span> {link.title}</a>
-                        {link.attribution && <span class="resume-link-company"> ({link.attribution})</span>}
-                      </li>
-                    ))}
-                  </ul>
+                  <div class="resume-related">
+                    <span class="resume-related-label" aria-hidden="true">Portfolio</span>
+                    <ul class="resume-links" aria-label={`Portfolio for ${entry.company}`}>
+                      {entry.links.map((link) => (
+                        <li>
+                          <a href={link.href}>{link.title}</a>{' '}
+                          <span class="resume-link-kind">({link.kind}{link.attribution && `, ${link.attribution}`})</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
                 </div>
               </article>
             ))}
@@ -474,6 +477,10 @@ const howIWork = [
 
   .work-page .management-label {
     margin: 1.2rem 0 0.55rem;
+  }
+
+  .work-page .management-label,
+  .resume-related-label {
     font-family: var(--font-ui);
     font-size: var(--type-label);
     font-weight: 600;
@@ -585,6 +592,7 @@ const howIWork = [
 
   .resume-entry-body {
     min-width: 0;
+    container-type: inline-size;
   }
 
   .resume-entry h4 {
@@ -610,6 +618,24 @@ const howIWork = [
     line-height: 1.6;
   }
 
+  .resume-related-label {
+    font-weight: 500;
+    color: #606975;
+  }
+
+  .resume-related {
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    gap: 0.25rem 1rem;
+    align-items: baseline;
+  }
+
+  @container (max-width: 30rem) {
+    .resume-related {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+
   .resume-links {
     display: grid;
     gap: 0.35rem;
@@ -621,12 +647,15 @@ const howIWork = [
     line-height: 1.5;
   }
 
-  .resume-link-kind {
-    font-weight: 600;
+  .resume-links li {
+    text-wrap: pretty;
   }
 
-  .resume-link-company {
+  .resume-link-kind {
+    font-size: var(--type-meta);
     color: var(--secondary);
+    display: inline-block;
+    max-width: 100%;
   }
 
   @media (max-width: 600px) {
