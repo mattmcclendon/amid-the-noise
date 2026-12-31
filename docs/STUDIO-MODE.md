@@ -43,6 +43,30 @@ The trigger is procedural, not interpretive. Whenever Studio Mode or an equivale
 
 Do not rely on memory, a prior chat, or a summarized version of this document. This file is the canonical reference.
 
+## 2027 editorial direction
+
+Run this check before pitching a topic, interviewing Matthew or reviving a shelved draft. Repeat it before lock if the subject changed. Apply it to the premise. A passing reference to money, recovery or an earlier job does not decide the outcome.
+
+**Prioritize** work that looks ahead. Start with a decision someone faces now, a current event that tests an assumption, or a question Matthew can follow over time. Give readers something they can recognize, investigate or use. For a prediction, record the date, the evidence that would change Matthew’s mind and a sensible point to revisit it. Check current reporting and primary sources before treating an impression as fact.
+
+**No-no topics** for new pitches
+
+- Another personal retrospective on what Matthew went without, lost or can afford again.
+- Another attempt to recreate his previous life through possessions, with disappointment or letting go as the conclusion.
+
+Shelve these premises unless Matthew explicitly reopens one. Changing the object or the title leaves the same story. Preserve existing writing and scheduled work unless Matthew requests a change.
+
+**Pump the brakes** when a pitch returns to familiar ground
+
+- Personal recovery, relapse or financial turbulence. Keep private details out unless Matthew chooses to include them. What can the reader do or understand differently?
+- Scarcity as a public issue. Identify the policy, institution or decision involved, who bears the cost and what evidence or practical help the piece adds. A story about a public agency denying access deserves its own consideration.
+- Career retrospectives, especially the Autodesk stakeholder tour and familiar startup lessons. Test whether the experience changes a decision facing someone today. Link to the earlier account where a retelling would repeat it.
+- Another argument about opaque systems, AI oversight or leadership. Identify the actual decision, who can intervene and what the closest published essay left unanswered.
+
+**Document the call** in editorial notes. Name the closest archive piece and finish the sentence “A reader who already knows that story will learn …” If the answer is thin, suggest an update, a link or a pause. Surface unresolved overlap before recommending publication. Keep this check separate from the 100-point score.
+
+For example, the chair draft revisited replacing possessions in *A House Full of Ideas*. The January 2 version of *The Discipline of Little Things* asks when to reconsider a rule and why people sometimes avoid available information. The final paycheck earns its place because seeing the deposit made the end of an engagement real.
+
 ## The six phases
 
 The phases create a repeatable method without turning the finished work into a template. They govern the work behind the prose; the reader should feel the inquiry, not the workflow.
@@ -376,6 +400,8 @@ The ending should perform one final piece of work:
 The final line should feel earned by the preceding paragraphs. It should not behave like a slogan attached afterward.
 
 ## McClendon strict
+
+Use the [essay review rubric](ESSAY-REVIEW-RUBRIC.md) for scored essay assessments and peer reviews. Lead with defensibility, demonstrated expertise, hiring manager impressions and public trust. The score supports editorial judgment and never authorizes edits or publication.
 
 Apply McClendon strict to keystone drafts, whenever explicitly requested, and before publishing or scheduling any essay. A completed review of unchanged text still counts.
 
