@@ -1,10 +1,5 @@
 ---
-import HeroQuote from '../components/HeroQuote.astro';
 import Layout from '../layouts/Layout.astro';
-import SectionMoreLink from '../components/SectionMoreLink.astro';
-import ContentRow from '../components/ContentRow.astro';
-import PublicationRow from '../components/PublicationRow.astro';
-import FeaturedPublication from '../components/FeaturedPublication.astro';
 
 const postModules = import.meta.glob('./writing/*.md', { eager: true });
 const fieldStudyModules = import.meta.glob('./writing/field-studies/*.md', { eager: true });
@@ -13,38 +8,57 @@ const paperModules = import.meta.glob('./writing/papers/*.md', { eager: true });
 const selectedPosts = [
   {
     post: postModules['./writing/when-the-system-is-legible.md'],
-    description: 'I once justified a business trip to Japan with a fish tank. I went to Tokyo to understand how Japanese customers used Autodesk software. Fourteen years later, much of what I remember learning happened between appointments.',
+    description: [
+      'My first interview in Tokyo began with a question. Why was Autodesk spending money sending me to Japan when it could have spent that money fixing the portal?',
+      'Fair enough.',
+    ],
   },
   {
     post: postModules['./writing/designing-for-domain-competence.md'],
-    description: 'A customer reports a defect. According to the software, he is a day late. According to an email he received, he still has a day left. Designing enterprise software sometimes requires sitting down with a contract and figuring out when the clock actually started.',
+    description: [
+      'According to the software, the customer was a day late. According to our email, he still had a day left. I was hired to design a workflow. I started by reading contracts.',
+    ],
   },
   {
     post: postModules['./writing/conflicting-clarity.md'],
-    description: 'A San Francisco startup invited me to facilitate a discussion about its minimum viable product. Twenty people had an hour to resolve their differences. We had some difficulty agreeing on what problem the company existed to solve in the first place.',
+    description: [
+      'Twenty people. One hour. Everybody knew what MVP stood for. We ran into a little trouble when we got to what the company was supposed to do.',
+    ],
   },
   {
     post: postModules['./writing/the-systems-we-live-inside.md'],
-    description: 'I have been on both sides of a public counter. I have taken a number at a welfare office and helped voters clear up registration discrepancies in Santa Clara County. When a public institution cannot resolve something, whose responsibility does it become?',
+    description: [
+      'I’ve taken a number at a welfare office and helped voters resolve registration discrepancies in Santa Clara County. I’ve been on both sides of that counter. I know who usually has to come back tomorrow.',
+    ],
   },
   {
     post: postModules['./writing/copy-paste-and-the-myth-of-the-inventor.md'],
-    description: 'Larry Tesler was my boss at Yahoo. In all the conversations I had with the man credited with inventing copy and paste, I cannot recall ever discussing it. We were generally too busy talking about what we were going to do next.',
+    description: [
+      'Larry Tesler was my boss at Yahoo. In all our conversations, I can’t recall ever discussing copy and paste. We were generally too busy talking about what we were going to do next.',
+    ],
   },
-];
+].filter(({ post }) => !post.frontmatter.draft);
 
 const selectedLearning = [
   {
     study: postModules['./writing/designing-trust-inside-modern-data-infrastructure.md'],
-    description: 'What happens when somebody adds a column containing sensitive personal information to a data source you connected six months ago? A comparative study of how three Dremio customers, FactSet, NetApp, and TransUnion, approached questions of access, interpretation, and trust.',
+    description: [
+      'You connected a data source six months ago. This morning somebody added a column of sensitive personal information. Who can see it now? I looked at how FactSet, NetApp, and TransUnion approached that question at Dremio.',
+    ],
   },
   {
     study: fieldStudyModules['./writing/field-studies/automation-anywhere.md'],
-    description: 'An invoice says $18.00. The software reads $13.00 and is sufficiently confident in its answer to proceed. At Automation Anywhere, I designed the tools that allowed people to catch those mistakes and recognize when the same mistake was happening across thousands of documents.',
+    description: [
+      'The invoice says $18.00. The software reads $13.00. It’s confident enough to go ahead.',
+      'I designed the tools people used to catch the mistake and find out how many thousands of times it might have happened.',
+    ],
   },
   {
     study: fieldStudyModules['./writing/field-studies/stanford-improv.md'],
-    description: 'In 2006, nearly every 50-by-50-pixel square on the Yahoo homepage had a product manager with an interest in what occupied it. One of the things I did to prepare my design team for that environment was take them to Stanford to study improvisation.',
+    description: [
+      'In 2006, nearly every 50-by-50-pixel square on the Yahoo homepage had a product manager with an interest in it. I took my design team to Stanford to study improvisation.',
+      'We needed some practice saying “Yes, and…”',
+    ],
   },
 ]
   .filter(({ study }) => !study.frontmatter.draft)
@@ -56,20 +70,26 @@ const selectedLearning = [
   }));
 
 const featuredPublication = paperModules['./writing/papers/the-reciprocal-intelligence-doctrine.md'];
-const featuredDescription = 'When AI assists with thinking, it can quietly steer a decision before formal approval. I argue for delegating cognition without delegating accountability, while keeping evidence inspectable, interpretations open to challenge, and responsibility clear.';
 
 const selectedPapers = [
   {
     paper: paperModules['./writing/papers/designing-the-collaborative-surface.md'],
-    description: 'At the CA Technologies Accelerator, we could get a new startup underway in less than a month. My experiences at LEVEL Studios, Autodesk, CA Technologies, and Dremio taught me how much of the work of collaboration happens before anyone gets into a room together.',
+    description: [
+      'At the CA Technologies Accelerator, we could get a startup underway in less than a month. That left very little time for a meeting about how we were going to work together. I learned to start designing the meeting long before anybody showed up.',
+    ],
   },
   {
     paper: paperModules['./writing/papers/graceful-degradation.md'],
-    description: 'A power grid can remain stable while a family goes without heat for days. From Winter Storm Uri to the engineering of lunar microgrids, I examine who decides which services survive a failure and who bears the consequences of those decisions.',
+    description: [
+      'A power grid can remain stable while a family goes without heat for days. I keep coming back to the word “graceful.” Who gets to decide which services survive a failure?',
+    ],
   },
   {
     paper: paperModules['./writing/papers/the-infrastructure-of-belonging.md'],
-    description: 'I came to appreciate the importance of a clean, functioning public restroom at the Sunnyvale Caltrain station. What do recovery programs, public transportation, and election administration in Santa Clara County have in common? All three depend on people being able to reach them.',
+    description: [
+      'I’d like to make a case for the clean, functioning public restroom at the Sunnyvale Caltrain station.',
+      'It belongs in a conversation about who can get to a recovery program, take a train, or stand in line to vote.',
+    ],
   },
 ]
   .filter(({ paper }) => {
@@ -90,266 +110,657 @@ const selectedPapers = [
     description,
   }));
 
-const papersNote = {
-  href: '/writing/papers',
-  description:
-    'Browse additional papers, PDFs, and longer-form research on civic infrastructure, institutional design, decision systems, public trust, and the social consequences of technology.',
-};
-
 const normalizeTags = (tags) => {
   if (Array.isArray(tags)) return tags;
   if (typeof tags === 'string') return [tags];
   return [];
 };
 
-const formatDate = (date) => new Intl.DateTimeFormat('en-US', {
-  year: 'numeric',
-  month: 'long',
-  day: 'numeric',
-  timeZone: 'UTC',
-}).format(new Date(date));
+const formatDate = (date) =>
+  new Intl.DateTimeFormat('en-US', {
+    year: 'numeric',
+    month: 'long',
+    day: 'numeric',
+    timeZone: 'UTC',
+  }).format(new Date(date));
 ---
 
-<Layout title="Amid the Noise">
-  <section class="section hero">
-    <HeroQuote>I study the systems people live inside.</HeroQuote>
-    <p class="intro intro-lead">Software, institutions, and cities quietly decide what people can see, trust, and choose. Most of the time, the rules doing the real work are hidden from the people living with the results.</p>
-    <p class="intro"><em>Amid the Noise</em> is where I pull those systems apart through design, research, and writing, looking for ways to make them clearer and more accountable.</p>
-    <p class="intro">Thanks for taking a look.</p>
-    <img class="signature" src="/images/signature-matthew-mcclendon.svg" alt="Matthew McClendon signature" />
-    <p class="signature-motto">Anecdotes are where I start. Systems are where we end up.</p>
-  </section>
-
-  <section class="section featured-section" aria-labelledby="featured-heading">
-    <h2 id="featured-heading">Featured</h2>
-    <FeaturedPublication
-      href={featuredPublication.url}
-      title={featuredPublication.frontmatter.title}
-      description={featuredDescription}
-      heroImage="/images/papers/reciprocal-intelligence-doctrine/reciprocal-intelligence-doctrine-home-hero.webp"
-      heroAlt="Translucent analytical sheets converge over a solid drafting surface."
-      heroWidth={2172}
-      heroHeight={724}
-      format="Web Paper"
-      date={formatDate(featuredPublication.frontmatter.pubDate)}
-      datetime={new Date(featuredPublication.frontmatter.pubDate).toISOString()}
-    />
-  </section>
-
-  <section class="section writing-section" data-selected-writing>
-    <h2>Selected Writing</h2>
-
-    {selectedPosts.map(({ post, description }) => (
-      <PublicationRow
-        href={post.url}
-        title={post.frontmatter.title}
-        date={formatDate(post.frontmatter.pubDate)}
-        datetime={new Date(post.frontmatter.pubDate).toISOString()}
-        description={description}
-        tags={normalizeTags(post.frontmatter.tags)}
-        tagsAsLinks={true}
-        accent="var(--accent-posts)"
-      />
-    ))}
-    <div class="writing-more">
-      <SectionMoreLink href="/writing" label="See all writing" />
-    </div>
-  </section>
-
-  <section class="section learning-section">
-    <h2>Selected Field Studies</h2>
-
-    {selectedLearning.map((item) => (
-      <ContentRow
-        href={item.href}
-        title={item.title}
-        meta={item.kicker}
-        metaLabel="Organization or context"
-        description={item.description}
-        accent="var(--accent-field-studies)"
-      />
-    ))}
-    <div class="learning-more">
-      <p>Browse the complete field-study archive for observations from enterprise, civic, technical, and cultural systems under real operating conditions.</p>
-      <SectionMoreLink href="/writing/field-studies" label="See all field studies" />
-    </div>
-  </section>
-
-  <section class="section papers-section">
-    <h2>Selected Papers</h2>
-
-    {selectedPapers.map((paper) => (
-      <ContentRow
-        href={paper.href}
-        title={paper.title}
-        meta={paper.meta}
-        metaLabel="Publication format and date"
-        description={paper.description}
-        accent="var(--accent-papers)"
-      />
-    ))}
-
-    <div class="papers-more">
-      <p>{papersNote.description}</p>
-      <SectionMoreLink href={papersNote.href} label="See all papers" />
-    </div>
-  </section>
+<Layout
+  title="Amid the Noise"
+  description="Matthew McClendon on design, research, and the systems people live inside. Essays, field studies, and papers from three decades in design."
+>
+  <link
+    slot="head"
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&display=swap"
+  />
+  <div id="amid">
+    <section class="letter" aria-label="Opening letter">
+      <h1>
+        I've always had a problem
+        <br /> with the way{' '}
+        <i>
+          things work.
+          <svg viewBox="0 0 240 10" aria-hidden="true">
+            <path fill="currentColor" d="M1 7Q86 -3 239 5Q237 7 225 7Q112 2 3 9Z" />
+          </svg>
+        </i>
+      </h1>
+      <p class="beat">Great thing is, companies pay me to do something about it.</p>
+      <div class="anecdotes">
+        <p>
+          I've taken a design team to Stanford to study{' '}
+          <a href="/writing/field-studies/stanford-improv/">improvisation</a>, justified a business trip
+          to Japan with <a href="/writing/when-the-system-is-legible/">a fish tank</a>, and worked for
+          the man credited with inventing{' '}
+          <a href="/writing/copy-paste-and-the-myth-of-the-inventor/">copy and paste</a>.
+        </p>
+        <p>Somehow, all of this is related.</p>
+        <img
+          class="sig"
+          src="/images/signature-matthew-mcclendon.svg"
+          width="1055"
+          height="298"
+          alt="Matthew McClendon"
+        />
+        <a
+          class="flight"
+          href="/writing/when-the-system-is-legible/"
+          aria-label="Read the fish tank story"
+        >
+          <svg viewBox="0 0 330 255" aria-hidden="true">
+            <defs>
+              <pattern
+                id="hatch"
+                width="4"
+                height="4"
+                patternUnits="userSpaceOnUse"
+                patternTransform="rotate(25)"
+              >
+                <path d="M0 0V4" stroke="currentColor" stroke-width="1.3" />
+              </pattern>
+            </defs>
+            <g
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.45"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path stroke-dasharray="4 6" d="M8 230C130 255 166 184 111 184S102 277 213 182" />
+              <g transform="rotate(-12 168 128)">
+                <path
+                  fill="#f67837"
+                  stroke="#252631"
+                  stroke-width="2"
+                  d="M115 93Q75 45 42 49Q67 74 63 91Q51 108 29 119Q77 132 115 101Q171 154 234 100Q246 87 230 70Q181 26 115 93Z"
+                />
+                <g stroke="#252631">
+                  <path
+                    fill="#f67837"
+                    d="M130 80Q144 60 132 39Q165 35 190 56ZM162 93Q143 89 137 119Q169 114 172 95"
+                  />
+                  <path d="M68 92L107 97M52 57Q86 66 108 94M45 117Q81 116 108 100M66 81L105 95M142 44L154 65M150 45L160 62M157 46L167 59M144 110L161 97M152 109L164 98M202 69Q179 94 203 115M239 88Q232 93 226 89" />
+                  <path d="M174 68q10 6 0 12q10 6 0 12M161 72q10 6 0 12M149 78q8 5 0 10M185 63q9 5 0 10M182 97q9 5 0 10" />
+                  <circle cx="217" cy="80" r="9" fill="#fff7df" />
+                  <circle cx="220" cy="79" r="4" fill="#252631" />
+                </g>
+                <path fill="var(--paper)" stroke-width="2" d="M42 113L303 96L141 186L126 143Z" />
+                <path fill="url(#hatch)" d="M126 143L303 96L153 155L141 186Z" />
+                <path fill="var(--paper)" stroke-width="2" d="M141 186L153 155L303 96L200 196L153 155" />
+                <path d="M126 143L303 96M76 117L182 109M192 181l8 7 35-34M42 148l48-10M66 157l39-10M84 165l19-6" />
+                <circle cx="254" cy="69" r="4" />
+                <circle cx="266" cy="51" r="7" />
+                <circle cx="258" cy="31" r="2" />
+              </g>
+              <path
+                stroke="var(--rust)"
+                stroke-width="2"
+                d="M254 241Q290 217 269 177L267 193M269 177L281 186"
+              />
+            </g>
+          </svg>
+          <span>Yes, really. A fish tank.</span>
+        </a>
+      </div>
+      <div class="motto">
+        <span>Anecdotes are where I start. Systems are where we end up.</span>
+        <button type="button" id="surprise" hidden>
+          Surprise me with an essay ↝
+        </button>
+      </div>
+    </section>
+    <section class="chapter feature featured-section">
+      <div class="strip">
+        <small>Featured paper</small>
+      </div>
+      <h2>
+        The computer has a few questions about your income. <i>So do I.</i>
+      </h2>
+      <a href={featuredPublication.url}>
+        <img
+          src="/images/papers/reciprocal-intelligence-doctrine/reciprocal-intelligence-doctrine-home-hero.webp"
+          width="2172"
+          height="724"
+          alt="Translucent analytical sheets converge over a drafting surface."
+        />
+      </a>
+      <div class="story">
+        <div class="meta">
+          Web paper
+          <br />
+          {formatDate(featuredPublication.frontmatter.pubDate)}
+          <span class="note">
+            Who gets
+            <br />
+            the last word?
+          </span>
+        </div>
+        <div>
+          <h3>
+            <a href={featuredPublication.url}>{featuredPublication.frontmatter.title}</a>
+          </h3>
+          <p>
+            Suppose you apply for a mortgage. Two documents give different figures for your income. An AI
+            spots the discrepancy. It even offers a perfectly reasonable explanation.
+          </p>
+          <p>
+            Now suppose it’s wrong. Who gets to challenge it, and how far into the process do you get
+            before anybody asks you?
+          </p>
+        </div>
+      </div>
+    </section>
+    <section class="chapter essays" data-selected-writing>
+      <div class="mast">
+        <div>
+          <small>Selected writing</small>
+          <h2>
+            Somehow, I ended up <i>writing about it.</i>
+          </h2>
+        </div>
+        <svg
+          viewBox="0 0 160 118"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linejoin="round"
+          stroke-linecap="round"
+          aria-hidden="true"
+        >
+          <g transform="rotate(-12 80 60)">
+            <rect x="18" y="18" width="65" height="78" fill="var(--paper)" />
+            <path d="M29 32h38M29 40h32M29 48h39M29 56h35M29 65h24" />
+            <rect x="49" y="32" width="65" height="78" fill="var(--paper)" />
+            <path d="M59 47h38M59 55h32M59 63h39M59 71h35M59 80h24" />
+          </g>
+          <path d="M81 84l5-16 51-55q5-4 12 6L98 76Z" fill="var(--paper)" />
+          <path d="M86 68l7 2 5 6M93 70l49-54M131 20l11 7M81 84l7-4-5-4Z" />
+          <path d="M47 96q45-9 31-1t22-1" stroke="var(--rust)" />
+        </svg>
+      </div>
+      {selectedPosts.map(({ post, description }) => (
+        <article class="story publication-row">
+          <time class="meta" datetime={post.frontmatter.pubDate}>
+            {formatDate(post.frontmatter.pubDate)}
+          </time>
+          <div>
+            <h3>
+              <a href={post.url}>{post.frontmatter.title}</a>
+            </h3>
+            {description.map((line) => (
+              <p>{line}</p>
+            ))}
+            <ul class="publication-tags" aria-label="Tags">
+              {normalizeTags(post.frontmatter.tags).map((tag) => (
+                <li>
+                  <a
+                    href={`/writing/tag/${tag
+                      .toLowerCase()
+                      .replace(/&/g, 'and')
+                      .replace(/[^a-z0-9]+/g, '-')
+                      .replace(/^-|-$/g, '')}`}
+                  >
+                    {tag}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </article>
+      ))}
+      <a class="more" href="/writing/">
+        See all writing ↗
+      </a>
+    </section>
+    <section class="chapter field learning-section">
+      <div class="mast">
+        <div>
+          <small>Selected field studies</small>
+          <h2>
+            Meanwhile, <i>back at work…</i>
+          </h2>
+        </div>
+        <svg
+          viewBox="0 0 160 118"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          aria-hidden="true"
+        >
+          <g transform="rotate(8 80 59)">
+            <rect x="22" y="16" width="109" height="80" rx="3" />
+            <path d="M22 31h109M31 24h1m6 0h1m6 0h1M32 42h89M32 56h89M32 70h89M32 84h89M53 42v42M76 42v42M99 42v42" />
+            <path d="M77 57h21v12H77Z" fill="var(--rust)" stroke="none" />
+          </g>
+          <circle cx="88" cy="64" r="26" stroke="var(--rust)" stroke-width="3" />
+          <path d="M108 82l29 26" stroke="var(--rust)" stroke-width="7" />
+        </svg>
+      </div>
+      {selectedLearning.map((item) => (
+        <article class="story">
+          <div class="meta">{item.kicker}</div>
+          <div>
+            <h3>
+              <a href={item.href}>{item.title}</a>
+            </h3>
+            {item.description.map((line) => (
+              <p>{line}</p>
+            ))}
+          </div>
+        </article>
+      ))}
+      <a class="more" href="/writing/field-studies/">
+        See all field studies ↗
+      </a>
+    </section>
+    <section class="chapter papers papers-section">
+      <div class="mast">
+        <div>
+          <small>Selected papers</small>
+          <h2>
+            A few questions got <i>out of hand.</i>
+          </h2>
+        </div>
+        <svg
+          viewBox="0 0 160 118"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path
+            d="M11 77l89-21 48 21-88 30Z M11 71l88-22 49 22-88 30Z M10 63l87-23 50 22-89 31Z M12 55l84-23 49 22-87 30Z M12 47l84-22 51 21-89 30Z M12 38l84-22 51 21-89 30Z"
+            fill="var(--paper)"
+          />
+          <path d="M12 38l84-22 51 21-89 30Z" fill="var(--paper)" />
+          <path d="M40 38l51-13M48 43l56-15M56 48l43-12M64 52l56-15" />
+          <path d="M107 54l17-6 19 9-12 1-5 6Z" fill="currentColor" />
+        </svg>
+      </div>
+      {selectedPapers.map((item) => (
+        <article class="story">
+          <div class="meta">{item.meta}</div>
+          <div>
+            <h3>
+              <a href={item.href}>{item.title}</a>
+            </h3>
+            {item.description.map((line) => (
+              <p>{line}</p>
+            ))}
+          </div>
+        </article>
+      ))}
+      <a class="more" href="/writing/papers/">
+        See all papers ↗
+      </a>
+    </section>
+    <section class="end">
+      <h2>What’s been bothering you?</h2>
+      <p>I have a professional interest in these things.</p>
+      <a class="more" href="mailto:matthew@amidthenoise.com">
+        Drop me a line ↗
+      </a>
+    </section>
+  </div>
 </Layout>
-
+<script>
+  const button = document.querySelector<HTMLButtonElement>('#surprise');
+  const essays = Array.from(document.querySelectorAll<HTMLElement>('[data-selected-writing] article'));
+  if (button && essays.length > 1) {
+    button.hidden = false;
+    let previous: HTMLElement | undefined;
+    button.addEventListener('click', () => {
+      const options = essays.filter((essay) => essay !== previous);
+      const next = options[Math.floor(Math.random() * options.length)];
+      previous?.classList.remove('pick');
+      next.classList.add('pick');
+      next.querySelector('h3 a')?.focus({ preventScroll: true });
+      next.scrollIntoView({ block: 'center' });
+      previous = next;
+    });
+  }
+</script>
 <style>
-  .hero {
+  :global(.main-content.home-content) {
+    margin: auto;
+    max-width: 920px;
+    width: 100%;
+    padding: 0;
+    border: none;
+  }
+  #amid {
+    --ink: var(--title);
+    --rust: #ac4220;
+    --paper: var(--bg);
+    --rule: var(--line);
+    --serif: var(--font-serif);
+    color: var(--ink);
+    font: 17px/1.55 var(--serif);
+    container-type: inline-size;
+  }
+  #amid h2 {
+    text-transform: none;
+  }
+  #amid button {
+    cursor: pointer;
+  }
+  #amid .anecdotes {
     position: relative;
-    padding-bottom: 80px;
+    display: flow-root;
+    min-height: 37cqw;
   }
-
-  .eyebrow {
-    margin: 0 0 12px;
-    font-size: 0.9rem;
-    line-height: 1.35;
-    color: var(--secondary);
+  #amid :is(p, h1, h2, h3) {
+    margin: 0;
+    color: inherit;
+    font-family: inherit;
   }
-
-  .intro.intro-lead {
-    max-width: 41rem;
-    margin: 0 0 16px;
-    font-size: 1.04rem;
-    line-height: 1.58;
-    font-weight: 500;
-    color: var(--text);
+  #amid a {
+    color: inherit;
+    text-decoration: none;
   }
-
-  .recruiter-note {
-    max-width: 42rem;
-    font-size: 1rem;
-    line-height: 1.6;
-    color: var(--text);
-    opacity: 0.9;
+  #amid a:hover {
+    color: var(--rust);
   }
-
-  .intro {
-    max-width: 41rem;
-    margin: 0 0 14px;
-    font-size: 1.02rem;
-    line-height: 1.6;
-    color: var(--text);
+  #amid h1 {
+    font-weight: 400;
+    letter-spacing: -0.055em;
+    font-size: 7.4cqw;
+    line-height: 1.035;
+    text-wrap: balance;
   }
-
-  .signature {
-    display: block;
-    width: 200px;
-    height: auto;
-    margin-top: 24px;
-    margin-left: 28px;
-    opacity: 0.92;
+  #amid h1 i {
+    position: relative;
+    white-space: nowrap;
   }
-
-  .signature-motto {
-  margin: 10px 0 0 48px;
-  font-family: var(--font-display); /* same as logo */
-  font-size: 0.91rem;
-  font-style: italic;
-  font-weight: 600;
-  line-height: 1.4;
-  color: var(--text);
-  opacity: 0.85;
+  #amid h1 svg {
+    position: absolute;
+    left: -1%;
+    width: 104%;
+    bottom: 0;
+    color: var(--rust);
   }
-
-  .intro em {
+  #amid .letter .beat {
+    font-size: clamp(20px, 3.05cqw, 29px);
+    line-height: 1.3;
+    letter-spacing: -0.025em;
+    color: var(--rust);
+    margin: 3.4cqw 0 4cqw;
     font-style: italic;
   }
-
-  .intro-strong {
-    font-weight: 500;
-    color: var(--text);
-    opacity: 1;
+  #amid .letter p:not(.beat) {
+    max-width: 57%;
+    font-size: clamp(16px, 2.28cqw, 21px);
+    line-height: 1.55;
   }
-
-  h2 {
-    font-size: 0.85rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--secondary);
+  #amid .letter p + p:not(.beat) {
+    margin-top: 1em;
   }
-
-  .section > h2 {
-    margin-bottom: 19.2px;
+  #amid .letter p a {
+    text-decoration: underline;
+    text-decoration-color: var(--rust);
+    text-underline-offset: 4px;
+    text-decoration-thickness: 1px;
   }
-
-  .featured-section {
-    border-top: 0;
-    padding-top: 0;
-  }
-
-  .featured-section + .writing-section {
-    border-top: 0;
-  }
-
-  .featured-section > h2 {
-    margin-top: 0;
-  }
-
-  .learning-section {
-    margin-top: 8px;
-  }
-
-  .papers-section {
-    margin-top: 8px;
-  }
-
-  .papers-more,
-  .learning-more,
-  .writing-more {
+  #amid .sig {
+    display: block;
+    width: clamp(155px, 27cqw, 234px);
+    height: auto;
     margin-top: 16px;
-    padding-top: 14px;
-    padding-left: 14px;
-    border-top: 1px solid var(--line);
+  }
+  #amid .flight {
+    position: absolute;
+    right: -2%;
+    top: 0;
+    width: 43%;
+    display: block;
+    transform: rotate(-4deg);
+  }
+  #amid .flight svg {
+    width: 100%;
+    display: block;
+  }
+  #amid .flight span {
+    display: block;
+    text-align: center;
+    font:
+      500 clamp(18px, 3.2cqw, 28px)/1.1 Caveat,
+      cursive;
+    color: var(--rust);
+    transform: rotate(-3deg);
   }
 
-  .writing-more {
-    padding-top: 0;
-    border-top: 0;
+  #amid small {
+    font: 600 11px/1.5 system-ui;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
   }
-
-  .papers-more p,
-  .learning-more p,
-  .writing-more p {
-    max-width: 46rem;
-    margin: 0 0 8px;
-    font-size: 0.98rem;
-    line-height: 1.6;
-    color: var(--text);
+  #amid button {
+    font: italic 17px var(--serif);
+    background: none;
+    color: var(--rust);
+    border: 0;
+    padding: 5px 0;
   }
-
-  .papers-more p:last-child,
-  .learning-more p:last-child,
-  .writing-more p:last-child {
-    margin-bottom: 0;
+  #amid button:hover {
+    text-decoration: underline;
   }
-
-  .terminal-block {
-    margin: 14px 0 20px;
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
-    font-size: 0.82rem;
-    line-height: 1;
-    color: #3e5a82;
+  #amid small {
+    color: var(--rust);
   }
-
-  .terminal-block .cmd {
-    letter-spacing: 0;
-    font-size: 0.95rem;
-  }
-
-  @media (max-width: 900px) {
-    .signature {
-      width: 170px;
-      margin-top: 30px;
-      margin-left: 36px;
+  @container (max-width:560px) {
+    #amid h1 {
+      font-size: 9.1cqw;
+      text-wrap: pretty;
     }
-    .signature-motto {
-      margin-left: 36px;
+    #amid h1 br {
+      display: none;
+    }
+    #amid .letter p:not(.beat) {
+      max-width: none;
+    }
+    #amid .letter .beat {
+      margin: 22px 0;
+    }
+    #amid .flight {
+      position: relative;
+      width: 65%;
+      margin: -12px 0 10px auto;
+      right: 0;
+    }
+  }
+  #amid .chapter {
+    border-top: 1.5px solid var(--ink);
+    padding: 28px 0 44px;
+    --tone: var(--rust);
+  }
+  #amid .essays {
+    --tone: var(--accent-posts);
+  }
+  #amid .field {
+    --tone: #35617a;
+  }
+  #amid .chapter small,
+  #amid .chapter .more {
+    color: var(--tone);
+  }
+  #amid .strip {
+    padding: 0 0 16px;
+    border: none;
+  }
+  #amid .chapter h2,
+  #amid .end h2 {
+    font-size: clamp(31px, 5.45cqw, 51px);
+    font-weight: 400;
+    line-height: 1.08;
+    letter-spacing: -0.047em;
+    text-wrap: balance;
+    margin: 8px 0 26px;
+  }
+  #amid .chapter h2 i {
+    color: var(--tone);
+  }
+  #amid .chapter img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 0 22px;
+  }
+  #amid .chapter h3 {
+    font-weight: 550;
+    font-size: clamp(22px, 3.1cqw, 29px);
+    line-height: 1.16;
+    letter-spacing: -0.035em;
+  }
+  #amid .chapter h3 a:after {
+    content: ' ↗';
+    color: var(--tone);
+    font: 400 0.68em system-ui;
+  }
+  #amid .chapter p {
+    font-size: clamp(16px, 2.05cqw, 19px);
+    line-height: 1.53;
+    margin: 9px 0 0;
+    max-width: 40em;
+  }
+  #amid .story {
+    display: grid;
+    grid-template-columns: 23% 1fr;
+    gap: 3%;
+    padding: 24px 0;
+    border-top: 1px solid var(--rule);
+  }
+  #amid .meta {
+    font: 500 12px/1.6 system-ui;
+  }
+  #amid .meta {
+    color: var(--tone);
+    padding: 4px 0;
+  }
+  #amid .publication-tags {
+    margin-top: 12px;
+  }
+  #amid .publication-tags a:hover {
+    text-decoration: underline;
+  }
+  #amid .more {
+    display: inline-block;
+    margin-top: 12px;
+    font-style: italic;
+    font-size: 19px;
+  }
+  #amid .more:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  #amid .chapter .mast {
+    display: grid;
+    grid-template-columns: 1fr 23%;
+    align-items: center;
+    gap: 3%;
+    padding-bottom: 19px;
+  }
+  #amid .mast h2 {
+    margin-bottom: 8px;
+  }
+  #amid .mast svg {
+    width: 100%;
+    max-height: 132px;
+    color: var(--tone);
+  }
+  #amid .note {
+    font:
+      500 clamp(20px, 3.2cqw, 28px)/1.05 Caveat,
+      cursive;
+    color: var(--rust);
+    transform: rotate(-4deg);
+    display: block;
+    margin: 12px 0;
+  }
+  #amid .end {
+    border-top: 1.5px solid;
+    padding: 40px 0 0;
+  }
+  #amid .end h2 {
+    margin-bottom: 14px;
+  }
+  #amid .end a {
+    color: var(--rust);
+    font-style: italic;
+  }
+  #amid .pick {
+    border-left: 3px solid var(--tone);
+    padding-left: 12px;
+  }
+  #amid .motto {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px 22px;
+    flex-wrap: wrap;
+    font-style: italic;
+    font-size: clamp(15px, 2.15cqw, 19px);
+    margin: 20px 0 0;
+  }
+  #amid .motto button {
+    min-height: 44px;
+  }
+  #amid .letter {
+    padding-bottom: 4cqw;
+  }
+  #amid .strip small {
+    font: 600 11px/1.5 system-ui;
+    margin: 0;
+    letter-spacing: 0.15em;
+  }
+  #amid .flight {
+    max-width: 360px;
+  }
+
+  @container (max-width:560px) {
+    #amid .story {
+      display: block;
+      padding: 18px 0;
+    }
+    #amid .meta {
+      margin-bottom: 6px;
+    }
+    #amid .chapter {
+      padding: 22px 0 30px;
+    }
+    #amid .chapter .mast {
+      grid-template-columns: 1fr 20%;
+    }
+    #amid .mast h2 {
+      font-size: 27px;
+    }
+    #amid .note {
+      display: none;
+    }
+    #amid .letter {
+      padding-bottom: 30px;
     }
   }
 </style>

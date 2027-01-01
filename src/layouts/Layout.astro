@@ -119,13 +119,16 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
 
     <main class="site-main">
       <div class="site-frame">
-        <div class="content-grid">
-          <div class="main-content">
-            <slot />
+        {currentPath === '/' ? (
+          <div class="main-content home-content"><slot /></div>
+        ) : (
+          <div class="content-grid">
+            <div class="main-content">
+              <slot />
+            </div>
+            <RightRail />
           </div>
-
-          <RightRail />
-        </div>
+        )}
       </div>
     </main>
 
