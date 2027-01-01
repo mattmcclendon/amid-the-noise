@@ -4,35 +4,114 @@ import GitHubIcon from './icons/github.astro';
 import FacebookIcon from './icons/facebook.astro';
 import XIcon from './icons/x.astro';
 import RSSIcon from './icons/rss.astro';
----
 
-<div class="footer-treeline" aria-hidden="true"></div>
+const isHome = Astro.url.pathname === '/';
+---
 
 <footer class="site-footer">
   <div class="site-frame">
-    <div class="footer-inner">
-      <div class="footer-left">
-        <p>© {new Date().getFullYear()} Matthew McClendon. <span>All Rights Reserved.</span></p>
-      </div>
-
-      <div class="footer-right">
-        <div class="footer-legal">
-          <a href="/privacy">Privacy Policy</a>
-          <a href="/usage-and-attribution">Usage & Attributions</a>
-          <a href="/legal">Terms of Use</a>
-          <div class="footer-sitemap-column">
-            <a href="/sitemap">Sitemap</a>
-            <div class="footer-social social-icons" aria-label="Follow Amid the Noise">
-              <a href="https://linkedin.com/in/mattmcclendon" aria-label="LinkedIn"><LinkedInIcon /></a>
-              <a href="https://github.com/mattmcclendon" aria-label="GitHub"><GitHubIcon /></a>
-              <a href="https://facebook.com/mattmcclendonco" aria-label="Facebook"><FacebookIcon /></a>
-              <a href="https://x.com/AmidtheNoise" aria-label="X/Twitter"><XIcon /></a>
-              <a href="/rss.xml" aria-label="RSS Feed"><RSSIcon /></a>
-            </div>
-          </div>
-        </div>
-        <a href="#top" class="back-to-top" aria-label="Back to Top">⬆</a>
-      </div>
+    <div class="footer-row">
+      <a class="footer-name" href="/" aria-label="Amid the Noise home">Amid <i>the</i> Noise</a>
+      <a href="#top" class="back-to-top">
+        {isHome ? 'Back to the fish' : 'Back to top'} <span aria-hidden="true">↑</span>
+      </a>
     </div>
+    <div class="footer-row">
+      <nav class="social-icons" aria-label="Follow Amid the Noise">
+        <a href="https://linkedin.com/in/mattmcclendon" aria-label="LinkedIn"><LinkedInIcon /></a>
+        <a href="https://github.com/mattmcclendon" aria-label="GitHub"><GitHubIcon /></a>
+        <a href="https://facebook.com/mattmcclendonco" aria-label="Facebook"><FacebookIcon /></a>
+        <a href="https://x.com/AmidtheNoise" aria-label="X/Twitter"><XIcon /></a>
+        <a href="/rss.xml" aria-label="RSS Feed"><RSSIcon /></a>
+      </nav>
+      <nav class="footer-legal" aria-label="Site information">
+        <a href="/privacy">Privacy</a>
+        <a href="/usage-and-attribution">Usage &amp; Attributions</a>
+        <a href="/legal">Terms</a>
+        <a href="/sitemap">Sitemap</a>
+      </nav>
+    </div>
+    <p>© {new Date().getFullYear()} Matthew McClendon. All rights reserved.</p>
   </div>
+  <div class="footer-treeline" aria-hidden="true"></div>
 </footer>
+
+<style>
+  .site-footer {
+    color: var(--title);
+    font: 400 .8rem/1.5 var(--font-ui);
+  }
+
+  .site-frame {
+    border-top: 1px solid currentColor;
+    padding-top: 21px;
+  }
+
+  .footer-row, .footer-legal {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px 20px;
+  }
+
+  .footer-row + .footer-row, p {
+    margin: 18px 0 0;
+  }
+
+  a {
+    color: inherit;
+  }
+
+  .footer-name {
+    font: 550 clamp(1.55rem, 4vw, 2.125rem)/1.1 var(--font-serif);
+    letter-spacing: -.05em;
+  }
+
+  .footer-name i {
+    font-weight: 400;
+  }
+
+  .back-to-top {
+    font: italic 1.075rem/1.4 var(--font-serif);
+    color: #ac4220;
+  }
+
+  .social-icons {
+    gap: 4px;
+    margin-left: -10px;
+  }
+
+  .social-icons a {
+    width: 42px;
+    height: 44px;
+  }
+
+  .social-icons :global(svg) {
+    opacity: 1;
+  }
+
+  .social-icons a:hover, .social-icons a:focus-visible {
+    color: #ac4220;
+  }
+
+  .footer-legal {
+    justify-content: flex-start;
+    gap: 0 18px;
+  }
+
+  .footer-legal a, .back-to-top {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    gap: .25em;
+  }
+
+  .footer-treeline {
+    margin-top: 28px;
+    height: min(10vw, 240px);
+    background: url('/images/atn-footer-coastline.webp') center bottom / 100% 100% no-repeat;
+    border-bottom: 9px solid #5f6f80;
+    box-sizing: content-box;
+  }
+</style>
