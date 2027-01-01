@@ -28,7 +28,7 @@ That is where *Discovery* hits differently for me now. Burnham isn’t entirely 
 
 Captain Georgiou reads completely differently to me now, too. The first time through, I read her restraint as hesitation. Now it looks like discipline. She understands something Burnham doesn’t: once you abandon the principles of an institution in the name of protecting it, you may preserve the structure while destroying its legitimacy. That is an extraordinarily *Star Trek* idea, even if *Discovery* gets there through conflict instead of idealism.
 
-What fascinates me most is how much age changes what competence looks like. Younger versions of ourselves tend to admire certainty. Older versions begin admiring self-regulation—the ability to pause, to absorb ambiguity, to remain governable even under pressure.
+What fascinates me most is how much age changes what competence looks like. Younger versions of ourselves tend to admire certainty. Older versions begin admiring self-regulation—the ability to pause, to absorb ambiguity, [to remain governable even under pressure](/writing/the-discipline-of-little-things/).
 
 Rewatching the series now, Burnham doesn’t look weak to me. She looks human: intelligent, traumatized, certain, and reactive. The dangerous part is that she also believes she is the only adult in the room.
 
