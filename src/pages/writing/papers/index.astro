@@ -38,6 +38,7 @@ const webPapers = Object.entries(webPaperModules)
         showRevisionHistory?: boolean;
         date?: Date | string;
         draft?: boolean;
+        unlisted?: boolean;
       };
     };
 
@@ -57,11 +58,12 @@ const webPapers = Object.entries(webPaperModules)
           }).format(new Date(frontmatter.pubDate ?? frontmatter.date ?? ''))}${revised ? ' · Revised' : ''}`
         : 'Web Paper',
       description: webPaperBlurbs[slug] ?? frontmatter.description ?? '',
+      unlisted: frontmatter.unlisted ?? false,
       draft: frontmatter.draft ?? false,
     };
   })
   .filter((paper) => {
-    if (paper.draft) return false;
+    if (paper.draft || paper.unlisted) return false;
     if (!paper.pubDate) return true;
     return new Date(paper.pubDate).getTime() <= Date.now();
   })

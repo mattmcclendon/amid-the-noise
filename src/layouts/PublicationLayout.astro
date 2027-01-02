@@ -8,7 +8,7 @@ const slugifyTag = (tag: string) =>
     .replace(/&/g, 'and')
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-|-$/g, '');
-const isDraft = frontmatter.draft === true;
+const hideFromSearch = frontmatter.draft === true || frontmatter.unlisted === true;
 const renderedBody = await Astro.slots.render('default');
 const siteHostname = Astro.site?.hostname || Astro.url.hostname;
 const publicationBody = renderedBody.replace(
@@ -130,7 +130,7 @@ const modifiedTime = frontmatter.revisionDate ? new Date(frontmatter.revisionDat
   ogType="article"
 >
   <Fragment slot="head">
-    {isDraft && <meta name="robots" content="noindex" />}
+    {hideFromSearch && <meta name="robots" content="noindex" />}
     <meta data-pagefind-meta="title[content]" content={frontmatter.title} />
     <meta
       data-pagefind-meta="description[content]"
@@ -149,8 +149,8 @@ const modifiedTime = frontmatter.revisionDate ? new Date(frontmatter.revisionDat
 
   <article
     class="publication publication-doc"
-    data-pagefind-body={isCareerRoute || isDraft ? undefined : true}
-    data-pagefind-ignore={isDraft ? "all" : undefined}
+    data-pagefind-body={isCareerRoute || hideFromSearch ? undefined : true}
+    data-pagefind-ignore={hideFromSearch ? "all" : undefined}
   >
     {frontmatter.heroImage && (
       <figure class="publication-hero">

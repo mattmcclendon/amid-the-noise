@@ -1,6 +1,7 @@
 ---
 layout: "../../../layouts/PublicationLayout.astro"
 supportingPaperId: "starship"
+unlisted: true
 title: "The First Starship"
 description: "A five-act ocean conservation exhibition concept with an illustrated visitor walkthrough and interactive webpaper."
 pubDate: "2027-01-01"

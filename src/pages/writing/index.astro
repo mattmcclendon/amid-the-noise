@@ -73,6 +73,7 @@ const publishedPapers: WebPaper[] = Object.entries(paperModules)
         pubDate?: Date | string;
         date?: Date | string;
         draft?: boolean;
+        unlisted?: boolean;
       };
     };
     const frontmatter = mod.frontmatter ?? {};
@@ -83,11 +84,12 @@ const publishedPapers: WebPaper[] = Object.entries(paperModules)
       href: `/writing/papers/${slug}`,
       description: frontmatter.description ?? '',
       pubDate: frontmatter.pubDate ?? frontmatter.date ?? null,
+      unlisted: frontmatter.unlisted ?? false,
       draft: frontmatter.draft ?? false,
     };
   })
   .filter((paper) => {
-    if (paper.draft) return false;
+    if (paper.draft || paper.unlisted) return false;
     if (!paper.pubDate) return true;
     return new Date(paper.pubDate).getTime() <= Date.now();
   })
