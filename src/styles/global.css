@@ -193,8 +193,11 @@ html[data-contrast="high"] :is(.content-tags > li, .publication-tags > li, .publ
   color: var(--title);
 }
 
-.site-name i {
+.site-name i,
+.footer-name i {
   font-weight: 400;
+  /* Balance the italic e's overhang against the upright N. */
+  margin-inline-end: 0.115em;
 }
 
 .site-wordmark:hover {
