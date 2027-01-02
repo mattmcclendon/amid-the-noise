@@ -2,9 +2,9 @@
 layout: "../../layouts/PublicationLayout.astro"
 title: "Copy, Paste, and the Myth of the Inventor"
 subtitle: "What I remember about Larry Tesler."
-description: "Larry Tesler was my boss at Yahoo. In all our conversations, I can’t recall ever discussing copy and paste. We were too busy talking about what we were going to do next."
+description: "Larry Tesler was my boss at Yahoo! In all our conversations, I can’t recall ever discussing copy and paste. We were too busy talking about what we were going to do next."
 pubDate: "2026-09-03"
-revisionDate: "2026-12-21"
+revisionDate: "2027-01-01"
 heroImage: "/images/writing/copy-paste-and-the-myth-of-the-inventor.webp"
 heroAlt: "Portrait of Larry Tesler alongside a classic Edit menu with Copy highlighted and a diagram of a double-click."
 tags: ["Systems", "Design", "Signal"]
@@ -17,7 +17,7 @@ I found that particularly irritating.
 
 His name was [Larry Tesler](https://www.theguardian.com/technology/2020/feb/28/larry-tesler-obituary).
 
-Larry was my boss at Yahoo, and years later he approached me about joining him at 23andMe. I did not get the job, unfortunately. He was an extraordinarily intelligent, kind, soft-spoken man with a remarkably calm demeanor. It was easy to look to Larry as something of a father figure. He took a genuine interest in the professional development of the people around him and thoroughly enjoyed watching them grow.
+Larry was my boss at Yahoo! back in the days when we still yodeled. Years later, he brought me on to consult for a short while at 23andMe. He was an extraordinarily intelligent, kind, soft-spoken man with a remarkably calm demeanor. It was easy to look to Larry as something of a father figure. He took a genuine interest in the professional development of the people around him and thoroughly enjoyed watching them grow.
 
 When I first met him, I had absolutely no idea who he was.
 
