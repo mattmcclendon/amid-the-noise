@@ -163,12 +163,8 @@ const formatDate = (date) =>
           height="298"
           alt="Matthew McClendon"
         />
-        <a
-          class="flight"
-          href="/writing/when-the-system-is-legible/"
-          aria-label="Read the fish tank story"
-        >
-          <svg viewBox="0 0 330 255" aria-hidden="true">
+        <div class="flight">
+          <svg viewBox="0 0 330 255" role="img" aria-label="A goldfish flying on a paper airplane">
             <defs>
               <pattern
                 id="hatch"
@@ -213,22 +209,12 @@ const formatDate = (date) =>
                 <circle cx="266" cy="51" r="7" />
                 <circle cx="258" cy="31" r="2" />
               </g>
-              <path
-                stroke="var(--rust)"
-                stroke-width="2"
-                d="M254 241Q290 217 269 177L267 193M269 177L281 186"
-              />
             </g>
           </svg>
           <span>Yes, really. A fish tank.</span>
-        </a>
+        </div>
       </div>
-      <div class="motto">
-        <span>Anecdotes are where I start. Systems are where we end up.</span>
-        <button type="button" id="surprise" hidden>
-          Surprise me with an essay ↝
-        </button>
-      </div>
+      <div class="motto">Anecdotes are where I start. Systems are where we end up.</div>
     </section>
     <section class="chapter feature featured-section">
       <div class="strip">
@@ -276,7 +262,7 @@ const formatDate = (date) =>
         <div>
           <small>Selected writing</small>
           <h2>
-            Somehow, I ended up <i>writing about it.</i>
+            What I noticed <i>along the way.</i>
           </h2>
         </div>
         <svg
@@ -383,7 +369,7 @@ const formatDate = (date) =>
         <div>
           <small>Selected papers</small>
           <h2>
-            A few questions got <i>out of hand.</i>
+            Who decides? <i>Who lives with the consequences?</i>
           </h2>
         </div>
         <svg
@@ -432,23 +418,6 @@ const formatDate = (date) =>
     </section>
   </div>
 </Layout>
-<script>
-  const button = document.querySelector<HTMLButtonElement>('#surprise');
-  const essays = Array.from(document.querySelectorAll<HTMLElement>('[data-selected-writing] article'));
-  if (button && essays.length > 1) {
-    button.hidden = false;
-    let previous: HTMLElement | undefined;
-    button.addEventListener('click', () => {
-      const options = essays.filter((essay) => essay !== previous);
-      const next = options[Math.floor(Math.random() * options.length)];
-      previous?.classList.remove('pick');
-      next.classList.add('pick');
-      next.querySelector('h3 a')?.focus({ preventScroll: true });
-      next.scrollIntoView({ block: 'center' });
-      previous = next;
-    });
-  }
-</script>
 <style>
   :global(.main-content.home-content) {
     margin: auto;
@@ -469,9 +438,6 @@ const formatDate = (date) =>
   }
   #amid h2 {
     text-transform: none;
-  }
-  #amid button {
-    cursor: pointer;
   }
   #amid .anecdotes {
     position: relative;
@@ -516,12 +482,12 @@ const formatDate = (date) =>
     margin: 3.4cqw 0 4cqw;
     font-style: italic;
   }
-  #amid .letter p:not(.beat) {
+  #amid .anecdotes p {
     max-width: 57%;
     font-size: clamp(16px, 2.28cqw, 21px);
     line-height: 1.55;
   }
-  #amid .letter p + p:not(.beat) {
+  #amid .anecdotes p + p {
     margin-top: 1em;
   }
   #amid .letter p a {
@@ -549,29 +515,44 @@ const formatDate = (date) =>
     display: block;
   }
   #amid .flight span {
+    --handle: #2766ae;
     display: block;
+    position: relative;
+    width: fit-content;
+    margin: 0 auto;
+    padding: 0 4px;
     text-align: center;
-    font:
-      500 clamp(18px, 3.2cqw, 28px)/1.1 Caveat,
-      cursive;
-    color: var(--rust);
+    font: 500 clamp(18px, 3.05cqw, 28px)/1.2 Caveat, cursive;
+    color: var(--ink);
+    background: #bbdcfa;
+    border-inline: 1.5px solid var(--handle);
     transform: rotate(-3deg);
+  }
+
+  #amid .flight span::before,
+  #amid .flight span::after {
+    content: '';
+    position: absolute;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--handle);
+  }
+
+  #amid .flight span::before {
+    left: -4px;
+    top: -5px;
+  }
+
+  #amid .flight span::after {
+    right: -4px;
+    bottom: -5px;
   }
 
   #amid small {
     font: 600 11px/1.5 system-ui;
     letter-spacing: 0.15em;
     text-transform: uppercase;
-  }
-  #amid button {
-    font: italic 17px var(--serif);
-    background: none;
-    color: var(--rust);
-    border: 0;
-    padding: 5px 0;
-  }
-  #amid button:hover {
-    text-decoration: underline;
   }
   #amid small {
     color: var(--rust);
@@ -584,7 +565,7 @@ const formatDate = (date) =>
     #amid h1 br {
       display: none;
     }
-    #amid .letter p:not(.beat) {
+    #amid .anecdotes p {
       max-width: none;
     }
     #amid .letter .beat {
@@ -716,22 +697,10 @@ const formatDate = (date) =>
     color: var(--rust);
     font-style: italic;
   }
-  #amid .pick {
-    border-left: 3px solid var(--tone);
-    padding-left: 12px;
-  }
   #amid .motto {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 6px 22px;
-    flex-wrap: wrap;
     font-style: italic;
     font-size: clamp(15px, 2.15cqw, 19px);
     margin: 20px 0 0;
-  }
-  #amid .motto button {
-    min-height: 44px;
   }
   #amid .letter {
     padding-bottom: 4cqw;
