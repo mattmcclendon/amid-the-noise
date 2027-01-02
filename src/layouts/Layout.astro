@@ -119,7 +119,9 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
 
     <main class="site-main">
       <div class="site-frame">
-        {currentPath === '/' ? (
+        {Astro.props.fullWidth ? (
+          <div class="main-content" style="width:100%;padding-right:0;border:0"><slot /></div>
+        ) : currentPath === '/' ? (
           <div class="main-content home-content"><slot /></div>
         ) : (
           <div class="content-grid">

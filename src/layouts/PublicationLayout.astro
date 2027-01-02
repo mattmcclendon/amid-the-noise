@@ -51,6 +51,10 @@ const publicationBody = renderedBody.replace(
     return `<a${enhancedAttributes}>`;
   }
 );
+// Exhibition proposals can place a walkthrough before the paper and its metadata.
+const paperId = frontmatter.supportingPaperId;
+const splitAt = paperId ? publicationBody.indexOf('<div id="' + paperId + '">') : -1;
+const hasWalkthrough = splitAt > 0;
 const plainTextBody = renderedBody
   .replace(/<script[\s\S]*?<\/script>/gi, ' ')
   .replace(/<style[\s\S]*?<\/style>/gi, ' ')
@@ -122,6 +126,7 @@ const modifiedTime = frontmatter.revisionDate ? new Date(frontmatter.revisionDat
   ogImageWidth={frontmatter.heroWidth}
   ogImageHeight={frontmatter.heroHeight}
   ogImageAlt={frontmatter.heroAlt || frontmatter.title}
+  fullWidth={hasWalkthrough}
   ogType="article"
 >
   <Fragment slot="head">
@@ -149,6 +154,7 @@ const modifiedTime = frontmatter.revisionDate ? new Date(frontmatter.revisionDat
   >
     {frontmatter.heroImage && (
       <figure class="publication-hero">
+        {hasWalkthrough && <h1 data-pagefind-meta="title">{frontmatter.title}</h1>}
         <img
           src={frontmatter.heroImage}
           alt={frontmatter.heroAlt || frontmatter.title}
@@ -156,8 +162,15 @@ const modifiedTime = frontmatter.revisionDate ? new Date(frontmatter.revisionDat
       </figure>
     )}
 
+    {hasWalkthrough && (
+      <div class="publication-body exhibition-body">
+        <Fragment set:html={publicationBody.slice(0, splitAt)} />
+      </div>
+    )}
     <header class="publication-header section">
-      <h1 data-pagefind-meta="title">{frontmatter.title}</h1>
+      {hasWalkthrough
+        ? <h2>Developing the Exhibition</h2>
+        : <h1 data-pagefind-meta="title">{frontmatter.title}</h1>}
 
       {frontmatter.subtitle && (
         <p class="publication-subtitle">{frontmatter.subtitle}</p>
@@ -195,7 +208,7 @@ const modifiedTime = frontmatter.revisionDate ? new Date(frontmatter.revisionDat
     </header>
 
     <div class="publication-body section">
-      <Fragment set:html={publicationBody} />
+      <Fragment set:html={hasWalkthrough ? publicationBody.slice(splitAt) : publicationBody} />
       {relatedEssays.length > 0 && (
         <nav aria-label="Related essays">
           <h2>Related essays</h2>
