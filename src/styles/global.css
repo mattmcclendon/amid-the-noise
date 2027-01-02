@@ -196,8 +196,8 @@ html[data-contrast="high"] :is(.content-tags > li, .publication-tags > li, .publ
 .site-name i,
 .footer-name i {
   font-weight: 400;
-  /* Balance the italic e's overhang against the upright N. */
-  margin-inline-end: 0.115em;
+  /* Optical spacing at the upright–italic transitions in both wordmarks. */
+  margin-inline: -0.025em 0.055em;
 }
 
 .site-wordmark:hover {
